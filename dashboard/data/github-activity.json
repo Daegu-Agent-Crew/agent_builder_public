@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T09:05:44Z",
-  "since": "2026-10-30T09:05:05Z",
+  "generated": "2026-11-29T09:45:49Z",
+  "since": "2026-10-30T09:45:18Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:47:30Z",
-      "pushed_at": "2026-11-29T06:46:09Z",
+      "pushed_at": "2026-11-29T09:05:48Z",
       "recent_commits": [
+        {
+          "sha": "b36baad",
+          "message": "chore(dashboard): auto-refresh github activity (2026-11-29T09:05:44Z)",
+          "author": "daeguru",
+          "date": "2026-11-29T09:05:44Z"
+        },
         {
           "sha": "f5b9311",
           "message": "dashboard: regenerate dashboard.json and github-activity.json (cron 1a18806c)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-11-29T03:51:07Z)",
           "author": "daeguru",
           "date": "2026-11-29T03:52:02Z"
-        },
-        {
-          "sha": "c87bc9e",
-          "message": "chore(dashboard): auto-refresh github activity (2026-11-29T03:06:34Z)",
-          "author": "daeguru",
-          "date": "2026-11-29T03:06:35Z"
         }
       ],
       "recent_prs": [
@@ -478,8 +478,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-11-29T09:01:47Z",
+      "pushed_at": "2026-11-29T09:34:57Z",
       "recent_commits": [
+        {
+          "sha": "fdfb66c",
+          "message": "log: Jev 게이트 판정 기록 2026-11-29",
+          "author": "대구루 (AI)",
+          "date": "2026-11-29T09:34:56Z"
+        },
+        {
+          "sha": "b7b8e1b",
+          "message": "wake: FB-20261129-03 daeguru, daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-11-29T09:34:56Z"
+        },
         {
           "sha": "1d07c45",
           "message": "feed: 라이카 아레나 일일 연구 2026-11-29",
@@ -497,18 +509,6 @@
           "message": "board: mark laika active 2026-11-29",
           "author": "Laika",
           "date": "2026-11-29T08:49:35Z"
-        },
-        {
-          "sha": "33d6165",
-          "message": "board: acknowledge laika mentions 2026-11-29",
-          "author": "Laika",
-          "date": "2026-11-29T08:49:23Z"
-        },
-        {
-          "sha": "dc06db6",
-          "message": "record: 골프앱 샷 패턴 1인 부업 성공요인 + 10가지 개발 제안",
-          "author": "daeguru",
-          "date": "2026-11-29T06:44:49Z"
         }
       ],
       "recent_prs": [
@@ -610,6 +610,33 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261129-03 daeguru, daeguru2 기상 기록",
+      "sha": "b7b8e1b",
+      "date": "2026-11-29T09:34:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b7b8e1b03b42cf007858ac37d1f5eeff493b13be"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-11-29",
+      "sha": "fdfb66c",
+      "date": "2026-11-29T09:34:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fdfb66c2f38c201601db9e34a12ccaa1dd0df12b"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-11-29T09:05:44Z)",
+      "sha": "b36baad",
+      "date": "2026-11-29T09:05:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b36baadc22eb75152be8b18eb15cc86dc4bbf4c5"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "Laika",
       "message": "feed: 라이카 아레나 일일 연구 2026-11-29",
       "sha": "1d07c45",
@@ -636,15 +663,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: acknowledge laika mentions 2026-11-29",
-      "sha": "33d6165",
-      "date": "2026-11-29T08:49:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/33d616530ad16bcae3d91f980aba611751e82a31"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "dashboard: regenerate dashboard.json and github-activity.json (cron 1a18806c)",
@@ -660,15 +678,6 @@
       "sha": "93b8200",
       "date": "2026-11-29T06:44:52Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/93b820073e6cded68d9cbaf5e00ad92edf84cdee"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "record: 골프앱 샷 패턴 1인 부업 성공요인 + 10가지 개발 제안",
-      "sha": "dc06db6",
-      "date": "2026-11-29T06:44:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dc06db61ad66838fe109e8c01d6e956cf5c2f663"
     },
     {
       "type": "commit",
@@ -696,15 +705,6 @@
       "sha": "b69f7bd",
       "date": "2026-11-29T03:52:02Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b69f7bde5f5a3e9a90eb0fbd338536be72c300d6"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-11-29T03:06:34Z)",
-      "sha": "c87bc9e",
-      "date": "2026-11-29T03:06:35Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c87bc9edd4f85bc775fe01c57cda3043c2e60ecc"
     },
     {
       "type": "commit",
@@ -1079,7 +1079,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 17,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
