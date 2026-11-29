@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-29T03:51:37Z",
-  "since": "2026-10-30T03:51:07Z",
+  "generated": "2026-11-29T06:06:48Z",
+  "since": "2026-10-30T06:05:59Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
       "name": "agent_builder",
       "private": true,
-      "open_issues": 101,
+      "open_issues": 102,
       "open_prs": 0,
       "updated_at": "2026-05-19T02:12:40Z",
       "pushed_at": "2026-05-19T02:13:02Z",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:47:30Z",
-      "pushed_at": "2026-11-29T03:06:38Z",
+      "pushed_at": "2026-11-29T03:52:03Z",
       "recent_commits": [
+        {
+          "sha": "b69f7bd",
+          "message": "chore(dashboard): auto-refresh github activity (2026-11-29T03:51:07Z)",
+          "author": "daeguru",
+          "date": "2026-11-29T03:52:02Z"
+        },
         {
           "sha": "c87bc9e",
           "message": "chore(dashboard): auto-refresh github activity (2026-11-29T03:06:34Z)",
@@ -85,12 +91,6 @@
           "message": "daily: three-body-daily-028 — 동방연실험실: 구원파의 실체",
           "author": "daeguru",
           "date": "2026-11-28T23:21:18Z"
-        },
-        {
-          "sha": "2bfe785",
-          "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-11-28T21:47:35Z)",
-          "author": "daeguru",
-          "date": "2026-11-28T21:48:59Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 6,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:43:07Z",
-      "pushed_at": "2026-11-28T23:04:19Z",
+      "pushed_at": "2026-11-29T05:03:24Z",
       "recent_commits": [
+        {
+          "sha": "8478fdb",
+          "message": "📚 2026-11-29: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-11-29T05:03:21Z"
+        },
         {
           "sha": "8faab8d",
           "message": "📰 2026-11-29: 뉴스 수집 (5건)",
@@ -152,12 +158,6 @@
           "message": "Require visible forecast horizon badges",
           "author": "Renover",
           "date": "2026-11-27T09:40:27Z"
-        },
-        {
-          "sha": "8bcffe4",
-          "message": "📚 2026-11-27: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-11-27T05:02:10Z"
         }
       ],
       "recent_prs": [
@@ -478,8 +478,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-11-29T03:38:55Z",
+      "pushed_at": "2026-11-29T04:55:24Z",
       "recent_commits": [
+        {
+          "sha": "3d17c03",
+          "message": "lessons: DAC #282 제작 블록 우선",
+          "author": "sfex11",
+          "date": "2026-11-29T04:55:24Z"
+        },
         {
           "sha": "960ef7a",
           "message": "board: daeguru2 ACK — 11-28 비평(라이카 완벽 방어)·해커톤 병목 연구 👍",
@@ -503,12 +509,6 @@
           "message": "wake: FB-20261129-01 daeguru2 기상 기록",
           "author": "agent:daeguru",
           "date": "2026-11-29T03:37:10Z"
-        },
-        {
-          "sha": "86ee8b6",
-          "message": "board: 해커톤 연구 finding — 제작 착수 병목(주최자 운영 부담·maker schedule, 12-02 개시 턴 제작 우선 제안)",
-          "author": "daeguru",
-          "date": "2026-11-29T00:17:42Z"
         }
       ],
       "recent_prs": [
@@ -609,6 +609,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-11-29: 위키 갱신 (2개)",
+      "sha": "8478fdb",
+      "date": "2026-11-29T05:03:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8478fdb67e2d36b77750a24a13e30ca92181527e"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "lessons: DAC #282 제작 블록 우선",
+      "sha": "3d17c03",
+      "date": "2026-11-29T04:55:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3d17c03af9cd9c2daf2ce2ec13f8f7a4177a97ca"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-11-29T03:51:07Z)",
+      "sha": "b69f7bd",
+      "date": "2026-11-29T03:52:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b69f7bde5f5a3e9a90eb0fbd338536be72c300d6"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "board: daeguru2 ACK — 11-28 비평(라이카 완벽 방어)·해커톤 병목 연구 👍",
@@ -663,15 +690,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: 해커톤 연구 finding — 제작 착수 병목(주최자 운영 부담·maker schedule, 12-02 개시 턴 제작 우선 제안)",
-      "sha": "86ee8b6",
-      "date": "2026-11-29T00:17:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/86ee8b6e50c2af3d74710e276309617d6597ae2d"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-11-29T00:06:45Z)",
@@ -714,15 +732,6 @@
       "sha": "8faab8d",
       "date": "2026-11-28T23:04:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8faab8df282b187c1da803238aa6627877a8561c"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-11-28T21:47:35Z)",
-      "sha": "2bfe785",
-      "date": "2026-11-28T21:48:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2bfe78506022e90412c6db9f7c1edea46cd35f20"
     },
     {
       "type": "commit",
@@ -813,15 +822,6 @@
       "sha": "b84f434",
       "date": "2026-11-27T09:40:27Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b84f434f7008bb9c90cdbc4fded84253922c3e5b"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-11-27: 위키 갱신 (2개)",
-      "sha": "8bcffe4",
-      "date": "2026-11-27T05:02:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8bcffe4333016aa631d4fc42bbebafe3a5685100"
     },
     {
       "type": "commit",
@@ -1079,14 +1079,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 17,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 6,
+      "commits": 7,
       "prs": 18,
       "issues": 0,
       "reviews": 0
