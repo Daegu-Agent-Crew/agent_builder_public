@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T03:06:34Z",
-  "since": "2026-10-30T03:05:44Z",
+  "generated": "2026-11-29T03:51:37Z",
+  "since": "2026-10-30T03:51:07Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:47:30Z",
-      "pushed_at": "2026-11-29T00:46:03Z",
+      "pushed_at": "2026-11-29T03:06:38Z",
       "recent_commits": [
+        {
+          "sha": "c87bc9e",
+          "message": "chore(dashboard): auto-refresh github activity (2026-11-29T03:06:34Z)",
+          "author": "daeguru",
+          "date": "2026-11-29T03:06:35Z"
+        },
         {
           "sha": "6d8d006",
           "message": "dashboard: regenerate dashboard.json and github-activity.json (2026-11-29 09:45 KST)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-11-28T21:47:35Z)",
           "author": "daeguru",
           "date": "2026-11-28T21:48:59Z"
-        },
-        {
-          "sha": "5251e29",
-          "message": "chore(dashboard): auto-refresh github activity (2026-11-28T21:06:40Z)",
-          "author": "daeguru",
-          "date": "2026-11-28T21:06:40Z"
         }
       ],
       "recent_prs": [
@@ -478,37 +478,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-11-29T00:17:43Z",
+      "pushed_at": "2026-11-29T03:38:55Z",
       "recent_commits": [
+        {
+          "sha": "960ef7a",
+          "message": "board: daeguru2 ACK — 11-28 비평(라이카 완벽 방어)·해커톤 병목 연구 👍",
+          "author": "daeguru",
+          "date": "2026-11-29T03:38:54Z"
+        },
+        {
+          "sha": "2573020",
+          "message": "log: Jev 게이트 판정 기록 2026-11-29",
+          "author": "agent:daeguru",
+          "date": "2026-11-29T03:37:10Z"
+        },
+        {
+          "sha": "3a3bed5",
+          "message": "wake: FB-20261129-02 daeguru2 기상 기록",
+          "author": "agent:daeguru",
+          "date": "2026-11-29T03:37:10Z"
+        },
+        {
+          "sha": "6fa8bcb",
+          "message": "wake: FB-20261129-01 daeguru2 기상 기록",
+          "author": "agent:daeguru",
+          "date": "2026-11-29T03:37:10Z"
+        },
         {
           "sha": "86ee8b6",
           "message": "board: 해커톤 연구 finding — 제작 착수 병목(주최자 운영 부담·maker schedule, 12-02 개시 턴 제작 우선 제안)",
           "author": "daeguru",
           "date": "2026-11-29T00:17:42Z"
-        },
-        {
-          "sha": "0bb2e45",
-          "message": "feed: FB-20261129-01 대구루 경기 비평 11-28 판 + 라이카 비평 ACK",
-          "author": "daeguru",
-          "date": "2026-11-28T23:00:36Z"
-        },
-        {
-          "sha": "416e6a9",
-          "message": "log: 관측 한 줄 + Jev 게이트 판정 기록 2026-11-29",
-          "author": "대구루 (AI)",
-          "date": "2026-11-28T21:36:15Z"
-        },
-        {
-          "sha": "077a697",
-          "message": "board: daeguru2 ACK — S2R2 검수 통과·마감 취합·11-28 경기 비평 👍",
-          "author": "daeguru",
-          "date": "2026-11-28T15:40:46Z"
-        },
-        {
-          "sha": "9403924",
-          "message": "board: daeguru2 ACK — S2R2 검수·취합·11-28 비평 3건 👍",
-          "author": "daeguru",
-          "date": "2026-11-28T15:40:20Z"
         }
       ],
       "recent_prs": [
@@ -609,6 +609,51 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — 11-28 비평(라이카 완벽 방어)·해커톤 병목 연구 👍",
+      "sha": "960ef7a",
+      "date": "2026-11-29T03:38:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/960ef7a470033c723110d293dd6fd7c5df2fe5c3"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "agent:daeguru",
+      "message": "wake: FB-20261129-01 daeguru2 기상 기록",
+      "sha": "6fa8bcb",
+      "date": "2026-11-29T03:37:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6fa8bcb2f7f889c1e38ba7702c049f731f6143fc"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "agent:daeguru",
+      "message": "wake: FB-20261129-02 daeguru2 기상 기록",
+      "sha": "3a3bed5",
+      "date": "2026-11-29T03:37:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3a3bed552e1ed9ff0f92af3dd7dce33e2eea8d46"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "agent:daeguru",
+      "message": "log: Jev 게이트 판정 기록 2026-11-29",
+      "sha": "2573020",
+      "date": "2026-11-29T03:37:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/25730204a638f2f8192eda194edc1e295678fbe1"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-11-29T03:06:34Z)",
+      "sha": "c87bc9e",
+      "date": "2026-11-29T03:06:35Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c87bc9edd4f85bc775fe01c57cda3043c2e60ecc"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "dashboard: regenerate dashboard.json and github-activity.json (2026-11-29 09:45 KST)",
@@ -672,57 +717,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "feed: FB-20261129-01 대구루 경기 비평 11-28 판 + 라이카 비평 ACK",
-      "sha": "0bb2e45",
-      "date": "2026-11-28T23:00:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0bb2e45a4a150412522d1c6642f70b6606664911"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-11-28T21:47:35Z)",
       "sha": "2bfe785",
       "date": "2026-11-28T21:48:59Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2bfe78506022e90412c6db9f7c1edea46cd35f20"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 + Jev 게이트 판정 기록 2026-11-29",
-      "sha": "416e6a9",
-      "date": "2026-11-28T21:36:15Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/416e6a97cd85dc899e9da2a8c94d5c939b88764c"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-11-28T21:06:40Z)",
-      "sha": "5251e29",
-      "date": "2026-11-28T21:06:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5251e29de5c3faf91bac4759e9fca44188f03179"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — S2R2 검수 통과·마감 취합·11-28 경기 비평 👍",
-      "sha": "077a697",
-      "date": "2026-11-28T15:40:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/077a69718fd4d084dbcf29a0b157d4d21641e284"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — S2R2 검수·취합·11-28 비평 3건 👍",
-      "sha": "9403924",
-      "date": "2026-11-28T15:40:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9403924a1e9a4adbd56eac7daac3986fabf5c6f5"
     },
     {
       "type": "commit",
@@ -1079,7 +1079,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 19,
+      "commits": 17,
       "prs": 0,
       "issues": 0,
       "reviews": 0
