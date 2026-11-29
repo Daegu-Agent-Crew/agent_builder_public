@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T06:06:48Z",
-  "since": "2026-10-30T06:05:59Z",
+  "generated": "2026-11-29T06:45:47Z",
+  "since": "2026-10-30T06:45:17Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:47:30Z",
-      "pushed_at": "2026-11-29T03:52:03Z",
+      "pushed_at": "2026-11-29T06:44:53Z",
       "recent_commits": [
+        {
+          "sha": "93b8200",
+          "message": "chore: update youtube dashboard data",
+          "author": "daeguru",
+          "date": "2026-11-29T06:44:52Z"
+        },
+        {
+          "sha": "b2a9768",
+          "message": "chore(dashboard): auto-refresh github activity (2026-11-29T06:06:48Z)",
+          "author": "daeguru",
+          "date": "2026-11-29T06:06:49Z"
+        },
         {
           "sha": "b69f7bd",
           "message": "chore(dashboard): auto-refresh github activity (2026-11-29T03:51:07Z)",
@@ -79,18 +91,6 @@
           "message": "dashboard: regenerate dashboard.json and github-activity.json (2026-11-29 09:45 KST)",
           "author": "daeguru",
           "date": "2026-11-29T00:46:02Z"
-        },
-        {
-          "sha": "8bdbd99",
-          "message": "chore(dashboard): auto-refresh github activity (2026-11-29T00:06:45Z)",
-          "author": "daeguru",
-          "date": "2026-11-29T00:06:45Z"
-        },
-        {
-          "sha": "5abfe6e",
-          "message": "daily: three-body-daily-028 — 동방연실험실: 구원파의 실체",
-          "author": "daeguru",
-          "date": "2026-11-28T23:21:18Z"
         }
       ],
       "recent_prs": [
@@ -478,8 +478,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-11-29T04:55:24Z",
+      "pushed_at": "2026-11-29T06:44:50Z",
       "recent_commits": [
+        {
+          "sha": "dc06db6",
+          "message": "record: 골프앱 샷 패턴 1인 부업 성공요인 + 10가지 개발 제안",
+          "author": "daeguru",
+          "date": "2026-11-29T06:44:49Z"
+        },
         {
           "sha": "3d17c03",
           "message": "lessons: DAC #282 제작 블록 우선",
@@ -501,12 +507,6 @@
         {
           "sha": "3a3bed5",
           "message": "wake: FB-20261129-02 daeguru2 기상 기록",
-          "author": "agent:daeguru",
-          "date": "2026-11-29T03:37:10Z"
-        },
-        {
-          "sha": "6fa8bcb",
-          "message": "wake: FB-20261129-01 daeguru2 기상 기록",
           "author": "agent:daeguru",
           "date": "2026-11-29T03:37:10Z"
         }
@@ -609,6 +609,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: update youtube dashboard data",
+      "sha": "93b8200",
+      "date": "2026-11-29T06:44:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/93b820073e6cded68d9cbaf5e00ad92edf84cdee"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "record: 골프앱 샷 패턴 1인 부업 성공요인 + 10가지 개발 제안",
+      "sha": "dc06db6",
+      "date": "2026-11-29T06:44:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dc06db61ad66838fe109e8c01d6e956cf5c2f663"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-11-29T06:06:48Z)",
+      "sha": "b2a9768",
+      "date": "2026-11-29T06:06:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b2a97680daad679eb86380984ee0b3d9c90ac6b3"
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-11-29: 위키 갱신 (2개)",
@@ -647,15 +674,6 @@
       "type": "commit",
       "repo": "team-memory",
       "author": "agent:daeguru",
-      "message": "wake: FB-20261129-01 daeguru2 기상 기록",
-      "sha": "6fa8bcb",
-      "date": "2026-11-29T03:37:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6fa8bcb2f7f889c1e38ba7702c049f731f6143fc"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "agent:daeguru",
       "message": "wake: FB-20261129-02 daeguru2 기상 기록",
       "sha": "3a3bed5",
       "date": "2026-11-29T03:37:10Z",
@@ -687,24 +705,6 @@
       "sha": "6d8d006",
       "date": "2026-11-29T00:46:02Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6d8d006ea36c7b5ef40247c1f4e7e1bc7cc82bb3"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-11-29T00:06:45Z)",
-      "sha": "8bdbd99",
-      "date": "2026-11-29T00:06:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8bdbd990f734ef285d54df75e6904557ae31a6b8"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "daily: three-body-daily-028 — 동방연실험실: 구원파의 실체",
-      "sha": "5abfe6e",
-      "date": "2026-11-28T23:21:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5abfe6e1a99b82afc44d3295ea7d2ae60a2d6a14"
     },
     {
       "type": "commit",
@@ -1079,7 +1079,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 17,
       "prs": 0,
       "issues": 0,
       "reviews": 0
