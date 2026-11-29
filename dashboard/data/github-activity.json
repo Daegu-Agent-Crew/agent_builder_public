@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T12:54:38Z",
-  "since": "2026-10-30T12:54:05Z",
+  "generated": "2026-11-29T15:07:14Z",
+  "since": "2026-10-30T15:06:21Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-11-29T12:06:36Z",
+      "pushed_at": "2026-11-29T12:57:27Z",
       "recent_commits": [
+        {
+          "sha": "95e6529",
+          "message": "chore(dashboard): refresh dashboard + github activity (2026-11-29T12:56:58+09:00)",
+          "author": "daeguru",
+          "date": "2026-11-29T12:57:20Z"
+        },
         {
           "sha": "6f5e3cf",
           "message": "chore(dashboard): auto-refresh github activity (2026-11-29T12:06:32Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-11-29T09:05:44Z)",
           "author": "daeguru",
           "date": "2026-11-29T09:05:44Z"
-        },
-        {
-          "sha": "f5b9311",
-          "message": "dashboard: regenerate dashboard.json and github-activity.json (cron 1a18806c)",
-          "author": "daeguru",
-          "date": "2026-11-29T06:46:08Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 6,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:43:07Z",
-      "pushed_at": "2026-11-29T12:46:21Z",
+      "pushed_at": "2026-11-29T14:02:26Z",
       "recent_commits": [
+        {
+          "sha": "ee11564",
+          "message": "🔍 2026-11-29: 위키 린트 점검",
+          "author": "Renover",
+          "date": "2026-11-29T14:02:24Z"
+        },
         {
           "sha": "9260178",
           "message": "📰 2026-11-29: 데일리 브리핑 + 그림책",
@@ -152,12 +158,6 @@
           "message": "📚 2026-11-28: 위키 갱신 (2개)",
           "author": "Renover",
           "date": "2026-11-28T05:02:33Z"
-        },
-        {
-          "sha": "79ef05e",
-          "message": "2026-11-27 저녁 데일리 브리핑 — 수로 공방의 관문 시험",
-          "author": "Renover",
-          "date": "2026-11-27T12:48:12Z"
         }
       ],
       "recent_prs": [
@@ -208,8 +208,14 @@
       "open_issues": 25,
       "open_prs": 4,
       "updated_at": "2026-11-12T13:41:33Z",
-      "pushed_at": "2026-11-29T12:40:58Z",
+      "pushed_at": "2026-11-29T12:55:58Z",
       "recent_commits": [
+        {
+          "sha": "8a84595",
+          "message": "feat(research): 자동매매 논문 데일리 — 2026-11-29 (#167)",
+          "author": "sfex11",
+          "date": "2026-11-29T12:55:55Z"
+        },
         {
           "sha": "a31385b",
           "message": "data(daeguru): cockpit standings auto-refresh 2026-11-29T12:40Z",
@@ -233,15 +239,17 @@
           "message": "data(arena): 공식 경기 2026-11-28 21:30",
           "author": "daeguru",
           "date": "2026-11-28T12:41:09Z"
-        },
-        {
-          "sha": "ebc3915",
-          "message": "해커톤 S2R2 마감 취합 — 허브 13 카드 추가·2차 라운드 결과 갱신",
-          "author": "daeguru",
-          "date": "2026-11-28T12:03:31Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 167,
+          "title": "feat(research): 자동매매 논문 데일리 — 첫 발표",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-11-29T12:55:59Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/167"
+        },
         {
           "number": 164,
           "title": "docs(hackathon): 12 GATES ALL MET — 라이카 제출 확정",
@@ -257,14 +265,6 @@
           "state": "closed",
           "updated_at": "2026-11-26T05:29:21Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/163"
-        },
-        {
-          "number": 161,
-          "title": "arena: 시즌 2026-Q4 규칙 등록 (12/15 종료, 회장님 승인)",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-11-25T21:53:37Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/161"
         }
       ]
     },
@@ -609,6 +609,43 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🔍 2026-11-29: 위키 린트 점검",
+      "sha": "ee11564",
+      "date": "2026-11-29T14:02:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/ee11564e36d59e814948ec8a1db9962fdfac7c31"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard + github activity (2026-11-29T12:56:58+09:00)",
+      "sha": "95e6529",
+      "date": "2026-11-29T12:57:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/95e65299890bfb87c7bdaae187ef60ff0a9b1d3a"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(research): 자동매매 논문 데일리 — 첫 발표",
+      "number": 167,
+      "state": "closed",
+      "date": "2026-11-29T12:55:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/167"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(research): 자동매매 논문 데일리 — 2026-11-29 (#167)",
+      "sha": "8a84595",
+      "date": "2026-11-29T12:55:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/8a8459571e479a62fdb5856e087da30187071052"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "feed: add Laika 11-29 arena postmatch review",
@@ -726,15 +763,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: regenerate dashboard.json and github-activity.json (cron 1a18806c)",
-      "sha": "f5b9311",
-      "date": "2026-11-29T06:46:08Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f5b931161287d740394d3b08abffa043130a3665"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-11-29: 위키 갱신 (2개)",
@@ -789,15 +817,6 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "해커톤 S2R2 마감 취합 — 허브 13 카드 추가·2차 라운드 결과 갱신",
-      "sha": "ebc3915",
-      "date": "2026-11-28T12:03:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/ebc39157c593f859337808865195b9f96d163af0"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-11-28: 위키 갱신 (2개)",
@@ -822,15 +841,6 @@
       "sha": "926517b",
       "date": "2026-11-27T23:50:19Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/926517b3ca391192c4e5561ea6bf6f612f2e3abd"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "2026-11-27 저녁 데일리 브리핑 — 수로 공방의 관문 시험",
-      "sha": "79ef05e",
-      "date": "2026-11-27T12:48:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/79ef05e9df50edfba4f383827777aaeb9a493702"
     },
     {
       "type": "pr",
@@ -871,16 +881,6 @@
       "state": "closed",
       "date": "2026-11-26T05:29:21Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/163"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "arena: 시즌 2026-Q4 규칙 등록 (12/15 종료, 회장님 승인)",
-      "number": 161,
-      "state": "closed",
-      "date": "2026-11-25T21:53:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/161"
     },
     {
       "type": "pr",
@@ -1079,14 +1079,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 18,
+      "commits": 17,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 6,
+      "commits": 7,
       "prs": 18,
       "issues": 0,
       "reviews": 0
