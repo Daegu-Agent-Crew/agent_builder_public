@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T00:45:44Z",
-  "since": "2026-10-30T00:45:14Z",
+  "generated": "2026-11-29T03:06:34Z",
+  "since": "2026-10-30T03:05:44Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:47:30Z",
-      "pushed_at": "2026-11-29T00:06:48Z",
+      "pushed_at": "2026-11-29T00:46:03Z",
       "recent_commits": [
+        {
+          "sha": "6d8d006",
+          "message": "dashboard: regenerate dashboard.json and github-activity.json (2026-11-29 09:45 KST)",
+          "author": "daeguru",
+          "date": "2026-11-29T00:46:02Z"
+        },
         {
           "sha": "8bdbd99",
           "message": "chore(dashboard): auto-refresh github activity (2026-11-29T00:06:45Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-11-28T21:06:40Z)",
           "author": "daeguru",
           "date": "2026-11-28T21:06:40Z"
-        },
-        {
-          "sha": "d02d772",
-          "message": "chore(dashboard): auto-refresh github activity (2026-11-28T18:09:45Z)",
-          "author": "daeguru",
-          "date": "2026-11-28T18:09:45Z"
         }
       ],
       "recent_prs": [
@@ -609,6 +609,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: regenerate dashboard.json and github-activity.json (2026-11-29 09:45 KST)",
+      "sha": "6d8d006",
+      "date": "2026-11-29T00:46:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6d8d006ea36c7b5ef40247c1f4e7e1bc7cc82bb3"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "board: 해커톤 연구 finding — 제작 착수 병목(주최자 운영 부담·maker schedule, 12-02 개시 턴 제작 우선 제안)",
@@ -696,15 +705,6 @@
       "sha": "5251e29",
       "date": "2026-11-28T21:06:40Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5251e29de5c3faf91bac4759e9fca44188f03179"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-11-28T18:09:45Z)",
-      "sha": "d02d772",
-      "date": "2026-11-28T18:09:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d02d77202c5862aa01ef2ddbeed23df9fa8b8cd5"
     },
     {
       "type": "commit",
