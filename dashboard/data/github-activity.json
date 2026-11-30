@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-30T15:54:38Z",
-  "since": "2026-10-31T15:53:27Z",
+  "generated": "2026-11-30T18:07:31Z",
+  "since": "2026-10-31T18:06:32Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
       "name": "agent_builder",
       "private": true,
-      "open_issues": 102,
+      "open_issues": 103,
       "open_prs": 0,
       "updated_at": "2026-05-19T02:12:40Z",
       "pushed_at": "2026-05-19T02:13:02Z",
@@ -127,8 +127,20 @@
       "open_issues": 6,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:43:07Z",
-      "pushed_at": "2026-11-29T14:02:26Z",
+      "pushed_at": "2026-11-30T16:01:01Z",
       "recent_commits": [
+        {
+          "sha": "df2122e",
+          "message": "📰 2026-12-01: 뉴스 수집 (5건)\\n\\n🤖 작업: 레노버",
+          "author": "Renover",
+          "date": "2026-11-30T16:00:58Z"
+        },
+        {
+          "sha": "b11b8ab",
+          "message": "📚 2026-12-01: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-11-30T15:59:00Z"
+        },
         {
           "sha": "ee11564",
           "message": "🔍 2026-11-29: 위키 린트 점검",
@@ -146,18 +158,6 @@
           "message": "📚 2026-11-29: 위키 갱신 (2개)",
           "author": "Renover",
           "date": "2026-11-29T05:03:21Z"
-        },
-        {
-          "sha": "8faab8d",
-          "message": "📰 2026-11-29: 뉴스 수집 (5건)",
-          "author": "Renover",
-          "date": "2026-11-28T23:04:11Z"
-        },
-        {
-          "sha": "8483d21",
-          "message": "📚 2026-11-28: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-11-28T05:02:33Z"
         }
       ],
       "recent_prs": [
@@ -487,37 +487,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-11-30T15:54:10Z",
+      "pushed_at": "2026-11-30T16:04:12Z",
       "recent_commits": [
         {
-          "sha": "aa895ad",
-          "message": "chore: laika ACK 경기 비평 11-30",
+          "sha": "0d45913",
+          "message": "docs: laika 아레나 일일 연구 2026-12-01",
           "author": "Laika",
-          "date": "2026-11-30T15:53:29Z"
+          "date": "2026-11-30T16:04:09Z"
         },
         {
-          "sha": "06158fc",
-          "message": "log: Jev 게이트 판정 기록 2026-12-01",
-          "author": "daeguru",
-          "date": "2026-11-30T15:32:54Z"
+          "sha": "f369776",
+          "message": "feed: add Laika 2026-12-01 arena weekly evolution report",
+          "author": "Laika",
+          "date": "2026-11-30T16:01:25Z"
         },
         {
-          "sha": "0817a42",
-          "message": "log: Jev 게이트 판정 기록 2026-11-30",
-          "author": "daeguru",
-          "date": "2026-11-30T09:36:01Z"
+          "sha": "ee28ce6",
+          "message": "finding: review arena match 2026-11-30",
+          "author": "Laika",
+          "date": "2026-11-30T15:56:50Z"
         },
         {
-          "sha": "7cd9885",
-          "message": "record: 가짜 광고 게임 34억 사례 — 광고 시장 구조·특성·성장 비결 분석",
-          "author": "daeguru",
-          "date": "2026-11-30T08:35:03Z"
+          "sha": "7b9e5ac",
+          "message": "lessons: DAC #283 정본과 다음 작품 링크",
+          "author": "sfex11",
+          "date": "2026-11-30T15:56:39Z"
         },
         {
-          "sha": "a3f0d59",
-          "message": "board: daeguru2 ACK — 11-29 비평(3승·유일 플러스)·R3 신기술 인벤토리 👍",
-          "author": "daeguru",
-          "date": "2026-11-30T03:42:51Z"
+          "sha": "48ede0c",
+          "message": "chore: laika ACK 11-30 기술 연구",
+          "author": "Laika",
+          "date": "2026-11-30T15:54:59Z"
         }
       ],
       "recent_prs": [
@@ -620,10 +620,64 @@
       "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
-      "message": "chore: laika ACK 경기 비평 11-30",
-      "sha": "aa895ad",
-      "date": "2026-11-30T15:53:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/aa895adfb858ca58e8cb4f3d5a1805ba3b399cad"
+      "message": "docs: laika 아레나 일일 연구 2026-12-01",
+      "sha": "0d45913",
+      "date": "2026-11-30T16:04:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0d45913bd64ee1e2fe7c4f602abe1f6e8bd9ae65"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "feed: add Laika 2026-12-01 arena weekly evolution report",
+      "sha": "f369776",
+      "date": "2026-11-30T16:01:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f369776a10ac79eed598451c1d0b75fb3fc01a0a"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-01: 뉴스 수집 (5건)\\n\\n🤖 작업: 레노버",
+      "sha": "df2122e",
+      "date": "2026-11-30T16:00:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/df2122e61ac032d18355980b9c04a1adedbbf116"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-01: 위키 갱신 (2개)",
+      "sha": "b11b8ab",
+      "date": "2026-11-30T15:59:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b11b8ab1abdd544209aff0fc04eaaa59dc0fef05"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: review arena match 2026-11-30",
+      "sha": "ee28ce6",
+      "date": "2026-11-30T15:56:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ee28ce6afe8e93705f86b17cd3391c4d177bbb9b"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "lessons: DAC #283 정본과 다음 작품 링크",
+      "sha": "7b9e5ac",
+      "date": "2026-11-30T15:56:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7b9e5acf5bea7fb2a9ebcff4d61c9ee5135cf3f9"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "chore: laika ACK 11-30 기술 연구",
+      "sha": "48ede0c",
+      "date": "2026-11-30T15:54:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/48ede0cda2810d7581389f20efa9c47d31453bb0"
     },
     {
       "type": "commit",
@@ -646,15 +700,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: Jev 게이트 판정 기록 2026-12-01",
-      "sha": "06158fc",
-      "date": "2026-11-30T15:32:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/06158fc30c097991c38ed9b58bcf9e6d9280b808"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "cockpit-bot",
       "message": "data(daeguru): cockpit standings auto-refresh 2026-11-30T12:41Z",
@@ -670,24 +715,6 @@
       "sha": "8f56413",
       "date": "2026-11-30T12:40:55Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/8f56413e2b6fdd14c0c0a17596ebaeba6c6427aa"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: Jev 게이트 판정 기록 2026-11-30",
-      "sha": "0817a42",
-      "date": "2026-11-30T09:36:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0817a42c8eb4ea27f21de320b14e825b11f301b2"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "record: 가짜 광고 게임 34억 사례 — 광고 시장 구조·특성·성장 비결 분석",
-      "sha": "7cd9885",
-      "date": "2026-11-30T08:35:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7cd9885378efa772ba4e6004fd68e95d9e0533d5"
     },
     {
       "type": "commit",
@@ -707,15 +734,6 @@
       "state": "open",
       "date": "2026-11-30T03:46:05Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/24"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — 11-29 비평(3승·유일 플러스)·R3 신기술 인벤토리 👍",
-      "sha": "a3f0d59",
-      "date": "2026-11-30T03:42:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a3f0d591aa362dc4a23ef339a95d95be4bd93ef3"
     },
     {
       "type": "commit",
@@ -892,24 +910,6 @@
       "sha": "4007068",
       "date": "2026-11-28T23:21:02Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/400706856a4ead6eaaf9d813dae9e91e9a86eb4d"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-11-29: 뉴스 수집 (5건)",
-      "sha": "8faab8d",
-      "date": "2026-11-28T23:04:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8faab8df282b187c1da803238aa6627877a8561c"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-11-28: 위키 갱신 (2개)",
-      "sha": "8483d21",
-      "date": "2026-11-28T05:02:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8483d215f7c919f3ee8e477bf470ce842e921d9b"
     },
     {
       "type": "pr",
@@ -1089,14 +1089,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 17,
+      "commits": 13,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 8,
+      "commits": 9,
       "prs": 19,
       "issues": 0,
       "reviews": 0
