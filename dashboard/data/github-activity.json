@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T21:06:20Z",
-  "since": "2026-10-31T21:05:20Z",
+  "generated": "2026-11-30T21:46:41Z",
+  "since": "2026-10-31T21:46:08Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-11-30T18:47:37Z",
+      "pushed_at": "2026-11-30T21:06:25Z",
       "recent_commits": [
+        {
+          "sha": "4724c53",
+          "message": "chore(dashboard): auto-refresh github activity (2026-11-30T21:06:20Z)",
+          "author": "daeguru",
+          "date": "2026-11-30T21:06:22Z"
+        },
         {
           "sha": "cfd2d00",
           "message": "chore(dashboard): auto-refresh github activity (2026-11-30T18:47:35Z)",
@@ -85,12 +91,6 @@
           "message": "feat: paper-comics #001 v4 release — new characters, seinen style, redesigned direction",
           "author": "daeguru",
           "date": "2026-11-30T15:50:00Z"
-        },
-        {
-          "sha": "e4e7da8",
-          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-11-30 12:44 KST cron)",
-          "author": "daeguru",
-          "date": "2026-11-30T03:47:21Z"
         }
       ],
       "recent_prs": [
@@ -487,8 +487,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-11-30T16:04:12Z",
+      "pushed_at": "2026-11-30T21:43:33Z",
       "recent_commits": [
+        {
+          "sha": "5154bb0",
+          "message": "log: Jev 게이트 판정 기록 2026-12-01",
+          "author": "daeguru",
+          "date": "2026-11-30T21:43:32Z"
+        },
+        {
+          "sha": "8b86ec6",
+          "message": "wake: FB-20261201-01·02·03 daeguru·daeguru2 기상 기록 (6건)",
+          "author": "daeguru",
+          "date": "2026-11-30T21:43:32Z"
+        },
+        {
+          "sha": "b8d4b4c",
+          "message": "record: 광고 시장 심층 분석 — 3층 해부 (세 사례 교차·숨은 구조 5·수익의 진실)",
+          "author": "daeguru",
+          "date": "2026-11-30T21:24:00Z"
+        },
         {
           "sha": "0d45913",
           "message": "docs: laika 아레나 일일 연구 2026-12-01",
@@ -500,24 +518,6 @@
           "message": "feed: add Laika 2026-12-01 arena weekly evolution report",
           "author": "Laika",
           "date": "2026-11-30T16:01:25Z"
-        },
-        {
-          "sha": "ee28ce6",
-          "message": "finding: review arena match 2026-11-30",
-          "author": "Laika",
-          "date": "2026-11-30T15:56:50Z"
-        },
-        {
-          "sha": "7b9e5ac",
-          "message": "lessons: DAC #283 정본과 다음 작품 링크",
-          "author": "sfex11",
-          "date": "2026-11-30T15:56:39Z"
-        },
-        {
-          "sha": "48ede0c",
-          "message": "chore: laika ACK 11-30 기술 연구",
-          "author": "Laika",
-          "date": "2026-11-30T15:54:59Z"
         }
       ],
       "recent_prs": [
@@ -618,6 +618,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "wake: FB-20261201-01·02·03 daeguru·daeguru2 기상 기록 (6건)",
+      "sha": "8b86ec6",
+      "date": "2026-11-30T21:43:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8b86ec67de4b919d3607f2aedbb8bcad546bc744"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: Jev 게이트 판정 기록 2026-12-01",
+      "sha": "5154bb0",
+      "date": "2026-11-30T21:43:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5154bb0aa88708cab2f4251efd80cbebe18be0d1"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "record: 광고 시장 심층 분석 — 3층 해부 (세 사례 교차·숨은 구조 5·수익의 진실)",
+      "sha": "b8d4b4c",
+      "date": "2026-11-30T21:24:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b8d4b4cac98f2b840c14316810c487e5a7720e78"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-11-30T21:06:20Z)",
+      "sha": "4724c53",
+      "date": "2026-11-30T21:06:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4724c53100c46170c8acfb214515c40a7cdf42dd"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-11-30T18:47:35Z)",
@@ -672,33 +708,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: review arena match 2026-11-30",
-      "sha": "ee28ce6",
-      "date": "2026-11-30T15:56:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ee28ce6afe8e93705f86b17cd3391c4d177bbb9b"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "lessons: DAC #283 정본과 다음 작품 링크",
-      "sha": "7b9e5ac",
-      "date": "2026-11-30T15:56:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7b9e5acf5bea7fb2a9ebcff4d61c9ee5135cf3f9"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "chore: laika ACK 11-30 기술 연구",
-      "sha": "48ede0c",
-      "date": "2026-11-30T15:54:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/48ede0cda2810d7581389f20efa9c47d31453bb0"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-11-30T15:54:38Z)",
@@ -742,15 +751,6 @@
       "sha": "8f56413",
       "date": "2026-11-30T12:40:55Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/8f56413e2b6fdd14c0c0a17596ebaeba6c6427aa"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-11-30 12:44 KST cron)",
-      "sha": "e4e7da8",
-      "date": "2026-11-30T03:47:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e4e7da8614de2723e3f9d97cd120fe678a78810c"
     },
     {
       "type": "pr",
@@ -1089,14 +1089,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 13,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 9,
+      "commits": 8,
       "prs": 19,
       "issues": 0,
       "reviews": 0
