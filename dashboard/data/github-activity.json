@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T09:45:52Z",
-  "since": "2026-10-31T09:45:20Z",
+  "generated": "2026-11-30T12:48:04Z",
+  "since": "2026-10-31T12:47:29Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,7 +60,7 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-11-30T08:04:13Z",
+      "pushed_at": "2026-11-30T09:46:27Z",
       "recent_commits": [
         {
           "sha": "e4e7da8",
@@ -99,7 +99,7 @@
           "title": "Replace episode 001 panel eight conclusion text",
           "author": "sfex11",
           "state": "open",
-          "updated_at": "2026-11-30T08:04:23Z",
+          "updated_at": "2026-11-30T09:46:28Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/26"
         },
         {
@@ -217,8 +217,20 @@
       "open_issues": 25,
       "open_prs": 4,
       "updated_at": "2026-11-12T13:41:33Z",
-      "pushed_at": "2026-11-30T01:21:43Z",
+      "pushed_at": "2026-11-30T12:41:06Z",
       "recent_commits": [
+        {
+          "sha": "47abce0",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-11-30T12:41Z",
+          "author": "cockpit-bot",
+          "date": "2026-11-30T12:41:05Z"
+        },
+        {
+          "sha": "8f56413",
+          "message": "data(arena): 공식 경기 2026-11-30 21:30",
+          "author": "daeguru",
+          "date": "2026-11-30T12:40:55Z"
+        },
         {
           "sha": "7f1bf6f",
           "message": "daeguru: W49 자율 개선 기록 — 게이트 G1-G9·비평 수정반영·조종석 improvements (백업 강화 2단계)",
@@ -236,18 +248,6 @@
           "message": "feat: add 2026-11-30 auto-trading paper deck (#168)",
           "author": "sfex11",
           "date": "2026-11-29T22:38:33Z"
-        },
-        {
-          "sha": "8a84595",
-          "message": "feat(research): 자동매매 논문 데일리 — 2026-11-29 (#167)",
-          "author": "sfex11",
-          "date": "2026-11-29T12:55:55Z"
-        },
-        {
-          "sha": "a31385b",
-          "message": "data(daeguru): cockpit standings auto-refresh 2026-11-29T12:40Z",
-          "author": "cockpit-bot",
-          "date": "2026-11-29T12:40:57Z"
         }
       ],
       "recent_prs": [
@@ -618,6 +618,34 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-11-30T12:41Z",
+      "sha": "47abce0",
+      "date": "2026-11-30T12:41:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/47abce0c475f5343d15ed412d63d8c0962926020"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-11-30 21:30",
+      "sha": "8f56413",
+      "date": "2026-11-30T12:40:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/8f56413e2b6fdd14c0c0a17596ebaeba6c6427aa"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Replace episode 001 panel eight conclusion text",
+      "number": 26,
+      "state": "open",
+      "date": "2026-11-30T09:46:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/26"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "log: Jev 게이트 판정 기록 2026-11-30",
@@ -633,16 +661,6 @@
       "sha": "7cd9885",
       "date": "2026-11-30T08:35:03Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7cd9885378efa772ba4e6004fd68e95d9e0533d5"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Replace episode 001 panel eight conclusion text",
-      "number": 26,
-      "state": "open",
-      "date": "2026-11-30T08:04:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/26"
     },
     {
       "type": "commit",
@@ -832,30 +850,12 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(research): 자동매매 논문 데일리 — 2026-11-29 (#167)",
-      "sha": "8a84595",
-      "date": "2026-11-29T12:55:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/8a8459571e479a62fdb5856e087da30187071052"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📰 2026-11-29: 데일리 브리핑 + 그림책",
       "sha": "9260178",
       "date": "2026-11-29T12:45:56Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/92601788da7e2f990663f0de08ddfea340de71bc"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "cockpit-bot",
-      "message": "data(daeguru): cockpit standings auto-refresh 2026-11-29T12:40Z",
-      "sha": "a31385b",
-      "date": "2026-11-29T12:40:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a31385bd387cab85ff94825393e0de4b3b61166e"
     },
     {
       "type": "commit",
@@ -1089,14 +1089,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 17,
+      "commits": 18,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 9,
+      "commits": 8,
       "prs": 19,
       "issues": 0,
       "reviews": 0
