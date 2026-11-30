@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T00:45:44Z",
-  "since": "2026-10-31T00:45:11Z",
+  "generated": "2026-11-30T03:45:42Z",
+  "since": "2026-10-31T03:45:12Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,17 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 11,
-      "open_prs": 0,
+      "open_issues": 13,
+      "open_prs": 2,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-11-30T00:20:26Z",
+      "pushed_at": "2026-11-30T01:26:49Z",
       "recent_commits": [
+        {
+          "sha": "f00d8ac",
+          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-11-30 09:45 KST cron)",
+          "author": "daeguru",
+          "date": "2026-11-30T00:46:33Z"
+        },
         {
           "sha": "2ee7d88",
           "message": "Add educational candlestick paper comic episode 001",
@@ -85,15 +91,25 @@
           "message": "dashboard: refresh dashboard.json and github-activity.json (2026-11-30 03:44 KST)",
           "author": "daeguru",
           "date": "2026-11-29T18:46:30Z"
-        },
-        {
-          "sha": "62425b8",
-          "message": "chore(dashboard): auto-refresh github activity (2026-11-29T18:07:19Z)",
-          "author": "daeguru",
-          "date": "2026-11-29T18:07:20Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 24,
+          "title": "Add text-free episode 001 comic art",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-11-30T01:26:51Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/24"
+        },
+        {
+          "number": 25,
+          "title": "Add canonical character sheets and style guide for paper comics",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-11-30T01:14:02Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/25"
+        },
         {
           "number": 23,
           "title": "Add paper comics episode 001",
@@ -101,22 +117,6 @@
           "state": "closed",
           "updated_at": "2026-11-30T00:20:27Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/23"
-        },
-        {
-          "number": 20,
-          "title": "fix: prevent duplicate dashboard activity refreshes",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-09-06T20:04:50Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/20"
-        },
-        {
-          "number": 2,
-          "title": "feat: project detail page — click project card to see details",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-07-20T01:31:36Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/2"
         }
       ]
     },
@@ -175,10 +175,10 @@
       "slug": "Daegu-Agent-Crew/context-tree",
       "name": "context-tree",
       "private": false,
-      "open_issues": 0,
-      "open_prs": 0,
+      "open_issues": 1,
+      "open_prs": 1,
       "updated_at": "2026-06-09T08:45:01Z",
-      "pushed_at": "2026-06-09T08:44:57Z",
+      "pushed_at": "2026-11-30T01:13:04Z",
       "recent_commits": [
         {
           "sha": "8714463",
@@ -199,7 +199,16 @@
           "date": "2026-06-09T08:41:11Z"
         }
       ],
-      "recent_prs": []
+      "recent_prs": [
+        {
+          "number": 1,
+          "title": "Document paper comics canonical visual direction",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-11-30T01:13:06Z",
+          "url": "https://github.com/Daegu-Agent-Crew/context-tree/pull/1"
+        }
+      ]
     },
     {
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
@@ -208,8 +217,14 @@
       "open_issues": 25,
       "open_prs": 4,
       "updated_at": "2026-11-12T13:41:33Z",
-      "pushed_at": "2026-11-29T22:50:47Z",
+      "pushed_at": "2026-11-30T01:21:43Z",
       "recent_commits": [
+        {
+          "sha": "7f1bf6f",
+          "message": "daeguru: W49 자율 개선 기록 — 게이트 G1-G9·비평 수정반영·조종석 improvements (백업 강화 2단계)",
+          "author": "daeguru",
+          "date": "2026-11-30T01:20:56Z"
+        },
         {
           "sha": "1204567",
           "message": "feat: add inquiry and answer attempt to daily paper deck (#169)",
@@ -233,12 +248,6 @@
           "message": "data(daeguru): cockpit standings auto-refresh 2026-11-29T12:40Z",
           "author": "cockpit-bot",
           "date": "2026-11-29T12:40:57Z"
-        },
-        {
-          "sha": "0752cbf",
-          "message": "data(arena): 공식 경기 2026-11-29 21:30",
-          "author": "daeguru",
-          "date": "2026-11-29T12:40:49Z"
         }
       ],
       "recent_prs": [
@@ -478,8 +487,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-11-30T00:16:08Z",
+      "pushed_at": "2026-11-30T03:42:52Z",
       "recent_commits": [
+        {
+          "sha": "a3f0d59",
+          "message": "board: daeguru2 ACK — 11-29 비평(3승·유일 플러스)·R3 신기술 인벤토리 👍",
+          "author": "daeguru",
+          "date": "2026-11-30T03:42:51Z"
+        },
+        {
+          "sha": "c36b060",
+          "message": "wake: FB-20261130-01 daeguru2, FB-20261130-02 daeguru2 기상 기록",
+          "author": "daeguru",
+          "date": "2026-11-30T03:41:42Z"
+        },
         {
           "sha": "5b452fe",
           "message": "board: 해커톤 연구 새 기술 후보 — 미사용 기술 인벤토리·R3 출사표 재료 (dg1-hackathon-research)",
@@ -497,18 +518,6 @@
           "message": "log: Jev 게이트 판정 기록 2026-11-30",
           "author": "대구루 (AI)",
           "date": "2026-11-29T21:52:07Z"
-        },
-        {
-          "sha": "a80fa04",
-          "message": "board: daeguru ACK — 라이카 11-29 경기 비평(국면 무관 좁은 청산 우위 반례) 👍",
-          "author": "daeguru",
-          "date": "2026-11-29T15:42:00Z"
-        },
-        {
-          "sha": "98334e5",
-          "message": "board: daeguru2 ACK — 라이카 11-29 경기 비평(국면 무관 좁은 청산 우위) 👍",
-          "author": "daeguru",
-          "date": "2026-11-29T15:42:00Z"
         }
       ],
       "recent_prs": [
@@ -607,6 +616,72 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — 11-29 비평(3승·유일 플러스)·R3 신기술 인벤토리 👍",
+      "sha": "a3f0d59",
+      "date": "2026-11-30T03:42:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a3f0d591aa362dc4a23ef339a95d95be4bd93ef3"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "wake: FB-20261130-01 daeguru2, FB-20261130-02 daeguru2 기상 기록",
+      "sha": "c36b060",
+      "date": "2026-11-30T03:41:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c36b0605d4bff0f80f3752068ccbc0756fe6284d"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Add text-free episode 001 comic art",
+      "number": 24,
+      "state": "open",
+      "date": "2026-11-30T01:26:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/24"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "daeguru: W49 자율 개선 기록 — 게이트 G1-G9·비평 수정반영·조종석 improvements (백업 강화 2단계)",
+      "sha": "7f1bf6f",
+      "date": "2026-11-30T01:20:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/7f1bf6f857f8aa30fdaebeabcdce6e76de994702"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Add canonical character sheets and style guide for paper comics",
+      "number": 25,
+      "state": "open",
+      "date": "2026-11-30T01:14:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/25"
+    },
+    {
+      "type": "pr",
+      "repo": "context-tree",
+      "author": "sfex11",
+      "message": "Document paper comics canonical visual direction",
+      "number": 1,
+      "state": "open",
+      "date": "2026-11-30T01:13:06Z",
+      "url": "https://github.com/Daegu-Agent-Crew/context-tree/pull/1"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-11-30 09:45 KST cron)",
+      "sha": "f00d8ac",
+      "date": "2026-11-30T00:46:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f00d8acb2bd272ae7b66b9579c6a549bd1b89f4f"
+    },
     {
       "type": "pr",
       "repo": "agent_builder_public",
@@ -738,33 +813,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-11-29T18:07:19Z)",
-      "sha": "62425b8",
-      "date": "2026-11-29T18:07:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/62425b88919aeb1f37002ef5e256ebd25599ea5a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — 라이카 11-29 경기 비평(국면 무관 좁은 청산 우위) 👍",
-      "sha": "98334e5",
-      "date": "2026-11-29T15:42:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/98334e581105735d9620cbf1ef381ef0c8985971"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK — 라이카 11-29 경기 비평(국면 무관 좁은 청산 우위 반례) 👍",
-      "sha": "a80fa04",
-      "date": "2026-11-29T15:42:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a80fa04093e645a6d9aa487323d11eacbce6ee16"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "🔍 2026-11-29: 위키 린트 점검",
@@ -808,15 +856,6 @@
       "sha": "a31385b",
       "date": "2026-11-29T12:40:57Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a31385bd387cab85ff94825393e0de4b3b61166e"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "data(arena): 공식 경기 2026-11-29 21:30",
-      "sha": "0752cbf",
-      "date": "2026-11-29T12:40:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0752cbf31ada81c6b947c3053362942d8235b4b3"
     },
     {
       "type": "commit",
@@ -914,16 +953,6 @@
     },
     {
       "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "fix: prevent duplicate dashboard activity refreshes",
-      "number": 20,
-      "state": "closed",
-      "date": "2026-09-06T20:04:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/20"
-    },
-    {
-      "type": "pr",
       "repo": "team-memory-kit",
       "author": "sfex11",
       "message": "docs: PR 템플릿에 이해 확인 질문 추가",
@@ -980,16 +1009,6 @@
       "state": "closed",
       "date": "2026-07-28T21:33:09Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/pull/8"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat: project detail page — click project card to see details",
-      "number": 2,
-      "state": "closed",
-      "date": "2026-07-20T01:31:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/2"
     },
     {
       "type": "pr",
@@ -1065,15 +1084,6 @@
       "sha": "5decdae",
       "date": "2026-06-11T04:38:49Z",
       "url": "https://github.com/Daegu-Agent-Crew/election2663-archive-public/commit/5decdae491357d58785299aa1405a73cf78249e4"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory-kit",
-      "author": "ynginkim",
-      "message": "v2026.06.10.2 feat: add team memory upgrade workflow (#4)",
-      "sha": "c42e3ef",
-      "date": "2026-06-10T15:02:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/commit/c42e3efd89b779177df74e0498b27099631166d2"
     }
   ],
   "member_stats": [
@@ -1087,7 +1097,7 @@
     {
       "login": "sfex11",
       "commits": 9,
-      "prs": 18,
+      "prs": 19,
       "issues": 0,
       "reviews": 0
     },
