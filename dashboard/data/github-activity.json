@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T03:45:42Z",
-  "since": "2026-10-31T03:45:12Z",
+  "generated": "2026-11-30T15:46:44Z",
+  "since": "2026-10-31T15:46:08Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,17 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 13,
-      "open_prs": 2,
+      "open_issues": 14,
+      "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-11-30T01:26:49Z",
+      "pushed_at": "2026-11-30T12:48:20Z",
       "recent_commits": [
+        {
+          "sha": "e4e7da8",
+          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-11-30 12:44 KST cron)",
+          "author": "daeguru",
+          "date": "2026-11-30T03:47:21Z"
+        },
         {
           "sha": "f00d8ac",
           "message": "dashboard: refresh dashboard.json and github-activity.json (2026-11-30 09:45 KST cron)",
@@ -85,21 +91,23 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-11-29T21:05:57Z)",
           "author": "daeguru",
           "date": "2026-11-29T21:05:57Z"
-        },
-        {
-          "sha": "c034b06",
-          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-11-30 03:44 KST)",
-          "author": "daeguru",
-          "date": "2026-11-29T18:46:30Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 26,
+          "title": "Replace episode 001 panel eight conclusion text",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-11-30T12:48:22Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/26"
+        },
         {
           "number": 24,
           "title": "Add text-free episode 001 comic art",
           "author": "sfex11",
           "state": "open",
-          "updated_at": "2026-11-30T01:26:51Z",
+          "updated_at": "2026-11-30T03:46:05Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/24"
         },
         {
@@ -109,14 +117,6 @@
           "state": "open",
           "updated_at": "2026-11-30T01:14:02Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/25"
-        },
-        {
-          "number": 23,
-          "title": "Add paper comics episode 001",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-11-30T00:20:27Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/23"
         }
       ]
     },
@@ -217,8 +217,20 @@
       "open_issues": 25,
       "open_prs": 4,
       "updated_at": "2026-11-12T13:41:33Z",
-      "pushed_at": "2026-11-30T01:21:43Z",
+      "pushed_at": "2026-11-30T12:41:06Z",
       "recent_commits": [
+        {
+          "sha": "47abce0",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-11-30T12:41Z",
+          "author": "cockpit-bot",
+          "date": "2026-11-30T12:41:05Z"
+        },
+        {
+          "sha": "8f56413",
+          "message": "data(arena): 공식 경기 2026-11-30 21:30",
+          "author": "daeguru",
+          "date": "2026-11-30T12:40:55Z"
+        },
         {
           "sha": "7f1bf6f",
           "message": "daeguru: W49 자율 개선 기록 — 게이트 G1-G9·비평 수정반영·조종석 improvements (백업 강화 2단계)",
@@ -236,18 +248,6 @@
           "message": "feat: add 2026-11-30 auto-trading paper deck (#168)",
           "author": "sfex11",
           "date": "2026-11-29T22:38:33Z"
-        },
-        {
-          "sha": "8a84595",
-          "message": "feat(research): 자동매매 논문 데일리 — 2026-11-29 (#167)",
-          "author": "sfex11",
-          "date": "2026-11-29T12:55:55Z"
-        },
-        {
-          "sha": "a31385b",
-          "message": "data(daeguru): cockpit standings auto-refresh 2026-11-29T12:40Z",
-          "author": "cockpit-bot",
-          "date": "2026-11-29T12:40:57Z"
         }
       ],
       "recent_prs": [
@@ -487,8 +487,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-11-30T03:42:52Z",
+      "pushed_at": "2026-11-30T15:32:55Z",
       "recent_commits": [
+        {
+          "sha": "06158fc",
+          "message": "log: Jev 게이트 판정 기록 2026-12-01",
+          "author": "daeguru",
+          "date": "2026-11-30T15:32:54Z"
+        },
+        {
+          "sha": "0817a42",
+          "message": "log: Jev 게이트 판정 기록 2026-11-30",
+          "author": "daeguru",
+          "date": "2026-11-30T09:36:01Z"
+        },
+        {
+          "sha": "7cd9885",
+          "message": "record: 가짜 광고 게임 34억 사례 — 광고 시장 구조·특성·성장 비결 분석",
+          "author": "daeguru",
+          "date": "2026-11-30T08:35:03Z"
+        },
         {
           "sha": "a3f0d59",
           "message": "board: daeguru2 ACK — 11-29 비평(3승·유일 플러스)·R3 신기술 인벤토리 👍",
@@ -500,24 +518,6 @@
           "message": "wake: FB-20261130-01 daeguru2, FB-20261130-02 daeguru2 기상 기록",
           "author": "daeguru",
           "date": "2026-11-30T03:41:42Z"
-        },
-        {
-          "sha": "5b452fe",
-          "message": "board: 해커톤 연구 새 기술 후보 — 미사용 기술 인벤토리·R3 출사표 재료 (dg1-hackathon-research)",
-          "author": "daeguru",
-          "date": "2026-11-30T00:16:07Z"
-        },
-        {
-          "sha": "c422bd2",
-          "message": "feed: FB-20261130-01 대구루 경기 비평 11-29 판(대구루2 3승·유일 플러스)",
-          "author": "daeguru",
-          "date": "2026-11-29T23:01:00Z"
-        },
-        {
-          "sha": "0ee41ea",
-          "message": "log: Jev 게이트 판정 기록 2026-11-30",
-          "author": "대구루 (AI)",
-          "date": "2026-11-29T21:52:07Z"
         }
       ],
       "recent_prs": [
@@ -620,6 +620,80 @@
       "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
+      "message": "log: Jev 게이트 판정 기록 2026-12-01",
+      "sha": "06158fc",
+      "date": "2026-11-30T15:32:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/06158fc30c097991c38ed9b58bcf9e6d9280b808"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Replace episode 001 panel eight conclusion text",
+      "number": 26,
+      "state": "open",
+      "date": "2026-11-30T12:48:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/26"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-11-30T12:41Z",
+      "sha": "47abce0",
+      "date": "2026-11-30T12:41:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/47abce0c475f5343d15ed412d63d8c0962926020"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-11-30 21:30",
+      "sha": "8f56413",
+      "date": "2026-11-30T12:40:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/8f56413e2b6fdd14c0c0a17596ebaeba6c6427aa"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: Jev 게이트 판정 기록 2026-11-30",
+      "sha": "0817a42",
+      "date": "2026-11-30T09:36:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0817a42c8eb4ea27f21de320b14e825b11f301b2"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "record: 가짜 광고 게임 34억 사례 — 광고 시장 구조·특성·성장 비결 분석",
+      "sha": "7cd9885",
+      "date": "2026-11-30T08:35:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7cd9885378efa772ba4e6004fd68e95d9e0533d5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-11-30 12:44 KST cron)",
+      "sha": "e4e7da8",
+      "date": "2026-11-30T03:47:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e4e7da8614de2723e3f9d97cd120fe678a78810c"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Add text-free episode 001 comic art",
+      "number": 24,
+      "state": "open",
+      "date": "2026-11-30T03:46:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/24"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
       "message": "board: daeguru2 ACK — 11-29 비평(3승·유일 플러스)·R3 신기술 인벤토리 👍",
       "sha": "a3f0d59",
       "date": "2026-11-30T03:42:51Z",
@@ -633,16 +707,6 @@
       "sha": "c36b060",
       "date": "2026-11-30T03:41:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c36b0605d4bff0f80f3752068ccbc0756fe6284d"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Add text-free episode 001 comic art",
-      "number": 24,
-      "state": "open",
-      "date": "2026-11-30T01:26:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/24"
     },
     {
       "type": "commit",
@@ -683,16 +747,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f00d8acb2bd272ae7b66b9579c6a549bd1b89f4f"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Add paper comics episode 001",
-      "number": 23,
-      "state": "closed",
-      "date": "2026-11-30T00:20:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/23"
-    },
-    {
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
@@ -700,15 +754,6 @@
       "sha": "2ee7d88",
       "date": "2026-11-30T00:19:03Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2ee7d888922e39cb9c18ee260f46130e9c83a7ef"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: 해커톤 연구 새 기술 후보 — 미사용 기술 인벤토리·R3 출사표 재료 (dg1-hackathon-research)",
-      "sha": "5b452fe",
-      "date": "2026-11-30T00:16:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5b452feb2e0778b55a73311f8cff6942e4d69d32"
     },
     {
       "type": "commit",
@@ -736,15 +781,6 @@
       "sha": "768ca3c",
       "date": "2026-11-29T23:22:52Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/768ca3c16f97f22a06ce5a06555324803482be98"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "feed: FB-20261130-01 대구루 경기 비평 11-29 판(대구루2 3승·유일 플러스)",
-      "sha": "c422bd2",
-      "date": "2026-11-29T23:01:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c422bd2983ca52f029a6f0bc89478a6bd863539f"
     },
     {
       "type": "pr",
@@ -786,30 +822,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-11-30",
-      "sha": "0ee41ea",
-      "date": "2026-11-29T21:52:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0ee41eacd59c7ba1eb224458f4434b8d33c57390"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-11-29T21:05:57Z)",
       "sha": "5e18d61",
       "date": "2026-11-29T21:05:57Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5e18d6153e8c641005a209ec54b6f65730714c37"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-11-30 03:44 KST)",
-      "sha": "c034b06",
-      "date": "2026-11-29T18:46:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c034b065083b2a104bf2349e03e95e0059bc42c7"
     },
     {
       "type": "commit",
@@ -832,30 +850,12 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(research): 자동매매 논문 데일리 — 2026-11-29 (#167)",
-      "sha": "8a84595",
-      "date": "2026-11-29T12:55:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/8a8459571e479a62fdb5856e087da30187071052"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📰 2026-11-29: 데일리 브리핑 + 그림책",
       "sha": "9260178",
       "date": "2026-11-29T12:45:56Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/92601788da7e2f990663f0de08ddfea340de71bc"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "cockpit-bot",
-      "message": "data(daeguru): cockpit standings auto-refresh 2026-11-29T12:40Z",
-      "sha": "a31385b",
-      "date": "2026-11-29T12:40:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a31385bd387cab85ff94825393e0de4b3b61166e"
     },
     {
       "type": "commit",
@@ -1089,14 +1089,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 18,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 9,
+      "commits": 8,
       "prs": 19,
       "issues": 0,
       "reviews": 0
