@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T12:51:55Z",
-  "since": "2026-11-01T12:51:22Z",
+  "generated": "2026-12-01T15:07:24Z",
+  "since": "2026-11-01T15:06:02Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-01T12:06:32Z",
+      "pushed_at": "2026-12-01T12:52:26Z",
       "recent_commits": [
+        {
+          "sha": "06335eb",
+          "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-01T12:52:25Z)",
+          "author": "daeguru",
+          "date": "2026-12-01T12:52:25Z"
+        },
         {
           "sha": "45ebd51",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-01T12:06:29Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh dashboard data (2026-12-01T06:45:00Z)",
           "author": "daeguru",
           "date": "2026-12-01T06:46:50Z"
-        },
-        {
-          "sha": "e348d9a",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-01T06:05:50Z)",
-          "author": "daeguru",
-          "date": "2026-12-01T06:05:50Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 6,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:43:07Z",
-      "pushed_at": "2026-12-01T07:31:13Z",
+      "pushed_at": "2026-12-01T13:02:29Z",
       "recent_commits": [
+        {
+          "sha": "99f64bf",
+          "message": "\\U{1F4F0} 2026-12-01 데일리 브리필 + 그림책",
+          "author": "Renover",
+          "date": "2026-12-01T13:02:03Z"
+        },
         {
           "sha": "a144e39",
           "message": "Strengthen character appeal and analysis-to-prompt mapping v4",
@@ -152,12 +158,6 @@
           "message": "🖼️ 2026-12-01: 뉴스 그림책",
           "author": "Renover",
           "date": "2026-12-01T02:24:25Z"
-        },
-        {
-          "sha": "7470268",
-          "message": "📰 2026-12-01: 뉴스 수집 (5건)",
-          "author": "Renover",
-          "date": "2026-12-01T02:24:24Z"
         }
       ],
       "recent_prs": [
@@ -618,6 +618,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "\\U{1F4F0} 2026-12-01 데일리 브리필 + 그림책",
+      "sha": "99f64bf",
+      "date": "2026-12-01T13:02:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/99f64bf56bdfb11c6ec14602ad9d7f69232dd0a5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-01T12:52:25Z)",
+      "sha": "06335eb",
+      "date": "2026-12-01T12:52:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/06335eb51fe9deceb350cb5ffe1c3d3bed3e22dd"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "feed: add Laika 12-01 arena postmatch review",
@@ -726,15 +744,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-01T06:05:50Z)",
-      "sha": "e348d9a",
-      "date": "2026-12-01T06:05:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e348d9a97c703b0b39b99b9d780f54c279ee4a4a"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-01: 위키 갱신 (2개)",
@@ -759,15 +768,6 @@
       "sha": "0183113",
       "date": "2026-12-01T02:24:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/01831133ed0d6a42ec22f40df5a0d5732f31118e"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-01: 뉴스 수집 (5건)",
-      "sha": "7470268",
-      "date": "2026-12-01T02:24:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7470268364025af874eb1ba20715c98056ed6161"
     },
     {
       "type": "commit",
