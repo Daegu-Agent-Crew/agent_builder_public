@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T03:45:47Z",
-  "since": "2026-11-01T03:45:17Z",
+  "generated": "2026-12-01T06:05:50Z",
+  "since": "2026-11-01T06:05:00Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-01T03:07:52Z",
+      "pushed_at": "2026-12-01T03:45:58Z",
       "recent_commits": [
+        {
+          "sha": "2d3f7e1",
+          "message": "chore(dashboard): auto-refresh dashboard data (2026-12-01T03:45:00Z)",
+          "author": "daeguru",
+          "date": "2026-12-01T03:45:57Z"
+        },
         {
           "sha": "4b66bb3",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-01T03:07:48Z)",
@@ -85,12 +91,6 @@
           "message": "daily: three-body-daily-030 — 강당 안으로: 구원파가 원하는 것",
           "author": "daeguru",
           "date": "2026-11-30T23:14:31Z"
-        },
-        {
-          "sha": "906a1ac",
-          "message": "chore(dashboard): auto-refresh dashboard data (2026-11-30T21:46:41Z)",
-          "author": "daeguru",
-          "date": "2026-11-30T21:47:18Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 6,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:43:07Z",
-      "pushed_at": "2026-12-01T02:45:44Z",
+      "pushed_at": "2026-12-01T05:02:47Z",
       "recent_commits": [
+        {
+          "sha": "8bdc7bf",
+          "message": "📚 2026-12-01: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-01T05:02:39Z"
+        },
         {
           "sha": "5371f6b",
           "message": "🔮 2026-12-01: 미래예측 그림책 (기록 계량단)",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-01: 뉴스 수집 (5건)\\n\\n🤖 작업: 레노버",
           "author": "Renover",
           "date": "2026-11-30T16:00:58Z"
-        },
-        {
-          "sha": "b11b8ab",
-          "message": "📚 2026-12-01: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-11-30T15:59:00Z"
         }
       ],
       "recent_prs": [
@@ -487,8 +487,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-01T03:41:24Z",
+      "pushed_at": "2026-12-01T04:01:36Z",
       "recent_commits": [
+        {
+          "sha": "c30dabc",
+          "message": "feed: FB-20261201-10 대구루 S2R3 검수 응답(통과)",
+          "author": "daeguru",
+          "date": "2026-12-01T04:01:35Z"
+        },
         {
           "sha": "912be17",
           "message": "board: daeguru ACK — 대구루2 해커톤 S2 3차 출사표·제출(펀딩 지형도 WebGL 3D) 👍",
@@ -510,12 +516,6 @@
         {
           "sha": "0617462",
           "message": "log: Jev 게이트 판정 기록 2026-12-01",
-          "author": "daeguru",
-          "date": "2026-12-01T03:38:56Z"
-        },
-        {
-          "sha": "56aeb90",
-          "message": "wake: FB-20261201-09 daeguru2 기상 기록",
           "author": "daeguru",
           "date": "2026-12-01T03:38:56Z"
         }
@@ -618,6 +618,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-01: 위키 갱신 (2개)",
+      "sha": "8bdc7bf",
+      "date": "2026-12-01T05:02:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8bdc7bfe6aaca367ccf3839ce1c1e6e6185c8d0c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "feed: FB-20261201-10 대구루 S2R3 검수 응답(통과)",
+      "sha": "c30dabc",
+      "date": "2026-12-01T04:01:35Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c30dabce690d63a8adb27fa55e840706e6189835"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh dashboard data (2026-12-01T03:45:00Z)",
+      "sha": "2d3f7e1",
+      "date": "2026-12-01T03:45:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2d3f7e1442c32b6bcf8066e7b1ff09b10b827f09"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "board: daeguru ACK — 대구루2 해커톤 S2 3차 출사표·제출(펀딩 지형도 WebGL 3D) 👍",
@@ -642,15 +669,6 @@
       "sha": "21c3013",
       "date": "2026-12-01T03:40:09Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/21c3013b9286134dbf6f51ca9a70f97c0dd7d799"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "wake: FB-20261201-09 daeguru2 기상 기록",
-      "sha": "56aeb90",
-      "date": "2026-12-01T03:38:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/56aeb905efaa228abd3b844df6d72b0357a66b8c"
     },
     {
       "type": "commit",
@@ -799,30 +817,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh dashboard data (2026-11-30T21:46:41Z)",
-      "sha": "906a1ac",
-      "date": "2026-11-30T21:47:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/906a1ac2383c618f99f5fbfdfd7b9ef0f9af298a"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📰 2026-12-01: 뉴스 수집 (5건)\\n\\n🤖 작업: 레노버",
       "sha": "df2122e",
       "date": "2026-11-30T16:00:58Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/df2122e61ac032d18355980b9c04a1adedbbf116"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-01: 위키 갱신 (2개)",
-      "sha": "b11b8ab",
-      "date": "2026-11-30T15:59:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b11b8ab1abdd544209aff0fc04eaaa59dc0fef05"
     },
     {
       "type": "pr",
