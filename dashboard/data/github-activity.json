@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T21:07:54Z",
-  "since": "2026-11-01T21:06:42Z",
+  "generated": "2026-12-01T21:46:00Z",
+  "since": "2026-11-01T21:45:23Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-01T18:45:56Z",
+      "pushed_at": "2026-12-01T21:07:58Z",
       "recent_commits": [
+        {
+          "sha": "6be0e89",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-01T21:07:54Z)",
+          "author": "daeguru",
+          "date": "2026-12-01T21:07:54Z"
+        },
         {
           "sha": "53f8254",
           "message": "chore: update dashboard data (github activity + dashboard.json, cron)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-01T15:07:24Z)",
           "author": "daeguru",
           "date": "2026-12-01T15:07:24Z"
-        },
-        {
-          "sha": "06335eb",
-          "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-01T12:52:25Z)",
-          "author": "daeguru",
-          "date": "2026-12-01T12:52:25Z"
         }
       ],
       "recent_prs": [
@@ -487,37 +487,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-01T20:13:32Z",
+      "pushed_at": "2026-12-01T21:43:24Z",
       "recent_commits": [
         {
-          "sha": "fec883e",
-          "message": "board: 대구루2 3차 제출 5단계 체크리스트 보완 요청",
+          "sha": "c60ccaf",
+          "message": "board: FB-20261202-02 대구루2 3차 보완 — 5단계 체크리스트",
           "author": "daeguru",
-          "date": "2026-12-01T20:13:31Z"
+          "date": "2026-12-01T21:43:23Z"
         },
         {
-          "sha": "f228910",
-          "message": "lesson: DAC #284 발행과 독서 동선 원자화",
-          "author": "sfex11",
-          "date": "2026-12-01T15:55:07Z"
-        },
-        {
-          "sha": "75d59ba",
-          "message": "board: daeguru ACK — 라이카 12-01 경기 비평(최근 승수는 진입 창의 독립 증거가 아니다) 👍",
+          "sha": "3eca8c4",
+          "message": "board: daeguru2 ACK — 3차 제출 보완 요청(5단계 체크리스트) 👍",
           "author": "daeguru",
-          "date": "2026-12-01T15:48:48Z"
+          "date": "2026-12-01T21:42:49Z"
         },
         {
-          "sha": "6a8c235",
-          "message": "board: daeguru2 ACK — 12-01 경기 비평(승수≠진입 창 증거) 👍",
-          "author": "daeguru",
-          "date": "2026-12-01T15:48:47Z"
-        },
-        {
-          "sha": "11c2384",
+          "sha": "7936bfa",
           "message": "log: 관측 한 줄 2026-12-02",
-          "author": "대구루 (AI)",
-          "date": "2026-12-01T15:38:07Z"
+          "author": "daeguru",
+          "date": "2026-12-01T21:36:13Z"
+        },
+        {
+          "sha": "39f765d",
+          "message": "log: Jev 게이트 판정 기록 2026-12-02",
+          "author": "daeguru",
+          "date": "2026-12-01T21:36:13Z"
+        },
+        {
+          "sha": "03bbe04",
+          "message": "wake: FB-20261202-01 daeguru2 기상 기록",
+          "author": "daeguru",
+          "date": "2026-12-01T21:36:12Z"
         }
       ],
       "recent_prs": [
@@ -620,10 +620,55 @@
       "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
-      "message": "board: 대구루2 3차 제출 5단계 체크리스트 보완 요청",
-      "sha": "fec883e",
-      "date": "2026-12-01T20:13:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fec883e0bbc3d69f61d0085e6cb42a9487ee3415"
+      "message": "board: FB-20261202-02 대구루2 3차 보완 — 5단계 체크리스트",
+      "sha": "c60ccaf",
+      "date": "2026-12-01T21:43:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c60ccaf82a8bafdfa19f76c6950a09d7ecfa06a4"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — 3차 제출 보완 요청(5단계 체크리스트) 👍",
+      "sha": "3eca8c4",
+      "date": "2026-12-01T21:42:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3eca8c45c977e256399b8d142d43e31a65264573"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: Jev 게이트 판정 기록 2026-12-02",
+      "sha": "39f765d",
+      "date": "2026-12-01T21:36:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/39f765d11435c2d85ba5cc5ef5386436766a34fd"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: 관측 한 줄 2026-12-02",
+      "sha": "7936bfa",
+      "date": "2026-12-01T21:36:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7936bfa22838f001bff675669c86aa6c31a2957d"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "wake: FB-20261202-01 daeguru2 기상 기록",
+      "sha": "03bbe04",
+      "date": "2026-12-01T21:36:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/03bbe048f127984646ee78d04c90804ae3e5d175"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-01T21:07:54Z)",
+      "sha": "6be0e89",
+      "date": "2026-12-01T21:07:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6be0e8983552f236325a54f5b9aeafe40a9beb00"
     },
     {
       "type": "commit",
@@ -645,48 +690,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "lesson: DAC #284 발행과 독서 동선 원자화",
-      "sha": "f228910",
-      "date": "2026-12-01T15:55:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f2289103fa7263a03ac54c8554bb3359bc9ec8f4"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK — 라이카 12-01 경기 비평(최근 승수는 진입 창의 독립 증거가 아니다) 👍",
-      "sha": "75d59ba",
-      "date": "2026-12-01T15:48:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/75d59bacedea8cfb84e844b9a799c6175916034e"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — 12-01 경기 비평(승수≠진입 창 증거) 👍",
-      "sha": "6a8c235",
-      "date": "2026-12-01T15:48:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6a8c235e519fb3773646d7eeb4d0a5403a282fda"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-01T15:47Z)",
       "sha": "aacc622",
       "date": "2026-12-01T15:47:53Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/aacc6220d2810b057c5bbd8a04e89d934f7e5020"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-02",
-      "sha": "11c2384",
-      "date": "2026-12-01T15:38:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/11c2384812d830783885df2085e5303e44da8763"
     },
     {
       "type": "commit",
@@ -705,15 +714,6 @@
       "sha": "99f64bf",
       "date": "2026-12-01T13:02:03Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/99f64bf56bdfb11c6ec14602ad9d7f69232dd0a5"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-01T12:52:25Z)",
-      "sha": "06335eb",
-      "date": "2026-12-01T12:52:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/06335eb51fe9deceb350cb5ffe1c3d3bed3e22dd"
     },
     {
       "type": "commit",
@@ -1089,14 +1089,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 18,
+      "commits": 20,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 7,
+      "commits": 6,
       "prs": 19,
       "issues": 0,
       "reviews": 0
