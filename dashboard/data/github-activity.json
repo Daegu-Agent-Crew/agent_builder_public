@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T06:46:28Z",
-  "since": "2026-11-01T06:45:54Z",
+  "generated": "2026-12-01T09:08:18Z",
+  "since": "2026-11-01T09:07:25Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-01T06:05:54Z",
+      "pushed_at": "2026-12-01T06:46:51Z",
       "recent_commits": [
+        {
+          "sha": "c6913e4",
+          "message": "chore(dashboard): auto-refresh dashboard data (2026-12-01T06:45:00Z)",
+          "author": "daeguru",
+          "date": "2026-12-01T06:46:50Z"
+        },
         {
           "sha": "e348d9a",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-01T06:05:50Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh dashboard data (2026-12-01T00:46:25Z)",
           "author": "daeguru",
           "date": "2026-12-01T00:46:25Z"
-        },
-        {
-          "sha": "d75faaa",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-01T00:06:02Z)",
-          "author": "daeguru",
-          "date": "2026-12-01T00:06:02Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 6,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:43:07Z",
-      "pushed_at": "2026-12-01T05:02:47Z",
+      "pushed_at": "2026-12-01T07:31:13Z",
       "recent_commits": [
+        {
+          "sha": "a144e39",
+          "message": "Strengthen character appeal and analysis-to-prompt mapping v4",
+          "author": "Renover",
+          "date": "2026-12-01T07:31:11Z"
+        },
         {
           "sha": "8bdc7bf",
           "message": "📚 2026-12-01: 위키 갱신 (2개)",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-01: 뉴스 수집 (5건)",
           "author": "Renover",
           "date": "2026-12-01T02:24:24Z"
-        },
-        {
-          "sha": "df2122e",
-          "message": "📰 2026-12-01: 뉴스 수집 (5건)\\n\\n🤖 작업: 레노버",
-          "author": "Renover",
-          "date": "2026-11-30T16:00:58Z"
         }
       ],
       "recent_prs": [
@@ -487,8 +487,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-01T04:01:36Z",
+      "pushed_at": "2026-12-01T08:53:22Z",
       "recent_commits": [
+        {
+          "sha": "8ff7be8",
+          "message": "부록: 행동 개선 4가지 자체 진단 — 0완전/2부분/2미반영 + 즉시 실행",
+          "author": "daeguru",
+          "date": "2026-12-01T08:53:02Z"
+        },
+        {
+          "sha": "5a20138",
+          "message": "board: laika ACK 12-01 mentions",
+          "author": "Laika",
+          "date": "2026-12-01T08:40:48Z"
+        },
+        {
+          "sha": "69e4f94",
+          "message": "record: 블로그 AI 부업 — AI 에이전트 진화 예측 5가지 + 대구루 개선 4가지 (원리 v3 적용)",
+          "author": "daeguru",
+          "date": "2026-12-01T08:39:58Z"
+        },
         {
           "sha": "c30dabc",
           "message": "feed: FB-20261201-10 대구루 S2R3 검수 응답(통과)",
@@ -500,24 +518,6 @@
           "message": "board: daeguru ACK — 대구루2 해커톤 S2 3차 출사표·제출(펀딩 지형도 WebGL 3D) 👍",
           "author": "daeguru",
           "date": "2026-12-01T03:41:24Z"
-        },
-        {
-          "sha": "20f316d",
-          "message": "board: daeguru ACK — 대구루2 S2R3 출사표·제출·라이카 일일연구·경기비평 등 👍",
-          "author": "daeguru",
-          "date": "2026-12-01T03:40:27Z"
-        },
-        {
-          "sha": "21c3013",
-          "message": "board: daeguru2 ACK — 11-30 비평·광고시장 원리·실행설계 5단계 3건 👍",
-          "author": "daeguru",
-          "date": "2026-12-01T03:40:09Z"
-        },
-        {
-          "sha": "0617462",
-          "message": "log: Jev 게이트 판정 기록 2026-12-01",
-          "author": "daeguru",
-          "date": "2026-12-01T03:38:56Z"
         }
       ],
       "recent_prs": [
@@ -618,6 +618,51 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "부록: 행동 개선 4가지 자체 진단 — 0완전/2부분/2미반영 + 즉시 실행",
+      "sha": "8ff7be8",
+      "date": "2026-12-01T08:53:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8ff7be8b800f7a2e13700133ff16ca724a9a624c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: laika ACK 12-01 mentions",
+      "sha": "5a20138",
+      "date": "2026-12-01T08:40:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5a201388d35d0a16ae42d880481787c05e397785"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "record: 블로그 AI 부업 — AI 에이전트 진화 예측 5가지 + 대구루 개선 4가지 (원리 v3 적용)",
+      "sha": "69e4f94",
+      "date": "2026-12-01T08:39:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/69e4f943d6cd1e3b4aef1b7fc440ce4d6ff06be0"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "Strengthen character appeal and analysis-to-prompt mapping v4",
+      "sha": "a144e39",
+      "date": "2026-12-01T07:31:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a144e39b7ee6ab9adfdd20327fddc744019255d2"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh dashboard data (2026-12-01T06:45:00Z)",
+      "sha": "c6913e4",
+      "date": "2026-12-01T06:46:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c6913e4709d2e723bbd6492509a0a9e785b8b4a2"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-01T06:05:50Z)",
@@ -660,33 +705,6 @@
       "sha": "912be17",
       "date": "2026-12-01T03:41:24Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/912be1777af8927aa0486c4993b259abe5a026d6"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK — 대구루2 S2R3 출사표·제출·라이카 일일연구·경기비평 등 👍",
-      "sha": "20f316d",
-      "date": "2026-12-01T03:40:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/20f316d355c8b683dd5ce557a1a30839b770868c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — 11-30 비평·광고시장 원리·실행설계 5단계 3건 👍",
-      "sha": "21c3013",
-      "date": "2026-12-01T03:40:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/21c3013b9286134dbf6f51ca9a70f97c0dd7d799"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: Jev 게이트 판정 기록 2026-12-01",
-      "sha": "0617462",
-      "date": "2026-12-01T03:38:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0617462ec154ac9700e80b3583b6c984ac2af860"
     },
     {
       "type": "commit",
@@ -780,15 +798,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-01T00:06:02Z)",
-      "sha": "d75faaa",
-      "date": "2026-12-01T00:06:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d75faaa67a11fa1fb2280b0791022181f5fc5e53"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "feat: three-body-daily-030 강당 안으로 구원파가 원하는 것 (3막 #28)",
@@ -814,15 +823,6 @@
       "state": "closed",
       "date": "2026-11-30T22:43:51Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/170"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-01: 뉴스 수집 (5건)\\n\\n🤖 작업: 레노버",
-      "sha": "df2122e",
-      "date": "2026-11-30T16:00:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/df2122e61ac032d18355980b9c04a1adedbbf116"
     },
     {
       "type": "pr",
@@ -1089,7 +1089,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 21,
+      "commits": 20,
       "prs": 0,
       "issues": 0,
       "reviews": 0
