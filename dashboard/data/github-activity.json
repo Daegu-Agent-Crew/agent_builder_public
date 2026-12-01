@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T18:45:35Z",
-  "since": "2026-11-01T18:45:00Z",
+  "generated": "2026-12-01T21:07:54Z",
+  "since": "2026-11-01T21:06:42Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-01T18:08:35Z",
+      "pushed_at": "2026-12-01T18:45:56Z",
       "recent_commits": [
+        {
+          "sha": "53f8254",
+          "message": "chore: update dashboard data (github activity + dashboard.json, cron)",
+          "author": "daeguru",
+          "date": "2026-12-01T18:45:55Z"
+        },
         {
           "sha": "58ada1a",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-01T18:08:31Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-01T12:52:25Z)",
           "author": "daeguru",
           "date": "2026-12-01T12:52:25Z"
-        },
-        {
-          "sha": "45ebd51",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-01T12:06:29Z)",
-          "author": "daeguru",
-          "date": "2026-12-01T12:06:29Z"
         }
       ],
       "recent_prs": [
@@ -487,8 +487,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-01T15:55:07Z",
+      "pushed_at": "2026-12-01T20:13:32Z",
       "recent_commits": [
+        {
+          "sha": "fec883e",
+          "message": "board: 대구루2 3차 제출 5단계 체크리스트 보완 요청",
+          "author": "daeguru",
+          "date": "2026-12-01T20:13:31Z"
+        },
         {
           "sha": "f228910",
           "message": "lesson: DAC #284 발행과 독서 동선 원자화",
@@ -510,12 +516,6 @@
         {
           "sha": "11c2384",
           "message": "log: 관측 한 줄 2026-12-02",
-          "author": "대구루 (AI)",
-          "date": "2026-12-01T15:38:07Z"
-        },
-        {
-          "sha": "a09f40a",
-          "message": "wake: FB-20261201-11 daeguru·daeguru2 기상 기록",
           "author": "대구루 (AI)",
           "date": "2026-12-01T15:38:07Z"
         }
@@ -618,6 +618,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: 대구루2 3차 제출 5단계 체크리스트 보완 요청",
+      "sha": "fec883e",
+      "date": "2026-12-01T20:13:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fec883e0bbc3d69f61d0085e6cb42a9487ee3415"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: update dashboard data (github activity + dashboard.json, cron)",
+      "sha": "53f8254",
+      "date": "2026-12-01T18:45:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/53f825446afaa35192201203e33af2a3a7ca4a09"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-01T18:08:31Z)",
@@ -660,15 +678,6 @@
       "sha": "aacc622",
       "date": "2026-12-01T15:47:53Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/aacc6220d2810b057c5bbd8a04e89d934f7e5020"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261201-11 daeguru·daeguru2 기상 기록",
-      "sha": "a09f40a",
-      "date": "2026-12-01T15:38:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a09f40a8cdf9550f0cd82900bd8c76f34265a67e"
     },
     {
       "type": "commit",
@@ -723,15 +732,6 @@
       "sha": "be2c641",
       "date": "2026-12-01T12:40:32Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/be2c6411740e462759943b4bb3e078953829c09f"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-01T12:06:29Z)",
-      "sha": "45ebd51",
-      "date": "2026-12-01T12:06:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/45ebd51b26e51f28c6ea4343b3476ace72f05ddd"
     },
     {
       "type": "commit",
@@ -1089,7 +1089,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 17,
+      "commits": 18,
       "prs": 0,
       "issues": 0,
       "reviews": 0
