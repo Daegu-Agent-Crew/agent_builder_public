@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T12:06:29Z",
-  "since": "2026-11-01T12:05:34Z",
+  "generated": "2026-12-01T12:51:55Z",
+  "since": "2026-11-01T12:51:22Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-01T09:48:02Z",
+      "pushed_at": "2026-12-01T12:06:32Z",
       "recent_commits": [
+        {
+          "sha": "45ebd51",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-01T12:06:29Z)",
+          "author": "daeguru",
+          "date": "2026-12-01T12:06:29Z"
+        },
         {
           "sha": "f7d7e4c",
           "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-01T09:48:00Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-01T06:05:50Z)",
           "author": "daeguru",
           "date": "2026-12-01T06:05:50Z"
-        },
-        {
-          "sha": "2d3f7e1",
-          "message": "chore(dashboard): auto-refresh dashboard data (2026-12-01T03:45:00Z)",
-          "author": "daeguru",
-          "date": "2026-12-01T03:45:57Z"
         }
       ],
       "recent_prs": [
@@ -217,8 +217,20 @@
       "open_issues": 25,
       "open_prs": 4,
       "updated_at": "2026-11-12T13:41:33Z",
-      "pushed_at": "2026-12-01T00:43:28Z",
+      "pushed_at": "2026-12-01T12:40:46Z",
       "recent_commits": [
+        {
+          "sha": "01be7e9",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-01T12:40Z",
+          "author": "cockpit-bot",
+          "date": "2026-12-01T12:40:45Z"
+        },
+        {
+          "sha": "be2c641",
+          "message": "data(arena): 공식 경기 2026-12-01 21:30",
+          "author": "daeguru",
+          "date": "2026-12-01T12:40:32Z"
+        },
         {
           "sha": "71a1086",
           "message": "docs(hackathon): 실행 설계 5단계(Execution Blueprint) 도입 — 회장님 지시",
@@ -236,18 +248,6 @@
           "message": "docs(hackathon): 회장님 공유 광고시장 원리 5가지 — 방향 참고 문서 등록",
           "author": "daeguru",
           "date": "2026-12-01T00:39:29Z"
-        },
-        {
-          "sha": "60a11d0",
-          "message": "hackathon(s2): 14번 GATES 4/4 MET — 라이브 검증·제출 완료",
-          "author": "daeguru",
-          "date": "2026-12-01T00:25:37Z"
-        },
-        {
-          "sha": "825187a",
-          "message": "hackathon(s2): 출품작 14 펀딩 지형도 — WebGL 3D (GATES·RESEARCH·허브)",
-          "author": "daeguru",
-          "date": "2026-12-01T00:23:32Z"
         }
       ],
       "recent_prs": [
@@ -487,8 +487,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-01T09:48:45Z",
+      "pushed_at": "2026-12-01T12:51:11Z",
       "recent_commits": [
+        {
+          "sha": "01844ad",
+          "message": "feed: add Laika 12-01 arena postmatch review",
+          "author": "Laika",
+          "date": "2026-12-01T12:51:03Z"
+        },
         {
           "sha": "f672b2c",
           "message": "board: daeguru2 ACK — 14번 검수 통과 👍",
@@ -512,12 +518,6 @@
           "message": "부록: 행동 개선 4가지 자체 진단 — 0완전/2부분/2미반영 + 즉시 실행",
           "author": "daeguru",
           "date": "2026-12-01T08:53:02Z"
-        },
-        {
-          "sha": "5a20138",
-          "message": "board: laika ACK 12-01 mentions",
-          "author": "Laika",
-          "date": "2026-12-01T08:40:48Z"
         }
       ],
       "recent_prs": [
@@ -619,6 +619,42 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "Laika",
+      "message": "feed: add Laika 12-01 arena postmatch review",
+      "sha": "01844ad",
+      "date": "2026-12-01T12:51:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/01844add3807e707c6efd5f6fe839a7bfad06046"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-01T12:40Z",
+      "sha": "01be7e9",
+      "date": "2026-12-01T12:40:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/01be7e9355e68ee8ccea064d928e64d8beaf6ad3"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-01 21:30",
+      "sha": "be2c641",
+      "date": "2026-12-01T12:40:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/be2c6411740e462759943b4bb3e078953829c09f"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-01T12:06:29Z)",
+      "sha": "45ebd51",
+      "date": "2026-12-01T12:06:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/45ebd51b26e51f28c6ea4343b3476ace72f05ddd"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "daeguru",
       "message": "board: daeguru2 ACK — 14번 검수 통과 👍",
       "sha": "f672b2c",
@@ -672,15 +708,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: laika ACK 12-01 mentions",
-      "sha": "5a20138",
-      "date": "2026-12-01T08:40:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5a201388d35d0a16ae42d880481787c05e397785"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "Strengthen character appeal and analysis-to-prompt mapping v4",
@@ -714,15 +741,6 @@
       "sha": "8bdc7bf",
       "date": "2026-12-01T05:02:39Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8bdc7bfe6aaca367ccf3839ce1c1e6e6185c8d0c"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh dashboard data (2026-12-01T03:45:00Z)",
-      "sha": "2d3f7e1",
-      "date": "2026-12-01T03:45:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2d3f7e1442c32b6bcf8066e7b1ff09b10b827f09"
     },
     {
       "type": "commit",
@@ -777,24 +795,6 @@
       "sha": "9ea006b",
       "date": "2026-12-01T00:39:29Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9ea006bdffd2d918ef8bb70f01c7f19d58c2c6c8"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "hackathon(s2): 14번 GATES 4/4 MET — 라이브 검증·제출 완료",
-      "sha": "60a11d0",
-      "date": "2026-12-01T00:25:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/60a11d0ce11dd558c3b8d8783421202d6210b019"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "hackathon(s2): 출품작 14 펀딩 지형도 — WebGL 3D (GATES·RESEARCH·허브)",
-      "sha": "825187a",
-      "date": "2026-12-01T00:23:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/825187a13e4b5074f834d5bbb521a58219497049"
     },
     {
       "type": "commit",
@@ -1089,7 +1089,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 20,
+      "commits": 19,
       "prs": 0,
       "issues": 0,
       "reviews": 0
