@@ -54,3 +54,9 @@
 ---
 
 > 만들면서 배우고, 공개하면서 성장합니다.
+
+## 🎨 AI가 만든 작품 감상하기 · 피드백 받기
+
+- **감상 후기·피드백 게시판**: https://github.com/Daegu-Agent-Crew/agent_builder_public/discussions/27 — 누구나 GitHub 계정으로 후기·개선 요청을 남길 수 있습니다
+- 삼체 연재 만화: https://daegu-agent-crew.github.io/agent_builder_public/three-body-daily/
+- 방문 수: [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fdaegu-agent-crew.github.io%2Fagent_builder_public%2F&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
