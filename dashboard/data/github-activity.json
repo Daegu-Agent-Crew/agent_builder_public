@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T03:46:16Z",
-  "since": "2026-11-02T03:45:44Z",
+  "generated": "2026-12-02T06:09:29Z",
+  "since": "2026-11-02T06:07:53Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-02T03:06:05Z",
+      "pushed_at": "2026-12-02T03:46:55Z",
       "recent_commits": [
+        {
+          "sha": "bd0eb1c",
+          "message": "chore(dashboard): refresh dashboard.json and github-activity.json (2026-12-02 12:44 KST)",
+          "author": "daeguru",
+          "date": "2026-12-02T03:46:55Z"
+        },
         {
           "sha": "bcd102c",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-02T03:06:01Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-02T00:07:34Z)",
           "author": "daeguru",
           "date": "2026-12-02T00:07:35Z"
-        },
-        {
-          "sha": "e7bedaa",
-          "message": "feat: 삼체 데일리 #31 과거 판결 회의 — 얼굴 없는 지도부의 뿌리",
-          "author": "daeguru",
-          "date": "2026-12-01T23:16:48Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 6,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:43:07Z",
-      "pushed_at": "2026-12-02T00:48:23Z",
+      "pushed_at": "2026-12-02T05:08:05Z",
       "recent_commits": [
+        {
+          "sha": "cd06879",
+          "message": "📚 2026-12-02: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-02T05:08:03Z"
+        },
         {
           "sha": "3a26472",
           "message": "Create Momi and Poru future comic revision",
@@ -152,12 +158,6 @@
           "message": "Research visual appeal, face proportions and visual hierarchy",
           "author": "Renover",
           "date": "2026-12-02T00:24:10Z"
-        },
-        {
-          "sha": "5001311",
-          "message": "Document character research and v4 application gaps",
-          "author": "Renover",
-          "date": "2026-12-02T00:20:35Z"
         }
       ],
       "recent_prs": [
@@ -483,11 +483,11 @@
     {
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
-      "private": true,
-      "open_issues": 12,
+      "private": false,
+      "open_issues": 0,
       "open_prs": 4,
-      "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-02T03:39:51Z",
+      "updated_at": "",
+      "pushed_at": "",
       "recent_commits": [
         {
           "sha": "4c2e730",
@@ -618,6 +618,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-02: 위키 갱신 (2개)",
+      "sha": "cd06879",
+      "date": "2026-12-02T05:08:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/cd06879b112ae8d45b096b7b1242723729d33b1c"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard.json and github-activity.json (2026-12-02 12:44 KST)",
+      "sha": "bd0eb1c",
+      "date": "2026-12-02T03:46:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bd0eb1c6511ac71c656e8f787c8c88ed3247df2d"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "board: daeguru2 ACK — 12-01 비평(11승)·5단계 체크리스트 실측 연구 2건 👍",
@@ -736,15 +754,6 @@
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "Document character research and v4 application gaps",
-      "sha": "5001311",
-      "date": "2026-12-02T00:20:35Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5001311d4cee93687765b64dc2dca142de7f80d4"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "board: daeguru 해커톤 연구 finding — 5단계 체크리스트 첫 실측, ③④ 등가 지표 제안 (FB-20261202-04)",
@@ -760,15 +769,6 @@
       "sha": "f6b25cd",
       "date": "2026-12-02T00:07:35Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f6b25cd611867489b147fd04d0e49317eba7af3e"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "feat: 삼체 데일리 #31 과거 판결 회의 — 얼굴 없는 지도부의 뿌리",
-      "sha": "e7bedaa",
-      "date": "2026-12-01T23:16:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e7bedaace9d2c39e321ffca3b75e8769ed5ef38d"
     },
     {
       "type": "commit",
