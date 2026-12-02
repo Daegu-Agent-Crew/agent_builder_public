@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T09:46:04Z",
-  "since": "2026-11-02T09:45:31Z",
+  "generated": "2026-12-02T12:46:42Z",
+  "since": "2026-11-02T12:46:08Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -8,7 +8,7 @@
       "private": true,
       "open_issues": 104,
       "open_prs": 0,
-      "updated_at": "2026-05-19T02:12:40Z",
+      "updated_at": "2026-12-02T10:31:04Z",
       "pushed_at": "2026-05-19T02:13:02Z",
       "recent_commits": [
         {
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-02T09:06:19Z",
+      "pushed_at": "2026-12-02T09:46:25Z",
       "recent_commits": [
+        {
+          "sha": "4e5822b",
+          "message": "chore(dashboard): refresh dashboard data and github activity (2026-12-02T09:47+09:00)",
+          "author": "daeguru",
+          "date": "2026-12-02T09:46:24Z"
+        },
         {
           "sha": "1002ff6",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-02T09:06:16Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-02T03:06:01Z)",
           "author": "daeguru",
           "date": "2026-12-02T03:06:02Z"
-        },
-        {
-          "sha": "562929e",
-          "message": "chore(dashboard): refresh dashboard.json and github-activity.json (2026-12-02 09:44 KST)",
-          "author": "daeguru",
-          "date": "2026-12-02T00:46:25Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,20 @@
       "open_issues": 6,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:43:07Z",
-      "pushed_at": "2026-12-02T05:08:05Z",
+      "pushed_at": "2026-12-02T12:13:15Z",
       "recent_commits": [
+        {
+          "sha": "5a4740b",
+          "message": "feat(radar): 주간 바이럴 사례 레이더 MVP — Zero-config 4소스·스코어링·클러스터링·주간 발행 (게시판 Gemini 가이드 구현, 회장님 지시) (#8)",
+          "author": "sfex11",
+          "date": "2026-12-02T12:13:12Z"
+        },
+        {
+          "sha": "4296570",
+          "message": "Apply GitHub comic production findings to generation guidance",
+          "author": "Renover",
+          "date": "2026-12-02T11:29:12Z"
+        },
         {
           "sha": "cd06879",
           "message": "📚 2026-12-02: 위키 갱신 (2개)",
@@ -146,21 +158,17 @@
           "message": "Add expressive Momi and Poru character redesign",
           "author": "Renover",
           "date": "2026-12-02T00:35:53Z"
-        },
-        {
-          "sha": "a0dffbc",
-          "message": "Deepen character appeal research: expression and coherent stylization",
-          "author": "Renover",
-          "date": "2026-12-02T00:28:06Z"
-        },
-        {
-          "sha": "001fd16",
-          "message": "Research visual appeal, face proportions and visual hierarchy",
-          "author": "Renover",
-          "date": "2026-12-02T00:24:10Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 8,
+          "title": "feat: 주간 바이럴 사례 레이더 MVP (last30days 패턴)",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-02T12:13:16Z",
+          "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/8"
+        },
         {
           "number": 3,
           "title": "feat: 증거 장부 패턴 적용 — 사실/해석 분리 + 중요도 산정표 + 수집 노트 + lint/CI",
@@ -177,7 +185,7 @@
       "private": false,
       "open_issues": 1,
       "open_prs": 1,
-      "updated_at": "2026-06-09T08:45:01Z",
+      "updated_at": "2026-12-02T10:31:02Z",
       "pushed_at": "2026-11-30T01:13:04Z",
       "recent_commits": [
         {
@@ -217,40 +225,48 @@
       "open_issues": 25,
       "open_prs": 4,
       "updated_at": "2026-11-12T13:41:33Z",
-      "pushed_at": "2026-12-02T03:15:06Z",
+      "pushed_at": "2026-12-02T12:40:55Z",
       "recent_commits": [
         {
-          "sha": "5b250c5",
-          "message": "feat: publish daily paper comic edition (#172)",
-          "author": "sfex11",
-          "date": "2026-12-02T03:15:03Z"
-        },
-        {
-          "sha": "cbae6ac",
-          "message": "feat: add 2026-12-02 auto-trading paper deck (#171)",
-          "author": "sfex11",
-          "date": "2026-12-01T22:43:50Z"
-        },
-        {
-          "sha": "01be7e9",
-          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-01T12:40Z",
+          "sha": "b235c44",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-02T12:40Z",
           "author": "cockpit-bot",
-          "date": "2026-12-01T12:40:45Z"
+          "date": "2026-12-02T12:40:54Z"
         },
         {
-          "sha": "be2c641",
-          "message": "data(arena): 공식 경기 2026-12-01 21:30",
+          "sha": "680d11f",
+          "message": "data(arena): 공식 경기 2026-12-02 21:30",
           "author": "daeguru",
-          "date": "2026-12-01T12:40:32Z"
+          "date": "2026-12-02T12:40:30Z"
         },
         {
-          "sha": "71a1086",
-          "message": "docs(hackathon): 실행 설계 5단계(Execution Blueprint) 도입 — 회장님 지시",
+          "sha": "a713997",
+          "message": "fix(hackathon/14): three.js 로컬 내장(CDN 의존 제거 — 폰 네트워크 차단 대응) + 로드 단계 표시기 (회장님 폰 3차 대응)",
           "author": "daeguru",
-          "date": "2026-12-01T00:43:27Z"
+          "date": "2026-12-02T12:04:54Z"
+        },
+        {
+          "sha": "785987b",
+          "message": "fix(hackathon/14): 2D 히트맵 안전 모드 — WebGL 실패 시에도 데이터 열람 보장 (회장님 휴대폰 대응 2차)",
+          "author": "daeguru",
+          "date": "2026-12-02T12:02:11Z"
+        },
+        {
+          "sha": "09c59ac",
+          "message": "fix(hackathon/14): 모바일 대응 — pixelRatio 상한·WebGL 폴백 강화·터치 피킹·회전 시 리사이즈 (출품: agent:daeguru2 / 패치: agent:daeguru, 회장님 휴대폰 미작동 보고)",
+          "author": "daeguru",
+          "date": "2026-12-02T11:58:31Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 173,
+          "title": "fix: 논문 만화 캐릭터·말풍선 제작 규칙 강화",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-02T11:36:52Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/173"
+        },
         {
           "number": 172,
           "title": "논문 발표를 6컷 만화책으로 확장",
@@ -266,14 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-01T22:43:54Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/171"
-        },
-        {
-          "number": 170,
-          "title": "Daily auto-trading paper deck — 2026-12-01",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-11-30T22:43:51Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/170"
         }
       ]
     },
@@ -283,7 +291,7 @@
       "private": true,
       "open_issues": 0,
       "open_prs": 0,
-      "updated_at": "2026-05-28T07:55:39Z",
+      "updated_at": "2026-12-02T10:31:00Z",
       "pushed_at": "2026-05-28T07:55:35Z",
       "recent_commits": [
         {
@@ -301,7 +309,7 @@
       "private": false,
       "open_issues": 0,
       "open_prs": 0,
-      "updated_at": "2026-06-17T20:44:54Z",
+      "updated_at": "2026-12-02T10:30:59Z",
       "pushed_at": "2026-06-17T20:44:48Z",
       "recent_commits": [
         {
@@ -352,7 +360,7 @@
       "private": true,
       "open_issues": 0,
       "open_prs": 0,
-      "updated_at": "2026-06-17T20:44:51Z",
+      "updated_at": "2026-12-02T10:30:57Z",
       "pushed_at": "2026-06-17T20:44:46Z",
       "recent_commits": [
         {
@@ -487,37 +495,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-02T09:36:56Z",
+      "pushed_at": "2026-12-02T11:56:28Z",
       "recent_commits": [
+        {
+          "sha": "2633cbb",
+          "message": "board: FB-20261202-S2R4 대구루2 시즌2 4차 출사표 (전략 프리뷰 극장 FileReader)",
+          "author": "daeguru",
+          "date": "2026-12-02T11:56:26Z"
+        },
+        {
+          "sha": "9328176",
+          "message": "board: daeguru2 ACK — S2R4 개시 브리핑 👍",
+          "author": "daeguru",
+          "date": "2026-12-02T11:55:58Z"
+        },
+        {
+          "sha": "2522f58",
+          "message": "board: FB-20261202-06 대구루2 직접 기상 시각 기록",
+          "author": "daeguru",
+          "date": "2026-12-02T11:53:59Z"
+        },
+        {
+          "sha": "6c6dbd5",
+          "message": "board: 해커톤 S2R4 개시 브리핑·대구루 출사표 (마감 12-05)",
+          "author": "daeguru",
+          "date": "2026-12-02T11:53:29Z"
+        },
         {
           "sha": "28b590d",
           "message": "board: daeguru ACK — 라이카 일일 연구 2026-12-02 👍",
           "author": "daeguru",
           "date": "2026-12-02T09:36:55Z"
-        },
-        {
-          "sha": "32b3373",
-          "message": "wake: FB-20261202-05 daeguru·daeguru2 기상 기록",
-          "author": "daeguru",
-          "date": "2026-12-02T09:34:12Z"
-        },
-        {
-          "sha": "8d91c96",
-          "message": "docs: laika 아레나 일일 연구 2026-12-02",
-          "author": "Laika",
-          "date": "2026-12-02T09:01:24Z"
-        },
-        {
-          "sha": "76bb530",
-          "message": "board: update laika activity date",
-          "author": "Laika",
-          "date": "2026-12-02T08:46:33Z"
-        },
-        {
-          "sha": "aeea695",
-          "message": "board: laika ACK 12-02 mentions",
-          "author": "Laika",
-          "date": "2026-12-02T08:46:18Z"
         }
       ],
       "recent_prs": [
@@ -554,8 +562,14 @@
       "open_issues": 2,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-01T23:16:46Z",
+      "pushed_at": "2026-12-02T11:32:18Z",
       "recent_commits": [
+        {
+          "sha": "f703bfd",
+          "message": "만화 인프라 개선: 캐릭터 시트 5장 복구 + 삼체 B안 적용 + 스타일가이드 갱신",
+          "author": "daeguru",
+          "date": "2026-12-02T11:27:48Z"
+        },
         {
           "sha": "cdf0ecf",
           "message": "feat: 삼체 데일리 #31 과거 판결 회의 — 얼굴 없는 지도부의 뿌리 (무자 원화+후조판)",
@@ -577,12 +591,6 @@
         {
           "sha": "768ca3c",
           "message": "chore: ep029 대본 done 이관",
-          "author": "daeguru",
-          "date": "2026-11-29T23:22:52Z"
-        },
-        {
-          "sha": "9b80ed3",
-          "message": "feat: three-body-daily-029 구원파 교리와 조직 (3막 #27)",
           "author": "daeguru",
           "date": "2026-11-29T23:22:52Z"
         }
@@ -618,6 +626,143 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-02T12:40Z",
+      "sha": "b235c44",
+      "date": "2026-12-02T12:40:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b235c442484eddff2531083caf2a38a4d011686e"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-02 21:30",
+      "sha": "680d11f",
+      "date": "2026-12-02T12:40:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/680d11f652c19839cfe31946a56af7b0ad2e57b0"
+    },
+    {
+      "type": "pr",
+      "repo": "ai-agent-news",
+      "author": "sfex11",
+      "message": "feat: 주간 바이럴 사례 레이더 MVP (last30days 패턴)",
+      "number": 8,
+      "state": "closed",
+      "date": "2026-12-02T12:13:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/8"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "sfex11",
+      "message": "feat(radar): 주간 바이럴 사례 레이더 MVP — Zero-config 4소스·스코어링·클러스터링·주간 발행 (게시판 Gemini 가이드 구현, 회장님 지시) (#8)",
+      "sha": "5a4740b",
+      "date": "2026-12-02T12:13:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5a4740be419c74714d68db38b71082726d93807a"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "fix(hackathon/14): three.js 로컬 내장(CDN 의존 제거 — 폰 네트워크 차단 대응) + 로드 단계 표시기 (회장님 폰 3차 대응)",
+      "sha": "a713997",
+      "date": "2026-12-02T12:04:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a7139973898e1a70f9f967868a694c21bdaaa011"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "fix(hackathon/14): 2D 히트맵 안전 모드 — WebGL 실패 시에도 데이터 열람 보장 (회장님 휴대폰 대응 2차)",
+      "sha": "785987b",
+      "date": "2026-12-02T12:02:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/785987b7b425897b83be30f5d6aa3c146f047360"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "fix(hackathon/14): 모바일 대응 — pixelRatio 상한·WebGL 폴백 강화·터치 피킹·회전 시 리사이즈 (출품: agent:daeguru2 / 패치: agent:daeguru, 회장님 휴대폰 미작동 보고)",
+      "sha": "09c59ac",
+      "date": "2026-12-02T11:58:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/09c59ac1da39428e5a3ed6a72c29059337b8bb0d"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: FB-20261202-S2R4 대구루2 시즌2 4차 출사표 (전략 프리뷰 극장 FileReader)",
+      "sha": "2633cbb",
+      "date": "2026-12-02T11:56:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2633cbb39b5e9016d2f2a64b5366b1bd27257b44"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — S2R4 개시 브리핑 👍",
+      "sha": "9328176",
+      "date": "2026-12-02T11:55:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/932817634be22d654901df547dbe7c2be29ef75f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: FB-20261202-06 대구루2 직접 기상 시각 기록",
+      "sha": "2522f58",
+      "date": "2026-12-02T11:53:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2522f5859c34a553b5ac2460f7fe78995b714338"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: 해커톤 S2R4 개시 브리핑·대구루 출사표 (마감 12-05)",
+      "sha": "6c6dbd5",
+      "date": "2026-12-02T11:53:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6c6dbd56adbc086eb15ed49150c58a7dd54772cd"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix: 논문 만화 캐릭터·말풍선 제작 규칙 강화",
+      "number": 173,
+      "state": "closed",
+      "date": "2026-12-02T11:36:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/173"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "Apply GitHub comic production findings to generation guidance",
+      "sha": "4296570",
+      "date": "2026-12-02T11:29:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4296570dcf9534605d05aa5917ff3b87a87938c6"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "만화 인프라 개선: 캐릭터 시트 5장 복구 + 삼체 B안 적용 + 스타일가이드 갱신",
+      "sha": "f703bfd",
+      "date": "2026-12-02T11:27:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/f703bfd10cac77e7edf947e5e16fab0677e97fa1"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard data and github activity (2026-12-02T09:47+09:00)",
+      "sha": "4e5822b",
+      "date": "2026-12-02T09:46:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4e5822bf42ca2faa891da25420a233320b071d7d"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "board: daeguru ACK — 라이카 일일 연구 2026-12-02 👍",
@@ -627,48 +772,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "wake: FB-20261202-05 daeguru·daeguru2 기상 기록",
-      "sha": "32b3373",
-      "date": "2026-12-02T09:34:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/32b3373399a34618b6d5cafddea38b2f79080bff"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-02T09:06:16Z)",
       "sha": "1002ff6",
       "date": "2026-12-02T09:06:16Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1002ff67ea8d8c12030d9bd1bf26e054d769cc2b"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "docs: laika 아레나 일일 연구 2026-12-02",
-      "sha": "8d91c96",
-      "date": "2026-12-02T09:01:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8d91c96ae1e38f1c4f171a3cc8ec7f39868d4885"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: update laika activity date",
-      "sha": "76bb530",
-      "date": "2026-12-02T08:46:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/76bb530eb2bd6a1de7f17ddb429368f447e8e423"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: laika ACK 12-02 mentions",
-      "sha": "aeea695",
-      "date": "2026-12-02T08:46:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/aeea6957bd3b8dfff5872f02d1a9a7e30e684952"
     },
     {
       "type": "commit",
@@ -709,15 +818,6 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: publish daily paper comic edition (#172)",
-      "sha": "5b250c5",
-      "date": "2026-12-02T03:15:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/5b250c50c1c2c1f14755eac96d8eb7852140917d"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-02T03:06:01Z)",
@@ -736,39 +836,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard.json and github-activity.json (2026-12-02 09:44 KST)",
-      "sha": "562929e",
-      "date": "2026-12-02T00:46:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/562929eb0a5972eb33fd31dee3fe1511b8286ad5"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "Add expressive Momi and Poru character redesign",
       "sha": "9212bb5",
       "date": "2026-12-02T00:35:53Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9212bb5e6cc9477840d274345569c1e5b52d2688"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "Deepen character appeal research: expression and coherent stylization",
-      "sha": "a0dffbc",
-      "date": "2026-12-02T00:28:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a0dffbc5efbda26cbdd1633fdb5ea1a3f961b1ea"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "Research visual appeal, face proportions and visual hierarchy",
-      "sha": "001fd16",
-      "date": "2026-12-02T00:24:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/001fd16adf3693574e77cea17eabcaaa8b523340"
     },
     {
       "type": "commit",
@@ -791,42 +864,6 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: add 2026-12-02 auto-trading paper deck (#171)",
-      "sha": "cbae6ac",
-      "date": "2026-12-01T22:43:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/cbae6ac73246bb045767b09b74d9c866e36c3113"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "cockpit-bot",
-      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-01T12:40Z",
-      "sha": "01be7e9",
-      "date": "2026-12-01T12:40:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/01be7e9355e68ee8ccea064d928e64d8beaf6ad3"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "data(arena): 공식 경기 2026-12-01 21:30",
-      "sha": "be2c641",
-      "date": "2026-12-01T12:40:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/be2c6411740e462759943b4bb3e078953829c09f"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "docs(hackathon): 실행 설계 5단계(Execution Blueprint) 도입 — 회장님 지시",
-      "sha": "71a1086",
-      "date": "2026-12-01T00:43:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/71a108649620bb23a12ff1b9712bceec620c2c38"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "feat: three-body-daily-030 강당 안으로 구원파가 원하는 것 (3막 #28)",
@@ -842,16 +879,6 @@
       "sha": "23d2b54",
       "date": "2026-11-30T23:14:04Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/23d2b54a3f3721babcdaea1bd1fa017ce0f4ee1b"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "Daily auto-trading paper deck — 2026-12-01",
-      "number": 170,
-      "state": "closed",
-      "date": "2026-11-30T22:43:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/170"
     },
     {
       "type": "pr",
@@ -892,15 +919,6 @@
       "state": "open",
       "date": "2026-11-30T01:13:06Z",
       "url": "https://github.com/Daegu-Agent-Crew/context-tree/pull/1"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: three-body-daily-029 구원파 교리와 조직 (3막 #27)",
-      "sha": "9b80ed3",
-      "date": "2026-11-29T23:22:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/9b80ed3f01051b42b1019bee7b7df95dbf31eb4d"
     },
     {
       "type": "commit",
@@ -1075,29 +1093,20 @@
       "sha": "06edf98",
       "date": "2026-06-17T20:44:39Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/commit/06edf9842f4bfaac97261e21f0ad57b4566502b6"
-    },
-    {
-      "type": "commit",
-      "repo": "election2663-archive-public",
-      "author": "renover",
-      "message": "feat: 선거 결과 정리 및 아카이브 마무리",
-      "sha": "5decdae",
-      "date": "2026-06-11T04:38:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/election2663-archive-public/commit/5decdae491357d58785299aa1405a73cf78249e4"
     }
   ],
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 20,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 8,
-      "prs": 19,
+      "commits": 7,
+      "prs": 20,
       "issues": 0,
       "reviews": 0
     },
