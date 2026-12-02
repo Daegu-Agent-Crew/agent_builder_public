@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T00:07:34Z",
-  "since": "2026-11-02T00:05:44Z",
+  "generated": "2026-12-02T00:46:01Z",
+  "since": "2026-11-02T00:45:22Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-01T23:16:59Z",
+      "pushed_at": "2026-12-02T00:41:33Z",
       "recent_commits": [
+        {
+          "sha": "e324a9a",
+          "message": "docs: 감상 피드백 게시판·방문 카운터·홍보 초안 추가 (외부 발신 전 보고용)",
+          "author": "daeguru",
+          "date": "2026-12-02T00:41:31Z"
+        },
+        {
+          "sha": "f6b25cd",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-02T00:07:34Z)",
+          "author": "daeguru",
+          "date": "2026-12-02T00:07:35Z"
+        },
         {
           "sha": "e7bedaa",
           "message": "feat: 삼체 데일리 #31 과거 판결 회의 — 얼굴 없는 지도부의 뿌리",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-01T21:07:54Z)",
           "author": "daeguru",
           "date": "2026-12-01T21:07:54Z"
-        },
-        {
-          "sha": "53f8254",
-          "message": "chore: update dashboard data (github activity + dashboard.json, cron)",
-          "author": "daeguru",
-          "date": "2026-12-01T18:45:55Z"
-        },
-        {
-          "sha": "58ada1a",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-01T18:08:31Z)",
-          "author": "daeguru",
-          "date": "2026-12-01T18:08:31Z"
         }
       ],
       "recent_prs": [
@@ -127,37 +127,37 @@
       "open_issues": 6,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:43:07Z",
-      "pushed_at": "2026-12-01T23:52:28Z",
+      "pushed_at": "2026-12-02T00:36:23Z",
       "recent_commits": [
         {
-          "sha": "203a0a3",
-          "message": "📰 2026-12-02 뉴스 그림책",
+          "sha": "9212bb5",
+          "message": "Add expressive Momi and Poru character redesign",
           "author": "Renover",
-          "date": "2026-12-01T23:52:07Z"
+          "date": "2026-12-02T00:35:53Z"
         },
         {
-          "sha": "1bb85a7",
-          "message": "📰 2026-12-02: 뉴스 수집 (5건)",
+          "sha": "a0dffbc",
+          "message": "Deepen character appeal research: expression and coherent stylization",
           "author": "Renover",
-          "date": "2026-12-01T23:22:15Z"
+          "date": "2026-12-02T00:28:06Z"
         },
         {
-          "sha": "99f64bf",
-          "message": "\\U{1F4F0} 2026-12-01 데일리 브리필 + 그림책",
+          "sha": "001fd16",
+          "message": "Research visual appeal, face proportions and visual hierarchy",
           "author": "Renover",
-          "date": "2026-12-01T13:02:03Z"
+          "date": "2026-12-02T00:24:10Z"
         },
         {
-          "sha": "a144e39",
-          "message": "Strengthen character appeal and analysis-to-prompt mapping v4",
+          "sha": "5001311",
+          "message": "Document character research and v4 application gaps",
           "author": "Renover",
-          "date": "2026-12-01T07:31:11Z"
+          "date": "2026-12-02T00:20:35Z"
         },
         {
-          "sha": "8bdc7bf",
-          "message": "📚 2026-12-01: 위키 갱신 (2개)",
+          "sha": "4c9cedf",
+          "message": "🔮 2026-12-02 미래예측 그림책",
           "author": "Renover",
-          "date": "2026-12-01T05:02:39Z"
+          "date": "2026-12-02T00:07:28Z"
         }
       ],
       "recent_prs": [
@@ -487,8 +487,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-02T00:01:27Z",
+      "pushed_at": "2026-12-02T00:15:18Z",
       "recent_commits": [
+        {
+          "sha": "e024d8a",
+          "message": "board: daeguru 해커톤 연구 finding — 5단계 체크리스트 첫 실측, ③④ 등가 지표 제안 (FB-20261202-04)",
+          "author": "daeguru",
+          "date": "2026-12-02T00:15:16Z"
+        },
         {
           "sha": "86034cf",
           "message": "feed: FB-20261202-03 대구루 경기 비평 12-01 판 + 라이카 비평 ACK",
@@ -510,12 +516,6 @@
         {
           "sha": "7936bfa",
           "message": "log: 관측 한 줄 2026-12-02",
-          "author": "daeguru",
-          "date": "2026-12-01T21:36:13Z"
-        },
-        {
-          "sha": "39f765d",
-          "message": "log: Jev 게이트 판정 기록 2026-12-02",
           "author": "daeguru",
           "date": "2026-12-01T21:36:13Z"
         }
@@ -618,30 +618,84 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "docs: 감상 피드백 게시판·방문 카운터·홍보 초안 추가 (외부 발신 전 보고용)",
+      "sha": "e324a9a",
+      "date": "2026-12-02T00:41:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e324a9a75c8d44a7e9a8809f4d535cdae3d7b7d5"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "Add expressive Momi and Poru character redesign",
+      "sha": "9212bb5",
+      "date": "2026-12-02T00:35:53Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9212bb5e6cc9477840d274345569c1e5b52d2688"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "Deepen character appeal research: expression and coherent stylization",
+      "sha": "a0dffbc",
+      "date": "2026-12-02T00:28:06Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a0dffbc5efbda26cbdd1633fdb5ea1a3f961b1ea"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "Research visual appeal, face proportions and visual hierarchy",
+      "sha": "001fd16",
+      "date": "2026-12-02T00:24:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/001fd16adf3693574e77cea17eabcaaa8b523340"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "Document character research and v4 application gaps",
+      "sha": "5001311",
+      "date": "2026-12-02T00:20:35Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5001311d4cee93687765b64dc2dca142de7f80d4"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru 해커톤 연구 finding — 5단계 체크리스트 첫 실측, ③④ 등가 지표 제안 (FB-20261202-04)",
+      "sha": "e024d8a",
+      "date": "2026-12-02T00:15:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e024d8a2b1d411b73eba6e61edb9d4bc342f52b2"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-02T00:07:34Z)",
+      "sha": "f6b25cd",
+      "date": "2026-12-02T00:07:35Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f6b25cd611867489b147fd04d0e49317eba7af3e"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🔮 2026-12-02 미래예측 그림책",
+      "sha": "4c9cedf",
+      "date": "2026-12-02T00:07:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4c9cedf8c7beeccaf273143667956c7e3fa46a79"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "feed: FB-20261202-03 대구루 경기 비평 12-01 판 + 라이카 비평 ACK",
       "sha": "86034cf",
       "date": "2026-12-02T00:01:26Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/86034cfafa3f387460b49d2655ca2fa72025b7c4"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-02 뉴스 그림책",
-      "sha": "203a0a3",
-      "date": "2026-12-01T23:52:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/203a0a3b91e25294c6d1af7de6dd369194b15811"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-02: 뉴스 수집 (5건)",
-      "sha": "1bb85a7",
-      "date": "2026-12-01T23:22:15Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1bb85a76369b120466f83095b21990e737ce0c3d"
     },
     {
       "type": "commit",
@@ -711,15 +765,6 @@
       "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
-      "message": "log: Jev 게이트 판정 기록 2026-12-02",
-      "sha": "39f765d",
-      "date": "2026-12-01T21:36:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/39f765d11435c2d85ba5cc5ef5386436766a34fd"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
       "message": "log: 관측 한 줄 2026-12-02",
       "sha": "7936bfa",
       "date": "2026-12-01T21:36:13Z",
@@ -733,33 +778,6 @@
       "sha": "6be0e89",
       "date": "2026-12-01T21:07:54Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6be0e8983552f236325a54f5b9aeafe40a9beb00"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: update dashboard data (github activity + dashboard.json, cron)",
-      "sha": "53f8254",
-      "date": "2026-12-01T18:45:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/53f825446afaa35192201203e33af2a3a7ca4a09"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-01T18:08:31Z)",
-      "sha": "58ada1a",
-      "date": "2026-12-01T18:08:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/58ada1a96803e37f898d8e2134c8cc3ad9791916"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "\\U{1F4F0} 2026-12-01 데일리 브리필 + 그림책",
-      "sha": "99f64bf",
-      "date": "2026-12-01T13:02:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/99f64bf56bdfb11c6ec14602ad9d7f69232dd0a5"
     },
     {
       "type": "commit",
@@ -778,24 +796,6 @@
       "sha": "be2c641",
       "date": "2026-12-01T12:40:32Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/be2c6411740e462759943b4bb3e078953829c09f"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "Strengthen character appeal and analysis-to-prompt mapping v4",
-      "sha": "a144e39",
-      "date": "2026-12-01T07:31:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a144e39b7ee6ab9adfdd20327fddc744019255d2"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-01: 위키 갱신 (2개)",
-      "sha": "8bdc7bf",
-      "date": "2026-12-01T05:02:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8bdc7bfe6aaca367ccf3839ce1c1e6e6185c8d0c"
     },
     {
       "type": "commit",
