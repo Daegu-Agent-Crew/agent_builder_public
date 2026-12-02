@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T00:46:01Z",
-  "since": "2026-11-02T00:45:22Z",
+  "generated": "2026-12-02T03:06:01Z",
+  "since": "2026-11-02T03:05:07Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-02T00:41:33Z",
+      "pushed_at": "2026-12-02T00:46:26Z",
       "recent_commits": [
+        {
+          "sha": "562929e",
+          "message": "chore(dashboard): refresh dashboard.json and github-activity.json (2026-12-02 09:44 KST)",
+          "author": "daeguru",
+          "date": "2026-12-02T00:46:25Z"
+        },
         {
           "sha": "e324a9a",
           "message": "docs: 감상 피드백 게시판·방문 카운터·홍보 초안 추가 (외부 발신 전 보고용)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh dashboard + github activity (2026-12-02 06:46 KST)",
           "author": "daeguru",
           "date": "2026-12-01T21:46:56Z"
-        },
-        {
-          "sha": "6be0e89",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-01T21:07:54Z)",
-          "author": "daeguru",
-          "date": "2026-12-01T21:07:54Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 6,
       "open_prs": 0,
       "updated_at": "2026-11-12T13:43:07Z",
-      "pushed_at": "2026-12-02T00:36:23Z",
+      "pushed_at": "2026-12-02T00:48:23Z",
       "recent_commits": [
+        {
+          "sha": "3a26472",
+          "message": "Create Momi and Poru future comic revision",
+          "author": "Renover",
+          "date": "2026-12-02T00:48:05Z"
+        },
         {
           "sha": "9212bb5",
           "message": "Add expressive Momi and Poru character redesign",
@@ -152,12 +158,6 @@
           "message": "Document character research and v4 application gaps",
           "author": "Renover",
           "date": "2026-12-02T00:20:35Z"
-        },
-        {
-          "sha": "4c9cedf",
-          "message": "🔮 2026-12-02 미래예측 그림책",
-          "author": "Renover",
-          "date": "2026-12-02T00:07:28Z"
         }
       ],
       "recent_prs": [
@@ -618,6 +618,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "Create Momi and Poru future comic revision",
+      "sha": "3a26472",
+      "date": "2026-12-02T00:48:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/3a26472539bc3f53094f12ad0462c2b9fddc703e"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard.json and github-activity.json (2026-12-02 09:44 KST)",
+      "sha": "562929e",
+      "date": "2026-12-02T00:46:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/562929eb0a5972eb33fd31dee3fe1511b8286ad5"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "docs: 감상 피드백 게시판·방문 카운터·홍보 초안 추가 (외부 발신 전 보고용)",
@@ -678,15 +696,6 @@
       "sha": "f6b25cd",
       "date": "2026-12-02T00:07:35Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f6b25cd611867489b147fd04d0e49317eba7af3e"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🔮 2026-12-02 미래예측 그림책",
-      "sha": "4c9cedf",
-      "date": "2026-12-02T00:07:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4c9cedf8c7beeccaf273143667956c7e3fa46a79"
     },
     {
       "type": "commit",
@@ -769,15 +778,6 @@
       "sha": "7936bfa",
       "date": "2026-12-01T21:36:13Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7936bfa22838f001bff675669c86aa6c31a2957d"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-01T21:07:54Z)",
-      "sha": "6be0e89",
-      "date": "2026-12-01T21:07:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6be0e8983552f236325a54f5b9aeafe40a9beb00"
     },
     {
       "type": "commit",
