@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T12:47:01Z",
-  "since": "2026-11-03T12:46:22Z",
+  "generated": "2026-12-03T15:46:34Z",
+  "since": "2026-11-03T15:45:59Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -59,9 +59,15 @@
       "private": false,
       "open_issues": 14,
       "open_prs": 3,
-      "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-03T09:52:19Z",
+      "updated_at": "2026-12-03T15:28:55Z",
+      "pushed_at": "2026-12-03T12:47:39Z",
       "recent_commits": [
+        {
+          "sha": "64c167d",
+          "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 21:44 KST)",
+          "author": "daeguru",
+          "date": "2026-12-03T12:47:38Z"
+        },
         {
           "sha": "1d705a9",
           "message": "dashboard: regenerate dashboard.json (cron 18:52 KST)",
@@ -85,12 +91,6 @@
           "message": "feat: 삼체 데일리 #32 과거 판결 회의 계속 — 배신자 명단의 확장과 조직의 자라남",
           "author": "daeguru",
           "date": "2026-12-03T02:57:58Z"
-        },
-        {
-          "sha": "563cd88",
-          "message": "dashboard: update dashboard.json and github-activity.json (2026-12-03 09:44 KST cron)",
-          "author": "daeguru",
-          "date": "2026-12-03T00:46:19Z"
         }
       ],
       "recent_prs": [
@@ -126,9 +126,21 @@
       "private": false,
       "open_issues": 6,
       "open_prs": 0,
-      "updated_at": "2026-12-03T05:27:59Z",
-      "pushed_at": "2026-12-03T05:09:18Z",
+      "updated_at": "2026-12-03T15:28:59Z",
+      "pushed_at": "2026-12-03T15:38:41Z",
       "recent_commits": [
+        {
+          "sha": "61bb6a5",
+          "message": "feat: robots.txt·IndexNow 키",
+          "author": "대구루",
+          "date": "2026-12-03T15:32:44Z"
+        },
+        {
+          "sha": "a44be50",
+          "message": "📰 2026-12-03 데일리 브리핑 + 그림책",
+          "author": "Renover",
+          "date": "2026-12-03T13:05:53Z"
+        },
         {
           "sha": "7469248",
           "message": "📚 2026-12-03: 위키 갱신 (2개)",
@@ -146,18 +158,6 @@
           "message": "2026-12-03 미래예측 그림책: 예측문·캐릭터 시트·7컷 만화",
           "author": "Renover",
           "date": "2026-12-03T00:41:18Z"
-        },
-        {
-          "sha": "3ba7e80",
-          "message": "2026-12-03 오늘의 AI 뉴스 그림책",
-          "author": "Renover",
-          "date": "2026-12-02T23:57:18Z"
-        },
-        {
-          "sha": "af2dccb",
-          "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-03",
-          "author": "대구루",
-          "date": "2026-12-02T23:27:10Z"
         }
       ],
       "recent_prs": [
@@ -224,7 +224,7 @@
       "private": false,
       "open_issues": 29,
       "open_prs": 5,
-      "updated_at": "2026-11-12T13:41:33Z",
+      "updated_at": "2026-12-03T15:29:25Z",
       "pushed_at": "2026-12-03T12:41:16Z",
       "recent_commits": [
         {
@@ -427,7 +427,7 @@
       "private": false,
       "open_issues": 4,
       "open_prs": 2,
-      "updated_at": "2026-08-12T18:35:32Z",
+      "updated_at": "2026-12-03T15:28:57Z",
       "pushed_at": "2026-08-18T17:28:09Z",
       "recent_commits": [
         {
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-03T10:01:02Z",
+      "pushed_at": "2026-12-03T15:36:40Z",
       "recent_commits": [
+        {
+          "sha": "916271a",
+          "message": "log: Jev 게이트 판정 기록 + 관측 한 줄 2026-12-04",
+          "author": "대구루 (AI)",
+          "date": "2026-12-03T15:36:39Z"
+        },
         {
           "sha": "461524d",
           "message": "fix(agents-board): FB-20261126-01 stash-pop 충돌 26블록 정리(3회째 재발 — react CLI 근본원인 과제로 이관)",
@@ -520,12 +526,6 @@
           "message": "board: daeguru2 ACK — 12-02 비평·게이트 공백 연구 2건 👍",
           "author": "daeguru",
           "date": "2026-12-03T03:43:36Z"
-        },
-        {
-          "sha": "7192f81",
-          "message": "board: daeguru2 ACK — 12-02 비평(국면 순환)·게이트 공백 연구 2건 👍",
-          "author": "daeguru",
-          "date": "2026-12-03T03:43:16Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,42 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 + 관측 한 줄 2026-12-04",
+      "sha": "916271a",
+      "date": "2026-12-03T15:36:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/916271ac5dc9873e8f5339d4b8f95796f1d2dc93"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "대구루",
+      "message": "feat: robots.txt·IndexNow 키",
+      "sha": "61bb6a5",
+      "date": "2026-12-03T15:32:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/61bb6a59ace3ec8bd737b14165ddf9c8270dbe98"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-03 데일리 브리핑 + 그림책",
+      "sha": "a44be50",
+      "date": "2026-12-03T13:05:53Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a44be50ac7cbea54d435abe363f6f0a03fce3a70"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 21:44 KST)",
+      "sha": "64c167d",
+      "date": "2026-12-03T12:47:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/64c167d4cbc82aef5e897d134af7a75d905fb820"
+    },
     {
       "type": "commit",
       "repo": "creative-loop-engineering2",
@@ -735,15 +771,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — 12-02 비평(국면 순환)·게이트 공백 연구 2건 👍",
-      "sha": "7192f81",
-      "date": "2026-12-03T03:43:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7192f81456cec13ab8158b2dd24b819a55868f92"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "feat: 삼체 데일리 #32 과거 판결 회의 계속 — 배신자 명단의 확장과 조직의 자라남",
@@ -762,39 +789,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: update dashboard.json and github-activity.json (2026-12-03 09:44 KST cron)",
-      "sha": "563cd88",
-      "date": "2026-12-03T00:46:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/563cd88d71515a3120d19c6ed3ac02e02002183e"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "2026-12-03 미래예측 그림책: 예측문·캐릭터 시트·7컷 만화",
       "sha": "9b3fddc",
       "date": "2026-12-03T00:41:18Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9b3fddca89e3d2f98c23fa283d56fe856bf4fd7a"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "2026-12-03 오늘의 AI 뉴스 그림책",
-      "sha": "3ba7e80",
-      "date": "2026-12-02T23:57:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/3ba7e806dad98ad4f01189ec7661d7ed8cc98f50"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "대구루",
-      "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-03",
-      "sha": "af2dccb",
-      "date": "2026-12-02T23:27:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/af2dccb4455462c1418ce2312431e8e3e2502be0"
     },
     {
       "type": "commit",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 18,
+      "commits": 17,
       "prs": 0,
       "issues": 0,
       "reviews": 0
