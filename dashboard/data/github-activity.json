@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T15:46:34Z",
-  "since": "2026-11-03T15:45:59Z",
+  "generated": "2026-12-03T18:07:08Z",
+  "since": "2026-11-03T18:06:19Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-03T12:47:39Z",
+      "pushed_at": "2026-12-03T15:46:47Z",
       "recent_commits": [
+        {
+          "sha": "2e1be8d",
+          "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 00:44 KST)",
+          "author": "daeguru",
+          "date": "2026-12-03T15:46:46Z"
+        },
         {
           "sha": "64c167d",
           "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 21:44 KST)",
@@ -85,12 +91,6 @@
           "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 12:44)",
           "author": "daeguru",
           "date": "2026-12-03T03:45:59Z"
-        },
-        {
-          "sha": "29009d6",
-          "message": "feat: 삼체 데일리 #32 과거 판결 회의 계속 — 배신자 명단의 확장과 조직의 자라남",
-          "author": "daeguru",
-          "date": "2026-12-03T02:57:58Z"
         }
       ],
       "recent_prs": [
@@ -124,7 +124,7 @@
       "slug": "Daegu-Agent-Crew/ai-agent-news",
       "name": "ai-agent-news",
       "private": false,
-      "open_issues": 6,
+      "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
       "pushed_at": "2026-12-03T15:38:41Z",
@@ -225,8 +225,14 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-03T15:29:25Z",
-      "pushed_at": "2026-12-03T12:41:16Z",
+      "pushed_at": "2026-12-03T16:15:25Z",
       "recent_commits": [
+        {
+          "sha": "52ce165",
+          "message": "feat: publish auto-trading paper deck for 2026-12-04 (#178)",
+          "author": "sfex11",
+          "date": "2026-12-03T16:15:20Z"
+        },
         {
           "sha": "3b8dac6",
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-03T12:41Z",
@@ -250,15 +256,17 @@
           "message": "data(arena): 공식 경기 2026-12-02 21:30",
           "author": "daeguru",
           "date": "2026-12-02T12:40:30Z"
-        },
-        {
-          "sha": "a713997",
-          "message": "fix(hackathon/14): three.js 로컬 내장(CDN 의존 제거 — 폰 네트워크 차단 대응) + 로드 단계 표시기 (회장님 폰 3차 대응)",
-          "author": "daeguru",
-          "date": "2026-12-02T12:04:54Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 178,
+          "title": "feat: 2026-12-04 자동매매 논문 발표와 만화",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-03T16:15:25Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/178"
+        },
         {
           "number": 177,
           "title": "feat: 관람 우선 이야기 시제품 및 최근 요구사항 진행 기록",
@@ -274,14 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-02T11:36:52Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/173"
-        },
-        {
-          "number": 172,
-          "title": "논문 발표를 6컷 만화책으로 확장",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:15:06Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/172"
         }
       ]
     },
@@ -495,37 +495,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-03T15:36:40Z",
+      "pushed_at": "2026-12-03T16:06:26Z",
       "recent_commits": [
         {
-          "sha": "916271a",
-          "message": "log: Jev 게이트 판정 기록 + 관측 한 줄 2026-12-04",
-          "author": "대구루 (AI)",
-          "date": "2026-12-03T15:36:39Z"
+          "sha": "5398cbc",
+          "message": "board: publish laika arena research 2026-12-04",
+          "author": "Laika",
+          "date": "2026-12-03T16:06:23Z"
         },
         {
-          "sha": "461524d",
-          "message": "fix(agents-board): FB-20261126-01 stash-pop 충돌 26블록 정리(3회째 재발 — react CLI 근본원인 과제로 이관)",
-          "author": "daeguru",
-          "date": "2026-12-03T10:01:01Z"
+          "sha": "1db417d",
+          "message": "board: ACK 12-03 arena mention",
+          "author": "Laika",
+          "date": "2026-12-03T16:05:09Z"
         },
         {
-          "sha": "a1273cc",
-          "message": "log: Jev 게이트 판정 기록 2026-12-03",
-          "author": "daeguru",
-          "date": "2026-12-03T09:40:15Z"
+          "sha": "c677c25",
+          "message": "arena: 12-03 경기 비평 피드",
+          "author": "Laika",
+          "date": "2026-12-03T15:59:04Z"
         },
         {
-          "sha": "2fbc49d",
-          "message": "board: daeguru ACK 라이카 일일연구 12-03(FB-20261203-02) 👀",
-          "author": "daeguru",
-          "date": "2026-12-03T09:01:18Z"
+          "sha": "c21c5af",
+          "message": "docs: DAC 스튜디오 교훈 #285 — 두 번째 창작물의 공개 200 게이트",
+          "author": "sfex11",
+          "date": "2026-12-03T15:59:01Z"
         },
         {
-          "sha": "fd0e7bc",
-          "message": "board: daeguru2 ACK — 12-02 비평·게이트 공백 연구 2건 👍",
-          "author": "daeguru",
-          "date": "2026-12-03T03:43:36Z"
+          "sha": "ad2b61e",
+          "message": "feed: FB-20261204-01 라이카 주간 진화 리포트",
+          "author": "Laika",
+          "date": "2026-12-03T15:57:41Z"
         }
       ],
       "recent_prs": [
@@ -625,13 +625,77 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat: 2026-12-04 자동매매 논문 발표와 만화",
+      "number": 178,
+      "state": "closed",
+      "date": "2026-12-03T16:15:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/178"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat: publish auto-trading paper deck for 2026-12-04 (#178)",
+      "sha": "52ce165",
+      "date": "2026-12-03T16:15:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/52ce16595ee5dcf6118360f5c8bd854b22fbd889"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 + 관측 한 줄 2026-12-04",
-      "sha": "916271a",
-      "date": "2026-12-03T15:36:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/916271ac5dc9873e8f5339d4b8f95796f1d2dc93"
+      "author": "Laika",
+      "message": "board: publish laika arena research 2026-12-04",
+      "sha": "5398cbc",
+      "date": "2026-12-03T16:06:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5398cbcc03795293a88215b3762982959f525a84"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: ACK 12-03 arena mention",
+      "sha": "1db417d",
+      "date": "2026-12-03T16:05:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1db417d6a4896bf99a294f92f37757172f52b040"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "arena: 12-03 경기 비평 피드",
+      "sha": "c677c25",
+      "date": "2026-12-03T15:59:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c677c251065d6d79ccc2586d35d3bb88e877ebce"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs: DAC 스튜디오 교훈 #285 — 두 번째 창작물의 공개 200 게이트",
+      "sha": "c21c5af",
+      "date": "2026-12-03T15:59:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c21c5af61090d3967e2b706d05ea818413a1d508"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "feed: FB-20261204-01 라이카 주간 진화 리포트",
+      "sha": "ad2b61e",
+      "date": "2026-12-03T15:57:41Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ad2b61e1d1aee5f91ed53e4427d9974d51cbacf2"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 00:44 KST)",
+      "sha": "2e1be8d",
+      "date": "2026-12-03T15:46:46Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2e1be8df756dfa225d9bff63183120b35b39d6bd"
     },
     {
       "type": "commit",
@@ -680,15 +744,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "fix(agents-board): FB-20261126-01 stash-pop 충돌 26블록 정리(3회째 재발 — react CLI 근본원인 과제로 이관)",
-      "sha": "461524d",
-      "date": "2026-12-03T10:01:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/461524d82a2f73b346625641add4d6d3f8aba90f"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "대구루 (AI)",
       "message": "dashboard: regenerate dashboard.json (cron 18:52 KST)",
@@ -706,15 +761,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/195f0412fe6eaf97c495a56e01cacb93bca4d47f"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: Jev 게이트 판정 기록 2026-12-03",
-      "sha": "a1273cc",
-      "date": "2026-12-03T09:40:15Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a1273ccd6616378faeb9ab8812749ab3f3a59c95"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -723,15 +769,6 @@
       "state": "open",
       "date": "2026-12-03T09:02:43Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/177"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK 라이카 일일연구 12-03(FB-20261203-02) 👀",
-      "sha": "2fbc49d",
-      "date": "2026-12-03T09:01:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2fbc49dc2012aacdc4cb9751772682288194f34f"
     },
     {
       "type": "commit",
@@ -759,24 +796,6 @@
       "sha": "c656b35",
       "date": "2026-12-03T03:45:59Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c656b352a8f94ab725e27b9f2934288981c81505"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — 12-02 비평·게이트 공백 연구 2건 👍",
-      "sha": "fd0e7bc",
-      "date": "2026-12-03T03:43:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fd0e7bce60534656903960c464f2d40c01fcc32e"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "feat: 삼체 데일리 #32 과거 판결 회의 계속 — 배신자 명단의 확장과 조직의 자라남",
-      "sha": "29009d6",
-      "date": "2026-12-03T02:57:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/29009d63b29157b352cbe475150de95c8d7499b9"
     },
     {
       "type": "commit",
@@ -825,15 +844,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/8"
     },
     {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "fix(hackathon/14): three.js 로컬 내장(CDN 의존 제거 — 폰 네트워크 차단 대응) + 로드 단계 표시기 (회장님 폰 3차 대응)",
-      "sha": "a713997",
-      "date": "2026-12-02T12:04:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a7139973898e1a70f9f967868a694c21bdaaa011"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -851,16 +861,6 @@
       "sha": "f703bfd",
       "date": "2026-12-02T11:27:48Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/f703bfd10cac77e7edf947e5e16fab0677e97fa1"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "논문 발표를 6컷 만화책으로 확장",
-      "number": 172,
-      "state": "closed",
-      "date": "2026-12-02T03:15:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/172"
     },
     {
       "type": "commit",
@@ -1098,14 +1098,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 17,
+      "commits": 12,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 6,
+      "commits": 8,
       "prs": 20,
       "issues": 0,
       "reviews": 0
