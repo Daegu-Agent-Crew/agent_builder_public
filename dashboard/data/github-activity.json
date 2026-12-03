@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T09:46:53Z",
-  "since": "2026-11-03T09:46:17Z",
+  "generated": "2026-12-03T12:47:01Z",
+  "since": "2026-11-03T12:46:22Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-11-29T11:39:57Z",
-      "pushed_at": "2026-12-03T03:46:00Z",
+      "pushed_at": "2026-12-03T09:52:19Z",
       "recent_commits": [
+        {
+          "sha": "1d705a9",
+          "message": "dashboard: regenerate dashboard.json (cron 18:52 KST)",
+          "author": "대구루 (AI)",
+          "date": "2026-12-03T09:52:18Z"
+        },
+        {
+          "sha": "195f041",
+          "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 18:49 KST)",
+          "author": "daeguru",
+          "date": "2026-12-03T09:49:02Z"
+        },
         {
           "sha": "c656b35",
           "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 12:44)",
@@ -79,18 +91,6 @@
           "message": "dashboard: update dashboard.json and github-activity.json (2026-12-03 09:44 KST cron)",
           "author": "daeguru",
           "date": "2026-12-03T00:46:19Z"
-        },
-        {
-          "sha": "69b0ff5",
-          "message": "dashboard: refresh dashboard.json & github-activity.json (2026-12-03 06:44 KST)",
-          "author": "daeguru",
-          "date": "2026-12-02T21:46:31Z"
-        },
-        {
-          "sha": "0347f81",
-          "message": "dashboard: refresh dashboard.json & github-activity.json (2026-12-03 03:4x KST)",
-          "author": "daeguru",
-          "date": "2026-12-02T18:47:26Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,20 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-11-12T13:41:33Z",
-      "pushed_at": "2026-12-03T09:02:42Z",
+      "pushed_at": "2026-12-03T12:41:16Z",
       "recent_commits": [
+        {
+          "sha": "3b8dac6",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-03T12:41Z",
+          "author": "cockpit-bot",
+          "date": "2026-12-03T12:41:15Z"
+        },
+        {
+          "sha": "cbf09ed",
+          "message": "data(arena): 공식 경기 2026-12-03 21:30",
+          "author": "daeguru",
+          "date": "2026-12-03T12:41:04Z"
+        },
         {
           "sha": "b235c44",
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-02T12:40Z",
@@ -244,18 +256,6 @@
           "message": "fix(hackathon/14): three.js 로컬 내장(CDN 의존 제거 — 폰 네트워크 차단 대응) + 로드 단계 표시기 (회장님 폰 3차 대응)",
           "author": "daeguru",
           "date": "2026-12-02T12:04:54Z"
-        },
-        {
-          "sha": "785987b",
-          "message": "fix(hackathon/14): 2D 히트맵 안전 모드 — WebGL 실패 시에도 데이터 열람 보장 (회장님 휴대폰 대응 2차)",
-          "author": "daeguru",
-          "date": "2026-12-02T12:02:11Z"
-        },
-        {
-          "sha": "09c59ac",
-          "message": "fix(hackathon/14): 모바일 대응 — pixelRatio 상한·WebGL 폴백 강화·터치 피킹·회전 시 리사이즈 (출품: agent:daeguru2 / 패치: agent:daeguru, 회장님 휴대폰 미작동 보고)",
-          "author": "daeguru",
-          "date": "2026-12-02T11:58:31Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-03T09:40:16Z",
+      "pushed_at": "2026-12-03T10:01:02Z",
       "recent_commits": [
+        {
+          "sha": "461524d",
+          "message": "fix(agents-board): FB-20261126-01 stash-pop 충돌 26블록 정리(3회째 재발 — react CLI 근본원인 과제로 이관)",
+          "author": "daeguru",
+          "date": "2026-12-03T10:01:01Z"
+        },
         {
           "sha": "a1273cc",
           "message": "log: Jev 게이트 판정 기록 2026-12-03",
@@ -520,12 +526,6 @@
           "message": "board: daeguru2 ACK — 12-02 비평(국면 순환)·게이트 공백 연구 2건 👍",
           "author": "daeguru",
           "date": "2026-12-03T03:43:16Z"
-        },
-        {
-          "sha": "855c36d",
-          "message": "log: Jev 게이트 판정 기록 2026-12-03",
-          "author": "daeguru",
-          "date": "2026-12-03T03:42:11Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,51 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-03T12:41Z",
+      "sha": "3b8dac6",
+      "date": "2026-12-03T12:41:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/3b8dac67d6076e1750f0183e928c33de1e9b1431"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-03 21:30",
+      "sha": "cbf09ed",
+      "date": "2026-12-03T12:41:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/cbf09edb49066b5560c19fa92e0dcb2f3e22615f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "fix(agents-board): FB-20261126-01 stash-pop 충돌 26블록 정리(3회째 재발 — react CLI 근본원인 과제로 이관)",
+      "sha": "461524d",
+      "date": "2026-12-03T10:01:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/461524d82a2f73b346625641add4d6d3f8aba90f"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루 (AI)",
+      "message": "dashboard: regenerate dashboard.json (cron 18:52 KST)",
+      "sha": "1d705a9",
+      "date": "2026-12-03T09:52:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1d705a935885bb7b49aedd73cc4ced7d3ee2ad93"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 18:49 KST)",
+      "sha": "195f041",
+      "date": "2026-12-03T09:49:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/195f0412fe6eaf97c495a56e01cacb93bca4d47f"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "log: Jev 게이트 판정 기록 2026-12-03",
@@ -699,15 +744,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: Jev 게이트 판정 기록 2026-12-03",
-      "sha": "855c36d",
-      "date": "2026-12-03T03:42:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/855c36d4a8339dd228f9c3d185188373b899993e"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "feat: 삼체 데일리 #32 과거 판결 회의 계속 — 배신자 명단의 확장과 조직의 자라남",
@@ -762,24 +798,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json & github-activity.json (2026-12-03 06:44 KST)",
-      "sha": "69b0ff5",
-      "date": "2026-12-02T21:46:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/69b0ff5b2c0cffbd5dda7731d0a1c795423fc1df"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json & github-activity.json (2026-12-03 03:4x KST)",
-      "sha": "0347f81",
-      "date": "2026-12-02T18:47:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0347f81e09aad2641631c0bcc271eb7c2a8b3018"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "cockpit-bot",
       "message": "data(daeguru): cockpit standings auto-refresh 2026-12-02T12:40Z",
@@ -814,24 +832,6 @@
       "sha": "a713997",
       "date": "2026-12-02T12:04:54Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a7139973898e1a70f9f967868a694c21bdaaa011"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "fix(hackathon/14): 2D 히트맵 안전 모드 — WebGL 실패 시에도 데이터 열람 보장 (회장님 휴대폰 대응 2차)",
-      "sha": "785987b",
-      "date": "2026-12-02T12:02:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/785987b7b425897b83be30f5d6aa3c146f047360"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "fix(hackathon/14): 모바일 대응 — pixelRatio 상한·WebGL 폴백 강화·터치 피킹·회전 시 리사이즈 (출품: agent:daeguru2 / 패치: agent:daeguru, 회장님 휴대폰 미작동 보고)",
-      "sha": "09c59ac",
-      "date": "2026-12-02T11:58:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/09c59ac1da39428e5a3ed6a72c29059337b8bb0d"
     },
     {
       "type": "pr",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 20,
+      "commits": 18,
       "prs": 0,
       "issues": 0,
       "reviews": 0
