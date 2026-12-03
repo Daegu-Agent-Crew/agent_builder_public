@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T18:47:09Z",
-  "since": "2026-11-03T18:46:34Z",
+  "generated": "2026-12-03T21:05:53Z",
+  "since": "2026-11-03T21:05:01Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-03T18:07:12Z",
+      "pushed_at": "2026-12-03T20:58:28Z",
       "recent_commits": [
+        {
+          "sha": "0a70097",
+          "message": "대구루 만화 「인간의 가치」 — 머스크 인터뷰 기반 8칸",
+          "author": "daeguru",
+          "date": "2026-12-03T20:58:22Z"
+        },
+        {
+          "sha": "39cba9f",
+          "message": "dashboard: regenerate dashboard.json + github-activity.json (2026-12-04 03:47 KST)",
+          "author": "daeguru",
+          "date": "2026-12-03T18:47:42Z"
+        },
         {
           "sha": "ea3351d",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-03T18:07:08Z)",
@@ -79,18 +91,6 @@
           "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 21:44 KST)",
           "author": "daeguru",
           "date": "2026-12-03T12:47:38Z"
-        },
-        {
-          "sha": "1d705a9",
-          "message": "dashboard: regenerate dashboard.json (cron 18:52 KST)",
-          "author": "대구루 (AI)",
-          "date": "2026-12-03T09:52:18Z"
-        },
-        {
-          "sha": "195f041",
-          "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 18:49 KST)",
-          "author": "daeguru",
-          "date": "2026-12-03T09:49:02Z"
         }
       ],
       "recent_prs": [
@@ -628,6 +628,24 @@
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
+      "message": "대구루 만화 「인간의 가치」 — 머스크 인터뷰 기반 8칸",
+      "sha": "0a70097",
+      "date": "2026-12-03T20:58:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0a700979164ec4bf0dbede70189f4c78f1190e7b"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: regenerate dashboard.json + github-activity.json (2026-12-04 03:47 KST)",
+      "sha": "39cba9f",
+      "date": "2026-12-03T18:47:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/39cba9fd3c035bf350beb0007f42daba4dda09e5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-03T18:07:08Z)",
       "sha": "ea3351d",
       "date": "2026-12-03T18:07:08Z",
@@ -750,24 +768,6 @@
       "sha": "cbf09ed",
       "date": "2026-12-03T12:41:04Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/cbf09edb49066b5560c19fa92e0dcb2f3e22615f"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루 (AI)",
-      "message": "dashboard: regenerate dashboard.json (cron 18:52 KST)",
-      "sha": "1d705a9",
-      "date": "2026-12-03T09:52:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1d705a935885bb7b49aedd73cc4ced7d3ee2ad93"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: regenerate dashboard.json + github-activity.json (cron 18:49 KST)",
-      "sha": "195f041",
-      "date": "2026-12-03T09:49:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/195f0412fe6eaf97c495a56e01cacb93bca4d47f"
     },
     {
       "type": "pr",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 12,
+      "commits": 13,
       "prs": 0,
       "issues": 0,
       "reviews": 0
