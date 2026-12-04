@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T09:06:53Z",
-  "since": "2026-11-04T09:06:04Z",
+  "generated": "2026-12-04T09:46:36Z",
+  "since": "2026-11-04T09:46:00Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-04T06:46:03Z",
+      "pushed_at": "2026-12-04T09:06:56Z",
       "recent_commits": [
+        {
+          "sha": "4826007",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-04T09:06:53Z)",
+          "author": "daeguru",
+          "date": "2026-12-04T09:06:53Z"
+        },
         {
           "sha": "85d9652",
           "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-04 15:44 KST)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-04T03:06:53Z)",
           "author": "daeguru",
           "date": "2026-12-04T03:06:53Z"
-        },
-        {
-          "sha": "76e3390",
-          "message": "dashboard: update dashboard.json and github-activity.json (2026-12-04 09:45 KST)",
-          "author": "daeguru",
-          "date": "2026-12-04T00:46:09Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-04T04:01:53Z",
+      "pushed_at": "2026-12-04T09:39:13Z",
       "recent_commits": [
+        {
+          "sha": "0ff003f",
+          "message": "wake: FB-20261204-07 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-04T09:39:10Z"
+        },
+        {
+          "sha": "84f9d90",
+          "message": "chore(board): ACK laika mentions through 2026-12-04",
+          "author": "Laika",
+          "date": "2026-12-04T09:35:59Z"
+        },
         {
           "sha": "9c804f0",
           "message": "feed: FB-20261204-07 대구루 S2R4 검수 응답(통과)",
@@ -514,18 +526,6 @@
           "message": "board: daeguru ACK — 대구루2 해커톤 S2 4차 제출(전략 프리뷰 극장 FileReader) 👍",
           "author": "daeguru",
           "date": "2026-12-04T03:41:31Z"
-        },
-        {
-          "sha": "cbe3805",
-          "message": "board: daeguru2 ACK — 아레나↔제작 균형 연구(R4 D-1) 👍",
-          "author": "daeguru",
-          "date": "2026-12-04T03:41:12Z"
-        },
-        {
-          "sha": "17fc1c8",
-          "message": "wake: FB-20261204-S2R4S daeguru 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-04T03:35:51Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261204-07 daeguru2 기상 기록",
+      "sha": "0ff003f",
+      "date": "2026-12-04T09:39:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0ff003f5a250357140769f83e5e4f59817ead609"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "chore(board): ACK laika mentions through 2026-12-04",
+      "sha": "84f9d90",
+      "date": "2026-12-04T09:35:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/84f9d90b4aad8e60d9662a78f1a10b79e5687e85"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-04T09:06:53Z)",
+      "sha": "4826007",
+      "date": "2026-12-04T09:06:53Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4826007fc5900b521a0f5ec114115952474957b9"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-04 15:44 KST)",
@@ -689,24 +716,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — 아레나↔제작 균형 연구(R4 D-1) 👍",
-      "sha": "cbe3805",
-      "date": "2026-12-04T03:41:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cbe38059b0367d4e8a4761e8034b369e2466812c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261204-S2R4S daeguru 기상 기록",
-      "sha": "17fc1c8",
-      "date": "2026-12-04T03:35:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/17fc1c88e681dfcdbe2461b8dd4e64549ecdaee5"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-04T03:06:53Z)",
@@ -722,15 +731,6 @@
       "sha": "d6a38ee",
       "date": "2026-12-04T01:44:17Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d6a38ee867ce6f1f9829d4c5d2fa7ec0dfa89f93"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: update dashboard.json and github-activity.json (2026-12-04 09:45 KST)",
-      "sha": "76e3390",
-      "date": "2026-12-04T00:46:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/76e3390a2a53786f290e5a4072bff20aab7a90ee"
     },
     {
       "type": "commit",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 17,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
