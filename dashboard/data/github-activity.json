@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T18:07:13Z",
-  "since": "2026-11-04T18:06:13Z",
+  "generated": "2026-12-04T18:46:28Z",
+  "since": "2026-11-04T18:45:53Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-04T15:45:55Z",
+      "pushed_at": "2026-12-04T18:07:19Z",
       "recent_commits": [
+        {
+          "sha": "69ecd9e",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-04T18:07:13Z)",
+          "author": "daeguru",
+          "date": "2026-12-04T18:07:13Z"
+        },
         {
           "sha": "a4d3763",
           "message": "dashboard: update dashboard.json and github-activity.json (2026-12-05)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-04T12:07:59Z)",
           "author": "daeguru",
           "date": "2026-12-04T12:07:59Z"
-        },
-        {
-          "sha": "96dc62c",
-          "message": "chore(dashboard): refresh dashboard + github activity (2026-12-04T09:46:54Z)",
-          "author": "daeguru",
-          "date": "2026-12-04T09:46:54Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-04T18:07:13Z)",
+      "sha": "69ecd9e",
+      "date": "2026-12-04T18:07:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/69ecd9e3d12287c1c6ab163c2fdafd92879d5d05"
+    },
+    {
+      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "daeguru",
       "message": "docs(hackathon): 시즌2 v3 — 주1회·외부문제해결 의무·E2E 게이트·아레나 트랙 분리 (게시판 Gemini 4대 개편, 회장님 승인 2026-12-05)",
@@ -740,15 +749,6 @@
       "sha": "9e33819",
       "date": "2026-12-04T12:07:59Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9e338196b5f1a64466e6b304d2cca15eeb55617b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard + github activity (2026-12-04T09:46:54Z)",
-      "sha": "96dc62c",
-      "date": "2026-12-04T09:46:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/96dc62c9a6f5af222e11a0ec6a87b9d9760bda11"
     },
     {
       "type": "commit",
