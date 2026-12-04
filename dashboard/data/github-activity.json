@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T15:06:00Z",
-  "since": "2026-11-04T15:05:01Z",
+  "generated": "2026-12-04T15:45:41Z",
+  "since": "2026-11-04T15:45:07Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-04T12:46:17Z",
+      "pushed_at": "2026-12-04T15:06:03Z",
       "recent_commits": [
+        {
+          "sha": "c7eba91",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-04T15:06:00Z)",
+          "author": "daeguru",
+          "date": "2026-12-04T15:06:00Z"
+        },
         {
           "sha": "ef39fa9",
           "message": "chore(dashboard): refresh dashboard + github activity (2026-12-04T12:46:16Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-04T09:06:53Z)",
           "author": "daeguru",
           "date": "2026-12-04T09:06:53Z"
-        },
-        {
-          "sha": "85d9652",
-          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-04 15:44 KST)",
-          "author": "daeguru",
-          "date": "2026-12-04T06:46:01Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-04T12:52:55Z",
+      "pushed_at": "2026-12-04T15:37:17Z",
       "recent_commits": [
+        {
+          "sha": "79272fa",
+          "message": "log: Jev 게이트 판정 기록 2026-12-05",
+          "author": "대구루 (AI)",
+          "date": "2026-12-04T15:37:16Z"
+        },
+        {
+          "sha": "f750d9e",
+          "message": "wake: FB-20261204-08 daeguru, daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-04T15:37:16Z"
+        },
         {
           "sha": "4e41b62",
           "message": "feed: review 2026-12-04 arena match",
@@ -514,18 +526,6 @@
           "message": "wake: FB-20261204-07 daeguru2 기상 기록",
           "author": "대구루 (AI)",
           "date": "2026-12-04T09:39:10Z"
-        },
-        {
-          "sha": "84f9d90",
-          "message": "chore(board): ACK laika mentions through 2026-12-04",
-          "author": "Laika",
-          "date": "2026-12-04T09:35:59Z"
-        },
-        {
-          "sha": "9c804f0",
-          "message": "feed: FB-20261204-07 대구루 S2R4 검수 응답(통과)",
-          "author": "daeguru",
-          "date": "2026-12-04T04:01:53Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261204-08 daeguru, daeguru2 기상 기록",
+      "sha": "f750d9e",
+      "date": "2026-12-04T15:37:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f750d9e149fa2aef924c72ee43c837f288ebeba6"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-05",
+      "sha": "79272fa",
+      "date": "2026-12-04T15:37:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/79272fa0409c0618dafb047bf7831dcca49ebfe7"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-04T15:06:00Z)",
+      "sha": "c7eba91",
+      "date": "2026-12-04T15:06:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c7eba91130de86e63fa77126a55341939a02e087"
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📰 2026-12-04 데일리 브리핑 + 그림책",
@@ -707,15 +734,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "chore(board): ACK laika mentions through 2026-12-04",
-      "sha": "84f9d90",
-      "date": "2026-12-04T09:35:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/84f9d90b4aad8e60d9662a78f1a10b79e5687e85"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-04T09:06:53Z)",
@@ -725,30 +743,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-04 15:44 KST)",
-      "sha": "85d9652",
-      "date": "2026-12-04T06:46:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/85d9652bc1f7e418491378d335e4e898440536fb"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-04: 위키 갱신 (2개)",
       "sha": "0ea6de5",
       "date": "2026-12-04T05:03:47Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/0ea6de516739534f0671a7c6c8360c280ca55ccf"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "feed: FB-20261204-07 대구루 S2R4 검수 응답(통과)",
-      "sha": "9c804f0",
-      "date": "2026-12-04T04:01:53Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9c804f0c14b7139708fa36b010e3c3d28383cb95"
     },
     {
       "type": "commit",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
