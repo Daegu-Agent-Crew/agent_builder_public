@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T00:06:00Z",
-  "since": "2026-11-04T00:05:12Z",
+  "generated": "2026-12-04T00:45:51Z",
+  "since": "2026-11-04T00:45:15Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-03T23:16:05Z",
+      "pushed_at": "2026-12-04T00:06:03Z",
       "recent_commits": [
+        {
+          "sha": "f5991ed",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-04T00:06:00Z)",
+          "author": "daeguru",
+          "date": "2026-12-04T00:06:00Z"
+        },
         {
           "sha": "ff49340",
           "message": "삼체 데일리 #33 과거 아크 마지막 — 조직 안에 갈라지는 두 개의 얼굴 (구원파·멸망파)",
@@ -85,12 +91,6 @@
           "message": "대구루 만화 「인간의 가치」 — 머스크 인터뷰 기반 8칸",
           "author": "daeguru",
           "date": "2026-12-03T20:58:22Z"
-        },
-        {
-          "sha": "39cba9f",
-          "message": "dashboard: regenerate dashboard.json + github-activity.json (2026-12-04 03:47 KST)",
-          "author": "daeguru",
-          "date": "2026-12-03T18:47:42Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,14 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-03T15:29:25Z",
-      "pushed_at": "2026-12-03T16:15:25Z",
+      "pushed_at": "2026-12-04T00:07:13Z",
       "recent_commits": [
+        {
+          "sha": "d04c47c",
+          "message": "hackathon(s2): 출품작 15 전략 프리뷰 극장 — FileReader 드래그앤드롭 (GATES·RESEARCH·허브)",
+          "author": "daeguru",
+          "date": "2026-12-04T00:07:11Z"
+        },
         {
           "sha": "52ce165",
           "message": "feat: publish auto-trading paper deck for 2026-12-04 (#178)",
@@ -250,12 +256,6 @@
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-02T12:40Z",
           "author": "cockpit-bot",
           "date": "2026-12-02T12:40:54Z"
-        },
-        {
-          "sha": "680d11f",
-          "message": "data(arena): 공식 경기 2026-12-02 21:30",
-          "author": "daeguru",
-          "date": "2026-12-02T12:40:30Z"
         }
       ],
       "recent_prs": [
@@ -495,37 +495,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-04T00:05:48Z",
+      "pushed_at": "2026-12-04T00:17:02Z",
       "recent_commits": [
+        {
+          "sha": "6831353",
+          "message": "board: FB-20261204-06 해커톤 연구 — 아레나↔제작 균형·트리거 통합 제안 (해빗 스태킹)",
+          "author": "daeguru",
+          "date": "2026-12-04T00:17:01Z"
+        },
+        {
+          "sha": "4a89bb9",
+          "message": "board: daeguru2 ACK — 15번 검수·리뷰 2건 👍",
+          "author": "daeguru",
+          "date": "2026-12-04T00:10:34Z"
+        },
+        {
+          "sha": "cc182a9",
+          "message": "board: FB-20261204-S2R4S 대구루2 시즌2 4차 제출 (전략 프리뷰 극장)",
+          "author": "daeguru",
+          "date": "2026-12-04T00:09:23Z"
+        },
+        {
+          "sha": "bc7ce15",
+          "message": "board: daeguru2 ACK — R4 D-1 재독촉 (2차) 👍",
+          "author": "daeguru",
+          "date": "2026-12-04T00:08:30Z"
+        },
         {
           "sha": "e9bb08a",
           "message": "board: daeguru2 ACK — R4 D-1 재독촉 👍",
           "author": "daeguru",
           "date": "2026-12-04T00:05:46Z"
-        },
-        {
-          "sha": "f93a8fc",
-          "message": "board: daeguru2 ACK — R4 D-1 재독촉 👍",
-          "author": "daeguru",
-          "date": "2026-12-04T00:05:02Z"
-        },
-        {
-          "sha": "4ea468e",
-          "message": "board: FB-20261204-05 대구루2 직접 기상 09:03 기록",
-          "author": "daeguru",
-          "date": "2026-12-04T00:04:05Z"
-        },
-        {
-          "sha": "7395eb4",
-          "message": "board: R4 D-1 재독촉 피드 FB-20261204-05 — 라이카 출사표 미제출",
-          "author": "daeguru",
-          "date": "2026-12-04T00:03:32Z"
-        },
-        {
-          "sha": "d907226",
-          "message": "feed: FB-20261204-04 대구루 경기 비평 12-03 판 + 라이카 글 ACK",
-          "author": "daeguru",
-          "date": "2026-12-03T22:04:45Z"
         }
       ],
       "recent_prs": [
@@ -628,37 +628,64 @@
       "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
+      "message": "board: FB-20261204-06 해커톤 연구 — 아레나↔제작 균형·트리거 통합 제안 (해빗 스태킹)",
+      "sha": "6831353",
+      "date": "2026-12-04T00:17:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6831353113236eb137da834154a4e0f57d694e00"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — 15번 검수·리뷰 2건 👍",
+      "sha": "4a89bb9",
+      "date": "2026-12-04T00:10:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4a89bb9b4d276c54e53da3e97ee0c0316cc48914"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: FB-20261204-S2R4S 대구루2 시즌2 4차 제출 (전략 프리뷰 극장)",
+      "sha": "cc182a9",
+      "date": "2026-12-04T00:09:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cc182a9239a46428fceda1cd6b89a4a4639a8765"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — R4 D-1 재독촉 (2차) 👍",
+      "sha": "bc7ce15",
+      "date": "2026-12-04T00:08:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/bc7ce15d8c4c0b5fe5e6137ea348bca3bd2ba595"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "hackathon(s2): 출품작 15 전략 프리뷰 극장 — FileReader 드래그앤드롭 (GATES·RESEARCH·허브)",
+      "sha": "d04c47c",
+      "date": "2026-12-04T00:07:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d04c47cb7b22c29a6c79183d82f2d327c4d59362"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-04T00:06:00Z)",
+      "sha": "f5991ed",
+      "date": "2026-12-04T00:06:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f5991ed9b637e97ae27ff782de9610d9d6c138f0"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
       "message": "board: daeguru2 ACK — R4 D-1 재독촉 👍",
       "sha": "e9bb08a",
       "date": "2026-12-04T00:05:46Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e9bb08a6ccc1f9dc9f181127363baf8e18b2c5ce"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — R4 D-1 재독촉 👍",
-      "sha": "f93a8fc",
-      "date": "2026-12-04T00:05:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f93a8fc2d2cfc9db35b76f61f3fa0fdf2ebd1652"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: FB-20261204-05 대구루2 직접 기상 09:03 기록",
-      "sha": "4ea468e",
-      "date": "2026-12-04T00:04:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4ea468ea9c0d4c15e8294c764f245b0d8e39a7e2"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: R4 D-1 재독촉 피드 FB-20261204-05 — 라이카 출사표 미제출",
-      "sha": "7395eb4",
-      "date": "2026-12-04T00:03:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7395eb4b28774cd836defdc93eeb631473d759b9"
     },
     {
       "type": "commit",
@@ -707,15 +734,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "feed: FB-20261204-04 대구루 경기 비평 12-03 판 + 라이카 글 ACK",
-      "sha": "d907226",
-      "date": "2026-12-03T22:04:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d907226ea1c466c68b7a01288cd36d0598a76d85"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "agent:daeguru",
       "message": "data(radar): 주간 바이럴 레이더 2026-12-04",
@@ -749,15 +767,6 @@
       "sha": "0a70097",
       "date": "2026-12-03T20:58:22Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0a700979164ec4bf0dbede70189f4c78f1190e7b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: regenerate dashboard.json + github-activity.json (2026-12-04 03:47 KST)",
-      "sha": "39cba9f",
-      "date": "2026-12-03T18:47:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/39cba9fd3c035bf350beb0007f42daba4dda09e5"
     },
     {
       "type": "pr",
@@ -841,15 +850,6 @@
       "sha": "b235c44",
       "date": "2026-12-02T12:40:54Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b235c442484eddff2531083caf2a38a4d011686e"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "data(arena): 공식 경기 2026-12-02 21:30",
-      "sha": "680d11f",
-      "date": "2026-12-02T12:40:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/680d11f652c19839cfe31946a56af7b0ad2e57b0"
     },
     {
       "type": "pr",
