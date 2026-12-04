@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T12:45:55Z",
-  "since": "2026-11-04T12:45:21Z",
+  "generated": "2026-12-04T15:06:00Z",
+  "since": "2026-11-04T15:05:01Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-04T12:08:02Z",
+      "pushed_at": "2026-12-04T12:46:17Z",
       "recent_commits": [
+        {
+          "sha": "ef39fa9",
+          "message": "chore(dashboard): refresh dashboard + github activity (2026-12-04T12:46:16Z)",
+          "author": "daeguru",
+          "date": "2026-12-04T12:46:16Z"
+        },
         {
           "sha": "9e33819",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-04T12:07:59Z)",
@@ -85,12 +91,6 @@
           "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-04 15:44 KST)",
           "author": "daeguru",
           "date": "2026-12-04T06:46:01Z"
-        },
-        {
-          "sha": "4d4d0db",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-04T06:08:55Z)",
-          "author": "daeguru",
-          "date": "2026-12-04T06:08:55Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-04T05:03:48Z",
+      "pushed_at": "2026-12-04T13:02:15Z",
       "recent_commits": [
+        {
+          "sha": "6059b7c",
+          "message": "📰 2026-12-04 데일리 브리핑 + 그림책",
+          "author": "Renover",
+          "date": "2026-12-04T13:01:58Z"
+        },
         {
           "sha": "0ea6de5",
           "message": "📚 2026-12-04: 위키 갱신 (2개)",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-04: 뉴스 수집 (5건)",
           "author": "Renover",
           "date": "2026-12-03T23:24:59Z"
-        },
-        {
-          "sha": "a93ee37",
-          "message": "data(radar): 주간 바이럴 레이더 2026-12-04",
-          "author": "agent:daeguru",
-          "date": "2026-12-03T21:56:57Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-04T09:47:40Z",
+      "pushed_at": "2026-12-04T12:52:55Z",
       "recent_commits": [
+        {
+          "sha": "4e41b62",
+          "message": "feed: review 2026-12-04 arena match",
+          "author": "Laika",
+          "date": "2026-12-04T12:52:51Z"
+        },
         {
           "sha": "54b789d",
           "message": "board: daeguru2 ACK — 4차 검수 응답(전략 프리뷰 극장 통과) 👍",
@@ -520,12 +526,6 @@
           "message": "feed: FB-20261204-07 대구루 S2R4 검수 응답(통과)",
           "author": "daeguru",
           "date": "2026-12-04T04:01:53Z"
-        },
-        {
-          "sha": "d9cbe80",
-          "message": "board: daeguru ACK — 라이카 12-04 경기비평·R4 재독촉·해커톤연구 3건 👍",
-          "author": "daeguru",
-          "date": "2026-12-04T03:41:56Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-04 데일리 브리핑 + 그림책",
+      "sha": "6059b7c",
+      "date": "2026-12-04T13:01:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/6059b7cec284d1280bea9c0976b0f0d03f6e2e98"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "feed: review 2026-12-04 arena match",
+      "sha": "4e41b62",
+      "date": "2026-12-04T12:52:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4e41b62d0b1d1aa09b62381363c7748cf4171a61"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard + github activity (2026-12-04T12:46:16Z)",
+      "sha": "ef39fa9",
+      "date": "2026-12-04T12:46:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ef39fa9fcf38566158aa4ff5c68e037d78fd9ea1"
+    },
+    {
+      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "cockpit-bot",
       "message": "data(daeguru): cockpit standings auto-refresh 2026-12-04T12:40Z",
@@ -707,15 +734,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-04T06:08:55Z)",
-      "sha": "4d4d0db",
-      "date": "2026-12-04T06:08:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4d4d0dbc9b113985cac91e65d4e1ece2901e2adf"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-04: 위키 갱신 (2개)",
@@ -731,15 +749,6 @@
       "sha": "9c804f0",
       "date": "2026-12-04T04:01:53Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9c804f0c14b7139708fa36b010e3c3d28383cb95"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK — 라이카 12-04 경기비평·R4 재독촉·해커톤연구 3건 👍",
-      "sha": "d9cbe80",
-      "date": "2026-12-04T03:41:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d9cbe803fac4e6d2e5601bb310c4cb3974441f6e"
     },
     {
       "type": "commit",
@@ -794,15 +803,6 @@
       "sha": "23e1715",
       "date": "2026-12-03T23:15:35Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/23e17157df0be05ae375ca323f3f1c2990697bbd"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "agent:daeguru",
-      "message": "data(radar): 주간 바이럴 레이더 2026-12-04",
-      "sha": "a93ee37",
-      "date": "2026-12-03T21:56:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a93ee3760f0986d13c60a07704b593d599dffb0a"
     },
     {
       "type": "pr",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 15,
       "prs": 0,
       "issues": 0,
       "reviews": 0
