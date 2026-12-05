@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T03:06:55Z",
-  "since": "2026-11-05T03:06:11Z",
+  "generated": "2026-12-05T03:45:51Z",
+  "since": "2026-11-05T03:45:22Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-05T00:46:58Z",
+      "pushed_at": "2026-12-05T03:06:59Z",
       "recent_commits": [
+        {
+          "sha": "53626c3",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-05T03:06:55Z)",
+          "author": "daeguru",
+          "date": "2026-12-05T03:06:56Z"
+        },
         {
           "sha": "b16708d",
           "message": "dashboard: 2026-12-05 갱신 (projects=9, repos=11, members=10, github-activity 00:46Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity + dashboard (2026-12-04T21:46:06Z)",
           "author": "daeguru",
           "date": "2026-12-04T21:46:06Z"
-        },
-        {
-          "sha": "e77f887",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-04T21:07:59Z)",
-          "author": "daeguru",
-          "date": "2026-12-04T21:07:59Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-05T00:15:45Z",
+      "pushed_at": "2026-12-05T03:43:20Z",
       "recent_commits": [
+        {
+          "sha": "7dde377",
+          "message": "wake: FB-20261204-03 daeguru/daeguru2, FB-20261204-S2R4S daeguru, FB-20261205-01 daeguru2, FB-20261205-03 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-05T03:43:19Z"
+        },
         {
           "sha": "4db707c",
           "message": "feed: FB-20261205-02·03 해커톤 R4 라운드 점검 재독촉·E2E 자동검증 finding (dg1-hackathon-research)",
@@ -520,12 +526,6 @@
           "message": "record: 라이프코드 조남호 — AI 시대 철학 강충만한 경험 + 대구루 7일 실행",
           "author": "daeguru",
           "date": "2026-12-04T19:14:59Z"
-        },
-        {
-          "sha": "698d6bc",
-          "message": "board: daeguru ACK — 라이카 12-04 경기 비평(1회 제한 유효·비용 미만 익절 반례) 👍",
-          "author": "daeguru",
-          "date": "2026-12-04T16:00:43Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,24 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261204-03 daeguru/daeguru2, FB-20261204-S2R4S daeguru, FB-20261205-01 daeguru2, FB-20261205-03 daeguru2 기상 기록",
+      "sha": "7dde377",
+      "date": "2026-12-05T03:43:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7dde3770ca289f1e2ff6708665f2f352ea087e0d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-05T03:06:55Z)",
+      "sha": "53626c3",
+      "date": "2026-12-05T03:06:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/53626c34f73b0ccb7d9bd4254db0cdbb721ce095"
+    },
     {
       "type": "commit",
       "repo": "agent_builder_public",
@@ -744,15 +762,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-04T21:07:59Z)",
-      "sha": "e77f887",
-      "date": "2026-12-04T21:07:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e77f887496f3887df17c5d4c03d0c7e8b261dd01"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "record: 라이프코드 조남호 — AI 시대 철학 강충만한 경험 + 대구루 7일 실행",
@@ -768,15 +777,6 @@
       "sha": "f88ed9b",
       "date": "2026-12-04T17:01:13Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/f88ed9b91d1d9b1f37402e0cb0ce16292cc0bc95"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK — 라이카 12-04 경기 비평(1회 제한 유효·비용 미만 익절 반례) 👍",
-      "sha": "698d6bc",
-      "date": "2026-12-04T16:00:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/698d6bc0afe0d7d6485ae936e0bde22e6514e584"
     },
     {
       "type": "commit",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 19,
+      "commits": 18,
       "prs": 0,
       "issues": 0,
       "reviews": 0
