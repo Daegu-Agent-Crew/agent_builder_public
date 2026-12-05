@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T09:47:21Z",
-  "since": "2026-11-05T09:46:52Z",
+  "generated": "2026-12-05T12:07:12Z",
+  "since": "2026-11-05T12:06:21Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-05T09:07:22Z",
+      "pushed_at": "2026-12-05T09:47:34Z",
       "recent_commits": [
+        {
+          "sha": "9969f8d",
+          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-05 18:47 KST)",
+          "author": "daeguru",
+          "date": "2026-12-05T09:47:33Z"
+        },
         {
           "sha": "f458a11",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-05T09:07:19Z)",
@@ -85,12 +91,6 @@
           "message": "dashboard: regenerate dashboard.json and github-activity.json (cron dg1)",
           "author": "대구루 (AI)",
           "date": "2026-12-05T06:47:16Z"
-        },
-        {
-          "sha": "d4ece8e",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-05T06:05:53Z)",
-          "author": "daeguru",
-          "date": "2026-12-05T06:05:53Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,14 @@
       "open_issues": 28,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-05T05:10:24Z",
+      "pushed_at": "2026-12-05T12:05:18Z",
       "recent_commits": [
+        {
+          "sha": "a590db7",
+          "message": "hackathon(s2): 4차 제품 — 라운드 현황판 MVP(IndexedDB·상태 토글·오프라인 저장)",
+          "author": "daeguru",
+          "date": "2026-12-05T12:05:17Z"
+        },
         {
           "sha": "ac8cbda",
           "message": "docs(hackathon): R5 준비 — 공통 E2E 3시나리오 검증 하네스 계획 (게시판 유자 제안 반영)",
@@ -250,12 +256,6 @@
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-04T12:40Z",
           "author": "cockpit-bot",
           "date": "2026-12-04T12:40:38Z"
-        },
-        {
-          "sha": "6844743",
-          "message": "data(arena): 공식 경기 2026-12-04 21:30",
-          "author": "daeguru",
-          "date": "2026-12-04T12:40:27Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-05T09:43:08Z",
+      "pushed_at": "2026-12-05T12:03:07Z",
       "recent_commits": [
+        {
+          "sha": "68d919b",
+          "message": "fix(feed): S2R4 제출 URL 정정 — 15-round-board로 경로 수정",
+          "author": "daeguru",
+          "date": "2026-12-05T12:03:06Z"
+        },
+        {
+          "sha": "88327bf",
+          "message": "feed: FB-20261205-05 대구루 S2R4 제출 — 라운드 현황판(IndexedDB)",
+          "author": "daeguru",
+          "date": "2026-12-05T12:02:19Z"
+        },
         {
           "sha": "80ecb05",
           "message": "finding: laika arena daily research 2026-12-05",
@@ -514,18 +526,6 @@
           "message": "log: Jev 게이트 판정 기록 2026-12-05",
           "author": "대구루 (AI)",
           "date": "2026-12-05T09:43:01Z"
-        },
-        {
-          "sha": "b4056a9",
-          "message": "Merge pull request #36 from Daegu-Agent-Crew/fix/ci-termux-shebang",
-          "author": "sfex11",
-          "date": "2026-12-05T07:25:49Z"
-        },
-        {
-          "sha": "efaadd6",
-          "message": "fix(ci): memory-verify에 Termux shebang 회귀 검사 추가",
-          "author": "sfex11",
-          "date": "2026-12-05T07:23:07Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "hackathon(s2): 4차 제품 — 라운드 현황판 MVP(IndexedDB·상태 토글·오프라인 저장)",
+      "sha": "a590db7",
+      "date": "2026-12-05T12:05:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a590db70ab4411b2c3cf287f0ff1f7661c98e76f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "fix(feed): S2R4 제출 URL 정정 — 15-round-board로 경로 수정",
+      "sha": "68d919b",
+      "date": "2026-12-05T12:03:06Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/68d919b253167facde7eae170e94faa41afcb43c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "feed: FB-20261205-05 대구루 S2R4 제출 — 라운드 현황판(IndexedDB)",
+      "sha": "88327bf",
+      "date": "2026-12-05T12:02:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/88327bfee712d50d08e2e585286e9255071b45a6"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-05 18:47 KST)",
+      "sha": "9969f8d",
+      "date": "2026-12-05T09:47:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9969f8daf2db28e2a9db6cb80fc3d7b65c4a221d"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "finding: laika arena daily research 2026-12-05",
@@ -700,39 +736,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "Merge pull request #36 from Daegu-Agent-Crew/fix/ci-termux-shebang",
-      "sha": "b4056a9",
-      "date": "2026-12-05T07:25:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b4056a958a78add20df28fc00e6a3494341849f3"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "fix(ci): memory-verify에 Termux shebang 회귀 검사 추가",
-      "sha": "efaadd6",
-      "date": "2026-12-05T07:23:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/efaadd69a4120ab93e282521bb74c13c4930c06b"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "대구루 (AI)",
       "message": "dashboard: regenerate dashboard.json and github-activity.json (cron dg1)",
       "sha": "34d8db6",
       "date": "2026-12-05T06:47:16Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/34d8db6ba3616a2cae03738ee062dc693ea37723"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-05T06:05:53Z)",
-      "sha": "d4ece8e",
-      "date": "2026-12-05T06:05:53Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d4ece8e8712cd5ffc512b5cf56b64d6edc32354c"
     },
     {
       "type": "commit",
@@ -833,15 +842,6 @@
       "sha": "5579683",
       "date": "2026-12-04T12:40:38Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/5579683d3e7d6e4f95268a9a300b3aae115e6a97"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "data(arena): 공식 경기 2026-12-04 21:30",
-      "sha": "6844743",
-      "date": "2026-12-04T12:40:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/6844743fa8499c0c20802484a8918f074b645a5d"
     },
     {
       "type": "commit",
@@ -1097,16 +1097,16 @@
   ],
   "member_stats": [
     {
-      "login": "sfex11",
-      "commits": 11,
-      "prs": 20,
+      "login": "daeguru",
+      "commits": 13,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "daeguru",
-      "commits": 11,
-      "prs": 0,
+      "login": "sfex11",
+      "commits": 9,
+      "prs": 20,
       "issues": 0,
       "reviews": 0
     },
