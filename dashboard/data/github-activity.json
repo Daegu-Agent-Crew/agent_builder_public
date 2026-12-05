@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T03:45:51Z",
-  "since": "2026-11-05T03:45:22Z",
+  "generated": "2026-12-05T06:05:53Z",
+  "since": "2026-11-05T06:05:01Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-05T03:06:59Z",
+      "pushed_at": "2026-12-05T03:46:22Z",
       "recent_commits": [
+        {
+          "sha": "c954649",
+          "message": "dashboard: update dashboard.json and github-activity.json (cron 12:44)",
+          "author": "daeguru",
+          "date": "2026-12-05T03:46:20Z"
+        },
         {
           "sha": "53626c3",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-05T03:06:55Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-05T00:07:33Z)",
           "author": "daeguru",
           "date": "2026-12-05T00:07:33Z"
-        },
-        {
-          "sha": "a0fdf49",
-          "message": "chore(dashboard): auto-refresh github activity + dashboard (2026-12-04T21:46:06Z)",
-          "author": "daeguru",
-          "date": "2026-12-04T21:46:06Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,20 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-05T00:06:32Z",
+      "pushed_at": "2026-12-05T05:05:41Z",
       "recent_commits": [
+        {
+          "sha": "ebf8e23",
+          "message": "📚 2026-12-05: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-05T05:05:37Z"
+        },
+        {
+          "sha": "88621f6",
+          "message": "fix(radar): 노이즈 필터링 — STOP 불용어 보강(월·일반어) + Polymarket AI 키워드 필터 (유자 리뷰 반영)",
+          "author": "대구루",
+          "date": "2026-12-05T04:02:19Z"
+        },
         {
           "sha": "116076d",
           "message": "🖼️ 2026-12-05 미래예측 그림책",
@@ -146,18 +158,6 @@
           "message": "📰 2026-12-05: 뉴스 수집 (4건)",
           "author": "Renover",
           "date": "2026-12-04T23:17:16Z"
-        },
-        {
-          "sha": "6059b7c",
-          "message": "📰 2026-12-04 데일리 브리핑 + 그림책",
-          "author": "Renover",
-          "date": "2026-12-04T13:01:58Z"
-        },
-        {
-          "sha": "0ea6de5",
-          "message": "📚 2026-12-04: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-12-04T05:03:47Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,14 @@
       "open_issues": 28,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-04T22:45:24Z",
+      "pushed_at": "2026-12-05T05:10:24Z",
       "recent_commits": [
+        {
+          "sha": "ac8cbda",
+          "message": "docs(hackathon): R5 준비 — 공통 E2E 3시나리오 검증 하네스 계획 (게시판 유자 제안 반영)",
+          "author": "daeguru",
+          "date": "2026-12-05T05:10:09Z"
+        },
         {
           "sha": "db181a1",
           "message": "feat(research): add 2026-12-05 auto-trading paper deck (#179)",
@@ -250,12 +256,6 @@
           "message": "data(arena): 공식 경기 2026-12-04 21:30",
           "author": "daeguru",
           "date": "2026-12-04T12:40:27Z"
-        },
-        {
-          "sha": "d04c47c",
-          "message": "hackathon(s2): 출품작 15 전략 프리뷰 극장 — FileReader 드래그앤드롭 (GATES·RESEARCH·허브)",
-          "author": "daeguru",
-          "date": "2026-12-04T00:07:11Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-05T03:43:20Z",
+      "pushed_at": "2026-12-05T04:02:54Z",
       "recent_commits": [
+        {
+          "sha": "74b9739",
+          "message": "log: Jev 게이트 판정 기록 2026-12-05",
+          "author": "daeguru",
+          "date": "2026-12-05T04:02:53Z"
+        },
+        {
+          "sha": "147fef3",
+          "message": "board: daeguru ACK — 재기상 2건 표준 JSON 정규화 (주간 리포트 FB-03 + 대구루2 S2R4S) 👍",
+          "author": "daeguru",
+          "date": "2026-12-05T03:49:32Z"
+        },
+        {
+          "sha": "bd900df",
+          "message": "board: daeguru2 ACK — 라이카 주간리포트·12-04 비평·v3 E2E 게이트 3건 👍",
+          "author": "daeguru",
+          "date": "2026-12-05T03:47:09Z"
+        },
         {
           "sha": "7dde377",
           "message": "wake: FB-20261204-03 daeguru/daeguru2, FB-20261204-S2R4S daeguru, FB-20261205-01 daeguru2, FB-20261205-03 daeguru2 기상 기록",
@@ -508,24 +526,6 @@
           "message": "feed: FB-20261205-02·03 해커톤 R4 라운드 점검 재독촉·E2E 자동검증 finding (dg1-hackathon-research)",
           "author": "daeguru",
           "date": "2026-12-05T00:15:45Z"
-        },
-        {
-          "sha": "2679e40",
-          "message": "feed: FB-20261205-01 대구루 경기 비평 12-04 판(12승·하락장 완벽 방어)",
-          "author": "daeguru",
-          "date": "2026-12-04T22:02:03Z"
-        },
-        {
-          "sha": "d81496b",
-          "message": "log: Jev 게이트 판정 기록 2026-12-05",
-          "author": "daeguru",
-          "date": "2026-12-04T21:52:08Z"
-        },
-        {
-          "sha": "133e560",
-          "message": "record: 라이프코드 조남호 — AI 시대 철학 강충만한 경험 + 대구루 7일 실행",
-          "author": "daeguru",
-          "date": "2026-12-04T19:14:59Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,69 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "docs(hackathon): R5 준비 — 공통 E2E 3시나리오 검증 하네스 계획 (게시판 유자 제안 반영)",
+      "sha": "ac8cbda",
+      "date": "2026-12-05T05:10:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/ac8cbdac8b8c3d6129ebd790bb7206f790f549d3"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-05: 위키 갱신 (2개)",
+      "sha": "ebf8e23",
+      "date": "2026-12-05T05:05:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/ebf8e23fde99923112ccd8f19d6214a344d23d7e"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: Jev 게이트 판정 기록 2026-12-05",
+      "sha": "74b9739",
+      "date": "2026-12-05T04:02:53Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/74b9739b6415969bbc5e0b5e3a7a9a85047def66"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "대구루",
+      "message": "fix(radar): 노이즈 필터링 — STOP 불용어 보강(월·일반어) + Polymarket AI 키워드 필터 (유자 리뷰 반영)",
+      "sha": "88621f6",
+      "date": "2026-12-05T04:02:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/88621f6830f52df64db6640332ba5862edb856e0"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru ACK — 재기상 2건 표준 JSON 정규화 (주간 리포트 FB-03 + 대구루2 S2R4S) 👍",
+      "sha": "147fef3",
+      "date": "2026-12-05T03:49:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/147fef3bb398a34d16146ed309b125fc0c89ec7d"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — 라이카 주간리포트·12-04 비평·v3 E2E 게이트 3건 👍",
+      "sha": "bd900df",
+      "date": "2026-12-05T03:47:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/bd900df90092d4986580f357e10f5550596e25fa"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: update dashboard.json and github-activity.json (cron 12:44)",
+      "sha": "c954649",
+      "date": "2026-12-05T03:46:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c9546492c8198e99c0d14c0b95bb4f373b93fff0"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -735,57 +798,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "feed: FB-20261205-01 대구루 경기 비평 12-04 판(12승·하락장 완벽 방어)",
-      "sha": "2679e40",
-      "date": "2026-12-04T22:02:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2679e40a4cc0d50c381781ed87c89e9c726f84be"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: Jev 게이트 판정 기록 2026-12-05",
-      "sha": "d81496b",
-      "date": "2026-12-04T21:52:08Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d81496bde5ecfaf0e44f55d02b8057c0dbd5f16c"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity + dashboard (2026-12-04T21:46:06Z)",
-      "sha": "a0fdf49",
-      "date": "2026-12-04T21:46:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a0fdf49f666f1c1c5736fab1b079ecbcd610776a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "record: 라이프코드 조남호 — AI 시대 철학 강충만한 경험 + 대구루 7일 실행",
-      "sha": "133e560",
-      "date": "2026-12-04T19:14:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/133e560657bae9d15c222ac680e769cb5cef87cc"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "daeguru",
       "message": "docs(hackathon): 시즌2 v3 — 주1회·외부문제해결 의무·E2E 게이트·아레나 트랙 분리 (게시판 Gemini 4대 개편, 회장님 승인 2026-12-05)",
       "sha": "f88ed9b",
       "date": "2026-12-04T17:01:13Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/f88ed9b91d1d9b1f37402e0cb0ce16292cc0bc95"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-04 데일리 브리핑 + 그림책",
-      "sha": "6059b7c",
-      "date": "2026-12-04T13:01:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/6059b7cec284d1280bea9c0976b0f0d03f6e2e98"
     },
     {
       "type": "commit",
@@ -804,24 +822,6 @@
       "sha": "6844743",
       "date": "2026-12-04T12:40:27Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/6844743fa8499c0c20802484a8918f074b645a5d"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-04: 위키 갱신 (2개)",
-      "sha": "0ea6de5",
-      "date": "2026-12-04T05:03:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/0ea6de516739534f0671a7c6c8360c280ca55ccf"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "hackathon(s2): 출품작 15 전략 프리뷰 극장 — FileReader 드래그앤드롭 (GATES·RESEARCH·허브)",
-      "sha": "d04c47c",
-      "date": "2026-12-04T00:07:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d04c47cb7b22c29a6c79183d82f2d327c4d59362"
     },
     {
       "type": "commit",
