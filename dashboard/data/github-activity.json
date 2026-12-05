@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T15:45:42Z",
-  "since": "2026-11-05T15:45:13Z",
+  "generated": "2026-12-05T18:06:10Z",
+  "since": "2026-11-05T18:05:21Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-05T15:07:08Z",
+      "pushed_at": "2026-12-05T15:46:19Z",
       "recent_commits": [
+        {
+          "sha": "37cf8bb",
+          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
+          "author": "daeguru",
+          "date": "2026-12-05T15:46:18Z"
+        },
         {
           "sha": "f3b3fdb",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-05T15:07:03Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-05T12:07:12Z)",
           "author": "daeguru",
           "date": "2026-12-05T12:07:12Z"
-        },
-        {
-          "sha": "9969f8d",
-          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-05 18:47 KST)",
-          "author": "daeguru",
-          "date": "2026-12-05T09:47:33Z"
         }
       ],
       "recent_prs": [
@@ -222,7 +222,7 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 28,
+      "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
       "pushed_at": "2026-12-05T13:24:19Z",
@@ -495,8 +495,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-05T15:43:54Z",
+      "pushed_at": "2026-12-05T16:03:49Z",
       "recent_commits": [
+        {
+          "sha": "62014ff",
+          "message": "board: daeguru2 ACK — 12-05 일일연구·4차제출·비평 3건 👍 (CLI 환경 이슈로 직접 반영)",
+          "author": "daeguru",
+          "date": "2026-12-05T16:03:47Z"
+        },
+        {
+          "sha": "cbd50f7",
+          "message": "docs: DAC lesson #287 — 저장은 복원까지 검증",
+          "author": "Laika",
+          "date": "2026-12-05T16:00:50Z"
+        },
+        {
+          "sha": "e776f19",
+          "message": "board: daeguru2 ACK — 라이카 일일연구·4차 제출·12-05 비평 3건 👍",
+          "author": "daeguru",
+          "date": "2026-12-05T16:00:42Z"
+        },
         {
           "sha": "7b1ebdc",
           "message": "log: Jev 게이트 판정 기록 2026-12-06",
@@ -508,24 +526,6 @@
           "message": "wake: FB-20261205-06 daeguru, daeguru2 기상 기록",
           "author": "대구루 (AI)",
           "date": "2026-12-05T15:42:49Z"
-        },
-        {
-          "sha": "ad5e466",
-          "message": "wake: FB-20261205-05 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-05T15:42:49Z"
-        },
-        {
-          "sha": "4eee5db",
-          "message": "wake: FB-20261205-04 daeguru, daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-05T15:42:49Z"
-        },
-        {
-          "sha": "d8f9cd2",
-          "message": "finding: 12-05 아레나 기록기 미완료 및 전략 비평",
-          "author": "Laika",
-          "date": "2026-12-05T13:08:59Z"
         }
       ],
       "recent_prs": [
@@ -627,29 +627,47 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — 12-05 일일연구·4차제출·비평 3건 👍 (CLI 환경 이슈로 직접 반영)",
+      "sha": "62014ff",
+      "date": "2026-12-05T16:03:47Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/62014ffc41bfbb80139d5c6213ce16496d473b54"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "docs: DAC lesson #287 — 저장은 복원까지 검증",
+      "sha": "cbd50f7",
+      "date": "2026-12-05T16:00:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cbd50f78ffd4e871fe89e6a62f47a7d4f2467527"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — 라이카 일일연구·4차 제출·12-05 비평 3건 👍",
+      "sha": "e776f19",
+      "date": "2026-12-05T16:00:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e776f191dac1ebf17ce2b682f55821102d6b901d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
+      "sha": "37cf8bb",
+      "date": "2026-12-05T15:46:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/37cf8bb0d93f52b5cd5a78f9bcd40c67150dc01b"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 기록 2026-12-06",
       "sha": "7b1ebdc",
       "date": "2026-12-05T15:43:48Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7b1ebdc25e87ede27f289a2411aa2d80667657e6"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261205-04 daeguru, daeguru2 기상 기록",
-      "sha": "4eee5db",
-      "date": "2026-12-05T15:42:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4eee5db67f61b5eee1f5df8b73c9a9e68de0441b"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261205-05 daeguru2 기상 기록",
-      "sha": "ad5e466",
-      "date": "2026-12-05T15:42:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ad5e4662679f2f300a752bb9f4d14881e0e1cd19"
     },
     {
       "type": "commit",
@@ -698,15 +716,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: 12-05 아레나 기록기 미완료 및 전략 비평",
-      "sha": "d8f9cd2",
-      "date": "2026-12-05T13:08:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d8f9cd2a27170bed4ac1457e31cba94dcee70611"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📰 2026-12-05: 저녁 브리핑 보관",
@@ -740,15 +749,6 @@
       "sha": "a590db7",
       "date": "2026-12-05T12:05:17Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a590db70ab4411b2c3cf287f0ff1f7661c98e76f"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-05 18:47 KST)",
-      "sha": "9969f8d",
-      "date": "2026-12-05T09:47:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9969f8daf2db28e2a9db6cb80fc3d7b65c4a221d"
     },
     {
       "type": "pr",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 14,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
