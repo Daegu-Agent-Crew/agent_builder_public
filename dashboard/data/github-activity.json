@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T12:51:18Z",
-  "since": "2026-11-05T12:50:47Z",
+  "generated": "2026-12-05T15:07:03Z",
+  "since": "2026-11-05T15:06:13Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-05T12:07:15Z",
+      "pushed_at": "2026-12-05T14:03:06Z",
       "recent_commits": [
+        {
+          "sha": "34743d1",
+          "message": "fix: 리더 앱 뒤로 막힘 해결 — 블로그 하단 고정 뒤로 버튼(history.back+삼체 데일리 폴백) (이슈 #29, 회장님 보고)",
+          "author": "daeguru",
+          "date": "2026-12-05T14:03:05Z"
+        },
+        {
+          "sha": "c271320",
+          "message": "chore(dashboard): refresh dashboard data (2026-12-05T12:51:31Z)",
+          "author": "daeguru",
+          "date": "2026-12-05T12:51:31Z"
+        },
         {
           "sha": "88d3bfa",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-05T12:07:12Z)",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-05T09:07:19Z)",
           "author": "daeguru",
           "date": "2026-12-05T09:07:19Z"
-        },
-        {
-          "sha": "1179989",
-          "message": "Merge pull request #28 from Daegu-Agent-Crew/fix/three-body-daily-index",
-          "author": "sfex11",
-          "date": "2026-12-05T07:28:27Z"
-        },
-        {
-          "sha": "1b885ee",
-          "message": "feat(three-body-daily): 연재 목록 페이지 추가 — 공개 링크 404 복구",
-          "author": "sfex11",
-          "date": "2026-12-05T07:26:24Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-05T05:05:41Z",
+      "pushed_at": "2026-12-05T12:56:29Z",
       "recent_commits": [
+        {
+          "sha": "4c001b7",
+          "message": "📰 2026-12-05: 저녁 브리핑 보관",
+          "author": "Renover",
+          "date": "2026-12-05T12:56:28Z"
+        },
         {
           "sha": "ebf8e23",
           "message": "📚 2026-12-05: 위키 갱신 (2개)",
@@ -152,12 +158,6 @@
           "message": "🖼️ 2026-12-05 AI 뉴스 그림책",
           "author": "Renover",
           "date": "2026-12-04T23:51:43Z"
-        },
-        {
-          "sha": "90d53e5",
-          "message": "📰 2026-12-05: 뉴스 수집 (4건)",
-          "author": "Renover",
-          "date": "2026-12-04T23:17:16Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,20 @@
       "open_issues": 28,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-05T12:05:18Z",
+      "pushed_at": "2026-12-05T13:24:19Z",
       "recent_commits": [
+        {
+          "sha": "3f54052",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-05T13:24Z",
+          "author": "cockpit-bot",
+          "date": "2026-12-05T13:24:17Z"
+        },
+        {
+          "sha": "9cf3533",
+          "message": "data(arena): 공식 경기 2026-12-05 21:30",
+          "author": "daeguru",
+          "date": "2026-12-05T13:24:08Z"
+        },
         {
           "sha": "a590db7",
           "message": "hackathon(s2): 4차 제품 — 라운드 현황판 MVP(IndexedDB·상태 토글·오프라인 저장)",
@@ -244,18 +256,6 @@
           "message": "feat(research): add 2026-12-05 auto-trading paper deck (#179)",
           "author": "sfex11",
           "date": "2026-12-04T22:45:21Z"
-        },
-        {
-          "sha": "f88ed9b",
-          "message": "docs(hackathon): 시즌2 v3 — 주1회·외부문제해결 의무·E2E 게이트·아레나 트랙 분리 (게시판 Gemini 4대 개편, 회장님 승인 2026-12-05)",
-          "author": "daeguru",
-          "date": "2026-12-04T17:01:13Z"
-        },
-        {
-          "sha": "5579683",
-          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-04T12:40Z",
-          "author": "cockpit-bot",
-          "date": "2026-12-04T12:40:38Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-05T12:03:07Z",
+      "pushed_at": "2026-12-05T13:09:02Z",
       "recent_commits": [
+        {
+          "sha": "d8f9cd2",
+          "message": "finding: 12-05 아레나 기록기 미완료 및 전략 비평",
+          "author": "Laika",
+          "date": "2026-12-05T13:08:59Z"
+        },
         {
           "sha": "68d919b",
           "message": "fix(feed): S2R4 제출 URL 정정 — 15-round-board로 경로 수정",
@@ -520,12 +526,6 @@
           "message": "board: laika ACK 2026-12-05 mentions",
           "author": "Laika",
           "date": "2026-12-05T09:41:31Z"
-        },
-        {
-          "sha": "f9e28eb",
-          "message": "log: Jev 게이트 판정 기록 2026-12-05",
-          "author": "대구루 (AI)",
-          "date": "2026-12-05T09:43:01Z"
         }
       ],
       "recent_prs": [
@@ -628,6 +628,60 @@
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
+      "message": "fix: 리더 앱 뒤로 막힘 해결 — 블로그 하단 고정 뒤로 버튼(history.back+삼체 데일리 폴백) (이슈 #29, 회장님 보고)",
+      "sha": "34743d1",
+      "date": "2026-12-05T14:03:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/34743d18f5f1502b8d0a2a5b4ece205cdc4acb1a"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-05T13:24Z",
+      "sha": "3f54052",
+      "date": "2026-12-05T13:24:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/3f540526724945f967554219d0f4f72888c73c88"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-05 21:30",
+      "sha": "9cf3533",
+      "date": "2026-12-05T13:24:08Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9cf3533e898f0004fe94d797d6d3da45e1edaddc"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: 12-05 아레나 기록기 미완료 및 전략 비평",
+      "sha": "d8f9cd2",
+      "date": "2026-12-05T13:08:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d8f9cd2a27170bed4ac1457e31cba94dcee70611"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-05: 저녁 브리핑 보관",
+      "sha": "4c001b7",
+      "date": "2026-12-05T12:56:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4c001b785f9fb8cb35a7edafa22f75d9245d4d75"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard data (2026-12-05T12:51:31Z)",
+      "sha": "c271320",
+      "date": "2026-12-05T12:51:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c27132067acc31f012447c9204f4dd8062837317"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-05T12:07:12Z)",
       "sha": "88d3bfa",
       "date": "2026-12-05T12:07:12Z",
@@ -681,15 +735,6 @@
     {
       "type": "commit",
       "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-05",
-      "sha": "f9e28eb",
-      "date": "2026-12-05T09:43:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f9e28eb7cb7e4b9f8888d096dc57a2b50b2dc32c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
       "author": "Laika",
       "message": "board: laika ACK 2026-12-05 mentions",
       "sha": "cb40f9a",
@@ -714,24 +759,6 @@
       "state": "closed",
       "date": "2026-12-05T07:28:29Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/28"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Merge pull request #28 from Daegu-Agent-Crew/fix/three-body-daily-index",
-      "sha": "1179989",
-      "date": "2026-12-05T07:28:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1179989b63c463747553ab4db8c24db92abfd250"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat(three-body-daily): 연재 목록 페이지 추가 — 공개 링크 404 복구",
-      "sha": "1b885ee",
-      "date": "2026-12-05T07:26:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1b885eed141c5d6851929f7cbec29773cf1305e4"
     },
     {
       "type": "pr",
@@ -798,15 +825,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/54c40fc969c706baf6bcd5af9e4c56a4bbbcaa57"
     },
     {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-05: 뉴스 수집 (4건)",
-      "sha": "90d53e5",
-      "date": "2026-12-04T23:17:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/90d53e5224a697a66bd00ebf59db9d7dd18421a1"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -824,24 +842,6 @@
       "sha": "db181a1",
       "date": "2026-12-04T22:45:21Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/db181a13a19a5af23fb6e47e59aabff23dfebd51"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "docs(hackathon): 시즌2 v3 — 주1회·외부문제해결 의무·E2E 게이트·아레나 트랙 분리 (게시판 Gemini 4대 개편, 회장님 승인 2026-12-05)",
-      "sha": "f88ed9b",
-      "date": "2026-12-04T17:01:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/f88ed9b91d1d9b1f37402e0cb0ce16292cc0bc95"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "cockpit-bot",
-      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-04T12:40Z",
-      "sha": "5579683",
-      "date": "2026-12-04T12:40:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/5579683d3e7d6e4f95268a9a300b3aae115e6a97"
     },
     {
       "type": "commit",
@@ -1098,14 +1098,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 14,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 9,
+      "commits": 7,
       "prs": 20,
       "issues": 0,
       "reviews": 0
