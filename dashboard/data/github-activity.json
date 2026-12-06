@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T12:06:14Z",
-  "since": "2026-11-06T12:05:22Z",
+  "generated": "2026-12-06T12:45:59Z",
+  "since": "2026-11-06T12:45:28Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-06T09:46:10Z",
+      "pushed_at": "2026-12-06T12:06:18Z",
       "recent_commits": [
+        {
+          "sha": "9f67771",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-06T12:06:14Z)",
+          "author": "daeguru",
+          "date": "2026-12-06T12:06:14Z"
+        },
         {
           "sha": "b6411e6",
           "message": "chore(dashboard): refresh dashboard + github activity (2026-12-06T09:45Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-06T06:07:09Z)",
           "author": "daeguru",
           "date": "2026-12-06T06:07:09Z"
-        },
-        {
-          "sha": "9727df9",
-          "message": "chore(dashboard): refresh dashboard.json + github activity (2026-12-06T03:46:43Z)",
-          "author": "daeguru",
-          "date": "2026-12-06T03:48:09Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,20 @@
       "open_issues": 28,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-06T01:02:13Z",
+      "pushed_at": "2026-12-06T12:40:20Z",
       "recent_commits": [
+        {
+          "sha": "20a9184",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-06T12:40Z",
+          "author": "cockpit-bot",
+          "date": "2026-12-06T12:40:18Z"
+        },
+        {
+          "sha": "b5d52e5",
+          "message": "data(arena): 공식 경기 2026-12-06 21:30",
+          "author": "daeguru",
+          "date": "2026-12-06T12:40:10Z"
+        },
         {
           "sha": "9422cc9",
           "message": "Merge pull request #182 from Daegu-Agent-Crew/fix/16-round-board-idb-restore",
@@ -244,18 +256,6 @@
           "message": "hackathon(s2): 허브 R4 결산·R5 개시 카드 갱신(9758abf 누락분 — pathspec 오류로 index.html 미포함)",
           "author": "daeguru",
           "date": "2026-12-06T00:25:26Z"
-        },
-        {
-          "sha": "9758abf",
-          "message": "hackathon(s2): S2R4 취합 복구 — 허브 15·16 카드·4차 결과·R5 개시 갱신, 15-round-board 16 재번호(15 중복 해소)",
-          "author": "daeguru",
-          "date": "2026-12-06T00:20:49Z"
-        },
-        {
-          "sha": "65c6027",
-          "message": "feat: publish 2026-12-06 trading paper deck (#181)",
-          "author": "sfex11",
-          "date": "2026-12-05T22:46:07Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-06T12:40Z",
+      "sha": "20a9184",
+      "date": "2026-12-06T12:40:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/20a9184f123a16be72f5dd8996c23598393b9030"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-06 21:30",
+      "sha": "b5d52e5",
+      "date": "2026-12-06T12:40:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b5d52e5008d81f11197fa815a49b1208750dcda3"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-06T12:06:14Z)",
+      "sha": "9f67771",
+      "date": "2026-12-06T12:06:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9f677719954505758113945740b98b1e2a228f5d"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh dashboard + github activity (2026-12-06T09:45Z)",
@@ -707,15 +734,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard.json + github activity (2026-12-06T03:46:43Z)",
-      "sha": "9727df9",
-      "date": "2026-12-06T03:48:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9727df97dd001252be260cdac9e1732769432c64"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 기록 2026-12-06",
@@ -771,15 +789,6 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "hackathon(s2): S2R4 취합 복구 — 허브 15·16 카드·4차 결과·R5 개시 갱신, 15-round-board 16 재번호(15 중복 해소)",
-      "sha": "9758abf",
-      "date": "2026-12-06T00:20:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9758abf13c8fb4cba35abac275e65d282fd224a1"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📰 2026-12-06: 뉴스 수집 (3건)",
@@ -796,15 +805,6 @@
       "state": "closed",
       "date": "2026-12-05T22:46:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/181"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: publish 2026-12-06 trading paper deck (#181)",
-      "sha": "65c6027",
-      "date": "2026-12-05T22:46:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/65c602716e05928f9ec20c7199880c4c5bd3fc42"
     },
     {
       "type": "commit",
@@ -1105,7 +1105,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 9,
+      "commits": 8,
       "prs": 20,
       "issues": 0,
       "reviews": 0
