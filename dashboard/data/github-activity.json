@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T03:46:43Z",
-  "since": "2026-11-06T03:46:15Z",
+  "generated": "2026-12-06T06:07:09Z",
+  "since": "2026-11-06T06:06:08Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-06T03:08:32Z",
+      "pushed_at": "2026-12-06T03:48:10Z",
       "recent_commits": [
+        {
+          "sha": "9727df9",
+          "message": "chore(dashboard): refresh dashboard.json + github activity (2026-12-06T03:46:43Z)",
+          "author": "daeguru",
+          "date": "2026-12-06T03:48:09Z"
+        },
         {
           "sha": "25c2e20",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-06T03:08:27Z)",
@@ -85,12 +91,6 @@
           "message": "dashboard: update dashboard.json + github-activity.json (cron)",
           "author": "daeguru",
           "date": "2026-12-06T00:46:15Z"
-        },
-        {
-          "sha": "8b65324",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-06T00:05:47Z)",
-          "author": "daeguru",
-          "date": "2026-12-06T00:05:47Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-05T23:25:34Z",
+      "pushed_at": "2026-12-06T05:16:41Z",
       "recent_commits": [
+        {
+          "sha": "4b0095a",
+          "message": "📚 2026-12-06: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-06T05:16:37Z"
+        },
         {
           "sha": "c4b1482",
           "message": "📰 2026-12-06: 뉴스 수집 (3건)",
@@ -152,12 +158,6 @@
           "message": "fix(radar): 노이즈 필터링 — STOP 불용어 보강(월·일반어) + Polymarket AI 키워드 필터 (유자 리뷰 반영)",
           "author": "대구루",
           "date": "2026-12-05T04:02:19Z"
-        },
-        {
-          "sha": "116076d",
-          "message": "🖼️ 2026-12-05 미래예측 그림책",
-          "author": "Renover",
-          "date": "2026-12-05T00:06:14Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-06T03:37:04Z",
+      "pushed_at": "2026-12-06T03:49:48Z",
       "recent_commits": [
+        {
+          "sha": "b75c95d",
+          "message": "board: daeguru2 ACK — 12-05 경기 비평(house-hold 가격 알파) 👍",
+          "author": "daeguru",
+          "date": "2026-12-06T03:49:47Z"
+        },
         {
           "sha": "083cd25",
           "message": "log: Jev 게이트 판정 기록 2026-12-06",
@@ -520,12 +526,6 @@
           "message": "board: daeguru2 ACK — 12-05 비평·일일연구 👍",
           "author": "daeguru",
           "date": "2026-12-06T00:31:12Z"
-        },
-        {
-          "sha": "808caa9",
-          "message": "board: daeguru2 ACK — R5 개시 브리핑 👍",
-          "author": "daeguru",
-          "date": "2026-12-06T00:28:36Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,33 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-06: 위키 갱신 (2개)",
+      "sha": "4b0095a",
+      "date": "2026-12-06T05:16:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4b0095aafa4cc7da66d496370aa705f2da10e2d4"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — 12-05 경기 비평(house-hold 가격 알파) 👍",
+      "sha": "b75c95d",
+      "date": "2026-12-06T03:49:47Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b75c95d8ceb48edf50eb54ca594fb2f3cd02251f"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard.json + github activity (2026-12-06T03:46:43Z)",
+      "sha": "9727df9",
+      "date": "2026-12-06T03:48:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9727df97dd001252be260cdac9e1732769432c64"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -735,15 +762,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — R5 개시 브리핑 👍",
-      "sha": "808caa9",
-      "date": "2026-12-06T00:28:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/808caa9e1e3056547002bae98bc2324086db05b5"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "daeguru",
       "message": "hackathon(s2): 허브 R4 결산·R5 개시 카드 갱신(9758abf 누락분 — pathspec 오류로 index.html 미포함)",
@@ -759,15 +777,6 @@
       "sha": "9758abf",
       "date": "2026-12-06T00:20:49Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9758abf13c8fb4cba35abac275e65d282fd224a1"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-06T00:05:47Z)",
-      "sha": "8b65324",
-      "date": "2026-12-06T00:05:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8b65324d7a718fd04b1bfb5009252decf98882ea"
     },
     {
       "type": "commit",
@@ -852,15 +861,6 @@
       "sha": "ebab70b",
       "date": "2026-12-05T00:24:22Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ebab70b191cb87ba8aaf56f19a5d2242fd62abcc"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🖼️ 2026-12-05 미래예측 그림책",
-      "sha": "116076d",
-      "date": "2026-12-05T00:06:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/116076d8d18c7092de4fa6ad995492de45db19d5"
     },
     {
       "type": "pr",
