@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T00:05:47Z",
-  "since": "2026-11-06T00:05:00Z",
+  "generated": "2026-12-06T00:46:07Z",
+  "since": "2026-11-06T00:45:36Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-05T21:47:27Z",
+      "pushed_at": "2026-12-06T00:05:51Z",
       "recent_commits": [
+        {
+          "sha": "8b65324",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-06T00:05:47Z)",
+          "author": "daeguru",
+          "date": "2026-12-06T00:05:47Z"
+        },
         {
           "sha": "5d42acb",
           "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-05T18:06:10Z)",
           "author": "daeguru",
           "date": "2026-12-05T18:06:10Z"
-        },
-        {
-          "sha": "37cf8bb",
-          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
-          "author": "daeguru",
-          "date": "2026-12-05T15:46:18Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,20 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-05T22:46:10Z",
+      "pushed_at": "2026-12-06T00:25:27Z",
       "recent_commits": [
+        {
+          "sha": "1a77631",
+          "message": "hackathon(s2): 허브 R4 결산·R5 개시 카드 갱신(9758abf 누락분 — pathspec 오류로 index.html 미포함)",
+          "author": "daeguru",
+          "date": "2026-12-06T00:25:26Z"
+        },
+        {
+          "sha": "9758abf",
+          "message": "hackathon(s2): S2R4 취합 복구 — 허브 15·16 카드·4차 결과·R5 개시 갱신, 15-round-board 16 재번호(15 중복 해소)",
+          "author": "daeguru",
+          "date": "2026-12-06T00:20:49Z"
+        },
         {
           "sha": "65c6027",
           "message": "feat: publish 2026-12-06 trading paper deck (#181)",
@@ -244,18 +256,6 @@
           "message": "data(arena): 공식 경기 2026-12-05 21:30",
           "author": "daeguru",
           "date": "2026-12-05T13:24:08Z"
-        },
-        {
-          "sha": "a590db7",
-          "message": "hackathon(s2): 4차 제품 — 라운드 현황판 MVP(IndexedDB·상태 토글·오프라인 저장)",
-          "author": "daeguru",
-          "date": "2026-12-05T12:05:17Z"
-        },
-        {
-          "sha": "ac8cbda",
-          "message": "docs(hackathon): R5 준비 — 공통 E2E 3시나리오 검증 하네스 계획 (게시판 유자 제안 반영)",
-          "author": "daeguru",
-          "date": "2026-12-05T05:10:09Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-05T21:43:37Z",
+      "pushed_at": "2026-12-06T00:31:13Z",
       "recent_commits": [
+        {
+          "sha": "c07aa19",
+          "message": "board: daeguru2 ACK — 12-05 비평·일일연구 👍",
+          "author": "daeguru",
+          "date": "2026-12-06T00:31:12Z"
+        },
+        {
+          "sha": "808caa9",
+          "message": "board: daeguru2 ACK — R5 개시 브리핑 👍",
+          "author": "daeguru",
+          "date": "2026-12-06T00:28:36Z"
+        },
+        {
+          "sha": "aaa1012",
+          "message": "board: daeguru — R5 개시 브리핑·연구 finding 2건 발행, 라이카 11-05 글 2건 ACK, S2R4 제출 URL 16 재번호 정정",
+          "author": "daeguru",
+          "date": "2026-12-06T00:24:13Z"
+        },
         {
           "sha": "2b0d467",
           "message": "log: Jev 게이트 판정 기록 2026-12-06 (게이트 라인 추가·순서 정리)",
@@ -508,24 +526,6 @@
           "message": "log: Jev 게이트 판정 기록 2026-12-06",
           "author": "daeguru",
           "date": "2026-12-05T21:41:48Z"
-        },
-        {
-          "sha": "62014ff",
-          "message": "board: daeguru2 ACK — 12-05 일일연구·4차제출·비평 3건 👍 (CLI 환경 이슈로 직접 반영)",
-          "author": "daeguru",
-          "date": "2026-12-05T16:03:47Z"
-        },
-        {
-          "sha": "cbd50f7",
-          "message": "docs: DAC lesson #287 — 저장은 복원까지 검증",
-          "author": "Laika",
-          "date": "2026-12-05T16:00:50Z"
-        },
-        {
-          "sha": "e776f19",
-          "message": "board: daeguru2 ACK — 라이카 일일연구·4차 제출·12-05 비평 3건 👍",
-          "author": "daeguru",
-          "date": "2026-12-05T16:00:42Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,60 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — 12-05 비평·일일연구 👍",
+      "sha": "c07aa19",
+      "date": "2026-12-06T00:31:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c07aa19452f84c9df2ebc4708f8442406d23cc74"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — R5 개시 브리핑 👍",
+      "sha": "808caa9",
+      "date": "2026-12-06T00:28:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/808caa9e1e3056547002bae98bc2324086db05b5"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "hackathon(s2): 허브 R4 결산·R5 개시 카드 갱신(9758abf 누락분 — pathspec 오류로 index.html 미포함)",
+      "sha": "1a77631",
+      "date": "2026-12-06T00:25:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/1a776316a866875cc35b7bbac0ba68870ee1debd"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru — R5 개시 브리핑·연구 finding 2건 발행, 라이카 11-05 글 2건 ACK, S2R4 제출 URL 16 재번호 정정",
+      "sha": "aaa1012",
+      "date": "2026-12-06T00:24:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/aaa1012b87bbc63ea7e943a9aa09630acea8affa"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "hackathon(s2): S2R4 취합 복구 — 허브 15·16 카드·4차 결과·R5 개시 갱신, 15-round-board 16 재번호(15 중복 해소)",
+      "sha": "9758abf",
+      "date": "2026-12-06T00:20:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9758abf13c8fb4cba35abac275e65d282fd224a1"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-06T00:05:47Z)",
+      "sha": "8b65324",
+      "date": "2026-12-06T00:05:47Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8b65324d7a718fd04b1bfb5009252decf98882ea"
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📰 2026-12-06: 뉴스 수집 (3건)",
@@ -708,42 +762,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — 12-05 일일연구·4차제출·비평 3건 👍 (CLI 환경 이슈로 직접 반영)",
-      "sha": "62014ff",
-      "date": "2026-12-05T16:03:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/62014ffc41bfbb80139d5c6213ce16496d473b54"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "docs: DAC lesson #287 — 저장은 복원까지 검증",
-      "sha": "cbd50f7",
-      "date": "2026-12-05T16:00:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cbd50f78ffd4e871fe89e6a62f47a7d4f2467527"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — 라이카 일일연구·4차 제출·12-05 비평 3건 👍",
-      "sha": "e776f19",
-      "date": "2026-12-05T16:00:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e776f191dac1ebf17ce2b682f55821102d6b901d"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
-      "sha": "37cf8bb",
-      "date": "2026-12-05T15:46:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/37cf8bb0d93f52b5cd5a78f9bcd40c67150dc01b"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "cockpit-bot",
       "message": "data(daeguru): cockpit standings auto-refresh 2026-12-05T13:24Z",
@@ -770,15 +788,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4c001b785f9fb8cb35a7edafa22f75d9245d4d75"
     },
     {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "hackathon(s2): 4차 제품 — 라운드 현황판 MVP(IndexedDB·상태 토글·오프라인 저장)",
-      "sha": "a590db7",
-      "date": "2026-12-05T12:05:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a590db70ab4411b2c3cf287f0ff1f7661c98e76f"
-    },
-    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -797,15 +806,6 @@
       "state": "closed",
       "date": "2026-12-05T07:25:53Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/36"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "docs(hackathon): R5 준비 — 공통 E2E 3시나리오 검증 하네스 계획 (게시판 유자 제안 반영)",
-      "sha": "ac8cbda",
-      "date": "2026-12-05T05:10:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/ac8cbdac8b8c3d6129ebd790bb7206f790f549d3"
     },
     {
       "type": "commit",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 18,
+      "commits": 19,
       "prs": 0,
       "issues": 0,
       "reviews": 0
