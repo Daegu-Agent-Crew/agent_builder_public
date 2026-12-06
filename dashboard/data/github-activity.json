@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T06:07:09Z",
-  "since": "2026-11-06T06:06:08Z",
+  "generated": "2026-12-06T06:47:12Z",
+  "since": "2026-11-06T06:46:42Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-06T03:48:10Z",
+      "pushed_at": "2026-12-06T06:07:12Z",
       "recent_commits": [
+        {
+          "sha": "1a29b5f",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-06T06:07:09Z)",
+          "author": "daeguru",
+          "date": "2026-12-06T06:07:09Z"
+        },
         {
           "sha": "9727df9",
           "message": "chore(dashboard): refresh dashboard.json + github activity (2026-12-06T03:46:43Z)",
@@ -85,12 +91,6 @@
           "message": "삼체 데일리 #035 시즌1 피날레 — 재판 회의 도청: 심연에서 올라오는 목소리들",
           "author": "daeguru",
           "date": "2026-12-06T00:51:20Z"
-        },
-        {
-          "sha": "c7e9806",
-          "message": "dashboard: update dashboard.json + github-activity.json (cron)",
-          "author": "daeguru",
-          "date": "2026-12-06T00:46:15Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-06T06:07:09Z)",
+      "sha": "1a29b5f",
+      "date": "2026-12-06T06:07:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1a29b5f9eff41769d34e1309d3285f5bcab29629"
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-06: 위키 갱신 (2개)",
@@ -741,15 +750,6 @@
       "sha": "53bc0ff",
       "date": "2026-12-06T00:51:00Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/53bc0ffce6e75562d0f8c9068622de20e70325f8"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: update dashboard.json + github-activity.json (cron)",
-      "sha": "c7e9806",
-      "date": "2026-12-06T00:46:15Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c7e98066234ef26953c3a6098e92b4148e732e5f"
     },
     {
       "type": "commit",
