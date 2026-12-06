@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T21:46:30Z",
-  "since": "2026-11-05T21:46:02Z",
+  "generated": "2026-12-06T00:05:47Z",
+  "since": "2026-11-06T00:05:00Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-05T21:09:11Z",
+      "pushed_at": "2026-12-05T21:47:27Z",
       "recent_commits": [
+        {
+          "sha": "5d42acb",
+          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
+          "author": "daeguru",
+          "date": "2026-12-05T21:47:26Z"
+        },
         {
           "sha": "d6e139f",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-05T21:09:08Z)",
@@ -85,12 +91,6 @@
           "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
           "author": "daeguru",
           "date": "2026-12-05T15:46:18Z"
-        },
-        {
-          "sha": "f3b3fdb",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-05T15:07:03Z)",
-          "author": "daeguru",
-          "date": "2026-12-05T15:07:03Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-05T12:56:29Z",
+      "pushed_at": "2026-12-05T23:25:34Z",
       "recent_commits": [
+        {
+          "sha": "c4b1482",
+          "message": "📰 2026-12-06: 뉴스 수집 (3건)",
+          "author": "Renover",
+          "date": "2026-12-05T23:25:24Z"
+        },
         {
           "sha": "4c001b7",
           "message": "📰 2026-12-05: 저녁 브리핑 보관",
@@ -152,12 +158,6 @@
           "message": "🖼️ 2026-12-05 미래예측 그림책",
           "author": "Renover",
           "date": "2026-12-05T00:06:14Z"
-        },
-        {
-          "sha": "54c40fc",
-          "message": "🖼️ 2026-12-05 AI 뉴스 그림책",
-          "author": "Renover",
-          "date": "2026-12-04T23:51:43Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,14 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-05T13:24:19Z",
+      "pushed_at": "2026-12-05T22:46:10Z",
       "recent_commits": [
+        {
+          "sha": "65c6027",
+          "message": "feat: publish 2026-12-06 trading paper deck (#181)",
+          "author": "sfex11",
+          "date": "2026-12-05T22:46:07Z"
+        },
         {
           "sha": "3f54052",
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-05T13:24Z",
@@ -250,15 +256,17 @@
           "message": "docs(hackathon): R5 준비 — 공통 E2E 3시나리오 검증 하네스 계획 (게시판 유자 제안 반영)",
           "author": "daeguru",
           "date": "2026-12-05T05:10:09Z"
-        },
-        {
-          "sha": "db181a1",
-          "message": "feat(research): add 2026-12-05 auto-trading paper deck (#179)",
-          "author": "sfex11",
-          "date": "2026-12-04T22:45:21Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 181,
+          "title": "feat: 2026-12-06 자동매매 논문 발표·만화",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-05T22:46:11Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/181"
+        },
         {
           "number": 179,
           "title": "2026-12-05 자동매매 논문 발표·6컷 만화",
@@ -274,14 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-03T16:15:25Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/178"
-        },
-        {
-          "number": 177,
-          "title": "feat: 관람 우선 이야기 시제품 및 최근 요구사항 진행 기록",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-03T09:02:43Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/177"
         }
       ]
     },
@@ -626,6 +626,43 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-06: 뉴스 수집 (3건)",
+      "sha": "c4b1482",
+      "date": "2026-12-05T23:25:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c4b1482b9f866a2c1b08fc45c0ba4f0fcb5e8897"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat: 2026-12-06 자동매매 논문 발표·만화",
+      "number": 181,
+      "state": "closed",
+      "date": "2026-12-05T22:46:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/181"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat: publish 2026-12-06 trading paper deck (#181)",
+      "sha": "65c6027",
+      "date": "2026-12-05T22:46:07Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/65c602716e05928f9ec20c7199880c4c5bd3fc42"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
+      "sha": "5d42acb",
+      "date": "2026-12-05T21:47:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5d42acb6257cf7adbb7eba2cf861591a1e3f58aa"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "log: Jev 게이트 판정 기록 2026-12-06 (게이트 라인 추가·순서 정리)",
@@ -704,15 +741,6 @@
       "sha": "37cf8bb",
       "date": "2026-12-05T15:46:18Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/37cf8bb0d93f52b5cd5a78f9bcd40c67150dc01b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-05T15:07:03Z)",
-      "sha": "f3b3fdb",
-      "date": "2026-12-05T15:07:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f3b3fdb2ac9584d1baf3769b5ddb1a36ddaf00da"
     },
     {
       "type": "commit",
@@ -816,15 +844,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/116076d8d18c7092de4fa6ad995492de45db19d5"
     },
     {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🖼️ 2026-12-05 AI 뉴스 그림책",
-      "sha": "54c40fc",
-      "date": "2026-12-04T23:51:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/54c40fc969c706baf6bcd5af9e4c56a4bbbcaa57"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -833,15 +852,6 @@
       "state": "closed",
       "date": "2026-12-04T22:45:24Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/179"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(research): add 2026-12-05 auto-trading paper deck (#179)",
-      "sha": "db181a1",
-      "date": "2026-12-04T22:45:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/db181a13a19a5af23fb6e47e59aabff23dfebd51"
     },
     {
       "type": "commit",
@@ -870,16 +880,6 @@
       "state": "closed",
       "date": "2026-12-03T16:15:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/178"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: 관람 우선 이야기 시제품 및 최근 요구사항 진행 기록",
-      "number": 177,
-      "state": "open",
-      "date": "2026-12-03T09:02:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/177"
     },
     {
       "type": "commit",
