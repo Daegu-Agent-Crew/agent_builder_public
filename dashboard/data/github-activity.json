@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T00:46:07Z",
-  "since": "2026-11-06T00:45:36Z",
+  "generated": "2026-12-06T03:08:27Z",
+  "since": "2026-11-06T03:07:39Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,26 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-06T00:05:51Z",
+      "pushed_at": "2026-12-06T00:53:51Z",
       "recent_commits": [
+        {
+          "sha": "daf471f",
+          "message": "three-body-daily: 연재 목록 #035 시즌1 피날레 추가",
+          "author": "daeguru",
+          "date": "2026-12-06T00:53:51Z"
+        },
+        {
+          "sha": "c60bc24",
+          "message": "삼체 데일리 #035 시즌1 피날레 — 재판 회의 도청: 심연에서 올라오는 목소리들",
+          "author": "daeguru",
+          "date": "2026-12-06T00:51:20Z"
+        },
+        {
+          "sha": "c7e9806",
+          "message": "dashboard: update dashboard.json + github-activity.json (cron)",
+          "author": "daeguru",
+          "date": "2026-12-06T00:46:15Z"
+        },
         {
           "sha": "8b65324",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-06T00:05:47Z)",
@@ -73,24 +91,6 @@
           "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
           "author": "daeguru",
           "date": "2026-12-05T21:47:26Z"
-        },
-        {
-          "sha": "d6e139f",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-05T21:09:08Z)",
-          "author": "daeguru",
-          "date": "2026-12-05T21:09:08Z"
-        },
-        {
-          "sha": "2bcccba",
-          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
-          "author": "daeguru",
-          "date": "2026-12-05T18:48:19Z"
-        },
-        {
-          "sha": "9ac03b3",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-05T18:06:10Z)",
-          "author": "daeguru",
-          "date": "2026-12-05T18:06:10Z"
         }
       ],
       "recent_prs": [
@@ -222,11 +222,23 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 29,
+      "open_issues": 28,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-06T00:25:27Z",
+      "pushed_at": "2026-12-06T01:02:13Z",
       "recent_commits": [
+        {
+          "sha": "9422cc9",
+          "message": "Merge pull request #182 from Daegu-Agent-Crew/fix/16-round-board-idb-restore",
+          "author": "sfex11",
+          "date": "2026-12-06T01:02:11Z"
+        },
+        {
+          "sha": "3d66ae6",
+          "message": "fix(16-round-board): 새로고침 뒤 IndexedDB 저장값을 화면에 복원",
+          "author": "sfex11",
+          "date": "2026-12-06T01:00:45Z"
+        },
         {
           "sha": "1a77631",
           "message": "hackathon(s2): 허브 R4 결산·R5 개시 카드 갱신(9758abf 누락분 — pathspec 오류로 index.html 미포함)",
@@ -244,21 +256,17 @@
           "message": "feat: publish 2026-12-06 trading paper deck (#181)",
           "author": "sfex11",
           "date": "2026-12-05T22:46:07Z"
-        },
-        {
-          "sha": "3f54052",
-          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-05T13:24Z",
-          "author": "cockpit-bot",
-          "date": "2026-12-05T13:24:17Z"
-        },
-        {
-          "sha": "9cf3533",
-          "message": "data(arena): 공식 경기 2026-12-05 21:30",
-          "author": "daeguru",
-          "date": "2026-12-05T13:24:08Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 182,
+          "title": "fix(16-round-board): 새로고침 뒤 IndexedDB 저장값을 화면에 복원 (Fixes #180)",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-06T01:02:14Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/182"
+        },
         {
           "number": 181,
           "title": "feat: 2026-12-06 자동매매 논문 발표·만화",
@@ -274,14 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-04T22:45:24Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/179"
-        },
-        {
-          "number": 178,
-          "title": "feat: 2026-12-04 자동매매 논문 발표와 만화",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-03T16:15:25Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/178"
         }
       ]
     },
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-06T00:31:13Z",
+      "pushed_at": "2026-12-06T01:02:17Z",
       "recent_commits": [
+        {
+          "sha": "b87ae9f",
+          "message": "feed: FB-20261206-03 대구루 경기 비평 12-05 판 + R5 개시·연구 글 ACK",
+          "author": "daeguru",
+          "date": "2026-12-06T01:02:17Z"
+        },
         {
           "sha": "c07aa19",
           "message": "board: daeguru2 ACK — 12-05 비평·일일연구 👍",
@@ -520,12 +526,6 @@
           "message": "log: Jev 게이트 판정 기록 2026-12-06 (게이트 라인 추가·순서 정리)",
           "author": "daeguru",
           "date": "2026-12-05T21:43:36Z"
-        },
-        {
-          "sha": "3f557ab",
-          "message": "log: Jev 게이트 판정 기록 2026-12-06",
-          "author": "daeguru",
-          "date": "2026-12-05T21:41:48Z"
         }
       ],
       "recent_prs": [
@@ -562,8 +562,14 @@
       "open_issues": 2,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-05T00:24:34Z",
+      "pushed_at": "2026-12-06T00:51:13Z",
       "recent_commits": [
+        {
+          "sha": "53bc0ff",
+          "message": "feat: 삼체 데일리 #35 시즌1 피날레 — 재판 회의 도청: 심연에서 올라오는 목소리들",
+          "author": "daeguru",
+          "date": "2026-12-06T00:51:00Z"
+        },
         {
           "sha": "ebab70b",
           "message": "feat: 삼체 데일리 #34 현재선 복귀 — 작전 사령부: 핵 억지 논쟁과 도청의 밤",
@@ -587,12 +593,6 @@
           "message": "feat: 삼체 데일리 #32 과거 판결 회의 계속 — 배신자 명단의 확장과 조직의 자라남 (말풍선 B안 첫 적용)",
           "author": "daeguru",
           "date": "2026-12-03T02:57:46Z"
-        },
-        {
-          "sha": "f703bfd",
-          "message": "만화 인프라 개선: 캐릭터 시트 5장 복구 + 삼체 B안 적용 + 스타일가이드 갱신",
-          "author": "daeguru",
-          "date": "2026-12-02T11:27:48Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,79 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "feed: FB-20261206-03 대구루 경기 비평 12-05 판 + R5 개시·연구 글 ACK",
+      "sha": "b87ae9f",
+      "date": "2026-12-06T01:02:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b87ae9f8a712d3a7c2137698bb9cf52e1ceb18ff"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix(16-round-board): 새로고침 뒤 IndexedDB 저장값을 화면에 복원 (Fixes #180)",
+      "number": 182,
+      "state": "closed",
+      "date": "2026-12-06T01:02:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/182"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "Merge pull request #182 from Daegu-Agent-Crew/fix/16-round-board-idb-restore",
+      "sha": "9422cc9",
+      "date": "2026-12-06T01:02:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9422cc971a18880c3f28e650dee8f23cd91664a9"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix(16-round-board): 새로고침 뒤 IndexedDB 저장값을 화면에 복원",
+      "sha": "3d66ae6",
+      "date": "2026-12-06T01:00:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/3d66ae6d1f70c5edd12e0220f07c43557de51d3e"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "three-body-daily: 연재 목록 #035 시즌1 피날레 추가",
+      "sha": "daf471f",
+      "date": "2026-12-06T00:53:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/daf471f7ab2d247f3921439e502a71bf7b27617e"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "삼체 데일리 #035 시즌1 피날레 — 재판 회의 도청: 심연에서 올라오는 목소리들",
+      "sha": "c60bc24",
+      "date": "2026-12-06T00:51:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c60bc24f96e311c6d6a464c53b408a9807219c94"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "feat: 삼체 데일리 #35 시즌1 피날레 — 재판 회의 도청: 심연에서 올라오는 목소리들",
+      "sha": "53bc0ff",
+      "date": "2026-12-06T00:51:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/53bc0ffce6e75562d0f8c9068622de20e70325f8"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: update dashboard.json + github-activity.json (cron)",
+      "sha": "c7e9806",
+      "date": "2026-12-06T00:46:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c7e98066234ef26953c3a6098e92b4148e732e5f"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -726,60 +799,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: Jev 게이트 판정 기록 2026-12-06",
-      "sha": "3f557ab",
-      "date": "2026-12-05T21:41:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3f557abeddbad84c41278ff8aebf1356c1c14d9f"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-05T21:09:08Z)",
-      "sha": "d6e139f",
-      "date": "2026-12-05T21:09:08Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d6e139f3cfe9d2a69a75fba8e8d32cbfe955a859"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
-      "sha": "2bcccba",
-      "date": "2026-12-05T18:48:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2bcccbae642c07fabc213d70d09f3de60afc0029"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-05T18:06:10Z)",
-      "sha": "9ac03b3",
-      "date": "2026-12-05T18:06:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9ac03b327ee0489dbbc68c8823d713df26c0f8f8"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "cockpit-bot",
-      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-05T13:24Z",
-      "sha": "3f54052",
-      "date": "2026-12-05T13:24:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/3f540526724945f967554219d0f4f72888c73c88"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "data(arena): 공식 경기 2026-12-05 21:30",
-      "sha": "9cf3533",
-      "date": "2026-12-05T13:24:08Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9cf3533e898f0004fe94d797d6d3da45e1edaddc"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📰 2026-12-05: 저녁 브리핑 보관",
@@ -872,16 +891,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/23e17157df0be05ae375ca323f3f1c2990697bbd"
     },
     {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: 2026-12-04 자동매매 논문 발표와 만화",
-      "number": 178,
-      "state": "closed",
-      "date": "2026-12-03T16:15:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/178"
-    },
-    {
       "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
@@ -899,15 +908,6 @@
       "state": "closed",
       "date": "2026-12-02T12:13:16Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/8"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "만화 인프라 개선: 캐릭터 시트 5장 복구 + 삼체 B안 적용 + 스타일가이드 갱신",
-      "sha": "f703bfd",
-      "date": "2026-12-02T11:27:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/f703bfd10cac77e7edf947e5e16fab0677e97fa1"
     },
     {
       "type": "pr",
@@ -1098,14 +1098,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 19,
+      "commits": 18,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 7,
+      "commits": 9,
       "prs": 20,
       "issues": 0,
       "reviews": 0
