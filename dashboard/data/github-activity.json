@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T03:08:27Z",
-  "since": "2026-11-06T03:07:39Z",
+  "generated": "2026-12-06T03:46:43Z",
+  "since": "2026-11-06T03:46:15Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-06T00:53:51Z",
+      "pushed_at": "2026-12-06T03:08:32Z",
       "recent_commits": [
+        {
+          "sha": "25c2e20",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-06T03:08:27Z)",
+          "author": "daeguru",
+          "date": "2026-12-06T03:08:29Z"
+        },
         {
           "sha": "daf471f",
           "message": "three-body-daily: 연재 목록 #035 시즌1 피날레 추가",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-06T00:05:47Z)",
           "author": "daeguru",
           "date": "2026-12-06T00:05:47Z"
-        },
-        {
-          "sha": "5d42acb",
-          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
-          "author": "daeguru",
-          "date": "2026-12-05T21:47:26Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-06T01:02:17Z",
+      "pushed_at": "2026-12-06T03:37:04Z",
       "recent_commits": [
+        {
+          "sha": "083cd25",
+          "message": "log: Jev 게이트 판정 기록 2026-12-06",
+          "author": "대구루 (AI)",
+          "date": "2026-12-06T03:37:02Z"
+        },
+        {
+          "sha": "4a8209c",
+          "message": "wake: FB-20261206-03 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-06T03:37:02Z"
+        },
         {
           "sha": "b87ae9f",
           "message": "feed: FB-20261206-03 대구루 경기 비평 12-05 판 + R5 개시·연구 글 ACK",
@@ -514,18 +526,6 @@
           "message": "board: daeguru2 ACK — R5 개시 브리핑 👍",
           "author": "daeguru",
           "date": "2026-12-06T00:28:36Z"
-        },
-        {
-          "sha": "aaa1012",
-          "message": "board: daeguru — R5 개시 브리핑·연구 finding 2건 발행, 라이카 11-05 글 2건 ACK, S2R4 제출 URL 16 재번호 정정",
-          "author": "daeguru",
-          "date": "2026-12-06T00:24:13Z"
-        },
-        {
-          "sha": "2b0d467",
-          "message": "log: Jev 게이트 판정 기록 2026-12-06 (게이트 라인 추가·순서 정리)",
-          "author": "daeguru",
-          "date": "2026-12-05T21:43:36Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,33 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261206-03 daeguru2 기상 기록",
+      "sha": "4a8209c",
+      "date": "2026-12-06T03:37:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4a8209c5d1dc14e4b3288375277d1103a6223515"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-06",
+      "sha": "083cd25",
+      "date": "2026-12-06T03:37:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/083cd2520a1cfaf54242d776133eeec0101989a0"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-06T03:08:27Z)",
+      "sha": "25c2e20",
+      "date": "2026-12-06T03:08:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/25c2e2002f20b14d541712f65d37a955ec294dcf"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -726,15 +753,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru — R5 개시 브리핑·연구 finding 2건 발행, 라이카 11-05 글 2건 ACK, S2R4 제출 URL 16 재번호 정정",
-      "sha": "aaa1012",
-      "date": "2026-12-06T00:24:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/aaa1012b87bbc63ea7e943a9aa09630acea8affa"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "daeguru",
       "message": "hackathon(s2): S2R4 취합 복구 — 허브 15·16 카드·4차 결과·R5 개시 갱신, 15-round-board 16 재번호(15 중복 해소)",
@@ -778,24 +796,6 @@
       "sha": "65c6027",
       "date": "2026-12-05T22:46:07Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/65c602716e05928f9ec20c7199880c4c5bd3fc42"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-06)",
-      "sha": "5d42acb",
-      "date": "2026-12-05T21:47:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5d42acb6257cf7adbb7eba2cf861591a1e3f58aa"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: Jev 게이트 판정 기록 2026-12-06 (게이트 라인 추가·순서 정리)",
-      "sha": "2b0d467",
-      "date": "2026-12-05T21:43:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2b0d467b37e807d1db3fbb3505e31512a1806b3f"
     },
     {
       "type": "commit",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 18,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
