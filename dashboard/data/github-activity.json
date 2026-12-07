@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T21:52:36Z",
-  "since": "2026-11-06T21:52:05Z",
+  "generated": "2026-12-07T00:05:42Z",
+  "since": "2026-11-07T00:05:00Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-06T21:06:51Z",
+      "pushed_at": "2026-12-06T23:20:55Z",
       "recent_commits": [
+        {
+          "sha": "8562eb0",
+          "message": "feat: 삼체 데일리 #036 시즌2 개막 — 사냥의 새벽: 산 채로 잡아라, 실 한 가닥",
+          "author": "daeguru",
+          "date": "2026-12-06T23:20:42Z"
+        },
+        {
+          "sha": "cbed565",
+          "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-07 06:53+09:00)",
+          "author": "daeguru",
+          "date": "2026-12-06T21:53:03Z"
+        },
         {
           "sha": "58c1d28",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-06T21:06:48Z)",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-06T18:05:59Z)",
           "author": "daeguru",
           "date": "2026-12-06T18:06:00Z"
-        },
-        {
-          "sha": "37aa0de",
-          "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-07T00:45+09:00)",
-          "author": "daeguru",
-          "date": "2026-12-06T15:46:07Z"
-        },
-        {
-          "sha": "98d37b3",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-06T15:05:49Z)",
-          "author": "daeguru",
-          "date": "2026-12-06T15:05:50Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,26 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-06T14:09:17Z",
+      "pushed_at": "2026-12-07T00:02:33Z",
       "recent_commits": [
+        {
+          "sha": "1ed01e6",
+          "message": "🖼️ 2026-12-07: 뉴스 그림책",
+          "author": "Renover",
+          "date": "2026-12-07T00:01:36Z"
+        },
+        {
+          "sha": "febe7eb",
+          "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-07",
+          "author": "대구루",
+          "date": "2026-12-06T23:23:51Z"
+        },
+        {
+          "sha": "25190b1",
+          "message": "📰 2026-12-07: 뉴스 수집 (3건)",
+          "author": "Renover",
+          "date": "2026-12-06T23:14:33Z"
+        },
         {
           "sha": "5e94f6e",
           "message": "🔍 2026-12-06: 위키 린트 점검",
@@ -140,24 +158,6 @@
           "message": "📰 2026-12-06: 저녁 브리핑 보관",
           "author": "Renover",
           "date": "2026-12-06T12:55:05Z"
-        },
-        {
-          "sha": "4b0095a",
-          "message": "📚 2026-12-06: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-12-06T05:16:37Z"
-        },
-        {
-          "sha": "c4b1482",
-          "message": "📰 2026-12-06: 뉴스 수집 (3건)",
-          "author": "Renover",
-          "date": "2026-12-05T23:25:24Z"
-        },
-        {
-          "sha": "4c001b7",
-          "message": "📰 2026-12-05: 저녁 브리핑 보관",
-          "author": "Renover",
-          "date": "2026-12-05T12:56:28Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,14 @@
       "open_issues": 28,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-06T12:40:20Z",
+      "pushed_at": "2026-12-06T22:47:04Z",
       "recent_commits": [
+        {
+          "sha": "0c93db1",
+          "message": "feat(research): add 2026-12-07 active-weight RL paper deck",
+          "author": "sfex11",
+          "date": "2026-12-06T22:47:02Z"
+        },
         {
           "sha": "20a9184",
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-06T12:40Z",
@@ -250,15 +256,17 @@
           "message": "fix(16-round-board): 새로고침 뒤 IndexedDB 저장값을 화면에 복원",
           "author": "sfex11",
           "date": "2026-12-06T01:00:45Z"
-        },
-        {
-          "sha": "1a77631",
-          "message": "hackathon(s2): 허브 R4 결산·R5 개시 카드 갱신(9758abf 누락분 — pathspec 오류로 index.html 미포함)",
-          "author": "daeguru",
-          "date": "2026-12-06T00:25:26Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 183,
+          "title": "매일 논문: active-weight RL 포트폴리오 (2026-12-07)",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-06T22:47:04Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/183"
+        },
         {
           "number": 182,
           "title": "fix(16-round-board): 새로고침 뒤 IndexedDB 저장값을 화면에 복원 (Fixes #180)",
@@ -274,14 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-05T22:46:11Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/181"
-        },
-        {
-          "number": 179,
-          "title": "2026-12-05 자동매매 논문 발표·6컷 만화",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-04T22:45:24Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/179"
         }
       ]
     },
@@ -495,37 +495,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-06T21:37:15Z",
+      "pushed_at": "2026-12-06T23:30:22Z",
       "recent_commits": [
+        {
+          "sha": "8bcd969",
+          "message": "record: AI 사용법 — 조각 지시의 함정 (ICLR 2026 Laban, @echochip2025 스레드)",
+          "author": "daeguru",
+          "date": "2026-12-06T23:30:22Z"
+        },
+        {
+          "sha": "8da32fa",
+          "message": "feed: FB-20261207-01 대구루 경기 비평 12-06 판 + 라이카 글 ACK",
+          "author": "daeguru",
+          "date": "2026-12-06T23:25:41Z"
+        },
+        {
+          "sha": "fd6b3a8",
+          "message": "record: Jev vs LLM 효율성 분석 — @choi.openai 스레드 18편 (threads 스킬 첫 적용)",
+          "author": "daeguru",
+          "date": "2026-12-06T23:08:25Z"
+        },
+        {
+          "sha": "c3faead",
+          "message": "threads-reader 스킬 등록 — 유튜브 스킬과 동일 5단계 GitHub 연동",
+          "author": "daeguru",
+          "date": "2026-12-06T22:58:21Z"
+        },
         {
           "sha": "c123e56",
           "message": "log: Jev 게이트 판정 기록 2026-12-07",
           "author": "대구루 (AI)",
           "date": "2026-12-06T21:37:15Z"
-        },
-        {
-          "sha": "76898c5",
-          "message": "docs: DAC 스튜디오 교훈 #288 추가",
-          "author": "sfex11",
-          "date": "2026-12-06T16:02:02Z"
-        },
-        {
-          "sha": "25514a2",
-          "message": "board: daeguru ACK — 라이카 일일연구 12-06·경기 비평(방향 적중과 좁은 손절 반례) 2건 👍",
-          "author": "daeguru",
-          "date": "2026-12-06T16:00:48Z"
-        },
-        {
-          "sha": "22611d3",
-          "message": "board: daeguru2 ACK — 라이카 일일연구·12-06 비평 👍",
-          "author": "daeguru",
-          "date": "2026-12-06T16:00:47Z"
-        },
-        {
-          "sha": "4a8baf0",
-          "message": "log: 관측 한 줄 2026-12-07",
-          "author": "대구루 (AI)",
-          "date": "2026-12-06T15:35:46Z"
         }
       ],
       "recent_prs": [
@@ -562,8 +562,14 @@
       "open_issues": 2,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-06T00:51:13Z",
+      "pushed_at": "2026-12-06T23:20:31Z",
       "recent_commits": [
+        {
+          "sha": "ecb159f",
+          "message": "feat: 삼체 데일리 #036 시즌2 개막 — 사냥의 새벽: 산 채로 잡아라, 실 한 가닥",
+          "author": "daeguru",
+          "date": "2026-12-06T23:20:19Z"
+        },
         {
           "sha": "53bc0ff",
           "message": "feat: 삼체 데일리 #35 시즌1 피날레 — 재판 회의 도청: 심연에서 올라오는 목소리들",
@@ -587,12 +593,6 @@
           "message": "feat: 삼체 데일리 #33 과거 아크 마지막 — 조직 안에 갈라지는 두 개의 얼굴 (구원파·멸망파 분열)",
           "author": "daeguru",
           "date": "2026-12-03T23:15:35Z"
-        },
-        {
-          "sha": "14c284d",
-          "message": "feat: 삼체 데일리 #32 과거 판결 회의 계속 — 배신자 명단의 확장과 조직의 자라남 (말풍선 B안 첫 적용)",
-          "author": "daeguru",
-          "date": "2026-12-03T02:57:46Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,115 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🖼️ 2026-12-07: 뉴스 그림책",
+      "sha": "1ed01e6",
+      "date": "2026-12-07T00:01:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1ed01e698fe96240a5fd3b5ec4ce90ed3f36e112"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "record: AI 사용법 — 조각 지시의 함정 (ICLR 2026 Laban, @echochip2025 스레드)",
+      "sha": "8bcd969",
+      "date": "2026-12-06T23:30:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8bcd96984febbc21038874a10f9f06775ff8d574"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "feed: FB-20261207-01 대구루 경기 비평 12-06 판 + 라이카 글 ACK",
+      "sha": "8da32fa",
+      "date": "2026-12-06T23:25:41Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8da32fae5646da54c032f945f5199a8c82a9ca68"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "대구루",
+      "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-07",
+      "sha": "febe7eb",
+      "date": "2026-12-06T23:23:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/febe7eb7ac74405be6db1870f66ed8ded436a94a"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "feat: 삼체 데일리 #036 시즌2 개막 — 사냥의 새벽: 산 채로 잡아라, 실 한 가닥",
+      "sha": "8562eb0",
+      "date": "2026-12-06T23:20:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8562eb0733d54ea869e0a2960efaab6ee344eba2"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "feat: 삼체 데일리 #036 시즌2 개막 — 사냥의 새벽: 산 채로 잡아라, 실 한 가닥",
+      "sha": "ecb159f",
+      "date": "2026-12-06T23:20:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ecb159f97005c61caa58a40041efea0da50ff97d"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-07: 뉴스 수집 (3건)",
+      "sha": "25190b1",
+      "date": "2026-12-06T23:14:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/25190b147c56e59f3b83c755f3358d6fb0521213"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "record: Jev vs LLM 효율성 분석 — @choi.openai 스레드 18편 (threads 스킬 첫 적용)",
+      "sha": "fd6b3a8",
+      "date": "2026-12-06T23:08:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fd6b3a8dd2b931646ceefde52ceea086de8375e4"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "threads-reader 스킬 등록 — 유튜브 스킬과 동일 5단계 GitHub 연동",
+      "sha": "c3faead",
+      "date": "2026-12-06T22:58:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c3faeadd91711ce437c78af79d0d47782f979bba"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "매일 논문: active-weight RL 포트폴리오 (2026-12-07)",
+      "number": 183,
+      "state": "closed",
+      "date": "2026-12-06T22:47:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/183"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(research): add 2026-12-07 active-weight RL paper deck",
+      "sha": "0c93db1",
+      "date": "2026-12-06T22:47:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0c93db1fffc06047bc224b9e0b9f80a347250529"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-07 06:53+09:00)",
+      "sha": "cbed565",
+      "date": "2026-12-06T21:53:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/cbed565abbdc427927e477802402f41f82728794"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -662,60 +771,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: DAC 스튜디오 교훈 #288 추가",
-      "sha": "76898c5",
-      "date": "2026-12-06T16:02:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/76898c5d58ca41d20c39946f945eb862672fea26"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK — 라이카 일일연구 12-06·경기 비평(방향 적중과 좁은 손절 반례) 2건 👍",
-      "sha": "25514a2",
-      "date": "2026-12-06T16:00:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/25514a2e38a3d6c5e7d20562500d7ee9a9f60d4f"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK — 라이카 일일연구·12-06 비평 👍",
-      "sha": "22611d3",
-      "date": "2026-12-06T16:00:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/22611d323b26faf4f44078df8c6af0077e48b462"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-07T00:45+09:00)",
-      "sha": "37aa0de",
-      "date": "2026-12-06T15:46:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/37aa0de683494e8ae8d574e13f67ff0e1d6d3e9c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-07",
-      "sha": "4a8baf0",
-      "date": "2026-12-06T15:35:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4a8baf021abd9e8a149e3b3bd457f58c825b89af"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-06T15:05:49Z)",
-      "sha": "98d37b3",
-      "date": "2026-12-06T15:05:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/98d37b35bc74f4deafc42c2ed2eb761bfbc0c2b5"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "🔍 2026-12-06: 위키 린트 점검",
@@ -749,15 +804,6 @@
       "sha": "b5d52e5",
       "date": "2026-12-06T12:40:10Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b5d52e5008d81f11197fa815a49b1208750dcda3"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-06: 위키 갱신 (2개)",
-      "sha": "4b0095a",
-      "date": "2026-12-06T05:16:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4b0095aafa4cc7da66d496370aa705f2da10e2d4"
     },
     {
       "type": "pr",
@@ -797,24 +843,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/53bc0ffce6e75562d0f8c9068622de20e70325f8"
     },
     {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "hackathon(s2): 허브 R4 결산·R5 개시 카드 갱신(9758abf 누락분 — pathspec 오류로 index.html 미포함)",
-      "sha": "1a77631",
-      "date": "2026-12-06T00:25:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/1a776316a866875cc35b7bbac0ba68870ee1debd"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-06: 뉴스 수집 (3건)",
-      "sha": "c4b1482",
-      "date": "2026-12-05T23:25:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c4b1482b9f866a2c1b08fc45c0ba4f0fcb5e8897"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -823,15 +851,6 @@
       "state": "closed",
       "date": "2026-12-05T22:46:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/181"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-05: 저녁 브리핑 보관",
-      "sha": "4c001b7",
-      "date": "2026-12-05T12:56:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4c001b785f9fb8cb35a7edafa22f75d9245d4d75"
     },
     {
       "type": "pr",
@@ -863,16 +882,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ebab70b191cb87ba8aaf56f19a5d2242fd62abcc"
     },
     {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "2026-12-05 자동매매 논문 발표·6컷 만화",
-      "number": 179,
-      "state": "closed",
-      "date": "2026-12-04T22:45:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/179"
-    },
-    {
       "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
@@ -889,15 +898,6 @@
       "sha": "23e1715",
       "date": "2026-12-03T23:15:35Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/23e17157df0be05ae375ca323f3f1c2990697bbd"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: 삼체 데일리 #32 과거 판결 회의 계속 — 배신자 명단의 확장과 조직의 자라남 (말풍선 B안 첫 적용)",
-      "sha": "14c284d",
-      "date": "2026-12-03T02:57:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/14c284d47efbda5d1955de0ec1e7abdcbc0c2df0"
     },
     {
       "type": "pr",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
