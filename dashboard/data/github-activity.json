@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T18:05:52Z",
-  "since": "2026-11-07T18:04:59Z",
+  "generated": "2026-12-07T18:46:16Z",
+  "since": "2026-11-07T18:45:43Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-07T15:52:46Z",
+      "pushed_at": "2026-12-07T18:05:56Z",
       "recent_commits": [
+        {
+          "sha": "da8e7b9",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-07T18:05:52Z)",
+          "author": "daeguru",
+          "date": "2026-12-07T18:05:52Z"
+        },
         {
           "sha": "7edc01e",
           "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-07T15:52:45Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh dashboard.json + github-activity.json (auto)",
           "author": "daeguru",
           "date": "2026-12-07T09:47:37Z"
-        },
-        {
-          "sha": "a5d1e75",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-07T09:08:17Z)",
-          "author": "daeguru",
-          "date": "2026-12-07T09:08:17Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-07T18:05:52Z)",
+      "sha": "da8e7b9",
+      "date": "2026-12-07T18:05:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/da8e7b900e9f2e35efe22f6b636f635f29db144f"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "lesson: DAC #289 연속성은 다음 작품의 개막으로 증명한다",
@@ -731,15 +740,6 @@
       "sha": "0dfa08a",
       "date": "2026-12-07T09:47:37Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0dfa08aa98743722a2bb65f62d8308c002bdd092"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-07T09:08:17Z)",
-      "sha": "a5d1e75",
-      "date": "2026-12-07T09:08:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a5d1e75f911fa7cda1d5add2808f255df331b5db"
     },
     {
       "type": "commit",
