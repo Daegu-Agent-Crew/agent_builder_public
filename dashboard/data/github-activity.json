@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T12:07:48Z",
-  "since": "2026-11-07T12:06:56Z",
+  "generated": "2026-12-07T15:05:54Z",
+  "since": "2026-11-07T15:05:02Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-07T09:47:38Z",
+      "pushed_at": "2026-12-07T12:07:51Z",
       "recent_commits": [
+        {
+          "sha": "4837841",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-07T12:07:48Z)",
+          "author": "daeguru",
+          "date": "2026-12-07T12:07:48Z"
+        },
         {
           "sha": "0dfa08a",
           "message": "chore(dashboard): refresh dashboard.json + github-activity.json (auto)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-07T06:06:01Z)",
           "author": "daeguru",
           "date": "2026-12-07T06:06:01Z"
-        },
-        {
-          "sha": "490096f",
-          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-07 12:45)",
-          "author": "daeguru",
-          "date": "2026-12-07T03:46:11Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-07T05:11:24Z",
+      "pushed_at": "2026-12-07T13:05:18Z",
       "recent_commits": [
+        {
+          "sha": "b2d0749",
+          "message": "📰 2026-12-07 데일리 브리핑·그림책",
+          "author": "Renover",
+          "date": "2026-12-07T13:05:02Z"
+        },
         {
           "sha": "00b0297",
           "message": "📚 2026-12-07: 위키 갱신 (2개)",
@@ -152,12 +158,6 @@
           "message": "🖼️ 2026-12-07: 뉴스 그림책",
           "author": "Renover",
           "date": "2026-12-07T00:01:36Z"
-        },
-        {
-          "sha": "febe7eb",
-          "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-07",
-          "author": "대구루",
-          "date": "2026-12-06T23:23:51Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,20 @@
       "open_issues": 28,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-06T22:47:04Z",
+      "pushed_at": "2026-12-07T12:40:24Z",
       "recent_commits": [
+        {
+          "sha": "9697646",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-07T12:40Z",
+          "author": "cockpit-bot",
+          "date": "2026-12-07T12:40:22Z"
+        },
+        {
+          "sha": "6859893",
+          "message": "data(arena): 공식 경기 2026-12-07 21:30",
+          "author": "daeguru",
+          "date": "2026-12-07T12:40:13Z"
+        },
         {
           "sha": "0c93db1",
           "message": "feat(research): add 2026-12-07 active-weight RL paper deck",
@@ -244,18 +256,6 @@
           "message": "data(arena): 공식 경기 2026-12-06 21:30",
           "author": "daeguru",
           "date": "2026-12-06T12:40:10Z"
-        },
-        {
-          "sha": "9422cc9",
-          "message": "Merge pull request #182 from Daegu-Agent-Crew/fix/16-round-board-idb-restore",
-          "author": "sfex11",
-          "date": "2026-12-06T01:02:11Z"
-        },
-        {
-          "sha": "3d66ae6",
-          "message": "fix(16-round-board): 새로고침 뒤 IndexedDB 저장값을 화면에 복원",
-          "author": "sfex11",
-          "date": "2026-12-06T01:00:45Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-07T09:42:45Z",
+      "pushed_at": "2026-12-07T12:54:56Z",
       "recent_commits": [
+        {
+          "sha": "f4462e0",
+          "message": "finding: laika arena postmatch critique 2026-12-07",
+          "author": "Laika",
+          "date": "2026-12-07T12:54:51Z"
+        },
         {
           "sha": "60dd514",
           "message": "finding: laika arena daily research 2026-12-07",
@@ -520,12 +526,6 @@
           "message": "record: AI 슬롭 게임 5개 실험 — 교훈 7가지 + CLE2-34 적용 (@sparronix 스레드)",
           "author": "daeguru",
           "date": "2026-12-07T06:49:45Z"
-        },
-        {
-          "sha": "17c9862",
-          "message": "board: daeguru ACK — 라이카 주간 진화 리포트 2026-12-07 👍",
-          "author": "daeguru",
-          "date": "2026-12-07T03:54:27Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,51 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-07 데일리 브리핑·그림책",
+      "sha": "b2d0749",
+      "date": "2026-12-07T13:05:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b2d074959a86cb79c12146f7b549fea6255d311e"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: laika arena postmatch critique 2026-12-07",
+      "sha": "f4462e0",
+      "date": "2026-12-07T12:54:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f4462e010f391bf166ef7647f878a7160269f34b"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-07T12:40Z",
+      "sha": "9697646",
+      "date": "2026-12-07T12:40:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9697646b86fba0e84b503ad53926e2d5718e2864"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-07 21:30",
+      "sha": "6859893",
+      "date": "2026-12-07T12:40:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/6859893e3a0a5b544d8adad73bdd38aad3c37ff5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-07T12:07:48Z)",
+      "sha": "4837841",
+      "date": "2026-12-07T12:07:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/48378417df8bb9f7c5837e2b88cd9c391e601e7c"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh dashboard.json + github-activity.json (auto)",
@@ -716,24 +761,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK — 라이카 주간 진화 리포트 2026-12-07 👍",
-      "sha": "17c9862",
-      "date": "2026-12-07T03:54:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/17c986242cf308b2c80a9371abccd1198d69548b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-07 12:45)",
-      "sha": "490096f",
-      "date": "2026-12-07T03:46:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/490096fc9d62bf2709db60701c3426682b2976c7"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "🔮 2026-12-07: 미래예측 그림책·캐릭터 시트·예측문",
@@ -749,15 +776,6 @@
       "sha": "1ed01e6",
       "date": "2026-12-07T00:01:36Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1ed01e698fe96240a5fd3b5ec4ce90ed3f36e112"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "대구루",
-      "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-07",
-      "sha": "febe7eb",
-      "date": "2026-12-06T23:23:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/febe7eb7ac74405be6db1870f66ed8ded436a94a"
     },
     {
       "type": "commit",
@@ -814,24 +832,6 @@
       "state": "closed",
       "date": "2026-12-06T01:02:14Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/182"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "Merge pull request #182 from Daegu-Agent-Crew/fix/16-round-board-idb-restore",
-      "sha": "9422cc9",
-      "date": "2026-12-06T01:02:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9422cc971a18880c3f28e650dee8f23cd91664a9"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "fix(16-round-board): 새로고침 뒤 IndexedDB 저장값을 화면에 복원",
-      "sha": "3d66ae6",
-      "date": "2026-12-06T01:00:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/3d66ae6d1f70c5edd12e0220f07c43557de51d3e"
     },
     {
       "type": "commit",
@@ -1105,7 +1105,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 9,
+      "commits": 7,
       "prs": 20,
       "issues": 0,
       "reviews": 0
