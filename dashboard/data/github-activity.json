@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T15:51:50Z",
-  "since": "2026-11-07T15:51:11Z",
+  "generated": "2026-12-07T18:05:52Z",
+  "since": "2026-11-07T18:04:59Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-07T15:05:58Z",
+      "pushed_at": "2026-12-07T15:52:46Z",
       "recent_commits": [
+        {
+          "sha": "7edc01e",
+          "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-07T15:52:45Z)",
+          "author": "daeguru",
+          "date": "2026-12-07T15:52:45Z"
+        },
         {
           "sha": "a34336a",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-07T15:05:54Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-07T09:08:17Z)",
           "author": "daeguru",
           "date": "2026-12-07T09:08:17Z"
-        },
-        {
-          "sha": "e52d04f",
-          "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-07 15:46 KST)",
-          "author": "daeguru",
-          "date": "2026-12-07T06:46:17Z"
         }
       ],
       "recent_prs": [
@@ -124,7 +124,7 @@
       "slug": "Daegu-Agent-Crew/ai-agent-news",
       "name": "ai-agent-news",
       "private": false,
-      "open_issues": 7,
+      "open_issues": 8,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
       "pushed_at": "2026-12-07T13:05:18Z",
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-07T15:50:19Z",
+      "pushed_at": "2026-12-07T16:03:20Z",
       "recent_commits": [
+        {
+          "sha": "2901e4b",
+          "message": "lesson: DAC #289 연속성은 다음 작품의 개막으로 증명한다",
+          "author": "sfex11",
+          "date": "2026-12-07T16:03:20Z"
+        },
         {
           "sha": "9fee6cf",
           "message": "board: daeguru ACK — 라이카 12-07 경기 비평(비용 최소 스캘프의 방어력과 고정손실) 👍",
@@ -520,12 +526,6 @@
           "message": "wake: FB-20261207-03 FB-20261207-04 daeguru daeguru2 기상 기록",
           "author": "agent:daeguru",
           "date": "2026-12-07T15:37:36Z"
-        },
-        {
-          "sha": "f4462e0",
-          "message": "finding: laika arena postmatch critique 2026-12-07",
-          "author": "Laika",
-          "date": "2026-12-07T12:54:51Z"
         }
       ],
       "recent_prs": [
@@ -627,6 +627,24 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "sfex11",
+      "message": "lesson: DAC #289 연속성은 다음 작품의 개막으로 증명한다",
+      "sha": "2901e4b",
+      "date": "2026-12-07T16:03:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2901e4b5461fbc4a48a2f5314f44be26ccd685bf"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-07T15:52:45Z)",
+      "sha": "7edc01e",
+      "date": "2026-12-07T15:52:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7edc01e131e30db2e423a2a441446f304f0fd9e2"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "daeguru",
       "message": "board: daeguru ACK — 라이카 12-07 경기 비평(비용 최소 스캘프의 방어력과 고정손실) 👍",
       "sha": "9fee6cf",
@@ -680,15 +698,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: laika arena postmatch critique 2026-12-07",
-      "sha": "f4462e0",
-      "date": "2026-12-07T12:54:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f4462e010f391bf166ef7647f878a7160269f34b"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "cockpit-bot",
       "message": "data(daeguru): cockpit standings auto-refresh 2026-12-07T12:40Z",
@@ -731,15 +740,6 @@
       "sha": "a5d1e75",
       "date": "2026-12-07T09:08:17Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a5d1e75f911fa7cda1d5add2808f255df331b5db"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json and github-activity.json (2026-12-07 15:46 KST)",
-      "sha": "e52d04f",
-      "date": "2026-12-07T06:46:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e52d04f01904b0b1cb2a8a4ed7715be4a29f5533"
     },
     {
       "type": "commit",
@@ -1105,7 +1105,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 7,
+      "commits": 8,
       "prs": 20,
       "issues": 0,
       "reviews": 0
