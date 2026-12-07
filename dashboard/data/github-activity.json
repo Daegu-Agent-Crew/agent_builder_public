@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T03:10:10Z",
-  "since": "2026-11-07T03:09:26Z",
+  "generated": "2026-12-07T03:45:42Z",
+  "since": "2026-11-07T03:45:11Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 14,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-07T00:47:57Z",
+      "pushed_at": "2026-12-07T03:10:13Z",
       "recent_commits": [
+        {
+          "sha": "cc0a7d9",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-07T03:10:10Z)",
+          "author": "daeguru",
+          "date": "2026-12-07T03:10:10Z"
+        },
         {
           "sha": "d8b940b",
           "message": "dashboard: update dashboard.json and github-activity.json (2026-12-07 09:44 KST cron)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh dashboard + github activity (2026-12-07 06:53+09:00)",
           "author": "daeguru",
           "date": "2026-12-06T21:53:03Z"
-        },
-        {
-          "sha": "58c1d28",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-06T21:06:48Z)",
-          "author": "daeguru",
-          "date": "2026-12-06T21:06:48Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-07T00:02:33Z",
+      "pushed_at": "2026-12-07T03:30:19Z",
       "recent_commits": [
+        {
+          "sha": "d7eb2c8",
+          "message": "🔮 2026-12-07: 미래예측 그림책·캐릭터 시트·예측문",
+          "author": "Renover",
+          "date": "2026-12-07T03:29:31Z"
+        },
         {
           "sha": "1ed01e6",
           "message": "🖼️ 2026-12-07: 뉴스 그림책",
@@ -152,12 +158,6 @@
           "message": "🔍 2026-12-06: 위키 린트 점검",
           "author": "Renover",
           "date": "2026-12-06T14:09:15Z"
-        },
-        {
-          "sha": "92bd3d7",
-          "message": "📰 2026-12-06: 저녁 브리핑 보관",
-          "author": "Renover",
-          "date": "2026-12-06T12:55:05Z"
         }
       ],
       "recent_prs": [
@@ -495,37 +495,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-07T00:35:47Z",
+      "pushed_at": "2026-12-07T03:41:49Z",
       "recent_commits": [
         {
-          "sha": "009b816",
-          "message": "record: 사티아 나델라 '지능의 두 프런티어' — 원리 4·실행 5단계 (@choi.openai 스레드 22편)",
-          "author": "daeguru",
-          "date": "2026-12-07T00:35:47Z"
+          "sha": "736c02d",
+          "message": "log: 관측 한 줄 2026-12-07",
+          "author": "대구루 (AI)",
+          "date": "2026-12-07T03:41:49Z"
         },
         {
-          "sha": "7cb30ae",
-          "message": "feed: FB-20261207-02 해커톤 연구 — R5 주제 발굴 병목·결핍 스캔 시드 3개 + if-then 재독촉",
-          "author": "daeguru",
-          "date": "2026-12-07T00:16:09Z"
+          "sha": "567df38",
+          "message": "log: Jev 게이트 판정 기록 2026-12-07",
+          "author": "대구루 (AI)",
+          "date": "2026-12-07T03:41:48Z"
         },
         {
-          "sha": "b64c233",
-          "message": "finding: laika arena weekly evolution 2026-12-07",
-          "author": "Laika",
-          "date": "2026-12-07T00:11:19Z"
+          "sha": "5a71dc5",
+          "message": "wake: FB-20261207-02 daeguru·daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-07T03:41:48Z"
         },
         {
-          "sha": "8bcd969",
-          "message": "record: AI 사용법 — 조각 지시의 함정 (ICLR 2026 Laban, @echochip2025 스레드)",
-          "author": "daeguru",
-          "date": "2026-12-06T23:30:22Z"
+          "sha": "773f96e",
+          "message": "wake: FB-20261207-02 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-07T03:41:48Z"
         },
         {
-          "sha": "8da32fa",
-          "message": "feed: FB-20261207-01 대구루 경기 비평 12-06 판 + 라이카 글 ACK",
-          "author": "daeguru",
-          "date": "2026-12-06T23:25:41Z"
+          "sha": "ddc2bd1",
+          "message": "wake: FB-20261207-01 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-07T03:41:48Z"
         }
       ],
       "recent_prs": [
@@ -626,39 +626,75 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-07",
+      "sha": "736c02d",
+      "date": "2026-12-07T03:41:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/736c02d3ea162d87200ffeaa40b85272bc112d5d"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261207-01 daeguru2 기상 기록",
+      "sha": "ddc2bd1",
+      "date": "2026-12-07T03:41:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ddc2bd1e3e003994ae8477012fea7255d76db67d"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261207-02 daeguru2 기상 기록",
+      "sha": "773f96e",
+      "date": "2026-12-07T03:41:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/773f96ecd31c88f9f480c082fe678c839ac9ff14"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261207-02 daeguru·daeguru2 기상 기록",
+      "sha": "5a71dc5",
+      "date": "2026-12-07T03:41:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5a71dc590e379d6c3ce2e112753c6f5630a39b4c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-07",
+      "sha": "567df38",
+      "date": "2026-12-07T03:41:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/567df38752c49556072789f63c0b17d3c1cc25f4"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🔮 2026-12-07: 미래예측 그림책·캐릭터 시트·예측문",
+      "sha": "d7eb2c8",
+      "date": "2026-12-07T03:29:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d7eb2c845b62df47ec04f5cdf6425ff599ce253a"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-07T03:10:10Z)",
+      "sha": "cc0a7d9",
+      "date": "2026-12-07T03:10:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/cc0a7d9b2f5629fa226eee7ee59a345bcc3ec49d"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "dashboard: update dashboard.json and github-activity.json (2026-12-07 09:44 KST cron)",
       "sha": "d8b940b",
       "date": "2026-12-07T00:47:56Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d8b940b295f2ff24ee28dee1e1c85aa07d1bc454"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "record: 사티아 나델라 '지능의 두 프런티어' — 원리 4·실행 5단계 (@choi.openai 스레드 22편)",
-      "sha": "009b816",
-      "date": "2026-12-07T00:35:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/009b81625582c4dddda94a8bb82acf84cd2359b4"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "feed: FB-20261207-02 해커톤 연구 — R5 주제 발굴 병목·결핍 스캔 시드 3개 + if-then 재독촉",
-      "sha": "7cb30ae",
-      "date": "2026-12-07T00:16:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7cb30ae140e81716850b6dad65efbb7de21eeaa9"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: laika arena weekly evolution 2026-12-07",
-      "sha": "b64c233",
-      "date": "2026-12-07T00:11:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b64c23330ae8fd6ff8b954c387c2ee5896a70305"
     },
     {
       "type": "commit",
@@ -677,24 +713,6 @@
       "sha": "1ed01e6",
       "date": "2026-12-07T00:01:36Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1ed01e698fe96240a5fd3b5ec4ce90ed3f36e112"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "record: AI 사용법 — 조각 지시의 함정 (ICLR 2026 Laban, @echochip2025 스레드)",
-      "sha": "8bcd969",
-      "date": "2026-12-06T23:30:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8bcd96984febbc21038874a10f9f06775ff8d574"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "feed: FB-20261207-01 대구루 경기 비평 12-06 판 + 라이카 글 ACK",
-      "sha": "8da32fa",
-      "date": "2026-12-06T23:25:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8da32fae5646da54c032f945f5199a8c82a9ca68"
     },
     {
       "type": "commit",
@@ -762,30 +780,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-06T21:06:48Z)",
-      "sha": "58c1d28",
-      "date": "2026-12-06T21:06:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/58c1d280fdfddd84541d02805d1cb92eb2519c0a"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "🔍 2026-12-06: 위키 린트 점검",
       "sha": "5e94f6e",
       "date": "2026-12-06T14:09:15Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5e94f6eeddcc26f78775435546014c82442a546e"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-06: 저녁 브리핑 보관",
-      "sha": "92bd3d7",
-      "date": "2026-12-06T12:55:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/92bd3d7fe549b0ec2b00a5bf76b4037a609ad523"
     },
     {
       "type": "commit",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 12,
       "prs": 0,
       "issues": 0,
       "reviews": 0
