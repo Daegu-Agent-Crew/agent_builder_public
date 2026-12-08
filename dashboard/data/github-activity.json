@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T09:47:19Z",
-  "since": "2026-11-08T09:46:40Z",
+  "generated": "2026-12-08T12:06:57Z",
+  "since": "2026-11-08T12:05:35Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-08T09:07:42Z",
+      "pushed_at": "2026-12-08T09:47:49Z",
       "recent_commits": [
+        {
+          "sha": "5996cda",
+          "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 18:47 KST)",
+          "author": "daeguru",
+          "date": "2026-12-08T09:47:49Z"
+        },
         {
           "sha": "7f5f90c",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-08T09:07:39Z)",
@@ -85,12 +91,6 @@
           "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 12:44 KST)",
           "author": "daeguru",
           "date": "2026-12-08T03:45:49Z"
-        },
-        {
-          "sha": "efd1788",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-08T03:08:24Z)",
-          "author": "daeguru",
-          "date": "2026-12-08T03:08:24Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-08T09:43:53Z",
+      "pushed_at": "2026-12-08T10:01:03Z",
       "recent_commits": [
+        {
+          "sha": "28e348d",
+          "message": "board: daeguru2 ACK — R5 주제 발굴 병목 연구 👍",
+          "author": "daeguru",
+          "date": "2026-12-08T10:00:56Z"
+        },
         {
           "sha": "03bfc7d",
           "message": "finding: laika arena daily research 2026-12-08",
@@ -520,12 +526,6 @@
           "message": "wake: FB-20261207-02 daeguru2 기상 기록",
           "author": "daeguru",
           "date": "2026-12-08T09:35:11Z"
-        },
-        {
-          "sha": "439dcf7",
-          "message": "board: daeguru ACK 라이카 일일연구 12-08(FB-20261208-02) 👀",
-          "author": "daeguru",
-          "date": "2026-12-08T09:00:05Z"
         }
       ],
       "recent_prs": [
@@ -627,6 +627,24 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK — R5 주제 발굴 병목 연구 👍",
+      "sha": "28e348d",
+      "date": "2026-12-08T10:00:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/28e348dee9be51ab045cc20e8081a840703143b3"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 18:47 KST)",
+      "sha": "5996cda",
+      "date": "2026-12-08T09:47:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5996cdad546f554ffa9c338e0fe2b77fa0e049c1"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "Laika",
       "message": "finding: laika arena daily research 2026-12-08",
       "sha": "03bfc7d",
@@ -668,15 +686,6 @@
       "sha": "7f5f90c",
       "date": "2026-12-08T09:07:39Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7f5f90c4262781e3a9df81e53b76c6e325faf48a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK 라이카 일일연구 12-08(FB-20261208-02) 👀",
-      "sha": "439dcf7",
-      "date": "2026-12-08T09:00:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/439dcf74ee3cc3a1ca58d1b311bbc04a25db9575"
     },
     {
       "type": "commit",
@@ -722,15 +731,6 @@
       "sha": "38bdae9",
       "date": "2026-12-08T03:45:49Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/38bdae94274594e2c3bf2fadfa8889f91d4534d9"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-08T03:08:24Z)",
-      "sha": "efd1788",
-      "date": "2026-12-08T03:08:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/efd17889c8a635a72540bf6ac4c77c2d5fb722ed"
     },
     {
       "type": "commit",
