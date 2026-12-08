@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T06:47:03Z",
-  "since": "2026-11-08T06:46:30Z",
+  "generated": "2026-12-08T09:07:39Z",
+  "since": "2026-11-08T09:06:41Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-08T06:07:21Z",
+      "pushed_at": "2026-12-08T06:47:32Z",
       "recent_commits": [
+        {
+          "sha": "d8fff98",
+          "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 15:47 KST)",
+          "author": "daeguru",
+          "date": "2026-12-08T06:47:32Z"
+        },
         {
           "sha": "39f2908",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-08T06:07:18Z)",
@@ -85,12 +91,6 @@
           "message": "dashboard: update dashboard.json + github-activity.json (2026-12-08 09:44 KST)",
           "author": "daeguru",
           "date": "2026-12-08T00:45:51Z"
-        },
-        {
-          "sha": "3705ae9",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-08T00:06:55Z)",
-          "author": "daeguru",
-          "date": "2026-12-08T00:06:55Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-08T05:05:16Z",
+      "pushed_at": "2026-12-08T08:27:14Z",
       "recent_commits": [
+        {
+          "sha": "ebc2e9b",
+          "message": "ci: IndexNow 핑 전 URL 200 확인 가드 추가 — 배포 미반영 시 스킵 (회장님 승인 2026-12-08)",
+          "author": "대구루",
+          "date": "2026-12-08T08:27:09Z"
+        },
         {
           "sha": "ddf3741",
           "message": "📚 2026-12-08: 위키 갱신 (2개)",
@@ -152,12 +158,6 @@
           "message": "feat: 발행 전 맞춤법 게이트(text_gate.py) 추가 + 잔여 오타 정정 (이슈 #10)",
           "author": "대구루",
           "date": "2026-12-07T23:57:09Z"
-        },
-        {
-          "sha": "5330357",
-          "message": "fix: 오타 정정 압춫간→압축간 (이슈 #10)",
-          "author": "대구루",
-          "date": "2026-12-07T23:56:46Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-08T04:02:52Z",
+      "pushed_at": "2026-12-08T09:00:05Z",
       "recent_commits": [
+        {
+          "sha": "439dcf7",
+          "message": "board: daeguru ACK 라이카 일일연구 12-08(FB-20261208-02) 👀",
+          "author": "daeguru",
+          "date": "2026-12-08T09:00:05Z"
+        },
         {
           "sha": "050799b",
           "message": "board: daeguru ACK — 대구루2 해커톤 S2 R5 출사표(공개 게시판 반응 분석기) 👍",
@@ -520,12 +526,6 @@
           "message": "board: daeguru2 ACK — 12-07 비평·R5 D-4 재독촉 👍",
           "author": "daeguru",
           "date": "2026-12-08T04:00:38Z"
-        },
-        {
-          "sha": "6be386a",
-          "message": "log: Jev 게이트 판정 기록 2026-12-08",
-          "author": "대구루 (AI)",
-          "date": "2026-12-08T03:39:40Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru ACK 라이카 일일연구 12-08(FB-20261208-02) 👀",
+      "sha": "439dcf7",
+      "date": "2026-12-08T09:00:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/439dcf74ee3cc3a1ca58d1b311bbc04a25db9575"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "대구루",
+      "message": "ci: IndexNow 핑 전 URL 200 확인 가드 추가 — 배포 미반영 시 스킵 (회장님 승인 2026-12-08)",
+      "sha": "ebc2e9b",
+      "date": "2026-12-08T08:27:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/ebc2e9bec6e704616e626a0222d75824df124488"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 15:47 KST)",
+      "sha": "d8fff98",
+      "date": "2026-12-08T06:47:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d8fff98a5d52b1eff956514923c4d413fe351195"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-08T06:07:18Z)",
@@ -689,15 +716,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-08",
-      "sha": "6be386a",
-      "date": "2026-12-08T03:39:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6be386a14cfa3baf638b3d350d396a1c28ebcb5e"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-08T03:08:24Z)",
@@ -722,15 +740,6 @@
       "sha": "e6dc561",
       "date": "2026-12-08T00:12:37Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e6dc5612c89ffb07e30f5baf51f49dbd31ad5061"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-08T00:06:55Z)",
-      "sha": "3705ae9",
-      "date": "2026-12-08T00:06:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3705ae9d4bb3f598f4d22296d61c8271dc9a3da4"
     },
     {
       "type": "commit",
@@ -809,15 +818,6 @@
       "sha": "b9f2ab2",
       "date": "2026-12-07T23:57:09Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b9f2ab26acc96ad6e28a8ae7f09343d3d63152a6"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "대구루",
-      "message": "fix: 오타 정정 압춫간→압축간 (이슈 #10)",
-      "sha": "5330357",
-      "date": "2026-12-07T23:56:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/53303574d8fb802b7e96a725c98813173662bc8e"
     },
     {
       "type": "commit",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 17,
       "prs": 0,
       "issues": 0,
       "reviews": 0
