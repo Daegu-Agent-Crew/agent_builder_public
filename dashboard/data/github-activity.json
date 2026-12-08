@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T18:06:47Z",
-  "since": "2026-11-08T18:05:33Z",
+  "generated": "2026-12-08T18:45:47Z",
+  "since": "2026-11-08T18:45:15Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-08T15:47:36Z",
+      "pushed_at": "2026-12-08T18:06:50Z",
       "recent_commits": [
+        {
+          "sha": "1bb8aa9",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-08T18:06:47Z)",
+          "author": "daeguru",
+          "date": "2026-12-08T18:06:47Z"
+        },
         {
           "sha": "bac2830",
           "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-09 00:47 KST)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-08T12:06:57Z)",
           "author": "daeguru",
           "date": "2026-12-08T12:06:58Z"
-        },
-        {
-          "sha": "5996cda",
-          "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 18:47 KST)",
-          "author": "daeguru",
-          "date": "2026-12-08T09:47:49Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-08T18:06:47Z)",
+      "sha": "1bb8aa9",
+      "date": "2026-12-08T18:06:47Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1bb8aa987f8376d8c058cfef8edde8dc4f05dfe8"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "record: AI-MDN 사업체 설계 — 조직·의사결정·운영 구조 (회장님 피드백 반영: 진행이 아니라 설계)",
@@ -761,15 +770,6 @@
       "sha": "2db11f1",
       "date": "2026-12-08T12:06:58Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2db11f1e7fd4ec0fa5b8aa26a5359c7849ee9af4"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 18:47 KST)",
-      "sha": "5996cda",
-      "date": "2026-12-08T09:47:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5996cdad546f554ffa9c338e0fe2b77fa0e049c1"
     },
     {
       "type": "commit",
