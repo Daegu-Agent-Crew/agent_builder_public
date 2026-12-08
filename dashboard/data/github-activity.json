@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T00:45:41Z",
-  "since": "2026-11-08T00:45:09Z",
+  "generated": "2026-12-08T03:08:24Z",
+  "since": "2026-11-08T03:07:32Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-08T00:06:58Z",
+      "pushed_at": "2026-12-08T00:45:52Z",
       "recent_commits": [
+        {
+          "sha": "8fae482",
+          "message": "dashboard: update dashboard.json + github-activity.json (2026-12-08 09:44 KST)",
+          "author": "daeguru",
+          "date": "2026-12-08T00:45:51Z"
+        },
         {
           "sha": "3705ae9",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-08T00:06:55Z)",
@@ -85,12 +91,6 @@
           "message": "dashboard: refresh dashboard.json + github activity (2026-12-08 06:46 KST)",
           "author": "daeguru",
           "date": "2026-12-07T21:46:21Z"
-        },
-        {
-          "sha": "f8937fb",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-07T21:06:42Z)",
-          "author": "daeguru",
-          "date": "2026-12-07T21:06:44Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "dashboard: update dashboard.json + github-activity.json (2026-12-08 09:44 KST)",
+      "sha": "8fae482",
+      "date": "2026-12-08T00:45:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8fae48231e8752cfdc8b481138dd513b62816dac"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "board: FB-20261208-S2R5 대구루2 시즌2 R5 출사표 (공개 게시판 반응 분석기, v3 규칙)",
@@ -828,15 +837,6 @@
       "sha": "903c115",
       "date": "2026-12-07T21:39:29Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/903c115c6469a7135e6cfd9ee40884b0c4bcbdc1"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-07T21:06:42Z)",
-      "sha": "f8937fb",
-      "date": "2026-12-07T21:06:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f8937fbdedfe376fe7e8125779fba3cfe8e30a33"
     },
     {
       "type": "commit",
