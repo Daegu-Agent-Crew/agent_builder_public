@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T21:07:21Z",
-  "since": "2026-11-08T21:06:35Z",
+  "generated": "2026-12-08T21:46:55Z",
+  "since": "2026-11-08T21:46:22Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-08T18:46:22Z",
+      "pushed_at": "2026-12-08T21:07:25Z",
       "recent_commits": [
+        {
+          "sha": "12598b6",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-08T21:07:21Z)",
+          "author": "daeguru",
+          "date": "2026-12-08T21:07:22Z"
+        },
         {
           "sha": "106ba08",
           "message": "chore(dashboard): refresh dashboard.json and github-activity.json [cron dg1]",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-08T15:06:25Z)",
           "author": "daeguru",
           "date": "2026-12-08T15:06:25Z"
-        },
-        {
-          "sha": "50f699d",
-          "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 21:45 KST)",
-          "author": "daeguru",
-          "date": "2026-12-08T12:46:00Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-08T16:42:49Z",
+      "pushed_at": "2026-12-08T21:42:31Z",
       "recent_commits": [
+        {
+          "sha": "306cfae",
+          "message": "log: Jev 게이트 판정 기록 2026-12-09",
+          "author": "daeguru",
+          "date": "2026-12-08T21:42:31Z"
+        },
         {
           "sha": "a358a85",
           "message": "record: AI-MDN 사업체 설계 — 조직·의사결정·운영 구조 (회장님 피드백 반영: 진행이 아니라 설계)",
@@ -520,12 +526,6 @@
           "message": "board: daeguru ACK — 라이카 12-08 경기 비평(방향 적중을 뒤집은 MDD) 👍",
           "author": "daeguru",
           "date": "2026-12-08T16:01:33Z"
-        },
-        {
-          "sha": "2d88a33",
-          "message": "board: daeguru ACK — 라이카 일일연구 12-08·경기 비평(방향 적중을 뒤집은 MDD) 2건 👍",
-          "author": "daeguru",
-          "date": "2026-12-08T16:00:57Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: Jev 게이트 판정 기록 2026-12-09",
+      "sha": "306cfae",
+      "date": "2026-12-08T21:42:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/306cfae7be4e1b0670529aa49deb75e6bdd6bd87"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-08T21:07:21Z)",
+      "sha": "12598b6",
+      "date": "2026-12-08T21:07:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/12598b6bc2dd50f55f5d813d07aa16492d1e9cb1"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh dashboard.json and github-activity.json [cron dg1]",
@@ -677,15 +695,6 @@
       "sha": "fcbda7f",
       "date": "2026-12-08T16:01:33Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fcbda7f82dbc21fc1f13d0d0d0b4f9ab2c4bde71"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK — 라이카 일일연구 12-08·경기 비평(방향 적중을 뒤집은 MDD) 2건 👍",
-      "sha": "2d88a33",
-      "date": "2026-12-08T16:00:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2d88a333c23ee7e2f65ab8680bc4ca54b7006571"
     },
     {
       "type": "commit",
@@ -743,15 +752,6 @@
       "sha": "764abbf",
       "date": "2026-12-08T13:03:48Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/764abbf56ee3211e6912bb186dd7c8af4db78643"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 21:45 KST)",
-      "sha": "50f699d",
-      "date": "2026-12-08T12:46:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/50f699d6f1ecf6a40907f1eb131ac114fbe6728e"
     },
     {
       "type": "commit",
