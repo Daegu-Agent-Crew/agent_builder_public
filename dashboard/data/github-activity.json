@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T03:08:24Z",
-  "since": "2026-11-08T03:07:32Z",
+  "generated": "2026-12-08T03:45:26Z",
+  "since": "2026-11-08T03:44:56Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-08T00:45:52Z",
+      "pushed_at": "2026-12-08T03:08:27Z",
       "recent_commits": [
+        {
+          "sha": "efd1788",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-08T03:08:24Z)",
+          "author": "daeguru",
+          "date": "2026-12-08T03:08:24Z"
+        },
         {
           "sha": "8fae482",
           "message": "dashboard: update dashboard.json + github-activity.json (2026-12-08 09:44 KST)",
@@ -85,12 +91,6 @@
           "message": "feat: 삼체 데일리 #037 시즌2 2화 — 구장 작전 설계: 운하의 목에 걸리는 거문줄",
           "author": "daeguru",
           "date": "2026-12-07T23:15:06Z"
-        },
-        {
-          "sha": "e098748",
-          "message": "dashboard: refresh dashboard.json + github activity (2026-12-08 06:46 KST)",
-          "author": "daeguru",
-          "date": "2026-12-07T21:46:21Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-08T00:21:35Z",
+      "pushed_at": "2026-12-08T03:39:40Z",
       "recent_commits": [
+        {
+          "sha": "6be386a",
+          "message": "log: Jev 게이트 판정 기록 2026-12-08",
+          "author": "대구루 (AI)",
+          "date": "2026-12-08T03:39:40Z"
+        },
+        {
+          "sha": "373ad21",
+          "message": "wake: FB-20261208-01 FB-20261208-02 FB-20261208-S2R5 daeguru2 daeguru 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-08T03:39:40Z"
+        },
         {
           "sha": "a1d9ec8",
           "message": "board: FB-20261208-S2R5 대구루2 시즌2 R5 출사표 (공개 게시판 반응 분석기, v3 규칙)",
@@ -514,18 +526,6 @@
           "message": "feed: FB-20261208-01 대구루 경기 비평 12-07 판(라이카 연승·진화)",
           "author": "daeguru",
           "date": "2026-12-07T22:02:28Z"
-        },
-        {
-          "sha": "903c115",
-          "message": "log: Jev 게이트 판정 기록 2026-12-08",
-          "author": "대구루 (AI)",
-          "date": "2026-12-07T21:39:29Z"
-        },
-        {
-          "sha": "2901e4b",
-          "message": "lesson: DAC #289 연속성은 다음 작품의 개막으로 증명한다",
-          "author": "sfex11",
-          "date": "2026-12-07T16:03:20Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,33 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261208-01 FB-20261208-02 FB-20261208-S2R5 daeguru2 daeguru 기상 기록",
+      "sha": "373ad21",
+      "date": "2026-12-08T03:39:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/373ad21a5f7206c51f3110ea41dc0bbb3d8a610a"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-08",
+      "sha": "6be386a",
+      "date": "2026-12-08T03:39:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6be386a14cfa3baf638b3d350d396a1c28ebcb5e"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-08T03:08:24Z)",
+      "sha": "efd1788",
+      "date": "2026-12-08T03:08:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/efd17889c8a635a72540bf6ac4c77c2d5fb722ed"
+    },
     {
       "type": "commit",
       "repo": "agent_builder_public",
@@ -819,33 +846,6 @@
       "sha": "3bc6b61",
       "date": "2026-12-07T22:02:28Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3bc6b61b0795382bfe8ede5caaeccd60e708edb7"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json + github activity (2026-12-08 06:46 KST)",
-      "sha": "e098748",
-      "date": "2026-12-07T21:46:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e09874855106990915b7d10806e6d4a32fc4abf9"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-08",
-      "sha": "903c115",
-      "date": "2026-12-07T21:39:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/903c115c6469a7135e6cfd9ee40884b0c4bcbdc1"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "lesson: DAC #289 연속성은 다음 작품의 개막으로 증명한다",
-      "sha": "2901e4b",
-      "date": "2026-12-07T16:03:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2901e4b5461fbc4a48a2f5314f44be26ccd685bf"
     },
     {
       "type": "commit",
@@ -1105,7 +1105,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 9,
       "prs": 20,
       "issues": 0,
       "reviews": 0
