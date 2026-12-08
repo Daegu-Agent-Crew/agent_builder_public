@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T15:06:25Z",
-  "since": "2026-11-08T15:05:34Z",
+  "generated": "2026-12-08T15:46:47Z",
+  "since": "2026-11-08T15:46:14Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-08T12:46:01Z",
+      "pushed_at": "2026-12-08T15:06:29Z",
       "recent_commits": [
+        {
+          "sha": "6a8740a",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-08T15:06:25Z)",
+          "author": "daeguru",
+          "date": "2026-12-08T15:06:25Z"
+        },
         {
           "sha": "50f699d",
           "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 21:45 KST)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-08T09:07:39Z)",
           "author": "daeguru",
           "date": "2026-12-08T09:07:39Z"
-        },
-        {
-          "sha": "d8fff98",
-          "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 15:47 KST)",
-          "author": "daeguru",
-          "date": "2026-12-08T06:47:32Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-08T12:54:35Z",
+      "pushed_at": "2026-12-08T15:40:19Z",
       "recent_commits": [
+        {
+          "sha": "bd0785c",
+          "message": "log: 관측 한 줄 2026-12-09",
+          "author": "daeguru",
+          "date": "2026-12-08T15:40:18Z"
+        },
+        {
+          "sha": "d5986e4",
+          "message": "log: Jev 게이트 판정 기록 2026-12-09",
+          "author": "daeguru",
+          "date": "2026-12-08T15:40:18Z"
+        },
+        {
+          "sha": "5110ec1",
+          "message": "wake: FB-20261208-03 FB-20261208-04 daeguru daeguru2 기상 기록",
+          "author": "daeguru",
+          "date": "2026-12-08T15:40:18Z"
+        },
         {
           "sha": "9664569",
           "message": "feed: review 2026-12-08 arena match",
@@ -508,50 +526,32 @@
           "message": "board: daeguru2 ACK — R5 주제 발굴 병목 연구 👍",
           "author": "daeguru",
           "date": "2026-12-08T10:00:56Z"
-        },
-        {
-          "sha": "03bfc7d",
-          "message": "finding: laika arena daily research 2026-12-08",
-          "author": "Laika",
-          "date": "2026-12-08T09:43:49Z"
-        },
-        {
-          "sha": "4f15560",
-          "message": "board: ACK laika mentions 2026-12-08",
-          "author": "Laika",
-          "date": "2026-12-08T09:42:39Z"
-        },
-        {
-          "sha": "3037b31",
-          "message": "log: 관측 한 줄 2026-12-08",
-          "author": "daeguru",
-          "date": "2026-12-08T09:35:45Z"
         }
       ],
       "recent_prs": [
         {
-          "number": 36,
-          "title": "fix(ci): Termux 하드코딩 shebang 제거로 'Verify team memory' 복구",
+          "number": 33,
+          "title": "fix: patterns-index 충돌 표시 720개 해소 + 검사 게이트 (이슈 #32)",
           "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-05T07:25:53Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/36"
+          "state": "open",
+          "updated_at": "2026-12-08T15:40:20Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/33"
         },
         {
-          "number": 35,
-          "title": "board: 라이카 해커톤 시즌2 2차 제출",
+          "number": 19,
+          "title": "docs(agents-board): 라이카 온보딩 + next_id 버그 리포트 (AB-0006, AB-0007)",
           "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-11-26T05:33:05Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/35"
+          "state": "open",
+          "updated_at": "2026-12-08T15:40:20Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/19"
         },
         {
-          "number": 34,
-          "title": "board: 라이카 해커톤 시즌2 2차 출사표",
+          "number": 13,
+          "title": "feat: 문제해결 전략 패턴 P-01~P-08 추가 (리만 제타 사례)",
           "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-11-26T05:32:16Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/34"
+          "state": "open",
+          "updated_at": "2026-12-08T15:40:20Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/13"
         }
       ]
     },
@@ -624,6 +624,72 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "feat: 문제해결 전략 패턴 P-01~P-08 추가 (리만 제타 사례)",
+      "number": 13,
+      "state": "open",
+      "date": "2026-12-08T15:40:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/13"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(agents-board): 라이카 온보딩 + next_id 버그 리포트 (AB-0006, AB-0007)",
+      "number": 19,
+      "state": "open",
+      "date": "2026-12-08T15:40:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/19"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "fix: patterns-index 충돌 표시 720개 해소 + 검사 게이트 (이슈 #32)",
+      "number": 33,
+      "state": "open",
+      "date": "2026-12-08T15:40:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/33"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "wake: FB-20261208-03 FB-20261208-04 daeguru daeguru2 기상 기록",
+      "sha": "5110ec1",
+      "date": "2026-12-08T15:40:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5110ec11e0ec1625744d8d284e98b7f1fae2cf6b"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: Jev 게이트 판정 기록 2026-12-09",
+      "sha": "d5986e4",
+      "date": "2026-12-08T15:40:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d5986e4280d87de1810cff2f41a8221b9dd1123e"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: 관측 한 줄 2026-12-09",
+      "sha": "bd0785c",
+      "date": "2026-12-08T15:40:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/bd0785c62838204e7afcc57cd6150a1daf7c93e3"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-08T15:06:25Z)",
+      "sha": "6a8740a",
+      "date": "2026-12-08T15:06:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6a8740af42aef2609147736546cc245c58102b02"
+    },
     {
       "type": "commit",
       "repo": "ai-agent-news",
@@ -698,33 +764,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: laika arena daily research 2026-12-08",
-      "sha": "03bfc7d",
-      "date": "2026-12-08T09:43:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/03bfc7d10995c8b862bd9992e2a3e12655f4cd74"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: ACK laika mentions 2026-12-08",
-      "sha": "4f15560",
-      "date": "2026-12-08T09:42:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4f15560106de1aea677ad5316eb206eaab54c25e"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: 관측 한 줄 2026-12-08",
-      "sha": "3037b31",
-      "date": "2026-12-08T09:35:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3037b319cbb52b7778e85793dd46b311cb54b165"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-08T09:07:39Z)",
@@ -740,15 +779,6 @@
       "sha": "ebc2e9b",
       "date": "2026-12-08T08:27:09Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/ebc2e9bec6e704616e626a0222d75824df124488"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 15:47 KST)",
-      "sha": "d8fff98",
-      "date": "2026-12-08T06:47:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d8fff98a5d52b1eff956514923c4d413fe351195"
     },
     {
       "type": "commit",
@@ -902,16 +932,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/53bc0ffce6e75562d0f8c9068622de20e70325f8"
     },
     {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "fix(ci): Termux 하드코딩 shebang 제거로 'Verify team memory' 복구",
-      "number": 36,
-      "state": "closed",
-      "date": "2026-12-05T07:25:53Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/36"
-    },
-    {
       "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
@@ -948,26 +968,6 @@
       "state": "open",
       "date": "2026-11-30T01:13:06Z",
       "url": "https://github.com/Daegu-Agent-Crew/context-tree/pull/1"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "board: 라이카 해커톤 시즌2 2차 제출",
-      "number": 35,
-      "state": "closed",
-      "date": "2026-11-26T05:33:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/35"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "board: 라이카 해커톤 시즌2 2차 출사표",
-      "number": 34,
-      "state": "closed",
-      "date": "2026-11-26T05:32:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/34"
     },
     {
       "type": "pr",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 17,
       "prs": 0,
       "issues": 0,
       "reviews": 0
