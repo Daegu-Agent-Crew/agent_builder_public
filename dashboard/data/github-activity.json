@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T12:06:57Z",
-  "since": "2026-11-08T12:05:35Z",
+  "generated": "2026-12-08T12:45:53Z",
+  "since": "2026-11-08T12:45:18Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-08T09:47:49Z",
+      "pushed_at": "2026-12-08T12:07:01Z",
       "recent_commits": [
+        {
+          "sha": "2db11f1",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-08T12:06:57Z)",
+          "author": "daeguru",
+          "date": "2026-12-08T12:06:58Z"
+        },
         {
           "sha": "5996cda",
           "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 18:47 KST)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-08T06:07:18Z)",
           "author": "daeguru",
           "date": "2026-12-08T06:07:19Z"
-        },
-        {
-          "sha": "38bdae9",
-          "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 12:44 KST)",
-          "author": "daeguru",
-          "date": "2026-12-08T03:45:49Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,20 @@
       "open_issues": 27,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-07T23:57:17Z",
+      "pushed_at": "2026-12-08T12:40:34Z",
       "recent_commits": [
+        {
+          "sha": "6110ca8",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-08T12:40Z",
+          "author": "cockpit-bot",
+          "date": "2026-12-08T12:40:32Z"
+        },
+        {
+          "sha": "fe30c6c",
+          "message": "data(arena): 공식 경기 2026-12-08 21:30",
+          "author": "daeguru",
+          "date": "2026-12-08T12:40:22Z"
+        },
         {
           "sha": "b20126b",
           "message": "feat: add 2026-12-08 auto-trading paper deck (#184)",
@@ -244,18 +256,6 @@
           "message": "data(arena): 공식 경기 2026-12-07 21:30",
           "author": "daeguru",
           "date": "2026-12-07T12:40:13Z"
-        },
-        {
-          "sha": "0c93db1",
-          "message": "feat(research): add 2026-12-07 active-weight RL paper deck",
-          "author": "sfex11",
-          "date": "2026-12-06T22:47:02Z"
-        },
-        {
-          "sha": "20a9184",
-          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-06T12:40Z",
-          "author": "cockpit-bot",
-          "date": "2026-12-06T12:40:18Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-08T12:40Z",
+      "sha": "6110ca8",
+      "date": "2026-12-08T12:40:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/6110ca8d3c825086e291a725e1b4574a24ac1320"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-08 21:30",
+      "sha": "fe30c6c",
+      "date": "2026-12-08T12:40:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/fe30c6c1450cbe520953aa8d18808ee79e761e7f"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-08T12:06:57Z)",
+      "sha": "2db11f1",
+      "date": "2026-12-08T12:06:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2db11f1e7fd4ec0fa5b8aa26a5359c7849ee9af4"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "board: daeguru2 ACK — R5 주제 발굴 병목 연구 👍",
@@ -722,15 +749,6 @@
       "sha": "ddf3741",
       "date": "2026-12-08T05:05:14Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/ddf3741e180cefe5d6a65d7c42b125fc5d8b7df1"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "dashboard: refresh dashboard.json + github-activity.json (2026-12-08 12:44 KST)",
-      "sha": "38bdae9",
-      "date": "2026-12-08T03:45:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/38bdae94274594e2c3bf2fadfa8889f91d4534d9"
     },
     {
       "type": "commit",
@@ -873,24 +891,6 @@
       "sha": "ecb159f",
       "date": "2026-12-06T23:20:19Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ecb159f97005c61caa58a40041efea0da50ff97d"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(research): add 2026-12-07 active-weight RL paper deck",
-      "sha": "0c93db1",
-      "date": "2026-12-06T22:47:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0c93db1fffc06047bc224b9e0b9f80a347250529"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "cockpit-bot",
-      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-06T12:40Z",
-      "sha": "20a9184",
-      "date": "2026-12-06T12:40:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/20a9184f123a16be72f5dd8996c23598393b9030"
     },
     {
       "type": "commit",
@@ -1098,14 +1098,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 8,
+      "commits": 7,
       "prs": 20,
       "issues": 0,
       "reviews": 0
