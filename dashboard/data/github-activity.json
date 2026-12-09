@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T09:06:05Z",
-  "since": "2026-11-09T09:05:18Z",
+  "generated": "2026-12-09T09:46:08Z",
+  "since": "2026-11-09T09:45:38Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-09T06:46:04Z",
+      "pushed_at": "2026-12-09T09:06:08Z",
       "recent_commits": [
+        {
+          "sha": "8fdc320",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-09T09:06:05Z)",
+          "author": "daeguru",
+          "date": "2026-12-09T09:06:05Z"
+        },
         {
           "sha": "c4439af",
           "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "cron: dashboard 데이터 갱신 (dashboard-github-activity)",
           "author": "daeguru",
           "date": "2026-12-09T03:46:25Z"
-        },
-        {
-          "sha": "19bf9d2",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-09T03:08:25Z)",
-          "author": "daeguru",
-          "date": "2026-12-09T03:08:26Z"
         }
       ],
       "recent_prs": [
@@ -495,37 +495,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-09T06:44:04Z",
+      "pushed_at": "2026-12-09T09:41:52Z",
       "recent_commits": [
         {
-          "sha": "4f64497",
-          "message": "record: threads agentic looping",
-          "author": "daeguru",
-          "date": "2026-12-09T06:44:01Z"
+          "sha": "ae0f3db",
+          "message": "finding: laika arena daily research 2026-12-09",
+          "author": "Laika",
+          "date": "2026-12-09T09:41:49Z"
         },
         {
-          "sha": "3f582ee",
-          "message": "record: threads OpenClaw harness setup",
+          "sha": "9c77127",
+          "message": "board: daeguru ACK R5 public-board analyzer 👍",
           "author": "daeguru",
-          "date": "2026-12-09T06:06:43Z"
+          "date": "2026-12-09T09:36:54Z"
         },
         {
-          "sha": "e9a8b97",
-          "message": "docs: audit request interpretation and evidence claims",
+          "sha": "a97e0eb",
+          "message": "log: Jev 게이트 판정 기록 2026-12-09",
           "author": "daeguru",
-          "date": "2026-12-09T05:07:34Z"
+          "date": "2026-12-09T09:35:04Z"
         },
         {
-          "sha": "5c62553",
-          "message": "docs: consolidate Pickle agent-building analysis",
+          "sha": "e5b2f05",
+          "message": "wake: FB-20261208-S2R5 daeguru 기상 기록",
           "author": "daeguru",
-          "date": "2026-12-09T04:49:59Z"
+          "date": "2026-12-09T09:35:04Z"
         },
         {
-          "sha": "40710ee",
-          "message": "docs: add video metadata for dashboard",
-          "author": "daeguru",
-          "date": "2026-12-09T04:49:16Z"
+          "sha": "4df8a32",
+          "message": "board: ACK laika mentions 2026-12-09",
+          "author": "Laika",
+          "date": "2026-12-09T09:31:36Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,60 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: laika arena daily research 2026-12-09",
+      "sha": "ae0f3db",
+      "date": "2026-12-09T09:41:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ae0f3db4677d691b3bef726b9af464b376114087"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru ACK R5 public-board analyzer 👍",
+      "sha": "9c77127",
+      "date": "2026-12-09T09:36:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9c771275e210d101c4d31b14ca79174bb5670c2c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "wake: FB-20261208-S2R5 daeguru 기상 기록",
+      "sha": "e5b2f05",
+      "date": "2026-12-09T09:35:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e5b2f058eaaff557f6b7dc033e76ce87da3d14e7"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: Jev 게이트 판정 기록 2026-12-09",
+      "sha": "a97e0eb",
+      "date": "2026-12-09T09:35:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a97e0eb6249b2e171f4188eb3ba46111e7814b82"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: ACK laika mentions 2026-12-09",
+      "sha": "4df8a32",
+      "date": "2026-12-09T09:31:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4df8a329343a45a8fa74f4a5c95d582929cd70d3"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-09T09:06:05Z)",
+      "sha": "8fdc320",
+      "date": "2026-12-09T09:06:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8fdc3204c2515fc3dbb7204eadd542601f167329"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory-kit",
       "author": "Daegu-Agent-Crew Bot",
       "message": "docs(skills): failure-trace 규칙 컴파일 및 JIT 도메인 로드 안내 반영",
@@ -691,24 +745,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "record: threads agentic looping",
-      "sha": "4f64497",
-      "date": "2026-12-09T06:44:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4f64497fc3c71b7fa4e3ffba6d523897f21b0d3a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "record: threads OpenClaw harness setup",
-      "sha": "3f582ee",
-      "date": "2026-12-09T06:06:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3f582ee6fec95aa1882f20e1c74456852ebbb593"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-09T06:06:07Z)",
@@ -755,15 +791,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: audit request interpretation and evidence claims",
-      "sha": "e9a8b97",
-      "date": "2026-12-09T05:07:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e9a8b97c0f7f4c7074ac43ca4d8e44f7b88f43e1"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore: refresh YouTube dashboard data",
@@ -773,39 +800,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: consolidate Pickle agent-building analysis",
-      "sha": "5c62553",
-      "date": "2026-12-09T04:49:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5c6255324278112dccf7b8495f339b557bc19087"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: add video metadata for dashboard",
-      "sha": "40710ee",
-      "date": "2026-12-09T04:49:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/40710ee84669fa619fce37d2f497ba923e29629a"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "cron: dashboard 데이터 갱신 (dashboard-github-activity)",
       "sha": "c3af450",
       "date": "2026-12-09T03:46:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c3af4509d77d2136dd51b13ede981f69b54e9b6c"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-09T03:08:25Z)",
-      "sha": "19bf9d2",
-      "date": "2026-12-09T03:08:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/19bf9d2443f347599b6023e394e27aab2bee7da9"
     },
     {
       "type": "commit",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
