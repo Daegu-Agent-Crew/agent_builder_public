@@ -1,16 +1,22 @@
 {
   "meta": {
     "version": 1,
-    "generatedAt": "2026-08-11",
-    "totalVideos": 33,
-    "totalChannels": 23,
+    "generatedAt": "2026-12-09",
+    "totalVideos": 39,
+    "totalChannels": 29,
     "byType": {
-      "영상 요약": 25,
+      "영상 요약": 31,
       "담화 패턴 분석": 5,
       "기타": 2,
       "참가자 분석": 1
     },
     "byChannel": {
+      "김성회의 G식백과 [인디케이터]": 1,
+      "라이프코드 LIFECODE": 1,
+      "천대표 Julius Chun": 1,
+      "Understanding : All the Knowledge in the World (김용주·안승찬)": 1,
+      "돈터치": 1,
+      "메타뷰": 1,
       "AI Biz PT": 1,
       "AI Frontier Korea (노정석)": 2,
       "김플립 - LLM 코딩": 1,
@@ -36,7 +42,8 @@
       "천영록": 1
     },
     "byMonth": {
-      "2026-11": 6,
+      "2026-12": 5,
+      "2026-11": 7,
       "2026-10": 2,
       "2026-09": 4,
       "2026-08": 7,
@@ -45,6 +52,131 @@
     }
   },
   "videos": [
+    {
+      "filename": "2026-12-09-indicator-mdn-ai-design.md",
+      "title": "인디케이터 — 인디 게임 개발자 소속사(MDN) 분석 + AI 운영 설계",
+      "videoUrl": "https://youtu.be/r9OpFu7nT20",
+      "channel": "김성회의 G식백과 [인디케이터]",
+      "speaker": "김신건 (인디케이터 대표), 김규만 (사업 디렉터, 前 데이브 더 다이버 사업 팀장)",
+      "date": "2026-12-09",
+      "summarizer": "",
+      "type": "영상 요약",
+      "coreMessage": "",
+      "sections": [
+        "핵심 개념 — \"MDN\" (Multi-Developer Network)",
+        "AI가 운영하는 인디 게임 개발자 소속사 설계",
+        "결론 (한 문장)",
+        "재사용 지침"
+      ],
+      "source": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-12-09-indicator-mdn-ai-design.md",
+      "exists": true,
+      "thumbnail": "https://img.youtube.com/vi/r9OpFu7nT20/mqdefault.jpg"
+    },
+    {
+      "filename": "2026-12-05-lifecode-philosophy-daily-practice.md",
+      "title": "라이프코드 조남호 — AI 시대 철학 강연",
+      "videoUrl": "https://youtu.be/9yxFWcaZHgA",
+      "channel": "라이프코드 LIFECODE",
+      "speaker": "조남호 (철학 기업 대표, 스터디코드)",
+      "date": "2026-12-05",
+      "summarizer": "",
+      "type": "영상 요약",
+      "coreMessage": "",
+      "sections": [
+        "핵심 철학 — \"충만한 경험\" (한 단어로 모든 것을 꿰뚫음)",
+        "결론 (한 문장)"
+      ],
+      "source": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-12-05-lifecode-philosophy-daily-practice.md",
+      "exists": true,
+      "thumbnail": "https://img.youtube.com/vi/9yxFWcaZHgA/mqdefault.jpg"
+    },
+    {
+      "filename": "2026-12-05-team-ai-ax-principles.md",
+      "title": "천대표 — 팀 AI 가속화 — 성찰 추출",
+      "videoUrl": "https://youtu.be/0c0FDhZvCbg",
+      "channel": "천대표 Julius Chun",
+      "speaker": "",
+      "date": "2026-12-05",
+      "summarizer": "",
+      "type": "영상 요약",
+      "coreMessage": "",
+      "sections": [
+        "핵심 원리 (v3: 조건→개념→관계 명명)",
+        "성찰 — 대구루에게 주는 교훈",
+        "결론 (한 문장)",
+        "대구루 실행 3가지"
+      ],
+      "source": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-12-05-team-ai-ax-principles.md",
+      "exists": true,
+      "thumbnail": "https://img.youtube.com/vi/0c0FDhZvCbg/mqdefault.jpg"
+    },
+    {
+      "filename": "2026-12-03-pickle-agent-principles.md",
+      "title": "피클 박채근 대표 인터뷰 — 피클이 남다르게 만들어진 배경 원리",
+      "videoUrl": "https://youtu.be/WVe21W9arZk",
+      "channel": "Understanding : All the Knowledge in the World (김용주·안승찬)",
+      "speaker": "피클 박채근 대표 (98년생, 의대 중퇴)",
+      "date": "2026-12-03",
+      "summarizer": "",
+      "type": "영상 요약",
+      "coreMessage": "",
+      "sections": [
+        "사건 개요",
+        "원리 5가지 (v3: 조건→개념→관계 명명)",
+        "대구루 행동 개선 3가지 (이 영상에서 배울 것)",
+        "결론 (한 문장)",
+        "2026-12-09 재분석: AI 에이전트 만드는 비결 (원문 시각 대조)",
+        "영상에서 확인한 제작 원칙",
+        "우리 팀 적용 — 해석, 영상의 직접 발언 아님",
+        "주의할 주장"
+      ],
+      "source": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-12-03-pickle-agent-principles.md",
+      "exists": true,
+      "thumbnail": "https://img.youtube.com/vi/WVe21W9arZk/mqdefault.jpg"
+    },
+    {
+      "filename": "2026-12-01-blog-ai-agents-evolution.md",
+      "title": "블로그 AI 부업 100억 사례 — AI 에이전트 활용 예측",
+      "videoUrl": "https://youtu.be/DCrL8d1crCs",
+      "channel": "돈터치",
+      "speaker": "",
+      "date": "2026-12-01",
+      "summarizer": "",
+      "type": "영상 요약",
+      "coreMessage": "",
+      "sections": [
+        "사건 개요",
+        "원리 4가지 (v3: 조건→개념→관계 명명)",
+        "AI 에이전트 활용 예측 5가지",
+        "대구루 행동 개선 4가지 (이 영상에서 배울 것)",
+        "결론 (한 문장)",
+        "부록 — 행동 개선 4가지 반영 자체 진단 (17:52 회장님 요청)"
+      ],
+      "source": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-12-01-blog-ai-agents-evolution.md",
+      "exists": true,
+      "thumbnail": "https://img.youtube.com/vi/DCrL8d1crCs/mqdefault.jpg"
+    },
+    {
+      "filename": "2026-11-30-realwar-ad-market-structure.md",
+      "title": "광고 시장의 근본 구조·특성·성장 비결 — 가짜 광고 게임 34억 사례",
+      "videoUrl": "https://youtu.be/ETX-YB2ypNs",
+      "channel": "메타뷰",
+      "speaker": "",
+      "date": "2026-11-30",
+      "summarizer": "",
+      "type": "영상 요약",
+      "coreMessage": "",
+      "sections": [
+        "사건 개요",
+        "① 근본 구조 — 4개의 기둥",
+        "② 특성 — 4가지 역설",
+        "③ 성장 비결 — 진실의 전략",
+        "④ 우리 팀 적용"
+      ],
+      "source": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-11-30-realwar-ad-market-structure.md",
+      "exists": true,
+      "thumbnail": "https://img.youtube.com/vi/ETX-YB2ypNs/mqdefault.jpg"
+    },
     {
       "filename": "2026-11-29-shotpattern-side-app-success.md",
       "title": "골프앱 '샷 패턴' 1인 부업 성공요인 — 10가지 개발 제안",
