@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T12:45:51Z",
-  "since": "2026-11-09T12:45:20Z",
+  "generated": "2026-12-09T15:06:13Z",
+  "since": "2026-11-09T15:05:13Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-09T12:05:53Z",
+      "pushed_at": "2026-12-09T12:46:29Z",
       "recent_commits": [
+        {
+          "sha": "a69c5d7",
+          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-09T12:46:29Z"
+        },
         {
           "sha": "c1b177d",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-09T12:05:50Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-09T06:46:04Z"
-        },
-        {
-          "sha": "63809ef",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-09T06:06:07Z)",
-          "author": "daeguru",
-          "date": "2026-12-09T06:06:07Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-09T05:16:03Z",
+      "pushed_at": "2026-12-09T13:00:15Z",
       "recent_commits": [
+        {
+          "sha": "42b55db",
+          "message": "2026-12-09 evening briefing picturebook",
+          "author": "Renover",
+          "date": "2026-12-09T13:00:00Z"
+        },
         {
           "sha": "09a1bce",
           "message": "📚 2026-12-09: 위키 갱신 (2개)",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-09: 뉴스 수집 (5건)",
           "author": "Renover",
           "date": "2026-12-08T23:23:03Z"
-        },
-        {
-          "sha": "764abbf",
-          "message": "📰 2026-12-08 저녁 브리핑: Cohere Transcribe 2·Google-Kaggle 평가·Nvidia-Mellanox·NYC 학교·산호초 바이브코딩",
-          "author": "Renover",
-          "date": "2026-12-08T13:03:48Z"
         }
       ],
       "recent_prs": [
@@ -222,11 +222,17 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 26,
+      "open_issues": 27,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-09T12:40:34Z",
+      "pushed_at": "2026-12-09T15:02:42Z",
       "recent_commits": [
+        {
+          "sha": "5feb749",
+          "message": "feat(CLE2-38): nexu-io/opengame 도입 체크리스트 및 태스크 초기 설정 (#195)",
+          "author": "sfex11",
+          "date": "2026-12-09T15:02:39Z"
+        },
         {
           "sha": "d8e0598",
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-09T12:40Z",
@@ -250,15 +256,17 @@
           "message": "fix: 검증 증거 확인 후 CLE2 태스크 완료 처리 (#193)",
           "author": "sfex11",
           "date": "2026-12-09T07:31:43Z"
-        },
-        {
-          "sha": "e3e0841",
-          "message": "fix: repair carry explorer timeline click syntax (#192)",
-          "author": "sfex11",
-          "date": "2026-12-09T05:57:45Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 195,
+          "title": "feat(CLE2-38): nexu-io/opengame 도입 체크리스트 및 태스크 초기 설정",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-09T15:02:43Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/195"
+        },
         {
           "number": 194,
           "title": "fix: 아레나 동일 실행 경로 중복 판정 정정",
@@ -274,14 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-09T07:31:48Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/193"
-        },
-        {
-          "number": 192,
-          "title": "fix: 펀딩 캐리 탐사기 타임라인 클릭 파서 오류",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-09T05:57:49Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/192"
         }
       ]
     },
@@ -495,8 +495,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-09T10:36:44Z",
+      "pushed_at": "2026-12-09T12:54:58Z",
       "recent_commits": [
+        {
+          "sha": "add6e27",
+          "message": "feed: add 2026-12-09 arena postmatch review",
+          "author": "Laika",
+          "date": "2026-12-09T12:54:52Z"
+        },
+        {
+          "sha": "4d14d71",
+          "message": "chore: refresh team-memory wiki and dashboard",
+          "author": "daeguru",
+          "date": "2026-12-09T12:46:16Z"
+        },
         {
           "sha": "c668843",
           "message": "Merge pull request #38 from Daegu-Agent-Crew/feat/bounded-memory-routing",
@@ -514,18 +526,6 @@
           "message": "finding: laika arena daily research 2026-12-09",
           "author": "Laika",
           "date": "2026-12-09T09:41:49Z"
-        },
-        {
-          "sha": "9c77127",
-          "message": "board: daeguru ACK R5 public-board analyzer 👍",
-          "author": "daeguru",
-          "date": "2026-12-09T09:36:54Z"
-        },
-        {
-          "sha": "a97e0eb",
-          "message": "log: Jev 게이트 판정 기록 2026-12-09",
-          "author": "daeguru",
-          "date": "2026-12-09T09:35:04Z"
         }
       ],
       "recent_prs": [
@@ -625,6 +625,61 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(CLE2-38): nexu-io/opengame 도입 체크리스트 및 태스크 초기 설정",
+      "number": 195,
+      "state": "closed",
+      "date": "2026-12-09T15:02:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/195"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(CLE2-38): nexu-io/opengame 도입 체크리스트 및 태스크 초기 설정 (#195)",
+      "sha": "5feb749",
+      "date": "2026-12-09T15:02:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/5feb749f2983aee0e9a1ce51e28730c5adaf6e88"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "2026-12-09 evening briefing picturebook",
+      "sha": "42b55db",
+      "date": "2026-12-09T13:00:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/42b55dbe2da77d9207ce12243148dea998cd59d7"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "feed: add 2026-12-09 arena postmatch review",
+      "sha": "add6e27",
+      "date": "2026-12-09T12:54:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/add6e27d4e0b307be5e3a1c86e08614e95914048"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+      "sha": "a69c5d7",
+      "date": "2026-12-09T12:46:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a69c5d72810e611053a41db5f20db3eaf35de112"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "chore: refresh team-memory wiki and dashboard",
+      "sha": "4d14d71",
+      "date": "2026-12-09T12:46:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4d14d7109c57293d9218496d1926b93f387305a5"
+    },
+    {
       "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "cockpit-bot",
@@ -706,24 +761,6 @@
       "sha": "ae0f3db",
       "date": "2026-12-09T09:41:49Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ae0f3db4677d691b3bef726b9af464b376114087"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK R5 public-board analyzer 👍",
-      "sha": "9c77127",
-      "date": "2026-12-09T09:36:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9c771275e210d101c4d31b14ca79174bb5670c2c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: Jev 게이트 판정 기록 2026-12-09",
-      "sha": "a97e0eb",
-      "date": "2026-12-09T09:35:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a97e0eb6249b2e171f4188eb3ba46111e7814b82"
     },
     {
       "type": "commit",
@@ -819,34 +856,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-09T06:06:07Z)",
-      "sha": "63809ef",
-      "date": "2026-12-09T06:06:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/63809efb6113f7d1c016bba8a3867e375e0eaef3"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "fix: 펀딩 캐리 탐사기 타임라인 클릭 파서 오류",
-      "number": 192,
-      "state": "closed",
-      "date": "2026-12-09T05:57:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/192"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "fix: repair carry explorer timeline click syntax (#192)",
-      "sha": "e3e0841",
-      "date": "2026-12-09T05:57:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/e3e08410c5452b934c739f7f3295c4a5a162a7df"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-09: 위키 갱신 (2개)",
@@ -900,15 +909,6 @@
       "state": "open",
       "date": "2026-12-08T15:40:20Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/33"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-08 저녁 브리핑: Cohere Transcribe 2·Google-Kaggle 평가·Nvidia-Mellanox·NYC 학교·산호초 바이브코딩",
-      "sha": "764abbf",
-      "date": "2026-12-08T13:03:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/764abbf56ee3211e6912bb186dd7c8af4db78643"
     },
     {
       "type": "pr",
@@ -1097,7 +1097,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 15,
       "prs": 0,
       "issues": 0,
       "reviews": 0
