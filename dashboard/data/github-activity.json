@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T15:45:52Z",
-  "since": "2026-11-09T15:45:15Z",
+  "generated": "2026-12-09T18:05:56Z",
+  "since": "2026-11-09T18:05:02Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-09T15:06:17Z",
+      "pushed_at": "2026-12-09T17:27:46Z",
       "recent_commits": [
+        {
+          "sha": "040b45c",
+          "message": "feat: publish three-body daily 038",
+          "author": "daeguru",
+          "date": "2026-12-09T17:27:30Z"
+        },
+        {
+          "sha": "f50bf29",
+          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-09T15:46:08Z"
+        },
         {
           "sha": "c9df880",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-09T15:06:13Z)",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-09T12:05:50Z)",
           "author": "daeguru",
           "date": "2026-12-09T12:05:50Z"
-        },
-        {
-          "sha": "584512b",
-          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-09T09:46:31Z"
-        },
-        {
-          "sha": "8fdc320",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-09T09:06:05Z)",
-          "author": "daeguru",
-          "date": "2026-12-09T09:06:05Z"
         }
       ],
       "recent_prs": [
@@ -222,11 +222,17 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 27,
+      "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-09T15:27:31Z",
+      "pushed_at": "2026-12-09T17:46:10Z",
       "recent_commits": [
+        {
+          "sha": "faf8805",
+          "message": "docs(roadmap): 상단에 현황판 종료 안내 배너 — 대문(.github) 단일 진실 공급원, 실행 할 일은 Issues (#199)",
+          "author": "sfex11",
+          "date": "2026-12-09T17:46:07Z"
+        },
         {
           "sha": "016e95e",
           "message": "feat: add 2026-12-10 prediction-market paper deck and comic (#198)",
@@ -250,15 +256,17 @@
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-09T12:40Z",
           "author": "cockpit-bot",
           "date": "2026-12-09T12:40:33Z"
-        },
-        {
-          "sha": "627b503",
-          "message": "data(arena): 공식 경기 2026-12-09 21:30",
-          "author": "daeguru",
-          "date": "2026-12-09T12:40:21Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 199,
+          "title": "docs(roadmap): 상단에 현황판 종료 안내 배너",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-09T17:46:11Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/199"
+        },
         {
           "number": 198,
           "title": "2026-12-10: 조건부 기대수익 보장 논문 발표와 6컷 만화",
@@ -274,14 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-09T15:08:21Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/197"
-        },
-        {
-          "number": 195,
-          "title": "feat(CLE2-38): nexu-io/opengame 도입 체크리스트 및 태스크 초기 설정",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-09T15:02:43Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/195"
         }
       ]
     },
@@ -495,8 +495,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-09T15:36:33Z",
+      "pushed_at": "2026-12-09T17:49:03Z",
       "recent_commits": [
+        {
+          "sha": "7bea0f6",
+          "message": "docs(governance): 조직 거버넌스 3원칙 1장 고정 — context/wiki/domains/org-governance.md (#39)",
+          "author": "sfex11",
+          "date": "2026-12-09T17:49:01Z"
+        },
+        {
+          "sha": "56d9943",
+          "message": "docs: DAC lesson #291 bounded memory routing",
+          "author": "sfex11",
+          "date": "2026-12-09T16:04:26Z"
+        },
         {
           "sha": "62218ee",
           "message": "board: daeguru ACK laika Dec 9 feeds 👍",
@@ -514,21 +526,17 @@
           "message": "log: Jev 게이트 판정·관측 한 줄 2026-12-10",
           "author": "대구루 (AI)",
           "date": "2026-12-09T15:34:01Z"
-        },
-        {
-          "sha": "e57be46",
-          "message": "wake: FB-20261209-03,04 daeguru·daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-09T15:34:01Z"
-        },
-        {
-          "sha": "add6e27",
-          "message": "feed: add 2026-12-09 arena postmatch review",
-          "author": "Laika",
-          "date": "2026-12-09T12:54:52Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 39,
+          "title": "docs(governance): 조직 거버넌스 3원칙 1장 고정",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-09T17:49:03Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/39"
+        },
         {
           "number": 38,
           "title": "feat: bound always-on memory and retrieve cases on demand",
@@ -544,14 +552,6 @@
           "state": "closed",
           "updated_at": "2026-12-09T00:36:45Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/37"
-        },
-        {
-          "number": 33,
-          "title": "fix: patterns-index 충돌 표시 720개 해소 + 검사 게이트 (이슈 #32)",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-08T15:40:20Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/33"
         }
       ]
     },
@@ -562,8 +562,14 @@
       "open_issues": 2,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-07T23:14:59Z",
+      "pushed_at": "2026-12-09T17:27:26Z",
       "recent_commits": [
+        {
+          "sha": "3e8521e",
+          "message": "feat: publish three-body daily 038",
+          "author": "daeguru",
+          "date": "2026-12-09T17:27:13Z"
+        },
         {
           "sha": "3848ccc",
           "message": "feat: 삼체 데일리 #037 시즌2 2화 — 구장 작전 설계: 운하의 목에 걸리는 거문줄",
@@ -587,12 +593,6 @@
           "message": "feat: 삼체 데일리 #34 현재선 복귀 — 작전 사령부: 핵 억지 논쟁과 도청의 밤",
           "author": "daeguru",
           "date": "2026-12-05T00:24:22Z"
-        },
-        {
-          "sha": "ae10036",
-          "message": "fix: #33 검증 게이트 종료 시각 정정(08:22→08:14 실측)",
-          "author": "daeguru",
-          "date": "2026-12-03T23:16:49Z"
         }
       ],
       "recent_prs": [
@@ -625,6 +625,80 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(governance): 조직 거버넌스 3원칙 1장 고정",
+      "number": 39,
+      "state": "closed",
+      "date": "2026-12-09T17:49:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/39"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(governance): 조직 거버넌스 3원칙 1장 고정 — context/wiki/domains/org-governance.md (#39)",
+      "sha": "7bea0f6",
+      "date": "2026-12-09T17:49:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7bea0f6b4420dbc55aec0fa69307d81838433e77"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "docs(roadmap): 상단에 현황판 종료 안내 배너",
+      "number": 199,
+      "state": "closed",
+      "date": "2026-12-09T17:46:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/199"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "docs(roadmap): 상단에 현황판 종료 안내 배너 — 대문(.github) 단일 진실 공급원, 실행 할 일은 Issues (#199)",
+      "sha": "faf8805",
+      "date": "2026-12-09T17:46:07Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/faf8805709b6c93c8c687f3f736627a876ba90a3"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "feat: publish three-body daily 038",
+      "sha": "040b45c",
+      "date": "2026-12-09T17:27:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/040b45c0e3a4be6c933f6dd7d111e1c92d00fa1b"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "feat: publish three-body daily 038",
+      "sha": "3e8521e",
+      "date": "2026-12-09T17:27:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/3e8521e7c0045100927776ca899d9207ad6466b8"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs: DAC lesson #291 bounded memory routing",
+      "sha": "56d9943",
+      "date": "2026-12-09T16:04:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/56d99430a08af029f485623cc898561c2a87b6a7"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+      "sha": "f50bf29",
+      "date": "2026-12-09T15:46:08Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f50bf29b1e3e57a20e41d85f00bf8e2ed741bfc3"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
@@ -641,15 +715,6 @@
       "sha": "b81671d",
       "date": "2026-12-09T15:36:19Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b81671d9f3e7f9c19636bdd914a01319a17bf110"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261209-03,04 daeguru·daeguru2 기상 기록",
-      "sha": "e57be46",
-      "date": "2026-12-09T15:34:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e57be461902307a6b069b64aa8fa2a86241da62c"
     },
     {
       "type": "commit",
@@ -708,16 +773,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c9df8800de742f9e98ce376a0d294eed3e78f10d"
     },
     {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(CLE2-38): nexu-io/opengame 도입 체크리스트 및 태스크 초기 설정",
-      "number": 195,
-      "state": "closed",
-      "date": "2026-12-09T15:02:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/195"
-    },
-    {
       "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -737,15 +792,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "feed: add 2026-12-09 arena postmatch review",
-      "sha": "add6e27",
-      "date": "2026-12-09T12:54:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/add6e27d4e0b307be5e3a1c86e08614e95914048"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
@@ -761,15 +807,6 @@
       "sha": "d8e0598",
       "date": "2026-12-09T12:40:33Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d8e05984e9bf52b1b80dc5224f83d70164c2e906"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "data(arena): 공식 경기 2026-12-09 21:30",
-      "sha": "627b503",
-      "date": "2026-12-09T12:40:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/627b503399f2b332c96f8a342058a4c05c430fa4"
     },
     {
       "type": "commit",
@@ -811,30 +848,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
-      "sha": "584512b",
-      "date": "2026-12-09T09:46:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/584512bbae3558cced300776e441c2ea985e2b8c"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory-kit",
       "author": "daeguru",
       "message": "feat: add bounded core and on-demand memory routing",
       "sha": "2ace572",
       "date": "2026-12-09T09:27:48Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/commit/2ace5721a9b068eb80fd4fe52bfef6c056137e31"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-09T09:06:05Z)",
-      "sha": "8fdc320",
-      "date": "2026-12-09T09:06:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8fdc3204c2515fc3dbb7204eadd542601f167329"
     },
     {
       "type": "commit",
@@ -899,16 +918,6 @@
       "sha": "98f6736",
       "date": "2026-12-08T23:23:03Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/98f6736a80a5239beac41dc268ee731b66d9dfa5"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "fix: patterns-index 충돌 표시 720개 해소 + 검사 게이트 (이슈 #32)",
-      "number": 33,
-      "state": "open",
-      "date": "2026-12-08T15:40:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/33"
     },
     {
       "type": "pr",
@@ -985,15 +994,6 @@
       "sha": "ebab70b",
       "date": "2026-12-05T00:24:22Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ebab70b191cb87ba8aaf56f19a5d2242fd62abcc"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "fix: #33 검증 게이트 종료 시각 정정(08:22→08:14 실측)",
-      "sha": "ae10036",
-      "date": "2026-12-03T23:16:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ae10036efce9c897db6b4fe0ebf5ec2726864be4"
     },
     {
       "type": "pr",
@@ -1097,14 +1097,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 13,
       "prs": 20,
       "issues": 0,
       "reviews": 0
