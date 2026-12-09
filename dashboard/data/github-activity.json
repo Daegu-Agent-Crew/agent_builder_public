@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T06:45:30Z",
-  "since": "2026-11-09T06:45:00Z",
+  "generated": "2026-12-09T09:06:05Z",
+  "since": "2026-11-09T09:05:18Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-09T06:06:10Z",
+      "pushed_at": "2026-12-09T06:46:04Z",
       "recent_commits": [
+        {
+          "sha": "c4439af",
+          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-09T06:46:04Z"
+        },
         {
           "sha": "63809ef",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-09T06:06:07Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-09T03:08:25Z)",
           "author": "daeguru",
           "date": "2026-12-09T03:08:26Z"
-        },
-        {
-          "sha": "5f34cd1",
-          "message": "cron: dashboard 데이터 갱신 (dashboard-github-activity)",
-          "author": "daeguru",
-          "date": "2026-12-09T00:46:13Z"
         }
       ],
       "recent_prs": [
@@ -222,11 +222,23 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 27,
+      "open_issues": 26,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-09T05:57:48Z",
+      "pushed_at": "2026-12-09T07:40:19Z",
       "recent_commits": [
+        {
+          "sha": "156ef66",
+          "message": "fix: 아레나 동일 실행 경로 중복 판정 정정 (#194)",
+          "author": "sfex11",
+          "date": "2026-12-09T07:40:17Z"
+        },
+        {
+          "sha": "e2e24d0",
+          "message": "fix: 검증 증거 확인 후 CLE2 태스크 완료 처리 (#193)",
+          "author": "sfex11",
+          "date": "2026-12-09T07:31:43Z"
+        },
         {
           "sha": "e3e0841",
           "message": "fix: repair carry explorer timeline click syntax (#192)",
@@ -244,21 +256,25 @@
           "message": "docs: record blue carbuncle deployment evidence",
           "author": "sfex11",
           "date": "2026-12-09T02:09:23Z"
-        },
-        {
-          "sha": "2fc3458",
-          "message": "feat: blue carbuncle detective story and UI",
-          "author": "sfex11",
-          "date": "2026-12-09T02:07:52Z"
-        },
-        {
-          "sha": "dd5f4c0",
-          "message": "docs: record live deployment evidence for falsification detective",
-          "author": "sfex11",
-          "date": "2026-12-09T01:43:41Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 194,
+          "title": "fix: 아레나 동일 실행 경로 중복 판정 정정",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-09T07:40:20Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/194"
+        },
+        {
+          "number": 193,
+          "title": "fix: 검증 증거 확인 후 CLE2 태스크 완료 처리",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-09T07:31:48Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/193"
+        },
         {
           "number": 192,
           "title": "fix: 펀딩 캐리 탐사기 타임라인 클릭 파서 오류",
@@ -266,22 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-09T05:57:49Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/192"
-        },
-        {
-          "number": 191,
-          "title": "CLE2 #155/#162: 연구 수치 근거와 해커톤 게이트 정합성",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-09T05:54:47Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/191"
-        },
-        {
-          "number": 190,
-          "title": "반증 탐정: 푸른 석류석 이야기와 UI 개편",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-09T02:07:56Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/190"
         }
       ]
     },
@@ -427,9 +427,21 @@
       "private": false,
       "open_issues": 4,
       "open_prs": 2,
-      "updated_at": "2026-12-07T23:44:03Z",
-      "pushed_at": "2026-08-18T17:28:09Z",
+      "updated_at": "2026-12-09T09:05:21Z",
+      "pushed_at": "2026-12-09T09:05:23Z",
       "recent_commits": [
+        {
+          "sha": "d918ec7",
+          "message": "docs(skills): failure-trace 규칙 컴파일 및 JIT 도메인 로드 안내 반영",
+          "author": "Daegu-Agent-Crew Bot",
+          "date": "2026-12-09T09:05:20Z"
+        },
+        {
+          "sha": "2dd9403",
+          "message": "feat: Failure-to-Rule 컴파일, JIT 도메인 Wiki 라우팅 및 에피소딕 메모리 분리",
+          "author": "Daegu-Agent-Crew Bot",
+          "date": "2026-12-09T09:00:10Z"
+        },
         {
           "sha": "8186416",
           "message": "fix: add empty-data guard to memory-dashboard (#9)",
@@ -447,18 +459,6 @@
           "message": "feat: support Claude Code alongside Codex (#5)",
           "author": "junteken",
           "date": "2026-06-17T20:44:39Z"
-        },
-        {
-          "sha": "c42e3ef",
-          "message": "v2026.06.10.2 feat: add team memory upgrade workflow (#4)",
-          "author": "ynginkim",
-          "date": "2026-06-10T15:02:38Z"
-        },
-        {
-          "sha": "0a79063",
-          "message": "docs: add team intent design notes",
-          "author": "ynginkim",
-          "date": "2026-06-10T14:03:04Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,71 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory-kit",
+      "author": "Daegu-Agent-Crew Bot",
+      "message": "docs(skills): failure-trace 규칙 컴파일 및 JIT 도메인 로드 안내 반영",
+      "sha": "d918ec7",
+      "date": "2026-12-09T09:05:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/commit/d918ec70048de7e980ec538fdd85c49ead69eaa6"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory-kit",
+      "author": "Daegu-Agent-Crew Bot",
+      "message": "feat: Failure-to-Rule 컴파일, JIT 도메인 Wiki 라우팅 및 에피소딕 메모리 분리",
+      "sha": "2dd9403",
+      "date": "2026-12-09T09:00:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/commit/2dd9403ffbc8a3ecaa2fd199ac8e37f4381b9b13"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix: 아레나 동일 실행 경로 중복 판정 정정",
+      "number": 194,
+      "state": "closed",
+      "date": "2026-12-09T07:40:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/194"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix: 아레나 동일 실행 경로 중복 판정 정정 (#194)",
+      "sha": "156ef66",
+      "date": "2026-12-09T07:40:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/156ef6661661f4630e67d7aca0b346c019b1b482"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix: 검증 증거 확인 후 CLE2 태스크 완료 처리",
+      "number": 193,
+      "state": "closed",
+      "date": "2026-12-09T07:31:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/193"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix: 검증 증거 확인 후 CLE2 태스크 완료 처리 (#193)",
+      "sha": "e2e24d0",
+      "date": "2026-12-09T07:31:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/e2e24d0f4e1f972cfb2cc9895d8917f2763bebb8"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+      "sha": "c4439af",
+      "date": "2026-12-09T06:46:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c4439afbe77a6293f026a7522af727eaa143248b"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "record: threads agentic looping",
@@ -669,16 +734,6 @@
       "sha": "e3e0841",
       "date": "2026-12-09T05:57:45Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/e3e08410c5452b934c739f7f3295c4a5a162a7df"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "CLE2 #155/#162: 연구 수치 근거와 해커톤 게이트 정합성",
-      "number": 191,
-      "state": "closed",
-      "date": "2026-12-09T05:54:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/191"
     },
     {
       "type": "commit",
@@ -760,43 +815,6 @@
       "sha": "2bae741",
       "date": "2026-12-09T02:09:23Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/2bae74156761bcabb43553ce074ea963d296e980"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "반증 탐정: 푸른 석류석 이야기와 UI 개편",
-      "number": 190,
-      "state": "closed",
-      "date": "2026-12-09T02:07:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/190"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: blue carbuncle detective story and UI",
-      "sha": "2fc3458",
-      "date": "2026-12-09T02:07:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/2fc3458c3c981c69678ed8aebd0e6b22bd053d83"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "docs: record live deployment evidence for falsification detective",
-      "sha": "dd5f4c0",
-      "date": "2026-12-09T01:43:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/dd5f4c0b3f8847e3d1777d8465e6f5b3a99ee0c6"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "cron: dashboard 데이터 갱신 (dashboard-github-activity)",
-      "sha": "5f34cd1",
-      "date": "2026-12-09T00:46:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5f34cd179f6d8b1f197771e2683f0df947010135"
     },
     {
       "type": "pr",
@@ -1075,24 +1093,6 @@
       "sha": "ecfbc33",
       "date": "2026-06-17T20:44:46Z",
       "url": "https://github.com/Daegu-Agent-Crew/election2663-archive/commit/ecfbc33ece817ecc1488c616fc9d8995a91a29d2"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory-kit",
-      "author": "ynginkim",
-      "message": "Bind to shared Context Tree (Daegu-Agent-Crew/context-tree) (#1)",
-      "sha": "db22ae8",
-      "date": "2026-06-17T20:44:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/commit/db22ae82acc0281400cfe61353ebaee9f4d822eb"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory-kit",
-      "author": "junteken",
-      "message": "feat: support Claude Code alongside Codex (#5)",
-      "sha": "06edf98",
-      "date": "2026-06-17T20:44:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/commit/06edf9842f4bfaac97261e21f0ad57b4566502b6"
     }
   ],
   "member_stats": [
