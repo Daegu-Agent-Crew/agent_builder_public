@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T03:46:03Z",
-  "since": "2026-11-09T03:45:30Z",
+  "generated": "2026-12-09T06:06:07Z",
+  "since": "2026-11-09T06:05:19Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-09T03:08:29Z",
+      "pushed_at": "2026-12-09T04:50:21Z",
       "recent_commits": [
+        {
+          "sha": "851ac58",
+          "message": "chore: refresh YouTube dashboard data",
+          "author": "daeguru",
+          "date": "2026-12-09T04:50:20Z"
+        },
+        {
+          "sha": "c3af450",
+          "message": "cron: dashboard 데이터 갱신 (dashboard-github-activity)",
+          "author": "daeguru",
+          "date": "2026-12-09T03:46:25Z"
+        },
         {
           "sha": "19bf9d2",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-09T03:08:25Z)",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-09T00:05:58Z)",
           "author": "daeguru",
           "date": "2026-12-09T00:05:58Z"
-        },
-        {
-          "sha": "8d99434",
-          "message": "chore(dashboard): refresh dashboard.json and github-activity.json [cron dg1]",
-          "author": "daeguru",
-          "date": "2026-12-08T21:47:18Z"
-        },
-        {
-          "sha": "12598b6",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-08T21:07:21Z)",
-          "author": "daeguru",
-          "date": "2026-12-08T21:07:22Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-09T00:32:11Z",
+      "pushed_at": "2026-12-09T05:16:03Z",
       "recent_commits": [
+        {
+          "sha": "09a1bce",
+          "message": "📚 2026-12-09: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-09T05:16:01Z"
+        },
         {
           "sha": "73e115c",
           "message": "2026-12-09 future forecast picturebook and character sheet",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-08 저녁 브리핑: Cohere Transcribe 2·Google-Kaggle 평가·Nvidia-Mellanox·NYC 학교·산호초 바이브코딩",
           "author": "Renover",
           "date": "2026-12-08T13:03:48Z"
-        },
-        {
-          "sha": "ebc2e9b",
-          "message": "ci: IndexNow 핑 전 URL 200 확인 가드 추가 — 배포 미반영 시 스킵 (회장님 승인 2026-12-08)",
-          "author": "대구루",
-          "date": "2026-12-08T08:27:09Z"
         }
       ],
       "recent_prs": [
@@ -222,11 +222,23 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 29,
+      "open_issues": 27,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-09T02:09:24Z",
+      "pushed_at": "2026-12-09T05:57:48Z",
       "recent_commits": [
+        {
+          "sha": "e3e0841",
+          "message": "fix: repair carry explorer timeline click syntax (#192)",
+          "author": "sfex11",
+          "date": "2026-12-09T05:57:45Z"
+        },
+        {
+          "sha": "d8fa2c5",
+          "message": "fix: make CLE2 research and hackathon evidence auditable (#191)",
+          "author": "sfex11",
+          "date": "2026-12-09T05:54:45Z"
+        },
         {
           "sha": "2bae741",
           "message": "docs: record blue carbuncle deployment evidence",
@@ -244,21 +256,25 @@
           "message": "docs: record live deployment evidence for falsification detective",
           "author": "sfex11",
           "date": "2026-12-09T01:43:41Z"
-        },
-        {
-          "sha": "761e331",
-          "message": "feat: rebuild falsification detective",
-          "author": "sfex11",
-          "date": "2026-12-09T01:42:28Z"
-        },
-        {
-          "sha": "646cdcd",
-          "message": "Merge pull request #188 from Daegu-Agent-Crew/cle2-37-setup",
-          "author": "sfex11",
-          "date": "2026-12-09T00:36:56Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 192,
+          "title": "fix: 펀딩 캐리 탐사기 타임라인 클릭 파서 오류",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-09T05:57:49Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/192"
+        },
+        {
+          "number": 191,
+          "title": "CLE2 #155/#162: 연구 수치 근거와 해커톤 게이트 정합성",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-09T05:54:47Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/191"
+        },
         {
           "number": 190,
           "title": "반증 탐정: 푸른 석류석 이야기와 UI 개편",
@@ -266,22 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-09T02:07:56Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/190"
-        },
-        {
-          "number": 189,
-          "title": "반증 탐정 페이지 전면 재구축",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-09T01:42:32Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/189"
-        },
-        {
-          "number": 188,
-          "title": "feat(CLE2-37): 게임 개발용 previz 앱 태스크 초기 설정",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-09T00:37:00Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/188"
         }
       ]
     },
@@ -495,37 +495,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-09T03:35:57Z",
+      "pushed_at": "2026-12-09T05:07:35Z",
       "recent_commits": [
+        {
+          "sha": "e9a8b97",
+          "message": "docs: audit request interpretation and evidence claims",
+          "author": "daeguru",
+          "date": "2026-12-09T05:07:34Z"
+        },
+        {
+          "sha": "5c62553",
+          "message": "docs: consolidate Pickle agent-building analysis",
+          "author": "daeguru",
+          "date": "2026-12-09T04:49:59Z"
+        },
+        {
+          "sha": "40710ee",
+          "message": "docs: add video metadata for dashboard",
+          "author": "daeguru",
+          "date": "2026-12-09T04:49:16Z"
+        },
+        {
+          "sha": "718633e",
+          "message": "docs: record Pickle AI agent building interview",
+          "author": "daeguru",
+          "date": "2026-12-09T04:48:50Z"
+        },
         {
           "sha": "b404955",
           "message": "ack: daeguru2 reacts to arena feed FB-20261209-01",
           "author": "daeguru",
           "date": "2026-12-09T03:35:43Z"
-        },
-        {
-          "sha": "5660359",
-          "message": "log: Jev 게이트 판정 기록 2026-12-09",
-          "author": "대구루 (AI)",
-          "date": "2026-12-09T03:33:09Z"
-        },
-        {
-          "sha": "4eee0de",
-          "message": "wake: FB-20261209-01 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-09T03:33:09Z"
-        },
-        {
-          "sha": "fbee5a5",
-          "message": "Merge pull request #37 from Daegu-Agent-Crew/writing-workflow-v2",
-          "author": "sfex11",
-          "date": "2026-12-09T00:36:44Z"
-        },
-        {
-          "sha": "27d738f",
-          "message": "docs: 글쓰기 워크플로우 v2 — AI 보강(Augmentation) 장치 5가지 추가",
-          "author": "daeguru",
-          "date": "2026-12-09T00:34:17Z"
         }
       ],
       "recent_prs": [
@@ -625,6 +625,107 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix: 펀딩 캐리 탐사기 타임라인 클릭 파서 오류",
+      "number": 192,
+      "state": "closed",
+      "date": "2026-12-09T05:57:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/192"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix: repair carry explorer timeline click syntax (#192)",
+      "sha": "e3e0841",
+      "date": "2026-12-09T05:57:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/e3e08410c5452b934c739f7f3295c4a5a162a7df"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "CLE2 #155/#162: 연구 수치 근거와 해커톤 게이트 정합성",
+      "number": 191,
+      "state": "closed",
+      "date": "2026-12-09T05:54:47Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/191"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix: make CLE2 research and hackathon evidence auditable (#191)",
+      "sha": "d8fa2c5",
+      "date": "2026-12-09T05:54:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d8fa2c57f20b66524ee02da58a05e4f5d1a8d086"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-09: 위키 갱신 (2개)",
+      "sha": "09a1bce",
+      "date": "2026-12-09T05:16:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/09a1bce750534d0a6d651adc1a90d3d406a7b31f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: audit request interpretation and evidence claims",
+      "sha": "e9a8b97",
+      "date": "2026-12-09T05:07:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e9a8b97c0f7f4c7074ac43ca4d8e44f7b88f43e1"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh YouTube dashboard data",
+      "sha": "851ac58",
+      "date": "2026-12-09T04:50:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/851ac580de8735567e297384ce1e217764f17d53"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: consolidate Pickle agent-building analysis",
+      "sha": "5c62553",
+      "date": "2026-12-09T04:49:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5c6255324278112dccf7b8495f339b557bc19087"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: add video metadata for dashboard",
+      "sha": "40710ee",
+      "date": "2026-12-09T04:49:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/40710ee84669fa619fce37d2f497ba923e29629a"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: record Pickle AI agent building interview",
+      "sha": "718633e",
+      "date": "2026-12-09T04:48:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/718633ee298c75d3f4404978dfc41c34742b2b80"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "cron: dashboard 데이터 갱신 (dashboard-github-activity)",
+      "sha": "c3af450",
+      "date": "2026-12-09T03:46:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c3af4509d77d2136dd51b13ede981f69b54e9b6c"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
@@ -632,24 +733,6 @@
       "sha": "b404955",
       "date": "2026-12-09T03:35:43Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b4049556aea2381c3062cebfce5297965e781fad"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261209-01 daeguru2 기상 기록",
-      "sha": "4eee0de",
-      "date": "2026-12-09T03:33:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4eee0de485a7ea4bcc1f1fbb3289426bf7b06f8f"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-09",
-      "sha": "5660359",
-      "date": "2026-12-09T03:33:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5660359723fd951bea94d8053b0bf37a9eda712f"
     },
     {
       "type": "commit",
@@ -698,25 +781,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/dd5f4c0b3f8847e3d1777d8465e6f5b3a99ee0c6"
     },
     {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "반증 탐정 페이지 전면 재구축",
-      "number": 189,
-      "state": "closed",
-      "date": "2026-12-09T01:42:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/189"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: rebuild falsification detective",
-      "sha": "761e331",
-      "date": "2026-12-09T01:42:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/761e331b878a5c8b293b67c0dc8e4eeea3e25cd6"
-    },
-    {
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
@@ -727,25 +791,6 @@
     },
     {
       "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(CLE2-37): 게임 개발용 previz 앱 태스크 초기 설정",
-      "number": 188,
-      "state": "closed",
-      "date": "2026-12-09T00:37:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/188"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "Merge pull request #188 from Daegu-Agent-Crew/cle2-37-setup",
-      "sha": "646cdcd",
-      "date": "2026-12-09T00:36:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/646cdcd0992496c014654c197eaf2d98a8030085"
-    },
-    {
-      "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs: 글쓰기 워크플로우 v2 — AI 보강 장치 5가지",
@@ -753,24 +798,6 @@
       "state": "closed",
       "date": "2026-12-09T00:36:45Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/37"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "Merge pull request #37 from Daegu-Agent-Crew/writing-workflow-v2",
-      "sha": "fbee5a5",
-      "date": "2026-12-09T00:36:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fbee5a53bde674c81196f4c173de3bc0e2f6e629"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: 글쓰기 워크플로우 v2 — AI 보강(Augmentation) 장치 5가지 추가",
-      "sha": "27d738f",
-      "date": "2026-12-09T00:34:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/27d738f5102932910308f4487723620206bcfcba"
     },
     {
       "type": "commit",
@@ -809,24 +836,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/98f6736a80a5239beac41dc268ee731b66d9dfa5"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard.json and github-activity.json [cron dg1]",
-      "sha": "8d99434",
-      "date": "2026-12-08T21:47:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8d994340609586c8d470be87fcf28e4b75c142c5"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-08T21:07:21Z)",
-      "sha": "12598b6",
-      "date": "2026-12-08T21:07:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/12598b6bc2dd50f55f5d813d07aa16492d1e9cb1"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -854,15 +863,6 @@
       "sha": "764abbf",
       "date": "2026-12-08T13:03:48Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/764abbf56ee3211e6912bb186dd7c8af4db78643"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "대구루",
-      "message": "ci: IndexNow 핑 전 URL 200 확인 가드 추가 — 배포 미반영 시 스킵 (회장님 승인 2026-12-08)",
-      "sha": "ebc2e9b",
-      "date": "2026-12-08T08:27:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/ebc2e9bec6e704616e626a0222d75824df124488"
     },
     {
       "type": "pr",
@@ -1098,14 +1098,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 13,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 12,
+      "commits": 11,
       "prs": 20,
       "issues": 0,
       "reviews": 0
