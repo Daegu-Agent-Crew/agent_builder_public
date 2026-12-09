@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T12:05:50Z",
-  "since": "2026-11-09T12:05:00Z",
+  "generated": "2026-12-09T12:45:51Z",
+  "since": "2026-11-09T12:45:20Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-09T09:46:31Z",
+      "pushed_at": "2026-12-09T12:05:53Z",
       "recent_commits": [
+        {
+          "sha": "c1b177d",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-09T12:05:50Z)",
+          "author": "daeguru",
+          "date": "2026-12-09T12:05:50Z"
+        },
         {
           "sha": "584512b",
           "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-09T06:06:07Z)",
           "author": "daeguru",
           "date": "2026-12-09T06:06:07Z"
-        },
-        {
-          "sha": "851ac58",
-          "message": "chore: refresh YouTube dashboard data",
-          "author": "daeguru",
-          "date": "2026-12-09T04:50:20Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,20 @@
       "open_issues": 26,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-09T07:40:19Z",
+      "pushed_at": "2026-12-09T12:40:34Z",
       "recent_commits": [
+        {
+          "sha": "d8e0598",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-09T12:40Z",
+          "author": "cockpit-bot",
+          "date": "2026-12-09T12:40:33Z"
+        },
+        {
+          "sha": "627b503",
+          "message": "data(arena): 공식 경기 2026-12-09 21:30",
+          "author": "daeguru",
+          "date": "2026-12-09T12:40:21Z"
+        },
         {
           "sha": "156ef66",
           "message": "fix: 아레나 동일 실행 경로 중복 판정 정정 (#194)",
@@ -244,18 +256,6 @@
           "message": "fix: repair carry explorer timeline click syntax (#192)",
           "author": "sfex11",
           "date": "2026-12-09T05:57:45Z"
-        },
-        {
-          "sha": "d8fa2c5",
-          "message": "fix: make CLE2 research and hackathon evidence auditable (#191)",
-          "author": "sfex11",
-          "date": "2026-12-09T05:54:45Z"
-        },
-        {
-          "sha": "2bae741",
-          "message": "docs: record blue carbuncle deployment evidence",
-          "author": "sfex11",
-          "date": "2026-12-09T02:09:23Z"
         }
       ],
       "recent_prs": [
@@ -625,6 +625,33 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-09T12:40Z",
+      "sha": "d8e0598",
+      "date": "2026-12-09T12:40:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d8e05984e9bf52b1b80dc5224f83d70164c2e906"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-09 21:30",
+      "sha": "627b503",
+      "date": "2026-12-09T12:40:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/627b503399f2b332c96f8a342058a4c05c430fa4"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-09T12:05:50Z)",
+      "sha": "c1b177d",
+      "date": "2026-12-09T12:05:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c1b177d9982db7200230c1695e1ce12a78c473b8"
+    },
+    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -820,39 +847,12 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "fix: make CLE2 research and hackathon evidence auditable (#191)",
-      "sha": "d8fa2c5",
-      "date": "2026-12-09T05:54:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d8fa2c57f20b66524ee02da58a05e4f5d1a8d086"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-09: 위키 갱신 (2개)",
       "sha": "09a1bce",
       "date": "2026-12-09T05:16:01Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/09a1bce750534d0a6d651adc1a90d3d406a7b31f"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh YouTube dashboard data",
-      "sha": "851ac58",
-      "date": "2026-12-09T04:50:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/851ac580de8735567e297384ce1e217764f17d53"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "docs: record blue carbuncle deployment evidence",
-      "sha": "2bae741",
-      "date": "2026-12-09T02:09:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/2bae74156761bcabb43553ce074ea963d296e980"
     },
     {
       "type": "pr",
@@ -1097,14 +1097,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 13,
+      "commits": 11,
       "prs": 20,
       "issues": 0,
       "reviews": 0
