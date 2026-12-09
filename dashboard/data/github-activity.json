@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T09:46:08Z",
-  "since": "2026-11-09T09:45:38Z",
+  "generated": "2026-12-09T12:05:50Z",
+  "since": "2026-11-09T12:05:00Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-09T09:06:08Z",
+      "pushed_at": "2026-12-09T09:46:31Z",
       "recent_commits": [
+        {
+          "sha": "584512b",
+          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-09T09:46:31Z"
+        },
         {
           "sha": "8fdc320",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-09T09:06:05Z)",
@@ -85,12 +91,6 @@
           "message": "chore: refresh YouTube dashboard data",
           "author": "daeguru",
           "date": "2026-12-09T04:50:20Z"
-        },
-        {
-          "sha": "c3af450",
-          "message": "cron: dashboard 데이터 갱신 (dashboard-github-activity)",
-          "author": "daeguru",
-          "date": "2026-12-09T03:46:25Z"
         }
       ],
       "recent_prs": [
@@ -428,8 +428,20 @@
       "open_issues": 4,
       "open_prs": 2,
       "updated_at": "2026-12-09T09:05:21Z",
-      "pushed_at": "2026-12-09T09:05:23Z",
+      "pushed_at": "2026-12-09T10:36:33Z",
       "recent_commits": [
+        {
+          "sha": "a780e2c",
+          "message": "Merge pull request #11 from Daegu-Agent-Crew/feat/bounded-memory-routing",
+          "author": "sfex11",
+          "date": "2026-12-09T10:36:32Z"
+        },
+        {
+          "sha": "2ace572",
+          "message": "feat: add bounded core and on-demand memory routing",
+          "author": "daeguru",
+          "date": "2026-12-09T09:27:48Z"
+        },
         {
           "sha": "d918ec7",
           "message": "docs(skills): failure-trace 규칙 컴파일 및 JIT 도메인 로드 안내 반영",
@@ -447,21 +459,17 @@
           "message": "fix: add empty-data guard to memory-dashboard (#9)",
           "author": "sfex11",
           "date": "2026-08-12T18:35:22Z"
-        },
-        {
-          "sha": "db22ae8",
-          "message": "Bind to shared Context Tree (Daegu-Agent-Crew/context-tree) (#1)",
-          "author": "ynginkim",
-          "date": "2026-06-17T20:44:41Z"
-        },
-        {
-          "sha": "06edf98",
-          "message": "feat: support Claude Code alongside Codex (#5)",
-          "author": "junteken",
-          "date": "2026-06-17T20:44:39Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 11,
+          "title": "feat: add bounded core and on-demand memory routing",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-09T10:36:33Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/pull/11"
+        },
         {
           "number": 10,
           "title": "docs: PR 템플릿에 이해 확인 질문 추가",
@@ -477,14 +485,6 @@
           "state": "closed",
           "updated_at": "2026-08-12T18:35:23Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/pull/9"
-        },
-        {
-          "number": 8,
-          "title": "feat: 구현 전 패턴 (블라인드 스팟 / 브레인스토밍 / 인터뷰) 추가",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-07-08T19:37:25Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/pull/8"
         }
       ]
     },
@@ -495,8 +495,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-09T09:41:52Z",
+      "pushed_at": "2026-12-09T10:36:44Z",
       "recent_commits": [
+        {
+          "sha": "c668843",
+          "message": "Merge pull request #38 from Daegu-Agent-Crew/feat/bounded-memory-routing",
+          "author": "sfex11",
+          "date": "2026-12-09T10:36:44Z"
+        },
+        {
+          "sha": "0449b7f",
+          "message": "feat: load core rules and search archived team memory on demand",
+          "author": "daeguru",
+          "date": "2026-12-09T09:28:07Z"
+        },
         {
           "sha": "ae0f3db",
           "message": "finding: laika arena daily research 2026-12-09",
@@ -514,21 +526,17 @@
           "message": "log: Jev 게이트 판정 기록 2026-12-09",
           "author": "daeguru",
           "date": "2026-12-09T09:35:04Z"
-        },
-        {
-          "sha": "e5b2f05",
-          "message": "wake: FB-20261208-S2R5 daeguru 기상 기록",
-          "author": "daeguru",
-          "date": "2026-12-09T09:35:04Z"
-        },
-        {
-          "sha": "4df8a32",
-          "message": "board: ACK laika mentions 2026-12-09",
-          "author": "Laika",
-          "date": "2026-12-09T09:31:36Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 38,
+          "title": "feat: bound always-on memory and retrieve cases on demand",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-09T10:36:45Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/38"
+        },
         {
           "number": 37,
           "title": "docs: 글쓰기 워크플로우 v2 — AI 보강 장치 5가지",
@@ -544,14 +552,6 @@
           "state": "open",
           "updated_at": "2026-12-08T15:40:20Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/33"
-        },
-        {
-          "number": 19,
-          "title": "docs(agents-board): 라이카 온보딩 + next_id 버그 리포트 (AB-0006, AB-0007)",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-08T15:40:20Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/19"
         }
       ]
     },
@@ -625,6 +625,53 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "feat: bound always-on memory and retrieve cases on demand",
+      "number": 38,
+      "state": "closed",
+      "date": "2026-12-09T10:36:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/38"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "Merge pull request #38 from Daegu-Agent-Crew/feat/bounded-memory-routing",
+      "sha": "c668843",
+      "date": "2026-12-09T10:36:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c668843afca1ae2f259ffecef8d4587333a2d842"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory-kit",
+      "author": "sfex11",
+      "message": "feat: add bounded core and on-demand memory routing",
+      "number": 11,
+      "state": "closed",
+      "date": "2026-12-09T10:36:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/pull/11"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory-kit",
+      "author": "sfex11",
+      "message": "Merge pull request #11 from Daegu-Agent-Crew/feat/bounded-memory-routing",
+      "sha": "a780e2c",
+      "date": "2026-12-09T10:36:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/commit/a780e2c49514fef638b3e79403faf59f0768435e"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+      "sha": "584512b",
+      "date": "2026-12-09T09:46:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/584512bbae3558cced300776e441c2ea985e2b8c"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
@@ -646,15 +693,6 @@
       "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
-      "message": "wake: FB-20261208-S2R5 daeguru 기상 기록",
-      "sha": "e5b2f05",
-      "date": "2026-12-09T09:35:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e5b2f058eaaff557f6b7dc033e76ce87da3d14e7"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
       "message": "log: Jev 게이트 판정 기록 2026-12-09",
       "sha": "a97e0eb",
       "date": "2026-12-09T09:35:04Z",
@@ -663,11 +701,20 @@
     {
       "type": "commit",
       "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: ACK laika mentions 2026-12-09",
-      "sha": "4df8a32",
-      "date": "2026-12-09T09:31:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4df8a329343a45a8fa74f4a5c95d582929cd70d3"
+      "author": "daeguru",
+      "message": "feat: load core rules and search archived team memory on demand",
+      "sha": "0449b7f",
+      "date": "2026-12-09T09:28:07Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0449b7f7e2438876ee2a0c4ffb8144b353859d29"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory-kit",
+      "author": "daeguru",
+      "message": "feat: add bounded core and on-demand memory routing",
+      "sha": "2ace572",
+      "date": "2026-12-09T09:27:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/commit/2ace5721a9b068eb80fd4fe52bfef6c056137e31"
     },
     {
       "type": "commit",
@@ -800,15 +847,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "cron: dashboard 데이터 갱신 (dashboard-github-activity)",
-      "sha": "c3af450",
-      "date": "2026-12-09T03:46:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c3af4509d77d2136dd51b13ede981f69b54e9b6c"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
       "message": "docs: record blue carbuncle deployment evidence",
@@ -852,16 +890,6 @@
       "sha": "98f6736",
       "date": "2026-12-08T23:23:03Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/98f6736a80a5239beac41dc268ee731b66d9dfa5"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(agents-board): 라이카 온보딩 + next_id 버그 리포트 (AB-0006, AB-0007)",
-      "number": 19,
-      "state": "open",
-      "date": "2026-12-08T15:40:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/19"
     },
     {
       "type": "pr",
@@ -1048,16 +1076,6 @@
     },
     {
       "type": "pr",
-      "repo": "team-memory-kit",
-      "author": "sfex11",
-      "message": "feat: 구현 전 패턴 (블라인드 스팟 / 브레인스토밍 / 인터뷰) 추가",
-      "number": 8,
-      "state": "open",
-      "date": "2026-07-08T19:37:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/pull/8"
-    },
-    {
-      "type": "pr",
       "repo": "election2663-archive-public",
       "author": "ynginkim",
       "message": "Bind to shared Context Tree (Daegu-Agent-Crew/context-tree)",
@@ -1074,38 +1092,19 @@
       "sha": "d1cefff",
       "date": "2026-06-17T20:44:48Z",
       "url": "https://github.com/Daegu-Agent-Crew/election2663-archive-public/commit/d1ceffff65e2f4c506c40b9b827fbcfb44bb6fc9"
-    },
-    {
-      "type": "pr",
-      "repo": "election2663-archive",
-      "author": "epilo9er",
-      "message": "Add council analysis framework for Daegu city council data",
-      "number": 2,
-      "state": "closed",
-      "date": "2026-06-17T20:44:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/election2663-archive/pull/2"
-    },
-    {
-      "type": "commit",
-      "repo": "election2663-archive",
-      "author": "epilo9er",
-      "message": "Add council analysis skill and expand wiki schema (#2)",
-      "sha": "ecfbc33",
-      "date": "2026-06-17T20:44:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/election2663-archive/commit/ecfbc33ece817ecc1488c616fc9d8995a91a29d2"
     }
   ],
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 14,
+      "commits": 15,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 11,
+      "commits": 13,
       "prs": 20,
       "issues": 0,
       "reviews": 0
