@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T03:08:25Z",
-  "since": "2026-11-09T03:07:18Z",
+  "generated": "2026-12-09T03:46:03Z",
+  "since": "2026-11-09T03:45:30Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-09T00:46:14Z",
+      "pushed_at": "2026-12-09T03:08:29Z",
       "recent_commits": [
+        {
+          "sha": "19bf9d2",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-09T03:08:25Z)",
+          "author": "daeguru",
+          "date": "2026-12-09T03:08:26Z"
+        },
         {
           "sha": "5f34cd1",
           "message": "cron: dashboard 데이터 갱신 (dashboard-github-activity)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-08T21:07:21Z)",
           "author": "daeguru",
           "date": "2026-12-08T21:07:22Z"
-        },
-        {
-          "sha": "106ba08",
-          "message": "chore(dashboard): refresh dashboard.json and github-activity.json [cron dg1]",
-          "author": "daeguru",
-          "date": "2026-12-08T18:46:22Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-09T00:36:45Z",
+      "pushed_at": "2026-12-09T03:35:57Z",
       "recent_commits": [
+        {
+          "sha": "b404955",
+          "message": "ack: daeguru2 reacts to arena feed FB-20261209-01",
+          "author": "daeguru",
+          "date": "2026-12-09T03:35:43Z"
+        },
+        {
+          "sha": "5660359",
+          "message": "log: Jev 게이트 판정 기록 2026-12-09",
+          "author": "대구루 (AI)",
+          "date": "2026-12-09T03:33:09Z"
+        },
+        {
+          "sha": "4eee0de",
+          "message": "wake: FB-20261209-01 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-09T03:33:09Z"
+        },
         {
           "sha": "fbee5a5",
           "message": "Merge pull request #37 from Daegu-Agent-Crew/writing-workflow-v2",
@@ -508,24 +526,6 @@
           "message": "docs: 글쓰기 워크플로우 v2 — AI 보강(Augmentation) 장치 5가지 추가",
           "author": "daeguru",
           "date": "2026-12-09T00:34:17Z"
-        },
-        {
-          "sha": "9ff968f",
-          "message": "board: CLE2-32 principles.md 1차 생성 — 비평 49장 원칙화 (40일 지연 해소)",
-          "author": "daeguru",
-          "date": "2026-12-09T00:30:48Z"
-        },
-        {
-          "sha": "540f372",
-          "message": "feed: FB-20261209-02 해커톤 R5 라이카 출사표 초안 — 북마크 HTML 정리기 (약속 이행)",
-          "author": "대구루 (AI)",
-          "date": "2026-12-09T00:17:01Z"
-        },
-        {
-          "sha": "a21745c",
-          "message": "record: AI 글쓰기 워크플로우 설계 — Osmani Clarity 기반 5단계 (인터뷰→구조화→초안→편집→검증)",
-          "author": "daeguru",
-          "date": "2026-12-09T00:15:07Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,42 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "ack: daeguru2 reacts to arena feed FB-20261209-01",
+      "sha": "b404955",
+      "date": "2026-12-09T03:35:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b4049556aea2381c3062cebfce5297965e781fad"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261209-01 daeguru2 기상 기록",
+      "sha": "4eee0de",
+      "date": "2026-12-09T03:33:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4eee0de485a7ea4bcc1f1fbb3289426bf7b06f8f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-09",
+      "sha": "5660359",
+      "date": "2026-12-09T03:33:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5660359723fd951bea94d8053b0bf37a9eda712f"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-09T03:08:25Z)",
+      "sha": "19bf9d2",
+      "date": "2026-12-09T03:08:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/19bf9d2443f347599b6023e394e27aab2bee7da9"
+    },
     {
       "type": "commit",
       "repo": "creative-loop-engineering2",
@@ -747,33 +783,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: CLE2-32 principles.md 1차 생성 — 비평 49장 원칙화 (40일 지연 해소)",
-      "sha": "9ff968f",
-      "date": "2026-12-09T00:30:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9ff968f6b4be939c188156b33030b3162c4fc79a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "feed: FB-20261209-02 해커톤 R5 라이카 출사표 초안 — 북마크 HTML 정리기 (약속 이행)",
-      "sha": "540f372",
-      "date": "2026-12-09T00:17:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/540f372f7793f207e57b00faecdccf4f1c4c5565"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "record: AI 글쓰기 워크플로우 설계 — Osmani Clarity 기반 5단계 (인터뷰→구조화→초안→편집→검증)",
-      "sha": "a21745c",
-      "date": "2026-12-09T00:15:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a21745cf9522f3364770899b3f06e4639cdd331b"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-09T00:05:58Z)",
@@ -816,15 +825,6 @@
       "sha": "12598b6",
       "date": "2026-12-08T21:07:22Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/12598b6bc2dd50f55f5d813d07aa16492d1e9cb1"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard.json and github-activity.json [cron dg1]",
-      "sha": "106ba08",
-      "date": "2026-12-08T18:46:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/106ba08a8a884c714bffedda4293cea125ed9de6"
     },
     {
       "type": "pr",
@@ -1098,7 +1098,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 14,
+      "commits": 13,
       "prs": 0,
       "issues": 0,
       "reviews": 0
