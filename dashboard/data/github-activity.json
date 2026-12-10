@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T15:46:05Z",
-  "since": "2026-11-10T15:45:27Z",
+  "generated": "2026-12-10T18:07:39Z",
+  "since": "2026-11-10T18:06:44Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T15:06:41Z",
+      "pushed_at": "2026-12-10T15:46:18Z",
       "recent_commits": [
+        {
+          "sha": "48d0ca4",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-10T15:46:16Z"
+        },
         {
           "sha": "3af8e8c",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-10T15:06:37Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh wiki snapshot and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-10T09:46:45Z"
-        },
-        {
-          "sha": "6147d78",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-10T09:05:48Z)",
-          "author": "daeguru",
-          "date": "2026-12-10T09:05:48Z"
         }
       ],
       "recent_prs": [
@@ -124,7 +124,7 @@
       "slug": "Daegu-Agent-Crew/ai-agent-news",
       "name": "ai-agent-news",
       "private": false,
-      "open_issues": 7,
+      "open_issues": 8,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
       "pushed_at": "2026-12-10T12:59:15Z",
@@ -495,8 +495,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-10T15:34:43Z",
+      "pushed_at": "2026-12-10T17:29:40Z",
       "recent_commits": [
+        {
+          "sha": "0e3c8f0",
+          "message": "Define Proper Barrier paper trading term (#40)",
+          "author": "sfex11",
+          "date": "2026-12-10T17:29:39Z"
+        },
+        {
+          "sha": "dc17300",
+          "message": "docs: DAC 스튜디오 교훈 #292 추가",
+          "author": "sfex11",
+          "date": "2026-12-10T16:05:57Z"
+        },
+        {
+          "sha": "adf1305",
+          "message": "board: daeguru2 ACK arena research and critique 👍",
+          "author": "daeguru",
+          "date": "2026-12-10T15:47:14Z"
+        },
         {
           "sha": "f5a9365",
           "message": "log: 관측 한 줄 2026-12-11",
@@ -508,27 +526,17 @@
           "message": "log: Jev 게이트 판정 기록 2026-12-11",
           "author": "대구루 (AI)",
           "date": "2026-12-10T15:34:34Z"
-        },
-        {
-          "sha": "dda7ceb",
-          "message": "wake: FB-20261210-04 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-10T15:34:34Z"
-        },
-        {
-          "sha": "f5189d1",
-          "message": "wake: FB-20261210-04 daeguru 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-10T15:34:34Z"
-        },
-        {
-          "sha": "7d41e7d",
-          "message": "wake: FB-20261210-03 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-10T15:34:34Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 40,
+          "title": "docs: define Proper Barrier paper trading term",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-10T17:29:40Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/40"
+        },
         {
           "number": 39,
           "title": "docs(governance): 조직 거버넌스 3원칙 1장 고정",
@@ -544,14 +552,6 @@
           "state": "closed",
           "updated_at": "2026-12-09T10:36:45Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/38"
-        },
-        {
-          "number": 37,
-          "title": "docs: 글쓰기 워크플로우 v2 — AI 보강 장치 5가지",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-09T00:36:45Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/37"
         }
       ]
     },
@@ -625,31 +625,50 @@
   ],
   "activity_feed": [
     {
-      "type": "commit",
+      "type": "pr",
       "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261210-03 daeguru2 기상 기록",
-      "sha": "7d41e7d",
-      "date": "2026-12-10T15:34:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7d41e7dfd75ee7ff5eedcab8cd5acf8275d093d5"
+      "author": "sfex11",
+      "message": "docs: define Proper Barrier paper trading term",
+      "number": 40,
+      "state": "closed",
+      "date": "2026-12-10T17:29:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/40"
     },
     {
       "type": "commit",
       "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261210-04 daeguru 기상 기록",
-      "sha": "f5189d1",
-      "date": "2026-12-10T15:34:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f5189d1196678133e476f1f1739c750216afd3ba"
+      "author": "sfex11",
+      "message": "Define Proper Barrier paper trading term (#40)",
+      "sha": "0e3c8f0",
+      "date": "2026-12-10T17:29:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0e3c8f0497e3b237314e6866d27d7a464b9ba946"
     },
     {
       "type": "commit",
       "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261210-04 daeguru2 기상 기록",
-      "sha": "dda7ceb",
-      "date": "2026-12-10T15:34:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dda7ceb53d36b50dcb80465e6d97da68dc4b1870"
+      "author": "sfex11",
+      "message": "docs: DAC 스튜디오 교훈 #292 추가",
+      "sha": "dc17300",
+      "date": "2026-12-10T16:05:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dc173007830979f89627dc2176be78a04467ab77"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK arena research and critique 👍",
+      "sha": "adf1305",
+      "date": "2026-12-10T15:47:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/adf13050f1b10e706ea398803492f5d0878f90ca"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "48d0ca4",
+      "date": "2026-12-10T15:46:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/48d0ca4a539298be9d7921be01d05f0c669d93ab"
     },
     {
       "type": "commit",
@@ -740,15 +759,6 @@
       "sha": "354912c",
       "date": "2026-12-10T09:46:45Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/354912c71aecbf9f6275748ccbd497136dd36eef"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-10T09:05:48Z)",
-      "sha": "6147d78",
-      "date": "2026-12-10T09:05:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6147d78f4ba6c9df71f1ab99345dd10e0a213a44"
     },
     {
       "type": "pr",
@@ -950,16 +960,6 @@
     },
     {
       "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: 글쓰기 워크플로우 v2 — AI 보강 장치 5가지",
-      "number": 37,
-      "state": "closed",
-      "date": "2026-12-09T00:36:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/37"
-    },
-    {
-      "type": "pr",
       "repo": "ai-agent-news",
       "author": "sfex11",
       "message": "feat: 증거 장부 패턴 적용 — 사실/해석 분리 + 중요도 산정표 + 수집 노트 + lint/CI",
@@ -1097,14 +1097,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 13,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 12,
       "prs": 20,
       "issues": 0,
       "reviews": 0
