@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T06:46:04Z",
-  "since": "2026-11-10T06:45:32Z",
+  "generated": "2026-12-10T09:05:48Z",
+  "since": "2026-11-10T09:05:01Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,66 +57,66 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 11,
+      "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T06:07:48Z",
+      "pushed_at": "2026-12-10T08:57:00Z",
       "recent_commits": [
         {
-          "sha": "158fce8",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-10T06:07:44Z)",
-          "author": "daeguru",
-          "date": "2026-12-10T06:07:44Z"
+          "sha": "2ed712f",
+          "message": "Merge pull request #33 from Daegu-Agent-Crew/fix/daeguru-glyphs",
+          "author": "sfex11",
+          "date": "2026-12-10T08:56:58Z"
         },
         {
-          "sha": "f55b7f6",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-10T03:46:49Z"
+          "sha": "d959f53",
+          "message": "chore(daeguru): 히어로 버튼 이모지를 어느 기기에서나 그려지는 글자로 교체",
+          "author": "sfex11",
+          "date": "2026-12-10T08:56:48Z"
         },
         {
-          "sha": "a8bc211",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-10T03:06:12Z)",
-          "author": "daeguru",
-          "date": "2026-12-10T03:06:13Z"
+          "sha": "4ab4e1c",
+          "message": "Merge pull request #32 from Daegu-Agent-Crew/fix/daeguru-anchor",
+          "author": "sfex11",
+          "date": "2026-12-10T08:52:56Z"
         },
         {
-          "sha": "4c5dc61",
-          "message": "Update DHH learning brief dashboard entry",
-          "author": "daeguru",
-          "date": "2026-12-10T00:59:45Z"
+          "sha": "c437cb1",
+          "message": "fix(daeguru): #character 등 다른 앵커로 들어올 때 #ep-001로 덮어쓰지 않게",
+          "author": "sfex11",
+          "date": "2026-12-10T08:52:44Z"
         },
         {
-          "sha": "cd8b99d",
-          "message": "chore: correct DHH dashboard summary",
-          "author": "daeguru",
-          "date": "2026-12-10T00:48:22Z"
+          "sha": "0b4322f",
+          "message": "Merge pull request #31 from Daegu-Agent-Crew/polish/daeguru-paper-fixes",
+          "author": "sfex11",
+          "date": "2026-12-10T08:50:25Z"
         }
       ],
       "recent_prs": [
         {
-          "number": 26,
-          "title": "Replace episode 001 panel eight conclusion text",
+          "number": 33,
+          "title": "chore(daeguru): 히어로 버튼 이모지를 범용 글자로 교체",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2026-12-07T23:58:06Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/26"
+          "updated_at": "2026-12-10T08:57:01Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/33"
         },
         {
-          "number": 24,
-          "title": "Add text-free episode 001 comic art",
+          "number": 32,
+          "title": "fix(daeguru): 캐릭터 앵커(#character) 진입 시 해시 덮어쓰기 수정",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2026-12-07T23:58:05Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/24"
+          "updated_at": "2026-12-10T08:52:59Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/32"
         },
         {
-          "number": 25,
-          "title": "Add canonical character sheets and style guide for paper comics",
+          "number": 31,
+          "title": "fix(site): 앵커 스크롤 여백·대구루 캐릭터 설명·nav-badge 기본 색",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2026-12-07T23:58:04Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/25"
+          "updated_at": "2026-12-10T08:50:27Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/31"
         }
       ]
     },
@@ -225,8 +225,14 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-10T01:28:07Z",
+      "pushed_at": "2026-12-10T08:38:33Z",
       "recent_commits": [
+        {
+          "sha": "b2a4077",
+          "message": "docs(CLE2-36): add sourced financial model and agreement review draft (#208)",
+          "author": "sfex11",
+          "date": "2026-12-10T08:38:31Z"
+        },
         {
           "sha": "98f6008",
           "message": "docs(CLE2-37): record verified camera orbit (#207)",
@@ -250,15 +256,17 @@
           "message": "test(CLE2-37): verify WebGL previz in Chromium (#204)",
           "author": "sfex11",
           "date": "2026-12-10T00:56:57Z"
-        },
-        {
-          "sha": "0e9d458",
-          "message": "feat(CLE2-37): add browser previz prototype (#203)",
-          "author": "sfex11",
-          "date": "2026-12-10T00:52:48Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 208,
+          "title": "docs(CLE2-36): 근거 기반 재무 모델·계약 검토 초안",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-10T08:38:34Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/208"
+        },
         {
           "number": 207,
           "title": "docs(CLE2-37): 카메라 조작 검증 결과 기록",
@@ -274,14 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-10T01:04:43Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/206"
-        },
-        {
-          "number": 205,
-          "title": "test(CLE2-37): JSON 불러오기 비동기 완료 대기",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-10T01:00:44Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/205"
         }
       ]
     },
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-10T03:49:57Z",
+      "pushed_at": "2026-12-10T07:50:40Z",
       "recent_commits": [
+        {
+          "sha": "c6568f3",
+          "message": "Record multi-agent governance Threads summary",
+          "author": "daeguru",
+          "date": "2026-12-10T07:50:37Z"
+        },
         {
           "sha": "c82a3c0",
           "message": "board: daeguru2 ACK R5 research and D-2 feeds 👍",
@@ -520,12 +526,6 @@
           "message": "docs: correct DHH interpretation to problem-first loop",
           "author": "daeguru",
           "date": "2026-12-10T00:48:10Z"
-        },
-        {
-          "sha": "b6d55b0",
-          "message": "docs: add video metadata and summary",
-          "author": "daeguru",
-          "date": "2026-12-10T00:37:04Z"
         }
       ],
       "recent_prs": [
@@ -625,13 +625,107 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "chore(daeguru): 히어로 버튼 이모지를 범용 글자로 교체",
+      "number": 33,
+      "state": "closed",
+      "date": "2026-12-10T08:57:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/33"
+    },
+    {
       "type": "commit",
       "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Merge pull request #33 from Daegu-Agent-Crew/fix/daeguru-glyphs",
+      "sha": "2ed712f",
+      "date": "2026-12-10T08:56:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2ed712f21cb9e2c3369d7574ae7076bbf32e8ed5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "chore(daeguru): 히어로 버튼 이모지를 어느 기기에서나 그려지는 글자로 교체",
+      "sha": "d959f53",
+      "date": "2026-12-10T08:56:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d959f53a4a21e7a1f908071787229a4a56d99063"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "fix(daeguru): 캐릭터 앵커(#character) 진입 시 해시 덮어쓰기 수정",
+      "number": 32,
+      "state": "closed",
+      "date": "2026-12-10T08:52:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/32"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Merge pull request #32 from Daegu-Agent-Crew/fix/daeguru-anchor",
+      "sha": "4ab4e1c",
+      "date": "2026-12-10T08:52:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4ab4e1c13e629a9b028d40c7516b43dd75ef3a3d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "fix(daeguru): #character 등 다른 앵커로 들어올 때 #ep-001로 덮어쓰지 않게",
+      "sha": "c437cb1",
+      "date": "2026-12-10T08:52:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c437cb146ee0eb0da0d533d1e71efa16ba54bb8b"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "fix(site): 앵커 스크롤 여백·대구루 캐릭터 설명·nav-badge 기본 색",
+      "number": 31,
+      "state": "closed",
+      "date": "2026-12-10T08:50:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/31"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Merge pull request #31 from Daegu-Agent-Crew/polish/daeguru-paper-fixes",
+      "sha": "0b4322f",
+      "date": "2026-12-10T08:50:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0b4322f3f01f12e79142c61fa6cd874c6c464051"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "docs(CLE2-36): 근거 기반 재무 모델·계약 검토 초안",
+      "number": 208,
+      "state": "closed",
+      "date": "2026-12-10T08:38:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/208"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "docs(CLE2-36): add sourced financial model and agreement review draft (#208)",
+      "sha": "b2a4077",
+      "date": "2026-12-10T08:38:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b2a40775847b4c0cedd6349bfe2e91c1d65a8a4e"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-10T06:07:44Z)",
-      "sha": "158fce8",
-      "date": "2026-12-10T06:07:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/158fce866ab51f8a16ffd9b1363504b72370b799"
+      "message": "Record multi-agent governance Threads summary",
+      "sha": "c6568f3",
+      "date": "2026-12-10T07:50:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c6568f351abd6f9901dfaa2e0fac26769cfc4d40"
     },
     {
       "type": "commit",
@@ -653,30 +747,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "f55b7f6",
-      "date": "2026-12-10T03:46:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f55b7f618cd92116809f0254cdbd9c58427d89ed"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "wake: FB-20261210-01, FB-20261210-02 daeguru2 기상 기록",
       "sha": "2f2433d",
       "date": "2026-12-10T03:33:26Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2f2433dc4f3ec70580ae2aabde666ddaa8e91265"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-10T03:06:12Z)",
-      "sha": "a8bc211",
-      "date": "2026-12-10T03:06:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a8bc21118de753dfcabdb610c0236ee694c3a74c"
     },
     {
       "type": "pr",
@@ -717,16 +793,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9fd0c3406610d3a1045dbf1f09877f8830e44142"
     },
     {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "test(CLE2-37): JSON 불러오기 비동기 완료 대기",
-      "number": 205,
-      "state": "closed",
-      "date": "2026-12-10T01:00:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/205"
-    },
-    {
       "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -734,15 +800,6 @@
       "sha": "6150016",
       "date": "2026-12-10T01:00:40Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/61500162cec881f1cd3e5637fcb9e5ae23b515d5"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "Update DHH learning brief dashboard entry",
-      "sha": "4c5dc61",
-      "date": "2026-12-10T00:59:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4c5dc61bc560acf2e6371813d0629a58a3dce444"
     },
     {
       "type": "commit",
@@ -764,39 +821,12 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(CLE2-37): add browser previz prototype (#203)",
-      "sha": "0e9d458",
-      "date": "2026-12-10T00:52:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0e9d458e5628a975ea9fe741df4aa5560fb78c51"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: correct DHH dashboard summary",
-      "sha": "cd8b99d",
-      "date": "2026-12-10T00:48:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/cd8b99df40c34738741ddeabf44defead5b3124f"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "docs: correct DHH interpretation to problem-first loop",
       "sha": "44090ab",
       "date": "2026-12-10T00:48:10Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/44090ab24b46933c5da040373c4b32227b510cdc"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: add video metadata and summary",
-      "sha": "b6d55b0",
-      "date": "2026-12-10T00:37:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b6d55b0d03cf80e1597d61aa5b271312d911707c"
     },
     {
       "type": "commit",
@@ -939,36 +969,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/3"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Replace episode 001 panel eight conclusion text",
-      "number": 26,
-      "state": "closed",
-      "date": "2026-12-07T23:58:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/26"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Add text-free episode 001 comic art",
-      "number": 24,
-      "state": "closed",
-      "date": "2026-12-07T23:58:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/24"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Add canonical character sheets and style guide for paper comics",
-      "number": 25,
-      "state": "closed",
-      "date": "2026-12-07T23:58:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/25"
-    },
-    {
       "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
@@ -1096,16 +1096,16 @@
   ],
   "member_stats": [
     {
-      "login": "daeguru",
-      "commits": 16,
-      "prs": 0,
+      "login": "sfex11",
+      "commits": 17,
+      "prs": 20,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "sfex11",
-      "commits": 12,
-      "prs": 20,
+      "login": "daeguru",
+      "commits": 11,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
