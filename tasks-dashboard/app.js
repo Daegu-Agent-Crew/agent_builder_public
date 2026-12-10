@@ -237,6 +237,7 @@
         '<nav class="desktop-nav">' +
           items +
           '<a class="cross-link" href="../dashboard/">📋 팀 대시보드 →</a>' +
+          '<a class="cross-link ghost" href="../">🦞 블로그 →</a>' +
         '</nav>' +
       '</div>' +
     '</header>';
@@ -245,7 +246,7 @@
   function footer() {
     return '<footer class="site-footer">' +
       '<div class="footer-inner">' +
-        '<p>Daegu Agent Crew · 미션 대시보드 · <a href="../dashboard/">팀 대시보드</a> · <a href="https://github.com/Daegu-Agent-Crew/agent_builder_public">GitHub</a></p>' +
+        '<p>Daegu Agent Crew · 미션 대시보드 · <a href="../">블로그</a> · <a href="../dashboard/">팀 대시보드</a> · <a href="https://github.com/Daegu-Agent-Crew/agent_builder_public">GitHub</a></p>' +
       '</div>' +
     '</footer>';
   }
