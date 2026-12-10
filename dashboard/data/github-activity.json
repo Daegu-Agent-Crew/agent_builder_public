@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T18:46:23Z",
-  "since": "2026-11-10T18:45:48Z",
+  "generated": "2026-12-10T21:08:08Z",
+  "since": "2026-11-10T21:07:23Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T18:07:42Z",
+      "pushed_at": "2026-12-10T18:47:13Z",
       "recent_commits": [
+        {
+          "sha": "9c9d485",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-10T18:47:11Z"
+        },
         {
           "sha": "4032394",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-10T18:07:39Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh wiki snapshot and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-10T12:46:16Z"
-        },
-        {
-          "sha": "f7b9128",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-10T12:07:24Z)",
-          "author": "daeguru",
-          "date": "2026-12-10T12:07:24Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-10T17:29:40Z",
+      "pushed_at": "2026-12-10T18:47:28Z",
       "recent_commits": [
+        {
+          "sha": "10895d5",
+          "message": "chore(dashboard): refresh team-memory dashboard data",
+          "author": "daeguru",
+          "date": "2026-12-10T18:46:55Z"
+        },
         {
           "sha": "0e3c8f0",
           "message": "Define Proper Barrier paper trading term (#40)",
@@ -518,12 +524,6 @@
         {
           "sha": "f5a9365",
           "message": "log: 관측 한 줄 2026-12-11",
-          "author": "대구루 (AI)",
-          "date": "2026-12-10T15:34:34Z"
-        },
-        {
-          "sha": "ab7f285",
-          "message": "log: Jev 게이트 판정 기록 2026-12-11",
           "author": "대구루 (AI)",
           "date": "2026-12-10T15:34:34Z"
         }
@@ -628,6 +628,24 @@
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "9c9d485",
+      "date": "2026-12-10T18:47:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9c9d485d85f9a7753bf42cf8d3b526aa3d0fc940"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh team-memory dashboard data",
+      "sha": "10895d5",
+      "date": "2026-12-10T18:46:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/10895d59a00cc4f6e636af54ca0374c691d143bc"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-10T18:07:39Z)",
       "sha": "4032394",
       "date": "2026-12-10T18:07:39Z",
@@ -683,15 +701,6 @@
       "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-11",
-      "sha": "ab7f285",
-      "date": "2026-12-10T15:34:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ab7f2856b2583e5de665a0eeb8f40c2e7c97bb37"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
       "message": "log: 관측 한 줄 2026-12-11",
       "sha": "f5a9365",
       "date": "2026-12-10T15:34:34Z",
@@ -741,15 +750,6 @@
       "sha": "e8d9807",
       "date": "2026-12-10T12:40:16Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/e8d98078ff5260af2822625e88851c6faa4e830b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-10T12:07:24Z)",
-      "sha": "f7b9128",
-      "date": "2026-12-10T12:07:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f7b9128f66ff2a9a82bd61f22419434d2543a2f5"
     },
     {
       "type": "commit",
@@ -1097,7 +1097,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 14,
+      "commits": 15,
       "prs": 0,
       "issues": 0,
       "reviews": 0
