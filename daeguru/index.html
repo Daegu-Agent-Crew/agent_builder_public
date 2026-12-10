@@ -284,7 +284,7 @@ img{display:block;max-width:100%}
 
   function pad(n){ return String(n).padStart(3,'0'); }
 
-  function show(i, scroll){
+  function show(i, scroll, keepHash){
     i = Math.max(0, Math.min(EPS.length - 1, i));
     if (i !== idx) {
       img.style.opacity = '0';
@@ -293,7 +293,13 @@ img{display:block;max-width:100%}
       paint(i);
     }
     idx = i;
-    if (history.replaceState) history.replaceState(null, '', '#ep-' + pad(EPS[i].n));
+    // 페이지 안 다른 앵커(#character 등)로 들어온 경우에는 그 앵커를 덮어쓰지 않는다
+    if (history.replaceState) {
+      var cur = location.hash || '';
+      if (!keepHash || !cur || /^#ep-\d{3}$/.test(cur)) {
+        history.replaceState(null, '', '#ep-' + pad(EPS[i].n));
+      }
+    }
     if (scroll && window.innerWidth < 900) {
       document.getElementById('reader').scrollIntoView({behavior:'smooth', block:'start'});
     }
@@ -379,7 +385,7 @@ img{display:block;max-width:100%}
     return false;
   }
   window.addEventListener('hashchange', fromHash);
-  if (!fromHash()) show(0, false);
+  if (!fromHash()) show(0, false, true);
   img.style.transition = 'opacity .18s ease';
 })();
 </script>
