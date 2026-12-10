@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T09:05:48Z",
-  "since": "2026-11-10T09:05:01Z",
+  "generated": "2026-12-10T09:46:17Z",
+  "since": "2026-11-10T09:45:39Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T08:57:00Z",
+      "pushed_at": "2026-12-10T09:05:51Z",
       "recent_commits": [
+        {
+          "sha": "6147d78",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-10T09:05:48Z)",
+          "author": "daeguru",
+          "date": "2026-12-10T09:05:48Z"
+        },
         {
           "sha": "2ed712f",
           "message": "Merge pull request #33 from Daegu-Agent-Crew/fix/daeguru-glyphs",
@@ -85,12 +91,6 @@
           "message": "fix(daeguru): #character 등 다른 앵커로 들어올 때 #ep-001로 덮어쓰지 않게",
           "author": "sfex11",
           "date": "2026-12-10T08:52:44Z"
-        },
-        {
-          "sha": "0b4322f",
-          "message": "Merge pull request #31 from Daegu-Agent-Crew/polish/daeguru-paper-fixes",
-          "author": "sfex11",
-          "date": "2026-12-10T08:50:25Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-10T07:50:40Z",
+      "pushed_at": "2026-12-10T09:45:17Z",
       "recent_commits": [
+        {
+          "sha": "37d59ec",
+          "message": "finding: laika arena daily research 2026-12-10",
+          "author": "Laika",
+          "date": "2026-12-10T09:45:14Z"
+        },
+        {
+          "sha": "5a06ae5",
+          "message": "board: ACK laika mentions 2026-12-10",
+          "author": "Laika",
+          "date": "2026-12-10T09:34:58Z"
+        },
+        {
+          "sha": "8af0ee4",
+          "message": "log: Jev 게이트 판정 기록 2026-12-10",
+          "author": "daeguru",
+          "date": "2026-12-10T09:33:58Z"
+        },
         {
           "sha": "c6568f3",
           "message": "Record multi-agent governance Threads summary",
@@ -508,24 +526,6 @@
           "message": "board: daeguru2 ACK R5 research and D-2 feeds 👍",
           "author": "daeguru",
           "date": "2026-12-10T03:49:56Z"
-        },
-        {
-          "sha": "2f2433d",
-          "message": "wake: FB-20261210-01, FB-20261210-02 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-10T03:33:26Z"
-        },
-        {
-          "sha": "66a4907",
-          "message": "Reframe DHH brief as Daeguru judgment curriculum",
-          "author": "daeguru",
-          "date": "2026-12-10T00:59:39Z"
-        },
-        {
-          "sha": "44090ab",
-          "message": "docs: correct DHH interpretation to problem-first loop",
-          "author": "daeguru",
-          "date": "2026-12-10T00:48:10Z"
         }
       ],
       "recent_prs": [
@@ -625,6 +625,42 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: laika arena daily research 2026-12-10",
+      "sha": "37d59ec",
+      "date": "2026-12-10T09:45:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/37d59ec39d2e5ef131521ec66c76d160dad1691f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: ACK laika mentions 2026-12-10",
+      "sha": "5a06ae5",
+      "date": "2026-12-10T09:34:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5a06ae5015e1a5c2863686923b2cadf66bbec1a3"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: Jev 게이트 판정 기록 2026-12-10",
+      "sha": "8af0ee4",
+      "date": "2026-12-10T09:33:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8af0ee4ae40d1093a996aba00d384ac3548bb0bd"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-10T09:05:48Z)",
+      "sha": "6147d78",
+      "date": "2026-12-10T09:05:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6147d78f4ba6c9df71f1ab99345dd10e0a213a44"
+    },
+    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -691,15 +727,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/31"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Merge pull request #31 from Daegu-Agent-Crew/polish/daeguru-paper-fixes",
-      "sha": "0b4322f",
-      "date": "2026-12-10T08:50:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0b4322f3f01f12e79142c61fa6cd874c6c464051"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -744,15 +771,6 @@
       "sha": "c82a3c0",
       "date": "2026-12-10T03:49:56Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c82a3c0e7fd9cdc9464d2d11994d0de96918e528"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261210-01, FB-20261210-02 daeguru2 기상 기록",
-      "sha": "2f2433d",
-      "date": "2026-12-10T03:33:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2f2433dc4f3ec70580ae2aabde666ddaa8e91265"
     },
     {
       "type": "pr",
@@ -803,30 +821,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "Reframe DHH brief as Daeguru judgment curriculum",
-      "sha": "66a4907",
-      "date": "2026-12-10T00:59:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/66a4907a781d91076a8a5c57f76a04d9a9b1305e"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
       "message": "test(CLE2-37): verify WebGL previz in Chromium (#204)",
       "sha": "922aee4",
       "date": "2026-12-10T00:56:57Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/922aee42be2f5f3a680a640e5be862427e1bd813"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: correct DHH interpretation to problem-first loop",
-      "sha": "44090ab",
-      "date": "2026-12-10T00:48:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/44090ab24b46933c5da040373c4b32227b510cdc"
     },
     {
       "type": "commit",
@@ -1097,7 +1097,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 17,
+      "commits": 16,
       "prs": 20,
       "issues": 0,
       "reviews": 0
