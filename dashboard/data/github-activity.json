@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T03:46:10Z",
-  "since": "2026-11-10T03:45:35Z",
+  "generated": "2026-12-10T06:07:44Z",
+  "since": "2026-11-10T06:06:47Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T03:06:15Z",
+      "pushed_at": "2026-12-10T03:46:51Z",
       "recent_commits": [
+        {
+          "sha": "f55b7f6",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-10T03:46:49Z"
+        },
         {
           "sha": "a8bc211",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-10T03:06:12Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-10T00:46:15Z"
-        },
-        {
-          "sha": "14aed70",
-          "message": "chore: update youtube dashboard with DHH interview",
-          "author": "daeguru",
-          "date": "2026-12-10T00:37:21Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-10T00:20:29Z",
+      "pushed_at": "2026-12-10T05:18:12Z",
       "recent_commits": [
+        {
+          "sha": "3d3f24d",
+          "message": "📚 2026-12-10: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-10T05:18:03Z"
+        },
         {
           "sha": "8be2013",
           "message": "🔮 2026-12-10: 미래예측 캐릭터·그림책",
@@ -152,12 +158,6 @@
           "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-10",
           "author": "대구루",
           "date": "2026-12-09T23:22:41Z"
-        },
-        {
-          "sha": "42b55db",
-          "message": "2026-12-09 evening briefing picturebook",
-          "author": "Renover",
-          "date": "2026-12-09T13:00:00Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-10T03:33:27Z",
+      "pushed_at": "2026-12-10T03:49:57Z",
       "recent_commits": [
+        {
+          "sha": "c82a3c0",
+          "message": "board: daeguru2 ACK R5 research and D-2 feeds 👍",
+          "author": "daeguru",
+          "date": "2026-12-10T03:49:56Z"
+        },
         {
           "sha": "2f2433d",
           "message": "wake: FB-20261210-01, FB-20261210-02 daeguru2 기상 기록",
@@ -520,12 +526,6 @@
           "message": "docs: add video metadata and summary",
           "author": "daeguru",
           "date": "2026-12-10T00:37:04Z"
-        },
-        {
-          "sha": "e413c75",
-          "message": "docs: record DHH agent builder daily brief plan",
-          "author": "daeguru",
-          "date": "2026-12-10T00:36:21Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,33 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-10: 위키 갱신 (2개)",
+      "sha": "3d3f24d",
+      "date": "2026-12-10T05:18:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/3d3f24d5cc7417be410ccc6191246253d2087890"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK R5 research and D-2 feeds 👍",
+      "sha": "c82a3c0",
+      "date": "2026-12-10T03:49:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c82a3c0e7fd9cdc9464d2d11994d0de96918e528"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "f55b7f6",
+      "date": "2026-12-10T03:46:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f55b7f618cd92116809f0254cdbd9c58427d89ed"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -764,30 +791,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: update youtube dashboard with DHH interview",
-      "sha": "14aed70",
-      "date": "2026-12-10T00:37:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/14aed7038396cab91d69c3d46d037b7ae46793b1"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "docs: add video metadata and summary",
       "sha": "b6d55b0",
       "date": "2026-12-10T00:37:04Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b6d55b0d03cf80e1597d61aa5b271312d911707c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: record DHH agent builder daily brief plan",
-      "sha": "e413c75",
-      "date": "2026-12-10T00:36:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e413c753bcab7cf07d7a04f87bd94da3cd6d3cfb"
     },
     {
       "type": "commit",
@@ -852,15 +861,6 @@
       "sha": "3e8521e",
       "date": "2026-12-09T17:27:13Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/3e8521e7c0045100927776ca899d9207ad6466b8"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "2026-12-09 evening briefing picturebook",
-      "sha": "42b55db",
-      "date": "2026-12-09T13:00:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/42b55dbe2da77d9207ce12243148dea998cd59d7"
     },
     {
       "type": "pr",
