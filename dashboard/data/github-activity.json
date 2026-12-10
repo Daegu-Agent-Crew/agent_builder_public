@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:08:08Z",
-  "since": "2026-11-10T21:07:23Z",
+  "generated": "2026-12-10T21:45:48Z",
+  "since": "2026-11-10T21:45:10Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T18:47:13Z",
+      "pushed_at": "2026-12-10T21:08:11Z",
       "recent_commits": [
+        {
+          "sha": "9aee850",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-10T21:08:08Z)",
+          "author": "daeguru",
+          "date": "2026-12-10T21:08:08Z"
+        },
         {
           "sha": "9c9d485",
           "message": "chore(dashboard): refresh dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-10T15:06:37Z)",
           "author": "daeguru",
           "date": "2026-12-10T15:06:37Z"
-        },
-        {
-          "sha": "0cd65a0",
-          "message": "chore(dashboard): refresh wiki snapshot and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-10T12:46:16Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-10T18:47:28Z",
+      "pushed_at": "2026-12-10T21:33:25Z",
       "recent_commits": [
+        {
+          "sha": "f97d110",
+          "message": "log: Jev 게이트 판정 기록 2026-12-11",
+          "author": "대구루 (AI)",
+          "date": "2026-12-10T21:33:23Z"
+        },
         {
           "sha": "10895d5",
           "message": "chore(dashboard): refresh team-memory dashboard data",
@@ -520,12 +526,6 @@
           "message": "board: daeguru2 ACK arena research and critique 👍",
           "author": "daeguru",
           "date": "2026-12-10T15:47:14Z"
-        },
-        {
-          "sha": "f5a9365",
-          "message": "log: 관측 한 줄 2026-12-11",
-          "author": "대구루 (AI)",
-          "date": "2026-12-10T15:34:34Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-11",
+      "sha": "f97d110",
+      "date": "2026-12-10T21:33:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f97d110e066602537e50c3bf00be48a43d3b7706"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-10T21:08:08Z)",
+      "sha": "9aee850",
+      "date": "2026-12-10T21:08:08Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9aee85013be7a8f41ccf5f9fda73a28b2b813974"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh dashboard and GitHub activity",
@@ -699,15 +717,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-11",
-      "sha": "f5a9365",
-      "date": "2026-12-10T15:34:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f5a9365a68258514e58b780c60b2c5ebd5a8fa7b"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-10T15:06:37Z)",
@@ -723,15 +732,6 @@
       "sha": "7029316",
       "date": "2026-12-10T12:59:01Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7029316b37dccd522604ae03df0f16d89ecfe32f"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh wiki snapshot and GitHub activity",
-      "sha": "0cd65a0",
-      "date": "2026-12-10T12:46:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0cd65a0b22be14cd5fbe4885bf9d0e9ab7a05b82"
     },
     {
       "type": "commit",
