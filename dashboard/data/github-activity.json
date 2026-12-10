@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T12:07:24Z",
-  "since": "2026-11-10T12:06:25Z",
+  "generated": "2026-12-10T12:45:57Z",
+  "since": "2026-11-10T12:45:20Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T09:46:47Z",
+      "pushed_at": "2026-12-10T12:07:27Z",
       "recent_commits": [
+        {
+          "sha": "f7b9128",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-10T12:07:24Z)",
+          "author": "daeguru",
+          "date": "2026-12-10T12:07:24Z"
+        },
         {
           "sha": "354912c",
           "message": "chore(dashboard): refresh wiki snapshot and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(daeguru): 히어로 버튼 이모지를 어느 기기에서나 그려지는 글자로 교체",
           "author": "sfex11",
           "date": "2026-12-10T08:56:48Z"
-        },
-        {
-          "sha": "4ab4e1c",
-          "message": "Merge pull request #32 from Daegu-Agent-Crew/fix/daeguru-anchor",
-          "author": "sfex11",
-          "date": "2026-12-10T08:52:56Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,20 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-10T08:38:33Z",
+      "pushed_at": "2026-12-10T12:40:31Z",
       "recent_commits": [
+        {
+          "sha": "2ec3ae8",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-10T12:40Z",
+          "author": "cockpit-bot",
+          "date": "2026-12-10T12:40:30Z"
+        },
+        {
+          "sha": "e8d9807",
+          "message": "data(arena): 공식 경기 2026-12-10 21:30",
+          "author": "daeguru",
+          "date": "2026-12-10T12:40:16Z"
+        },
         {
           "sha": "b2a4077",
           "message": "docs(CLE2-36): add sourced financial model and agreement review draft (#208)",
@@ -244,18 +256,6 @@
           "message": "test(CLE2-37): verify camera orbit and record 3D evidence (#206)",
           "author": "sfex11",
           "date": "2026-12-10T01:04:40Z"
-        },
-        {
-          "sha": "6150016",
-          "message": "test(CLE2-37): await asynchronous JSON import (#205)",
-          "author": "sfex11",
-          "date": "2026-12-10T01:00:40Z"
-        },
-        {
-          "sha": "922aee4",
-          "message": "test(CLE2-37): verify WebGL previz in Chromium (#204)",
-          "author": "sfex11",
-          "date": "2026-12-10T00:56:57Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-10T12:40Z",
+      "sha": "2ec3ae8",
+      "date": "2026-12-10T12:40:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/2ec3ae8604527949b207b5ac96e04d2e558b1c41"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-10 21:30",
+      "sha": "e8d9807",
+      "date": "2026-12-10T12:40:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/e8d98078ff5260af2822625e88851c6faa4e830b"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-10T12:07:24Z)",
+      "sha": "f7b9128",
+      "date": "2026-12-10T12:07:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f7b9128f66ff2a9a82bd61f22419434d2543a2f5"
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "agent:daeguru",
       "message": "data(radar): 주간 바이럴 레이더 2026-12-10",
@@ -715,15 +742,6 @@
       "state": "closed",
       "date": "2026-12-10T08:52:59Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/32"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Merge pull request #32 from Daegu-Agent-Crew/fix/daeguru-anchor",
-      "sha": "4ab4e1c",
-      "date": "2026-12-10T08:52:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4ab4e1c13e629a9b028d40c7516b43dd75ef3a3d"
     },
     {
       "type": "pr",
@@ -818,24 +836,6 @@
       "sha": "9fd0c34",
       "date": "2026-12-10T01:04:40Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9fd0c3406610d3a1045dbf1f09877f8830e44142"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "test(CLE2-37): await asynchronous JSON import (#205)",
-      "sha": "6150016",
-      "date": "2026-12-10T01:00:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/61500162cec881f1cd3e5637fcb9e5ae23b515d5"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "test(CLE2-37): verify WebGL previz in Chromium (#204)",
-      "sha": "922aee4",
-      "date": "2026-12-10T00:56:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/922aee42be2f5f3a680a640e5be862427e1bd813"
     },
     {
       "type": "commit",
@@ -1096,16 +1096,16 @@
   ],
   "member_stats": [
     {
-      "login": "sfex11",
-      "commits": 15,
-      "prs": 20,
+      "login": "daeguru",
+      "commits": 14,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "daeguru",
+      "login": "sfex11",
       "commits": 12,
-      "prs": 0,
+      "prs": 20,
       "issues": 0,
       "reviews": 0
     },
