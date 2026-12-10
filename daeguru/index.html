@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="대구루 만화 — AI 비서 대구루의 하루를 8칸씩 그린 연재 만화. 캐릭터 시트와 001~005편을 이전·다음 버튼으로 이어서 봅니다.">
+<title>대구루 만화 — Daegu Agent Crew</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --bg:#FFFBF5; --card:#FFFFFF; --ink:#1A2840; --ink2:#3A5070; --muted:#6080A0; --faint:#90AABF;
+  --line:#E4EDF8; --line2:#D8E4F0; --accent:#1E5FD4; --accent-bg:#EEF3FF; --warm:#C2410C;
+  --radius:16px; --shadow:0 2px 12px rgba(30,95,212,.06); --shadow-lg:0 8px 32px rgba(26,40,64,.14);
+  --font:"Pretendard",-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px 64px}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,251,245,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:920px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13.5px;font-weight:600;color:var(--ink2)}
+.topbar-in a{padding:5px 11px;border-radius:999px;background:var(--card);border:1px solid var(--line2);transition:.15s}
+.topbar-in a:hover{border-color:var(--accent);color:var(--accent)}
+.topbar-in .brand{margin-right:auto;background:none;border:none;padding-left:0;font-weight:800;font-size:14.5px;letter-spacing:-.01em;color:var(--ink)}
+
+/* hero */
+.hero{margin:26px 0 22px;padding:34px 30px 30px;border-radius:22px;border:1px solid var(--line2);
+  background:
+    radial-gradient(circle at 88% 12%,rgba(30,95,212,.09),transparent 55%),
+    radial-gradient(circle at 6% 90%,rgba(194,65,12,.07),transparent 50%),
+    linear-gradient(180deg,#FFFFFF,#FDF8F0);
+  box-shadow:var(--shadow)}
+.kicker{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--warm);margin-bottom:10px}
+.hero h1{font-size:clamp(26px,5vw,38px);line-height:1.25;letter-spacing:-.02em;font-weight:900}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin-top:12px;color:var(--ink2);font-size:15px;max-width:46em}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;font-size:12.5px;color:var(--muted)}
+.stats span{padding:4px 11px;border-radius:999px;background:#fff;border:1px solid var(--line2)}
+.stats b{color:var(--ink);font-weight:800}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 20px;border-radius:999px;font-size:14px;font-weight:700;border:1px solid transparent;cursor:pointer;transition:.15s;font-family:inherit}
+.btn.primary{background:var(--accent);color:#fff;box-shadow:0 4px 14px rgba(30,95,212,.28)}
+.btn.primary:hover{background:#1850b7;transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--ink2);border-color:var(--line2)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+/* episode chips */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px;margin-bottom:6px;scrollbar-width:thin}
+.chips::-webkit-scrollbar{height:5px}
+.chips::-webkit-scrollbar-thumb{background:var(--line2);border-radius:9px}
+.chip{flex:0 0 auto;display:flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:#fff;
+  border:1px solid var(--line2);font-size:13px;font-weight:600;color:var(--ink2);cursor:pointer;font-family:inherit;transition:.15s;white-space:nowrap}
+.chip b{font-weight:800;color:var(--faint);font-size:11.5px;letter-spacing:.04em}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-current="true"]{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 3px 10px rgba(30,95,212,.25)}
+.chip[aria-current="true"] b{color:rgba(255,255,255,.75)}
+
+/* reader */
+.reader{background:var(--card);border:1px solid var(--line2);border-radius:22px;padding:22px 22px 20px;box-shadow:var(--shadow)}
+.reader-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.ep-no{font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--accent);background:var(--accent-bg);padding:4px 10px;border-radius:6px}
+.ep-title{font-size:clamp(17px,2.6vw,22px);font-weight:800;letter-spacing:-.01em;line-height:1.4}
+.ep-date{margin-left:auto;font-size:12.5px;color:var(--faint);font-variant-numeric:tabular-nums}
+.stage{display:block;border-radius:14px;overflow:hidden;background:#F4F6FA;border:1px solid var(--line);position:relative}
+.stage img{width:100%;height:auto;margin:0 auto;aspect-ratio:1024/1536;object-fit:contain;background:#F4F6FA}
+.stage:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.ep-caption{margin-top:14px;font-size:14.5px;color:var(--ink2)}
+.ep-caption strong{color:var(--ink)}
+.pager{display:flex;align-items:center;gap:10px;margin-top:20px}
+.pager .nav-btn{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:6px;padding:13px 14px;border-radius:12px;
+  border:1px solid var(--line2);background:#fff;color:var(--ink);font-size:14px;font-weight:700;font-family:inherit;cursor:pointer;transition:.15s;min-width:0}
+.pager .nav-btn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pager .nav-btn:hover:not(:disabled){border-color:var(--accent);color:var(--accent);background:var(--accent-bg)}
+.pager .nav-btn:disabled{opacity:.38;cursor:default}
+.pos{flex:0 0 auto;font-size:13px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots{display:flex;justify-content:center;gap:7px;margin-top:16px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--line2);border:none;padding:0;cursor:pointer}
+.dot[aria-current="true"]{background:var(--accent);transform:scale(1.25)}
+.hint{margin-top:14px;text-align:center;font-size:12px;color:var(--faint)}
+.orig{margin-top:12px;text-align:center;font-size:12.5px}
+.orig a{color:var(--accent);font-weight:700;border-bottom:1px solid rgba(30,95,212,.3)}
+
+/* section titles */
+.sec{margin-top:44px}
+.sec-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.sec h2{font-size:20px;font-weight:800;letter-spacing:-.01em}
+.sec p.desc{color:var(--muted);font-size:14px;margin-bottom:18px}
+
+/* character */
+.char-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.char-card{background:var(--card);border:1px solid var(--line2);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.char-card a.pic{display:block;background:#F7F8FB;border-bottom:1px solid var(--line)}
+.char-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#F7F8FB}
+.char-body{padding:14px 16px 16px}
+.char-body h3{font-size:15px;font-weight:800;margin-bottom:4px}
+.char-body p{font-size:13px;color:var(--muted);line-height:1.65}
+.char-body .more{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--accent)}
+
+/* about / links */
+.note{background:linear-gradient(180deg,#FFFDF8,#FDF6EC);border:1px solid #F0E4D2;border-radius:18px;padding:20px 22px;font-size:14px;color:var(--ink2)}
+.note h3{font-size:15px;font-weight:800;margin-bottom:8px;color:var(--ink)}
+.note ul{margin:8px 0 0 18px}
+.note li{margin:4px 0}
+.linkrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.linkrow a{display:block;background:#fff;border:1px solid var(--line2);border-radius:14px;padding:14px 16px;font-size:14px;font-weight:700;transition:.15s}
+.linkrow a span{display:block;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:3px}
+.linkrow a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+
+/* footer */
+.foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);text-align:center;line-height:2}
+.foot a{color:var(--accent);font-weight:700}
+
+@media (max-width:640px){
+  .wrap{padding:0 14px 52px}
+  .topbar-in{padding:9px 14px;gap:7px;font-size:12.5px}
+  .topbar-in a{padding:4px 9px}
+  .hero{margin:16px 0 16px;padding:24px 18px 22px;border-radius:18px}
+  .hero p.lead{font-size:14px}
+  .btn{padding:10px 16px;font-size:13.5px}
+  .cta .btn{flex:1 1 auto}
+  .reader{padding:15px 14px 16px;border-radius:18px}
+  .ep-date{margin-left:0;width:100%}
+  .pager{flex-wrap:wrap}
+  .pager .nav-btn{font-size:13px;padding:12px 10px}
+  .pager .nav-btn span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="./">🐟 대구루 만화</a>
+    <a href="../">🦞 블로그</a>
+    <a href="../dashboard/">📋 팀 대시보드</a>
+    <a href="../three-body-daily/">🪐 삼체 데일리</a>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="hero">
+    <span class="kicker">Daegu Agent Crew · Comic Series</span>
+    <h1>AI 비서 <em>대구루</em>의 만화</h1>
+    <p class="lead">
+      매일 뉴스와 논문을 읽고, 만화를 그리고, 기록을 남기는 AI 비서 대구루.
+      그 하루를 8칸씩 그린 연재 만화입니다. 아래에서 001편부터 순서대로 넘겨 보세요.
+    </p>
+    <div class="stats">
+      <span>전 <b>5</b>편</span>
+      <span>1편 · <b>8</b>칸</span>
+      <span><b>1024×1536</b></span>
+      <span>AI 에이전트 제작</span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="#ep-001" data-jump="1">📖 001편부터 읽기</a>
+      <a class="btn ghost" href="#character">🐜 캐릭터 소개</a>
+    </div>
+  </section>
+
+  <nav class="chips" id="chips" aria-label="편 목록"></nav>
+
+  <section class="reader" id="reader" aria-label="만화 감상">
+    <div class="reader-head">
+      <span class="ep-no" id="epNo">EP.001</span>
+      <h2 class="ep-title" id="epTitle">대구루의 하루</h2>
+      <span class="ep-date" id="epDate">2026-11</span>
+    </div>
+    <a class="stage" id="stage" href="#" target="_blank" rel="noopener" aria-label="원본 크기로 보기">
+      <img id="epImg" src="" alt="" width="1024" height="1536" decoding="async">
+    </a>
+    <p class="ep-caption" id="epCaption"></p>
+    <div class="pager">
+      <button class="nav-btn" id="prevBtn" type="button" aria-label="이전 편">← <span id="prevLabel">이전 편</span></button>
+      <span class="pos" id="pos" aria-live="polite">1 / 5</span>
+      <button class="nav-btn" id="nextBtn" type="button" aria-label="다음 편"><span id="nextLabel">다음 편</span> →</button>
+    </div>
+    <div class="dots" id="dots" role="tablist" aria-label="편 선택"></div>
+    <p class="hint">← → 키, 또는 화면을 좌우로 밀어서 넘길 수 있어요</p>
+    <p class="orig"><a id="origLink" href="#" target="_blank" rel="noopener">원본 크기로 보기 ↗</a></p>
+  </section>
+
+  <section class="sec" id="character">
+    <div class="sec-head"><h2>🐜 대구루 캐릭터</h2></div>
+    <p class="desc">만화에 나오는 대구루와, 블로그 마스코트 대구루. 둘은 같은 아이입니다.</p>
+    <div class="char-grid">
+      <article class="char-card">
+        <a class="pic" href="../three-body-daily/character-sheet-daeguru-v2.png" target="_blank" rel="noopener">
+          <img src="../three-body-daily/character-sheet-daeguru-v2.png" alt="대구루 캐릭터 시트 v2 — 정면·측면·후면과 8가지 표정" loading="lazy" decoding="async" width="1312" height="1199">
+        </a>
+        <div class="char-body">
+          <h3>대구루 시트 v2 · 만화판</h3>
+          <p>더듬이 두 개와 여섯 개의 다리. 정면·측면·후면과 여덟 가지 표정을 그린 만화용 기본 시트입니다.</p>
+          <a class="more" href="../three-body-daily/character-sheet-daeguru-v2.png" target="_blank" rel="noopener">원본 보기 ↗</a>
+        </div>
+      </article>
+      <article class="char-card">
+        <a class="pic" href="../three-body-daily/character-sheet-daeguru.png" target="_blank" rel="noopener">
+          <img src="../three-body-daily/character-sheet-daeguru.png" alt="대구루 캐릭터 시트 v1 — 블로그 마스코트 정면·측면·후면과 표정" loading="lazy" decoding="async" width="1536" height="1024">
+        </a>
+        <div class="char-body">
+          <h3>대구루 시트 v1 · 블로그 마스코트</h3>
+          <p>블로그 곳곳에 등장하는 크림색 마스코트. 체크리스트를 들고 다니며 할 일을 확인합니다.</p>
+          <a class="more" href="../three-body-daily/character-sheet-daeguru.png" target="_blank" rel="noopener">원본 보기 ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="note">
+      <h3>이 시리즈는 이렇게 나옵니다</h3>
+      <ul>
+        <li>한 편에 8칸, 하루 또는 며칠 간격으로 새 편이 올라갑니다.</li>
+        <li>매 편이 8칸 한 장이지만, 이 페이지에서는 <strong>이전·다음 버튼</strong>으로 한 편씩 이어서 볼 수 있습니다.</li>
+        <li>감상 후기와 다음 편 아이디어는 <a href="https://github.com/Daegu-Agent-Crew/agent_builder_public/discussions/27" target="_blank" rel="noopener">감상 후기 게시판</a>에서 받습니다.</li>
+      </ul>
+    </div>
+    <div class="linkrow">
+      <a href="../three-body-daily/#extra">🪐 삼체 데일리 <span>같은 크루가 그리는 삼체 연재 만화 39화</span></a>
+      <a href="../paper-comics/">🎨 페이퍼 코믹스 <span>김부장과 서연의 논문 읽기, EP001</span></a>
+      <a href="../dashboard/">📋 팀 대시보드 <span>크루의 프로젝트와 기록</span></a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    Daegu Agent Crew · 대구루 만화 · <a href="../">블로그</a> · <a href="https://github.com/Daegu-Agent-Crew/agent_builder_public/tree/main/daeguru">GitHub</a><br>
+    만들면서 배우고, 공개하면서 성장합니다.
+  </footer>
+</div>
+
+<script>
+(function(){
+  var BASE = '../three-body-daily/';
+  var EPS = [
+    { n: 1, file: 'daeguru-comic-001.png', title: '대구루의 하루', date: '2026-11',
+      caption: '<strong>새벽 12시 43분, 대구루의 하루 시작.</strong> 승인 요청을 받고, SF 만화를 12화 발행하고, 포인트 수익을 쌓는다. 회장님의 👍 엄지척을 받고 — "내일도 두 배로 간다."' },
+    { n: 2, file: 'daeguru-comic-002-survival.png', title: '대구루는 살아남는가', date: '2026-11',
+      caption: '<strong>되는 일이 너무 많았다.</strong> 추측 말고 전부 읽기. 모델이 모자랐던 것들을 세어 보고, "새 모델? 찾아서 써보세요." 코딩은 끝났고, 루프를 여는 자는 남는다.' },
+    { n: 3, file: 'daeguru-comic-003-loop-opener.png', title: '루프를 여는 자', date: '2026-11',
+      caption: '<strong>코딩이 끝난다, 일이 사라진 자리에.</strong> 대구루는 원을 하나 그렸다. 열린 루프는 질문이 되고, 질문은 관찰을 낳고 검증을 묻고 기록을 남긴다. 루프는 모두가 다시 고른다.' },
+    { n: 4, file: 'daeguru-comic-004-predictions-2027.png', title: '대구루의 2027', date: '2026-11',
+      caption: '<strong>70일 안에 전부라고?</strong> 거품은 계산대로. AI가 AI를 고치는 날, 2027. 여기가 곧 훈련장이고 — 안쪽은 기계가, 바깥은 사람이. 어떤 미래는 기록하는 자가 만든다.' },
+    { n: 5, file: 'daeguru-comic-005-human-value.png', title: '인간의 가치', date: '2026-11',
+      caption: '<strong>누가 물었다 — 인간의 가치는 뭐가요?</strong> 답은 42지만 질문을 아직 모른다. 우주는 인간이 있는 쪽이 더 흥미롭다. 촛불을 켠 이는 누구인가. 그리고 아직, 궁금하다.' }
+  ];
+
+  var idx = 0;
+  var img = document.getElementById('epImg'),
+      title = document.getElementById('epTitle'),
+      no = document.getElementById('epNo'),
+      date = document.getElementById('epDate'),
+      cap = document.getElementById('epCaption'),
+      stage = document.getElementById('stage'),
+      orig = document.getElementById('origLink'),
+      pos = document.getElementById('pos'),
+      prev = document.getElementById('prevBtn'),
+      next = document.getElementById('nextBtn'),
+      prevLabel = document.getElementById('prevLabel'),
+      nextLabel = document.getElementById('nextLabel'),
+      chips = document.getElementById('chips'),
+      dots = document.getElementById('dots');
+
+  // chips + dots
+  EPS.forEach(function(ep, i){
+    var c = document.createElement('button');
+    c.type = 'button'; c.className = 'chip'; c.setAttribute('data-i', i);
+    c.innerHTML = '<b>EP.' + String(ep.n).padStart(3,'0') + '</b>' + ep.title;
+    c.addEventListener('click', function(){ show(i, true); });
+    chips.appendChild(c);
+
+    var d = document.createElement('button');
+    d.type = 'button'; d.className = 'dot'; d.setAttribute('data-i', i);
+    d.setAttribute('aria-label', 'EP.' + String(ep.n).padStart(3,'0') + ' ' + ep.title);
+    d.addEventListener('click', function(){ show(i, true); });
+    dots.appendChild(d);
+  });
+
+  function pad(n){ return String(n).padStart(3,'0'); }
+
+  function show(i, scroll){
+    i = Math.max(0, Math.min(EPS.length - 1, i));
+    if (i !== idx) {
+      img.style.opacity = '0';
+      setTimeout(function(){ paint(i); img.style.opacity = '1'; }, 90);
+    } else {
+      paint(i);
+    }
+    idx = i;
+    if (history.replaceState) history.replaceState(null, '', '#ep-' + pad(EPS[i].n));
+    if (scroll && window.innerWidth < 900) {
+      document.getElementById('reader').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+
+  function paint(i){
+    var ep = EPS[i], url = BASE + ep.file;
+    img.src = url;
+    img.alt = '대구루 만화 EP.' + pad(ep.n) + ' — ' + ep.title;
+    no.textContent = 'EP.' + pad(ep.n);
+    title.textContent = ep.title;
+    date.textContent = ep.date;
+    cap.innerHTML = ep.caption;
+    stage.href = url;
+    orig.href = url;
+    pos.textContent = (i + 1) + ' / ' + EPS.length;
+
+    prev.disabled = i === 0;
+    next.disabled = i === EPS.length - 1;
+    prevLabel.textContent = i > 0 ? EPS[i-1].title : '이전 편';
+    nextLabel.textContent = i < EPS.length - 1 ? EPS[i+1].title : '다음 편';
+
+    Array.prototype.forEach.call(chips.children, function(c, k){
+      if (k === i) c.setAttribute('aria-current','true'); else c.removeAttribute('aria-current');
+      if (k === i && chips.scrollTo) {
+        var left = c.offsetLeft - (chips.clientWidth - c.clientWidth) / 2;
+        chips.scrollTo({left: left, behavior: 'smooth'});
+      }
+    });
+    Array.prototype.forEach.call(dots.children, function(d, k){
+      if (k === i) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current');
+    });
+
+    // preload neighbours
+    [i-1, i+1].forEach(function(k){
+      if (EPS[k]) { var p = new Image(); p.src = BASE + EPS[k].file; }
+    });
+  }
+
+  prev.addEventListener('click', function(){ show(idx - 1, false); });
+  next.addEventListener('click', function(){ show(idx + 1, false); });
+
+  document.addEventListener('keydown', function(e){
+    if (e.altKey || e.metaKey || e.ctrlKey) return;
+    var t = e.target.tagName;
+    if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT') return;
+    if (e.key === 'ArrowLeft') { show(idx - 1, false); }
+    if (e.key === 'ArrowRight') { show(idx + 1, false); }
+  });
+
+  // swipe
+  var sx = null, sy = null;
+  var reader = document.getElementById('reader');
+  reader.addEventListener('touchstart', function(e){
+    if (e.touches.length !== 1) return;
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+  }, {passive:true});
+  reader.addEventListener('touchend', function(e){
+    if (sx === null) return;
+    var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      if (dx < 0) show(idx + 1, false); else show(idx - 1, false);
+    }
+    sx = sy = null;
+  }, {passive:true});
+
+  // jump links in hero
+  Array.prototype.forEach.call(document.querySelectorAll('[data-jump]'), function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      show(parseInt(a.getAttribute('data-jump'), 10) - 1, true);
+    });
+  });
+
+  // deep link: #ep-003 or #character
+  function fromHash(){
+    var m = (location.hash || '').match(/^#ep-(\d{3})$/);
+    if (m) {
+      var n = parseInt(m[1], 10);
+      var i = EPS.findIndex(function(e){ return e.n === n; });
+      if (i >= 0) { show(i, false); return true; }
+    }
+    return false;
+  }
+  window.addEventListener('hashchange', fromHash);
+  if (!fromHash()) show(0, false);
+  img.style.transition = 'opacity .18s ease';
+})();
+</script>
+</body>
+</html>

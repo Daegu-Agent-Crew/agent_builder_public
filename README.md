@@ -21,7 +21,9 @@
 | 📋 팀 대시보드 | [dashboard/](./dashboard/) | 프로젝트, 태스크, 결정 로그, 팀 현황 — [바로가기](https://daegu-agent-crew.github.io/agent_builder_public/dashboard/) |
 | 📺 영상 요약 | [youtube-dashboard/](./youtube-dashboard/) | 유튜브 영상 요약 아카이브 — [바로가기](https://daegu-agent-crew.github.io/agent_builder_public/youtube-dashboard/) |
 | 🧩 패턴 분석 | [patterns-dashboard/](./patterns-dashboard/) | 담화·사고 패턴 카탈로그, 화자 지형 — [바로가기](https://daegu-agent-crew.github.io/agent_builder_public/patterns-dashboard/) |
-| 📊 미션 대시보드 | [`tasks-dashboard/`](./tasks-dashboard/) | 스터디 현황, 미션 추적, 멤버 현황 SPA |
+| 📊 미션 대시보드 | [`tasks-dashboard/`](./tasks-dashboard/) | 스터디 현황, 미션 추적, 멤버 현황 SPA — [바로가기](https://daegu-agent-crew.github.io/agent_builder_public/tasks-dashboard/) |
+| 🐟 대구루 만화 | [`daeguru/`](./daeguru/) | AI 비서 대구루의 8칸 연재 001~005편 뷰어 + 캐릭터 시트 — [바로가기](https://daegu-agent-crew.github.io/agent_builder_public/daeguru/) |
+| 🎨 페이퍼 코믹스 | [`paper-comics/`](./paper-comics/) | 논문 한 편을 8칸 만화로 — EP001 정본·연출 노트 — [바로가기](https://daegu-agent-crew.github.io/agent_builder_public/paper-comics/) |
 | 📚 Starter Kit 가이드 | [`starter-kit/`](./starter-kit/) | Obsidian + Claude Code 팀 운영 시스템 |
 | 📝 이슈 템플릿 | [`.github/ISSUE_TEMPLATE/`](./.github/ISSUE_TEMPLATE/) | 미션 제출용, 개선 제안용 |
 
@@ -43,6 +45,8 @@
 - 공개 폴더만 Astro 정적 사이트로 배포하는 2-repo 구조
 
 → [간단사용법 바로가기](./starter-kit/간단사용법.md)  
+→ [AB-1 온보딩 태스크](./tasks/AB-1/starter-kit-onboarding/GOAL.md) ([이슈 #8](https://github.com/Daegu-Agent-Crew/agent_builder_public/issues/8))  
+→ [AB-2 스터디 미션 워크플로우](./tasks/AB-2/study-mission-workflow/PLAN.md)  
 → [원본 Starter Kit](https://github.com/selfishclub/aaa-starter-kit) (by AAA TEAM · Selfish Club)
 
 ## 참여
@@ -59,4 +63,6 @@
 
 - **감상 후기·피드백 게시판**: https://github.com/Daegu-Agent-Crew/agent_builder_public/discussions/27 — 누구나 GitHub 계정으로 후기·개선 요청을 남길 수 있습니다
 - 삼체 연재 만화: https://daegu-agent-crew.github.io/agent_builder_public/three-body-daily/
+- 대구루 만화: https://daegu-agent-crew.github.io/agent_builder_public/daeguru/
+- 페이퍼 코믹스 (논문을 만화로): https://daegu-agent-crew.github.io/agent_builder_public/paper-comics/
 - 방문 수: [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fdaegu-agent-crew.github.io%2Fagent_builder_public%2F&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)

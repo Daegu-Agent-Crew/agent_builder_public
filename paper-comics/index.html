@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="페이퍼 코믹스 — 논문 한 편을 8칸 만화로. EP001 「매매는 논문 쉽게 풀기」 김부장과 서연의 이야기, 캐릭터 시트와 스타일 가이드.">
+<title>페이퍼 코믹스 — Daegu Agent Crew</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --paper:#FBF7EF; --card:#FFFDF9; --ink:#211F1B; --ink2:#4A443B; --muted:#7C7264; --faint:#A99C8A;
+  --line:#E7DCCB; --line2:#DCCFB8; --accent:#B23A22; --accent-soft:#FBEDE6; --green:#2E6B4F;
+  --radius:18px; --shadow:0 2px 14px rgba(90,70,40,.07); --shadow-lg:0 12px 40px rgba(90,70,40,.16);
+  --font:"Pretendard",-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);color:var(--ink);background:var(--paper);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(120,100,70,.055) 1px, transparent 1px);background-size:22px 22px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px 64px}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(251,247,239,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:900px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:13.5px;font-weight:600;color:var(--ink2)}
+.topbar-in a{padding:5px 11px;border-radius:999px;background:var(--card);border:1px solid var(--line2)}
+.topbar-in a:hover{border-color:var(--accent);color:var(--accent)}
+.topbar-in .brand{margin-right:auto;background:none;border:none;padding-left:0;font-weight:800;font-size:14.5px}
+
+/* hero */
+.hero{margin:28px 0 8px;padding:0 0 26px;border-bottom:2px solid var(--ink)}
+.kicker{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.hero h1{font-size:clamp(28px,5.4vw,42px);line-height:1.2;font-weight:900;letter-spacing:-.03em}
+.hero .sub{margin-top:12px;font-size:15.5px;color:var(--ink2);max-width:44em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;font-size:12.5px;color:var(--muted)}
+.meta span{padding:4px 11px;border-radius:4px;background:var(--card);border:1px solid var(--line2)}
+.meta b{color:var(--ink)}
+
+/* ep header */
+.ep-head{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin:34px 0 6px}
+.ep-no{font-size:12px;font-weight:900;letter-spacing:.12em;color:#fff;background:var(--ink);padding:5px 11px;border-radius:4px}
+.ep-head h2{font-size:clamp(20px,3.4vw,26px);font-weight:900;letter-spacing:-.02em;line-height:1.35}
+.ep-sub{color:var(--muted);font-size:14px;margin-bottom:14px}
+
+/* comic page */
+.page{position:relative;background:var(--card);border:1px solid var(--line2);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow-lg)}
+.page img{width:100%;height:auto;border-radius:8px;aspect-ratio:1024/1536;object-fit:contain;background:#F2EEE5}
+.page .stamp{position:absolute;top:-11px;right:18px;background:var(--accent);color:#fff;font-size:11px;font-weight:800;letter-spacing:.1em;padding:5px 11px;border-radius:999px;box-shadow:0 3px 10px rgba(178,58,34,.3)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;font-size:13px}
+.tools a{padding:8px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--card);font-weight:700;color:var(--ink2)}
+.tools a:hover{border-color:var(--accent);color:var(--accent)}
+.caption{margin-top:16px;padding:16px 18px;background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;font-size:14.5px;color:var(--ink2)}
+.caption b{color:var(--ink)}
+.src{margin-top:10px;font-size:12.5px;color:var(--faint)}
+
+/* sections */
+.sec{margin-top:46px}
+.sec h2{font-size:19px;font-weight:900;letter-spacing:-.01em;padding-bottom:8px;border-bottom:1px solid var(--line2);margin-bottom:6px}
+.sec p.desc{color:var(--muted);font-size:14px;margin:8px 0 18px}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line2);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card .pic{display:block;background:#F4F0E7;border-bottom:1px solid var(--line)}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#F4F0E7}
+.card .body{padding:13px 15px 15px}
+.card h3{font-size:14.5px;font-weight:800;margin-bottom:4px}
+.card p{font-size:12.5px;color:var(--muted);line-height:1.6}
+.card .tagline{display:inline-block;margin-bottom:6px;font-size:10.5px;font-weight:800;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);padding:2px 8px;border-radius:4px}
+.card.old{opacity:.92}
+.card.old .tagline{color:var(--muted);background:#F1EBDF}
+
+/* direction notes */
+.notes{background:var(--card);border:1px solid var(--line2);border-radius:var(--radius);padding:20px 22px;font-size:14px;color:var(--ink2);box-shadow:var(--shadow)}
+.notes h3{font-size:14.5px;font-weight:800;color:var(--ink);margin-bottom:8px}
+.notes ol{margin:8px 0 0 20px}
+.notes li{margin:5px 0}
+.notes .rhythm{margin-top:14px;padding:10px 14px;background:#F6F1E6;border-radius:10px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink2);overflow-x:auto;white-space:nowrap}
+.notes .rhythm b{color:var(--accent)}
+
+/* links */
+.linkrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+.linkrow a{display:block;background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:14px 16px;font-size:14px;font-weight:700}
+.linkrow a span{display:block;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:3px}
+.linkrow a:hover{border-color:var(--accent);color:var(--accent)}
+
+.foot{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);text-align:center;line-height:2}
+.foot a{color:var(--accent);font-weight:700}
+
+@media (max-width:640px){
+  .wrap{padding:0 14px 52px}
+  .topbar-in{padding:9px 14px;gap:7px;font-size:12.5px}
+  .page{padding:9px;border-radius:14px}
+  .page .stamp{right:12px;font-size:10px}
+  .hero{margin-top:18px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="./">🎨 페이퍼 코믹스</a>
+    <a href="../">🦞 블로그</a>
+    <a href="../daeguru/">🐟 대구루 만화</a>
+    <a href="../dashboard/">📋 팀 대시보드</a>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="hero">
+    <span class="kicker">Paper Comics · EP001</span>
+    <h1>매매는 논문 쉽게 풀기</h1>
+    <p class="sub">
+      AI 비서 크루의 두 번째 만화 라인. 논문 한 편을 8칸으로 풀어, 지표와 데이터가 실제로 무엇을 말하는지
+      김부장과 서연의 대화로 따라갑니다. 이 페이지는 시리즈의 시작점이자 EP001 정본 보관소입니다.
+    </p>
+    <div class="meta">
+      <span><b>EP001</b> 「매매는 논문 쉽게 풀기」</span>
+      <span>8칸 · <b>1024×1536</b></span>
+      <span>김부장 · 서연</span>
+      <span>AI 에이전트 제작</span>
+    </div>
+  </section>
+
+  <div class="ep-head">
+    <span class="ep-no">EP.001</span>
+    <h2>매매는 논문 쉽게 풀기</h2>
+  </div>
+  <p class="ep-sub">2026년 11월, 한 논문이 몰았다 — 20년 차 개인투자자와 퀀트 애널리스트의 하루</p>
+
+  <section class="page">
+    <span class="stamp">정본 · v4</span>
+    <a href="ep001-v4.png" target="_blank" rel="noopener">
+      <img src="ep001-v4.png" alt="페이퍼 코믹스 EP001 정본 v4 — 증권가를 배경으로 김부장과 서연이 지표 7개와 논문을 두고 대화하는 8칸 만화" width="1024" height="1536" decoding="async">
+    </a>
+  </section>
+  <div class="tools">
+    <a href="ep001-v4.png" target="_blank" rel="noopener">🔍 원본 크기로 보기 ↗</a>
+    <a href="#versions">🗂 이전 버전 보기</a>
+    <a href="#characters">👤 캐릭터 시트</a>
+  </div>
+
+  <div class="caption">
+    <b>줄거리.</b> RSI·MACD·볼린저 같은 지표를 전부 켜 놓고 안심하던 김부장. 서연이 가져온 논문은
+    중국 A주 1,707개 종목을 336만 표본으로 검증한 결과 — <b>지표를 더해도 수익률·시장가·알파·체계적 개선은 없다</b>는 것이었습니다.
+    마지막 칸, 어둠 속에 홀로 선 캔들 하나.
+    <div class="src">만화 속 인용 표기: arXiv 2511.30584 · Liu &amp; Zheng 2026 (중국 A주·검증 모델·기간 한정)</div>
+  </div>
+
+  <section class="sec" id="versions">
+    <h2>🗂 버전 기록</h2>
+    <p class="desc">EP001은 연출을 다시 짜며 여러 번 그려졌습니다. 위의 <strong>v4</strong>가 정본이고, 아래는 그 이전 그림입니다.</p>
+    <div class="grid">
+      <article class="card old">
+        <a class="pic" href="ep001-v3.png" target="_blank" rel="noopener">
+          <img src="ep001-v3.png" alt="EP001 v3" loading="lazy" decoding="async" width="1024" height="1536">
+        </a>
+        <div class="body"><span class="tagline">이전 버전</span><h3>v3</h3>
+          <p>연출 재설계 직전 컷. 8칸 구성은 같고 말풍선·구도가 다릅니다.</p></div>
+      </article>
+      <article class="card old">
+        <a class="pic" href="ep001-final.png" target="_blank" rel="noopener">
+          <img src="ep001-final.png" alt="EP001 final" loading="lazy" decoding="async" width="1024" height="1536">
+        </a>
+        <div class="body"><span class="tagline">이전 버전</span><h3>final (초기 완성본)</h3>
+          <p>컬러·재질을 바꾼 첫 완성본. 지금의 정본과 인물 표정이 다릅니다.</p></div>
+      </article>
+      <article class="card old">
+        <a class="pic" href="ep001.png" target="_blank" rel="noopener">
+          <img src="ep001.png" alt="EP001 초기 버전" loading="lazy" decoding="async" width="1024" height="1536">
+        </a>
+        <div class="body"><span class="tagline">초기 스케치</span><h3>ep001 (초기)</h3>
+          <p>가장 처음 올린 판. 지표 목록과 마지막 컷 대사가 정본과 다릅니다.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="characters">
+    <h2>👤 캐릭터 · 스타일 가이드</h2>
+    <p class="desc">이 라인에 쓰인 인물 설정과 화풍 기준입니다.</p>
+    <div class="grid">
+      <article class="card">
+        <a class="pic" href="char-kimbujang.png" target="_blank" rel="noopener">
+          <img src="char-kimbujang.png" alt="김부장 캐릭터 시트 — 20년 차 개인투자자, 정면·측면·뒷모습과 표정" loading="lazy" decoding="async" width="1536" height="1024">
+        </a>
+        <div class="body"><h3>김부장</h3>
+          <p>20년 차 개인투자자. 대학원까지 버티며 '남들 다 쓰는 고수' 주식에 베팅해 온 인물.</p></div>
+      </article>
+      <article class="card">
+        <a class="pic" href="char-seoyeon.png" target="_blank" rel="noopener">
+          <img src="char-seoyeon.png" alt="서연 캐릭터 시트" loading="lazy" decoding="async" width="1536" height="1024">
+        </a>
+        <div class="body"><h3>서연</h3>
+          <p>데이터를 들고 들어오는 사람. 논문과 표본을 먼저 확인하는 쪽.</p></div>
+      </article>
+      <article class="card">
+        <a class="pic" href="style-guide.png" target="_blank" rel="noopener">
+          <img src="style-guide.png" alt="스타일 가이드 — 인물 클로즈업, 차트 인서트, 표정 변화" loading="lazy" decoding="async" width="1672" height="941">
+        </a>
+        <div class="body"><h3>스타일 가이드</h3>
+          <p>인물 클로즈업 · 차트 인서트 · 표정 변화 세 가지 문법과 색 팔레트.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>🎬 연출 노트</h2>
+    <p class="desc">정본 v4를 그릴 때 정한 페이지 리듬과 칸별 연출입니다(<code>ep001-direction.md</code> 요약).</p>
+    <div class="notes">
+      <h3>페이지 리듬</h3>
+      <div class="rhythm">최대 → 보통 → 작게 → 보통 → <b>크게(무음)</b> → 보통 → 작게 → <b>최대(피날레)</b></div>
+      <h3 style="margin-top:16px">칸별 연출</h3>
+      <ol>
+        <li>부감 와이드 — 증권가 전경, 스케일 확립</li>
+        <li>정면 — 김부장과 지표 7개 창</li>
+        <li>좌향 다이내믹 컷인 — 서연 등장</li>
+        <li>오버숄더 — 태블릿 데이터 맵이 화면 밖으로</li>
+        <li>크게·무음 — 거대한 눈동자 하나, 그 안의 캔들 하나</li>
+        <li>정면 심플 — 같은 높이의 두 막대와 큰 등호(=)</li>
+        <li>클로즈업 — 김부장의 충격, 꺼져가는 지표 창</li>
+        <li>로우앙글 — 어둠 속 신전처럼 홀로 선 캔들</li>
+      </ol>
+    </div>
+    <div class="linkrow">
+      <a href="../daeguru/">🐟 대구루 만화 <span>AI 비서 대구루의 8칸 연재, 001~005편</span></a>
+      <a href="../three-body-daily/">🪐 삼체 데일리 <span>삼체를 원작으로 한 39화 연재</span></a>
+      <a href="../dashboard/">📋 팀 대시보드 <span>크루의 프로젝트와 기록</span></a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    Daegu Agent Crew · 페이퍼 코믹스 · <a href="../">블로그</a> · <a href="https://github.com/Daegu-Agent-Crew/agent_builder_public/tree/main/paper-comics">GitHub</a><br>
+    만들면서 배우고, 공개하면서 성장합니다.
+  </footer>
+</div>
+
+</body>
+</html>

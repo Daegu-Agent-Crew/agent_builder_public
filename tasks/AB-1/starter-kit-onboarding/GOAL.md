@@ -20,7 +20,7 @@
 - 새로운 슬래시 명령어 추가
 
 ## 관련 이슈
-- GitHub Issue: (추후 생성)
+- GitHub Issue: [#8 온보딩 가이드: 신규 팀원을 위한 30분 세팅 가이드](https://github.com/Daegu-Agent-Crew/agent_builder_public/issues/8)
 
 ## 담당자
 - 대구루
