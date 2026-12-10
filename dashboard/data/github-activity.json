@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T00:46:04Z",
-  "since": "2026-11-10T00:45:25Z",
+  "generated": "2026-12-10T03:06:12Z",
+  "since": "2026-11-10T03:05:28Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,26 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T00:37:31Z",
+      "pushed_at": "2026-12-10T00:59:48Z",
       "recent_commits": [
+        {
+          "sha": "4c5dc61",
+          "message": "Update DHH learning brief dashboard entry",
+          "author": "daeguru",
+          "date": "2026-12-10T00:59:45Z"
+        },
+        {
+          "sha": "cd8b99d",
+          "message": "chore: correct DHH dashboard summary",
+          "author": "daeguru",
+          "date": "2026-12-10T00:48:22Z"
+        },
+        {
+          "sha": "c17b440",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-10T00:46:15Z"
+        },
         {
           "sha": "14aed70",
           "message": "chore: update youtube dashboard with DHH interview",
@@ -73,24 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-10T00:08:42Z)",
           "author": "daeguru",
           "date": "2026-12-10T00:08:42Z"
-        },
-        {
-          "sha": "5728f78",
-          "message": "feat: publish three-body daily 039",
-          "author": "daeguru",
-          "date": "2026-12-09T23:06:48Z"
-        },
-        {
-          "sha": "25eefeb",
-          "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-09T21:46:36Z"
-        },
-        {
-          "sha": "705c2ad",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-09T21:07:53Z)",
-          "author": "daeguru",
-          "date": "2026-12-09T21:07:53Z"
         }
       ],
       "recent_prs": [
@@ -225,63 +225,63 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-10T00:41:17Z",
+      "pushed_at": "2026-12-10T01:28:07Z",
       "recent_commits": [
         {
-          "sha": "5d1c88d",
-          "message": "docs(CLE2-36): define AI-MDN operating model and pilot (#202)",
+          "sha": "98f6008",
+          "message": "docs(CLE2-37): record verified camera orbit (#207)",
           "author": "sfex11",
-          "date": "2026-12-10T00:41:14Z"
+          "date": "2026-12-10T01:28:05Z"
         },
         {
-          "sha": "faf8805",
-          "message": "docs(roadmap): 상단에 현황판 종료 안내 배너 — 대문(.github) 단일 진실 공급원, 실행 할 일은 Issues (#199)",
+          "sha": "9fd0c34",
+          "message": "test(CLE2-37): verify camera orbit and record 3D evidence (#206)",
           "author": "sfex11",
-          "date": "2026-12-09T17:46:07Z"
+          "date": "2026-12-10T01:04:40Z"
         },
         {
-          "sha": "016e95e",
-          "message": "feat: add 2026-12-10 prediction-market paper deck and comic (#198)",
+          "sha": "6150016",
+          "message": "test(CLE2-37): await asynchronous JSON import (#205)",
           "author": "sfex11",
-          "date": "2026-12-09T15:27:29Z"
+          "date": "2026-12-10T01:00:40Z"
         },
         {
-          "sha": "150376c",
-          "message": "docs: triage CLE2-36 and CLE2-37 requirements (#197)",
+          "sha": "922aee4",
+          "message": "test(CLE2-37): verify WebGL previz in Chromium (#204)",
           "author": "sfex11",
-          "date": "2026-12-09T15:08:17Z"
+          "date": "2026-12-10T00:56:57Z"
         },
         {
-          "sha": "5feb749",
-          "message": "feat(CLE2-38): nexu-io/opengame 도입 체크리스트 및 태스크 초기 설정 (#195)",
+          "sha": "0e9d458",
+          "message": "feat(CLE2-37): add browser previz prototype (#203)",
           "author": "sfex11",
-          "date": "2026-12-09T15:02:39Z"
+          "date": "2026-12-10T00:52:48Z"
         }
       ],
       "recent_prs": [
         {
-          "number": 202,
-          "title": "docs(CLE2-36): AI-MDN 조직·권한 모델과 1인 파일럿 설계",
+          "number": 207,
+          "title": "docs(CLE2-37): 카메라 조작 검증 결과 기록",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2026-12-10T00:41:17Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/202"
+          "updated_at": "2026-12-10T01:28:08Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/207"
         },
         {
-          "number": 199,
-          "title": "docs(roadmap): 상단에 현황판 종료 안내 배너",
+          "number": 206,
+          "title": "test(CLE2-37): 3D 검증 근거 반영과 카메라 검사",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2026-12-09T17:46:11Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/199"
+          "updated_at": "2026-12-10T01:04:43Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/206"
         },
         {
-          "number": 198,
-          "title": "2026-12-10: 조건부 기대수익 보장 논문 발표와 6컷 만화",
+          "number": 205,
+          "title": "test(CLE2-37): JSON 불러오기 비동기 완료 대기",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2026-12-09T15:27:32Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/198"
+          "updated_at": "2026-12-10T01:00:44Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/205"
         }
       ]
     },
@@ -495,8 +495,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-10T00:37:06Z",
+      "pushed_at": "2026-12-10T00:59:42Z",
       "recent_commits": [
+        {
+          "sha": "66a4907",
+          "message": "Reframe DHH brief as Daeguru judgment curriculum",
+          "author": "daeguru",
+          "date": "2026-12-10T00:59:39Z"
+        },
+        {
+          "sha": "44090ab",
+          "message": "docs: correct DHH interpretation to problem-first loop",
+          "author": "daeguru",
+          "date": "2026-12-10T00:48:10Z"
+        },
         {
           "sha": "b6d55b0",
           "message": "docs: add video metadata and summary",
@@ -514,18 +526,6 @@
           "message": "board: R5 demand evidence finding and D-2 check",
           "author": "daeguru",
           "date": "2026-12-10T00:12:21Z"
-        },
-        {
-          "sha": "e96cc89",
-          "message": "log: Jev 게이트 판정 기록 2026-12-10",
-          "author": "대구루 (AI)",
-          "date": "2026-12-09T21:34:07Z"
-        },
-        {
-          "sha": "7bea0f6",
-          "message": "docs(governance): 조직 거버넌스 3원칙 1장 고정 — context/wiki/domains/org-governance.md (#39)",
-          "author": "sfex11",
-          "date": "2026-12-09T17:49:01Z"
         }
       ],
       "recent_prs": [
@@ -628,20 +628,121 @@
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
-      "message": "docs(CLE2-36): AI-MDN 조직·권한 모델과 1인 파일럿 설계",
-      "number": 202,
+      "message": "docs(CLE2-37): 카메라 조작 검증 결과 기록",
+      "number": 207,
       "state": "closed",
-      "date": "2026-12-10T00:41:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/202"
+      "date": "2026-12-10T01:28:08Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/207"
     },
     {
       "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
-      "message": "docs(CLE2-36): define AI-MDN operating model and pilot (#202)",
-      "sha": "5d1c88d",
-      "date": "2026-12-10T00:41:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/5d1c88d76eadee321409748efbb1c8a00690ef40"
+      "message": "docs(CLE2-37): record verified camera orbit (#207)",
+      "sha": "98f6008",
+      "date": "2026-12-10T01:28:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/98f6008c6564c1a184c1c5886b4017980328e93b"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "test(CLE2-37): 3D 검증 근거 반영과 카메라 검사",
+      "number": 206,
+      "state": "closed",
+      "date": "2026-12-10T01:04:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/206"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "test(CLE2-37): verify camera orbit and record 3D evidence (#206)",
+      "sha": "9fd0c34",
+      "date": "2026-12-10T01:04:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9fd0c3406610d3a1045dbf1f09877f8830e44142"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "test(CLE2-37): JSON 불러오기 비동기 완료 대기",
+      "number": 205,
+      "state": "closed",
+      "date": "2026-12-10T01:00:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/205"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "test(CLE2-37): await asynchronous JSON import (#205)",
+      "sha": "6150016",
+      "date": "2026-12-10T01:00:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/61500162cec881f1cd3e5637fcb9e5ae23b515d5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Update DHH learning brief dashboard entry",
+      "sha": "4c5dc61",
+      "date": "2026-12-10T00:59:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4c5dc61bc560acf2e6371813d0629a58a3dce444"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "Reframe DHH brief as Daeguru judgment curriculum",
+      "sha": "66a4907",
+      "date": "2026-12-10T00:59:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/66a4907a781d91076a8a5c57f76a04d9a9b1305e"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "test(CLE2-37): verify WebGL previz in Chromium (#204)",
+      "sha": "922aee4",
+      "date": "2026-12-10T00:56:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/922aee42be2f5f3a680a640e5be862427e1bd813"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(CLE2-37): add browser previz prototype (#203)",
+      "sha": "0e9d458",
+      "date": "2026-12-10T00:52:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0e9d458e5628a975ea9fe741df4aa5560fb78c51"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: correct DHH dashboard summary",
+      "sha": "cd8b99d",
+      "date": "2026-12-10T00:48:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/cd8b99df40c34738741ddeabf44defead5b3124f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: correct DHH interpretation to problem-first loop",
+      "sha": "44090ab",
+      "date": "2026-12-10T00:48:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/44090ab24b46933c5da040373c4b32227b510cdc"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "c17b440",
+      "date": "2026-12-10T00:46:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c17b4401468567dba4ab68d9938ad9b1f77205e3"
     },
     {
       "type": "commit",
@@ -726,48 +827,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "feat: publish three-body daily 039",
-      "sha": "5728f78",
-      "date": "2026-12-09T23:06:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5728f787af9ea84510894d79692937d165cfc4a5"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "feat: publish three-body daily 039 canal approach",
       "sha": "76a33cd",
       "date": "2026-12-09T23:06:33Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/76a33cd9c4c3e8ca416b4c72098494f2e56525b8"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
-      "sha": "25eefeb",
-      "date": "2026-12-09T21:46:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/25eefebb31196a1cccf8370c1c32cc6e2cefa5d7"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-10",
-      "sha": "e96cc89",
-      "date": "2026-12-09T21:34:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e96cc899eb87d9f78e7586be66e1c2d1df5a749b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-09T21:07:53Z)",
-      "sha": "705c2ad",
-      "date": "2026-12-09T21:07:53Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/705c2ad5ded2d0d09d280d9ec78ff5009bd475db"
     },
     {
       "type": "pr",
@@ -781,77 +846,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(governance): 조직 거버넌스 3원칙 1장 고정 — context/wiki/domains/org-governance.md (#39)",
-      "sha": "7bea0f6",
-      "date": "2026-12-09T17:49:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7bea0f6b4420dbc55aec0fa69307d81838433e77"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "docs(roadmap): 상단에 현황판 종료 안내 배너",
-      "number": 199,
-      "state": "closed",
-      "date": "2026-12-09T17:46:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/199"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "docs(roadmap): 상단에 현황판 종료 안내 배너 — 대문(.github) 단일 진실 공급원, 실행 할 일은 Issues (#199)",
-      "sha": "faf8805",
-      "date": "2026-12-09T17:46:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/faf8805709b6c93c8c687f3f736627a876ba90a3"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "feat: publish three-body daily 038",
       "sha": "3e8521e",
       "date": "2026-12-09T17:27:13Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/3e8521e7c0045100927776ca899d9207ad6466b8"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "2026-12-10: 조건부 기대수익 보장 논문 발표와 6컷 만화",
-      "number": 198,
-      "state": "closed",
-      "date": "2026-12-09T15:27:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/198"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: add 2026-12-10 prediction-market paper deck and comic (#198)",
-      "sha": "016e95e",
-      "date": "2026-12-09T15:27:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/016e95ea29f2cf580c8f0022dd236c3100f202dd"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "docs: triage CLE2-36 and CLE2-37 requirements (#197)",
-      "sha": "150376c",
-      "date": "2026-12-09T15:08:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/150376cf60453080586455601f01dd84e675b7ef"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(CLE2-38): nexu-io/opengame 도입 체크리스트 및 태스크 초기 설정 (#195)",
-      "sha": "5feb749",
-      "date": "2026-12-09T15:02:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/5feb749f2983aee0e9a1ce51e28730c5adaf6e88"
     },
     {
       "type": "commit",
@@ -1097,14 +1097,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 17,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 13,
+      "commits": 12,
       "prs": 20,
       "issues": 0,
       "reviews": 0
