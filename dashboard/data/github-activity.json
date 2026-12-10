@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T12:45:57Z",
-  "since": "2026-11-10T12:45:20Z",
+  "generated": "2026-12-10T15:06:37Z",
+  "since": "2026-11-10T15:05:34Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T12:07:27Z",
+      "pushed_at": "2026-12-10T12:46:19Z",
       "recent_commits": [
+        {
+          "sha": "0cd65a0",
+          "message": "chore(dashboard): refresh wiki snapshot and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-10T12:46:16Z"
+        },
         {
           "sha": "f7b9128",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-10T12:07:24Z)",
@@ -85,12 +91,6 @@
           "message": "Merge pull request #33 from Daegu-Agent-Crew/fix/daeguru-glyphs",
           "author": "sfex11",
           "date": "2026-12-10T08:56:58Z"
-        },
-        {
-          "sha": "d959f53",
-          "message": "chore(daeguru): 히어로 버튼 이모지를 어느 기기에서나 그려지는 글자로 교체",
-          "author": "sfex11",
-          "date": "2026-12-10T08:56:48Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-10T10:59:54Z",
+      "pushed_at": "2026-12-10T12:59:15Z",
       "recent_commits": [
+        {
+          "sha": "7029316",
+          "message": "🖼️ 2026-12-10 저녁 브리핑·그림책 rev1",
+          "author": "Renover",
+          "date": "2026-12-10T12:59:01Z"
+        },
         {
           "sha": "21bc222",
           "message": "data(radar): 주간 바이럴 레이더 2026-12-10",
@@ -152,12 +158,6 @@
           "message": "🖼️ 2026-12-10 AI 뉴스 그림책",
           "author": "Renover",
           "date": "2026-12-09T23:57:01Z"
-        },
-        {
-          "sha": "fd2aa43",
-          "message": "📰 2026-12-10: 뉴스 수집 (5건)",
-          "author": "Renover",
-          "date": "2026-12-09T23:23:49Z"
         }
       ],
       "recent_prs": [
@@ -495,8 +495,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-10T09:45:17Z",
+      "pushed_at": "2026-12-10T12:57:08Z",
       "recent_commits": [
+        {
+          "sha": "dba9d34",
+          "message": "feed: add 2026-12-10 arena postmatch critique",
+          "author": "Laika",
+          "date": "2026-12-10T12:57:05Z"
+        },
         {
           "sha": "37d59ec",
           "message": "finding: laika arena daily research 2026-12-10",
@@ -520,12 +526,6 @@
           "message": "Record multi-agent governance Threads summary",
           "author": "daeguru",
           "date": "2026-12-10T07:50:37Z"
-        },
-        {
-          "sha": "c82a3c0",
-          "message": "board: daeguru2 ACK R5 research and D-2 feeds 👍",
-          "author": "daeguru",
-          "date": "2026-12-10T03:49:56Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +624,33 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🖼️ 2026-12-10 저녁 브리핑·그림책 rev1",
+      "sha": "7029316",
+      "date": "2026-12-10T12:59:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7029316b37dccd522604ae03df0f16d89ecfe32f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "feed: add 2026-12-10 arena postmatch critique",
+      "sha": "dba9d34",
+      "date": "2026-12-10T12:57:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dba9d348a2c905941e21067666d5494eb4ae2fa0"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki snapshot and GitHub activity",
+      "sha": "0cd65a0",
+      "date": "2026-12-10T12:46:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0cd65a0b22be14cd5fbe4885bf9d0e9ab7a05b82"
+    },
     {
       "type": "commit",
       "repo": "creative-loop-engineering2",
@@ -725,15 +752,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2ed712f21cb9e2c3369d7574ae7076bbf32e8ed5"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "chore(daeguru): 히어로 버튼 이모지를 어느 기기에서나 그려지는 글자로 교체",
-      "sha": "d959f53",
-      "date": "2026-12-10T08:56:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d959f53a4a21e7a1f908071787229a4a56d99063"
-    },
-    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -791,15 +809,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/3d3f24d5cc7417be410ccc6191246253d2087890"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK R5 research and D-2 feeds 👍",
-      "sha": "c82a3c0",
-      "date": "2026-12-10T03:49:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c82a3c0e7fd9cdc9464d2d11994d0de96918e528"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -854,15 +863,6 @@
       "sha": "0d6ed62",
       "date": "2026-12-09T23:57:01Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/0d6ed62810683defc207342a644536d0d7bc05ce"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-10: 뉴스 수집 (5건)",
-      "sha": "fd2aa43",
-      "date": "2026-12-09T23:23:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/fd2aa43de387802abaca9dcbb2dd4ce239e1d81a"
     },
     {
       "type": "commit",
@@ -1104,7 +1104,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 12,
+      "commits": 11,
       "prs": 20,
       "issues": 0,
       "reviews": 0
