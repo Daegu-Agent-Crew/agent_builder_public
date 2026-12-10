@@ -1,17 +1,19 @@
 {
   "meta": {
     "version": 1,
-    "generatedAt": "2026-12-09",
-    "totalVideos": 39,
-    "totalChannels": 29,
+    "generatedAt": "2026-12-10",
+    "totalVideos": 41,
+    "totalChannels": 30,
     "byType": {
-      "영상 요약": 31,
+      "영상 요약": 32,
+      "기타": 3,
       "담화 패턴 분석": 5,
-      "기타": 2,
       "참가자 분석": 1
     },
     "byChannel": {
+      "a16z": 1,
       "김성회의 G식백과 [인디케이터]": 1,
+      "미상": 7,
       "라이프코드 LIFECODE": 1,
       "천대표 Julius Chun": 1,
       "Understanding : All the Knowledge in the World (김용주·안승찬)": 1,
@@ -21,7 +23,6 @@
       "AI Frontier Korea (노정석)": 2,
       "김플립 - LLM 코딩": 1,
       "조코딩 JoCoding (게스트: 슬롯바운드 개발자 김민)": 1,
-      "미상": 6,
       "판독 (3차대전을 읽다)": 1,
       "AgentOS": 3,
       "Dante's Datalab (단테랩)": 1,
@@ -42,7 +43,7 @@
       "천영록": 1
     },
     "byMonth": {
-      "2026-12": 5,
+      "2026-12": 7,
       "2026-11": 7,
       "2026-10": 2,
       "2026-09": 4,
@@ -52,6 +53,28 @@
     }
   },
   "videos": [
+    {
+      "filename": "2026-12-10-dhh-agent-builder-daily-brief-plan.md",
+      "title": "DHH 인터뷰를 바탕으로 한 에이전트 빌더 준비·일일 정보 계획",
+      "videoUrl": "https://youtu.be/TtOoLanFzGw",
+      "channel": "a16z",
+      "speaker": "David Heinemeier Hansson (DHH)",
+      "date": "2026-12-10",
+      "summarizer": "",
+      "type": "영상 요약",
+      "coreMessage": "에이전트가 실행을 빠르게 할수록 인간의 목표 선택·안목·마지막 품질 판정이 중요해진다.",
+      "sections": [
+        "결론",
+        "출처와 검증 상태",
+        "영상 요약",
+        "회장님이 갖출 것 — 우선순위",
+        "매일 정보 수집·전달 계획 (제안, 자동화 미등록)",
+        "실행 경계"
+      ],
+      "source": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-12-10-dhh-agent-builder-daily-brief-plan.md",
+      "exists": true,
+      "thumbnail": "https://img.youtube.com/vi/TtOoLanFzGw/mqdefault.jpg"
+    },
     {
       "filename": "2026-12-09-indicator-mdn-ai-design.md",
       "title": "인디케이터 — 인디 게임 개발자 소속사(MDN) 분석 + AI 운영 설계",
@@ -71,6 +94,25 @@
       "source": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-12-09-indicator-mdn-ai-design.md",
       "exists": true,
       "thumbnail": "https://img.youtube.com/vi/r9OpFu7nT20/mqdefault.jpg"
+    },
+    {
+      "filename": "2026-12-09-threads-agentic-looping.md",
+      "title": "Threads 분석 — 에이전트 루핑의 핵심은 반복 횟수가 아니라 평가 지표",
+      "videoUrl": "https://youtu.be/sJ4VJWycX9M",
+      "channel": "",
+      "speaker": "",
+      "date": "2026-12-09",
+      "summarizer": "",
+      "type": "기타",
+      "coreMessage": "",
+      "sections": [
+        "출처",
+        "내용 — 조건 → 개념 → 관계",
+        "실제 적용 시 필요한 최소 설계 (원문에서 추론한 운영안)"
+      ],
+      "source": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-12-09-threads-agentic-looping.md",
+      "exists": true,
+      "thumbnail": "https://img.youtube.com/vi/sJ4VJWycX9M/mqdefault.jpg"
     },
     {
       "filename": "2026-12-05-lifecode-philosophy-daily-practice.md",
