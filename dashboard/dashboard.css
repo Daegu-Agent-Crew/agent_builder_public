@@ -1020,6 +1020,7 @@ body {
   display: inline-flex; align-items: center; gap: 4px;
   font-size: 0.8rem; font-weight: 600;
   padding: 4px 12px; border-radius: 20px;
+  background: #f1f5f9; color: #334155;
 }
 /* nav wraps to a second row on narrow desktop instead of overflowing */
 @media (min-width: 769px) {
