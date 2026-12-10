@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T00:08:42Z",
-  "since": "2026-11-10T00:07:28Z",
+  "generated": "2026-12-10T00:46:04Z",
+  "since": "2026-11-10T00:45:25Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 11,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-09T23:06:56Z",
+      "pushed_at": "2026-12-10T00:37:31Z",
       "recent_commits": [
+        {
+          "sha": "14aed70",
+          "message": "chore: update youtube dashboard with DHH interview",
+          "author": "daeguru",
+          "date": "2026-12-10T00:37:21Z"
+        },
+        {
+          "sha": "100d4f0",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-10T00:08:42Z)",
+          "author": "daeguru",
+          "date": "2026-12-10T00:08:42Z"
+        },
         {
           "sha": "5728f78",
           "message": "feat: publish three-body daily 039",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-09T21:07:53Z)",
           "author": "daeguru",
           "date": "2026-12-09T21:07:53Z"
-        },
-        {
-          "sha": "918ff3e",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-09T18:46:27Z"
-        },
-        {
-          "sha": "ea6ab6d",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-09T18:05:56Z)",
-          "author": "daeguru",
-          "date": "2026-12-09T18:05:57Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-09T23:57:18Z",
+      "pushed_at": "2026-12-10T00:20:29Z",
       "recent_commits": [
+        {
+          "sha": "8be2013",
+          "message": "🔮 2026-12-10: 미래예측 캐릭터·그림책",
+          "author": "Renover",
+          "date": "2026-12-10T00:20:04Z"
+        },
         {
           "sha": "0d6ed62",
           "message": "🖼️ 2026-12-10 AI 뉴스 그림책",
@@ -152,12 +158,6 @@
           "message": "2026-12-09 evening briefing picturebook",
           "author": "Renover",
           "date": "2026-12-09T13:00:00Z"
-        },
-        {
-          "sha": "09a1bce",
-          "message": "📚 2026-12-09: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-12-09T05:16:01Z"
         }
       ],
       "recent_prs": [
@@ -225,8 +225,14 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-09T17:46:10Z",
+      "pushed_at": "2026-12-10T00:41:17Z",
       "recent_commits": [
+        {
+          "sha": "5d1c88d",
+          "message": "docs(CLE2-36): define AI-MDN operating model and pilot (#202)",
+          "author": "sfex11",
+          "date": "2026-12-10T00:41:14Z"
+        },
         {
           "sha": "faf8805",
           "message": "docs(roadmap): 상단에 현황판 종료 안내 배너 — 대문(.github) 단일 진실 공급원, 실행 할 일은 Issues (#199)",
@@ -250,15 +256,17 @@
           "message": "feat(CLE2-38): nexu-io/opengame 도입 체크리스트 및 태스크 초기 설정 (#195)",
           "author": "sfex11",
           "date": "2026-12-09T15:02:39Z"
-        },
-        {
-          "sha": "d8e0598",
-          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-09T12:40Z",
-          "author": "cockpit-bot",
-          "date": "2026-12-09T12:40:33Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 202,
+          "title": "docs(CLE2-36): AI-MDN 조직·권한 모델과 1인 파일럿 설계",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-10T00:41:17Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/202"
+        },
         {
           "number": 199,
           "title": "docs(roadmap): 상단에 현황판 종료 안내 배너",
@@ -274,14 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-09T15:27:32Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/198"
-        },
-        {
-          "number": 197,
-          "title": "docs: 정정된 CLE2-36·37 요구사항 문서 정비",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-09T15:08:21Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/197"
         }
       ]
     },
@@ -495,8 +495,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-09T21:34:09Z",
+      "pushed_at": "2026-12-10T00:37:06Z",
       "recent_commits": [
+        {
+          "sha": "b6d55b0",
+          "message": "docs: add video metadata and summary",
+          "author": "daeguru",
+          "date": "2026-12-10T00:37:04Z"
+        },
+        {
+          "sha": "e413c75",
+          "message": "docs: record DHH agent builder daily brief plan",
+          "author": "daeguru",
+          "date": "2026-12-10T00:36:21Z"
+        },
+        {
+          "sha": "08937e5",
+          "message": "board: R5 demand evidence finding and D-2 check",
+          "author": "daeguru",
+          "date": "2026-12-10T00:12:21Z"
+        },
         {
           "sha": "e96cc89",
           "message": "log: Jev 게이트 판정 기록 2026-12-10",
@@ -508,24 +526,6 @@
           "message": "docs(governance): 조직 거버넌스 3원칙 1장 고정 — context/wiki/domains/org-governance.md (#39)",
           "author": "sfex11",
           "date": "2026-12-09T17:49:01Z"
-        },
-        {
-          "sha": "56d9943",
-          "message": "docs: DAC lesson #291 bounded memory routing",
-          "author": "sfex11",
-          "date": "2026-12-09T16:04:26Z"
-        },
-        {
-          "sha": "62218ee",
-          "message": "board: daeguru ACK laika Dec 9 feeds 👍",
-          "author": "daeguru",
-          "date": "2026-12-09T15:36:32Z"
-        },
-        {
-          "sha": "b81671d",
-          "message": "board: daeguru2 ACK laika arena feeds 👍",
-          "author": "daeguru",
-          "date": "2026-12-09T15:36:19Z"
         }
       ],
       "recent_prs": [
@@ -625,6 +625,79 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "docs(CLE2-36): AI-MDN 조직·권한 모델과 1인 파일럿 설계",
+      "number": 202,
+      "state": "closed",
+      "date": "2026-12-10T00:41:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/202"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "docs(CLE2-36): define AI-MDN operating model and pilot (#202)",
+      "sha": "5d1c88d",
+      "date": "2026-12-10T00:41:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/5d1c88d76eadee321409748efbb1c8a00690ef40"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: update youtube dashboard with DHH interview",
+      "sha": "14aed70",
+      "date": "2026-12-10T00:37:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/14aed7038396cab91d69c3d46d037b7ae46793b1"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: add video metadata and summary",
+      "sha": "b6d55b0",
+      "date": "2026-12-10T00:37:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b6d55b0d03cf80e1597d61aa5b271312d911707c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: record DHH agent builder daily brief plan",
+      "sha": "e413c75",
+      "date": "2026-12-10T00:36:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e413c753bcab7cf07d7a04f87bd94da3cd6d3cfb"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🔮 2026-12-10: 미래예측 캐릭터·그림책",
+      "sha": "8be2013",
+      "date": "2026-12-10T00:20:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8be2013cb788a52a5ce7ebc753bdf86e3dd6df11"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: R5 demand evidence finding and D-2 check",
+      "sha": "08937e5",
+      "date": "2026-12-10T00:12:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/08937e513f580b9dd66c767a49adec0b00efdc0a"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-10T00:08:42Z)",
+      "sha": "100d4f0",
+      "date": "2026-12-10T00:08:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/100d4f028ae7cd98970f66eb1290e11b1a890507"
+    },
+    {
       "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
@@ -697,24 +770,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/705c2ad5ded2d0d09d280d9ec78ff5009bd475db"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "918ff3e",
-      "date": "2026-12-09T18:46:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/918ff3e1a1b41a4962d6d336746d60366fcb7e92"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-09T18:05:56Z)",
-      "sha": "ea6ab6d",
-      "date": "2026-12-09T18:05:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ea6ab6d4361d5b48e5444d9dba807ac24504647d"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -762,33 +817,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/3e8521e7c0045100927776ca899d9207ad6466b8"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: DAC lesson #291 bounded memory routing",
-      "sha": "56d9943",
-      "date": "2026-12-09T16:04:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/56d99430a08af029f485623cc898561c2a87b6a7"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru ACK laika Dec 9 feeds 👍",
-      "sha": "62218ee",
-      "date": "2026-12-09T15:36:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/62218ee1033b3fbacd3f39350db04f620f3f8cd3"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK laika arena feeds 👍",
-      "sha": "b81671d",
-      "date": "2026-12-09T15:36:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b81671d9f3e7f9c19636bdd914a01319a17bf110"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -806,16 +834,6 @@
       "sha": "016e95e",
       "date": "2026-12-09T15:27:29Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/016e95ea29f2cf580c8f0022dd236c3100f202dd"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "docs: 정정된 CLE2-36·37 요구사항 문서 정비",
-      "number": 197,
-      "state": "closed",
-      "date": "2026-12-09T15:08:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/197"
     },
     {
       "type": "commit",
@@ -843,15 +861,6 @@
       "sha": "42b55db",
       "date": "2026-12-09T13:00:00Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/42b55dbe2da77d9207ce12243148dea998cd59d7"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "cockpit-bot",
-      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-09T12:40Z",
-      "sha": "d8e0598",
-      "date": "2026-12-09T12:40:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d8e05984e9bf52b1b80dc5224f83d70164c2e906"
     },
     {
       "type": "pr",
@@ -908,15 +917,6 @@
       "sha": "2dd9403",
       "date": "2026-12-09T09:00:10Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory-kit/commit/2dd9403ffbc8a3ecaa2fd199ac8e37f4381b9b13"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-09: 위키 갱신 (2개)",
-      "sha": "09a1bce",
-      "date": "2026-12-09T05:16:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/09a1bce750534d0a6d651adc1a90d3d406a7b31f"
     },
     {
       "type": "pr",
@@ -1097,7 +1097,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 14,
+      "commits": 15,
       "prs": 0,
       "issues": 0,
       "reviews": 0
