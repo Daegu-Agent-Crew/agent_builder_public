@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T09:46:17Z",
-  "since": "2026-11-10T09:45:39Z",
+  "generated": "2026-12-10T12:07:24Z",
+  "since": "2026-11-10T12:06:25Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T09:05:51Z",
+      "pushed_at": "2026-12-10T09:46:47Z",
       "recent_commits": [
+        {
+          "sha": "354912c",
+          "message": "chore(dashboard): refresh wiki snapshot and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-10T09:46:45Z"
+        },
         {
           "sha": "6147d78",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-10T09:05:48Z)",
@@ -85,12 +91,6 @@
           "message": "Merge pull request #32 from Daegu-Agent-Crew/fix/daeguru-anchor",
           "author": "sfex11",
           "date": "2026-12-10T08:52:56Z"
-        },
-        {
-          "sha": "c437cb1",
-          "message": "fix(daeguru): #character 등 다른 앵커로 들어올 때 #ep-001로 덮어쓰지 않게",
-          "author": "sfex11",
-          "date": "2026-12-10T08:52:44Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-10T05:18:12Z",
+      "pushed_at": "2026-12-10T10:59:54Z",
       "recent_commits": [
+        {
+          "sha": "21bc222",
+          "message": "data(radar): 주간 바이럴 레이더 2026-12-10",
+          "author": "agent:daeguru",
+          "date": "2026-12-10T10:59:53Z"
+        },
         {
           "sha": "3d3f24d",
           "message": "📚 2026-12-10: 위키 갱신 (2개)",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-10: 뉴스 수집 (5건)",
           "author": "Renover",
           "date": "2026-12-09T23:23:49Z"
-        },
-        {
-          "sha": "2d8b8d1",
-          "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-10",
-          "author": "대구루",
-          "date": "2026-12-09T23:22:41Z"
         }
       ],
       "recent_prs": [
@@ -626,6 +626,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "agent:daeguru",
+      "message": "data(radar): 주간 바이럴 레이더 2026-12-10",
+      "sha": "21bc222",
+      "date": "2026-12-10T10:59:53Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/21bc222a0f68b32383ecd2c575e6cb2749ac1b2c"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki snapshot and GitHub activity",
+      "sha": "354912c",
+      "date": "2026-12-10T09:46:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/354912c71aecbf9f6275748ccbd497136dd36eef"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "finding: laika arena daily research 2026-12-10",
@@ -706,15 +724,6 @@
       "sha": "4ab4e1c",
       "date": "2026-12-10T08:52:56Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4ab4e1c13e629a9b028d40c7516b43dd75ef3a3d"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "fix(daeguru): #character 등 다른 앵커로 들어올 때 #ep-001로 덮어쓰지 않게",
-      "sha": "c437cb1",
-      "date": "2026-12-10T08:52:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c437cb146ee0eb0da0d533d1e71efa16ba54bb8b"
     },
     {
       "type": "pr",
@@ -854,15 +863,6 @@
       "sha": "fd2aa43",
       "date": "2026-12-09T23:23:49Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/fd2aa43de387802abaca9dcbb2dd4ce239e1d81a"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "대구루",
-      "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-10",
-      "sha": "2d8b8d1",
-      "date": "2026-12-09T23:22:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/2d8b8d1a78f26820026227ac6482ac0c8857c28c"
     },
     {
       "type": "commit",
@@ -1097,14 +1097,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 16,
+      "commits": 15,
       "prs": 20,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 11,
+      "commits": 12,
       "prs": 0,
       "issues": 0,
       "reviews": 0
