@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T12:05:53Z",
-  "since": "2026-11-11T12:05:01Z",
+  "generated": "2026-12-11T12:46:16Z",
+  "since": "2026-11-11T12:45:38Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-11T09:46:33Z",
+      "pushed_at": "2026-12-11T12:05:57Z",
       "recent_commits": [
+        {
+          "sha": "6e0b593",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-11T12:05:53Z)",
+          "author": "daeguru",
+          "date": "2026-12-11T12:05:54Z"
+        },
         {
           "sha": "bbe1f1a",
           "message": "chore(dashboard): refresh dashboard and GitHub activity 2026-12-11",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-11T06:08:24Z)",
           "author": "daeguru",
           "date": "2026-12-11T06:08:24Z"
-        },
-        {
-          "sha": "6c0e208",
-          "message": "chore(dashboard): refresh data and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-11T03:46:48Z"
         }
       ],
       "recent_prs": [
@@ -233,8 +233,20 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-11T11:16:41Z",
+      "pushed_at": "2026-12-11T12:40:36Z",
       "recent_commits": [
+        {
+          "sha": "b7b744e",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-11T12:40Z",
+          "author": "cockpit-bot",
+          "date": "2026-12-11T12:40:35Z"
+        },
+        {
+          "sha": "8e98f3b",
+          "message": "data(arena): 공식 경기 2026-12-11 21:30",
+          "author": "daeguru",
+          "date": "2026-12-11T12:40:17Z"
+        },
         {
           "sha": "58903fd",
           "message": "feat(previz): show Sculta-generated GLB example (#210)",
@@ -252,18 +264,6 @@
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-10T12:40Z",
           "author": "cockpit-bot",
           "date": "2026-12-10T12:40:30Z"
-        },
-        {
-          "sha": "e8d9807",
-          "message": "data(arena): 공식 경기 2026-12-10 21:30",
-          "author": "daeguru",
-          "date": "2026-12-10T12:40:16Z"
-        },
-        {
-          "sha": "b2a4077",
-          "message": "docs(CLE2-36): add sourced financial model and agreement review draft (#208)",
-          "author": "sfex11",
-          "date": "2026-12-10T08:38:31Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,33 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-11T12:40Z",
+      "sha": "b7b744e",
+      "date": "2026-12-11T12:40:35Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b7b744e4e9bde46d8fc523765e76696824b5560e"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-11 21:30",
+      "sha": "8e98f3b",
+      "date": "2026-12-11T12:40:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/8e98f3b246c733439b07411887c2c5dbc281e021"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-11T12:05:53Z)",
+      "sha": "6e0b593",
+      "date": "2026-12-11T12:05:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6e0b59358a946719481aaae71cef9a475f2dbb74"
+    },
+    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -731,15 +758,6 @@
       "sha": "c39c46a",
       "date": "2026-12-11T03:47:47Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c39c46a8553d01ea4f1812854a9b8a6fcd9bd6d8"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh data and GitHub activity",
-      "sha": "6c0e208",
-      "date": "2026-12-11T03:46:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6c0e2086ebff24d3d0b973d95a2633305694f905"
     },
     {
       "type": "commit",
@@ -844,15 +862,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/2ec3ae8604527949b207b5ac96e04d2e558b1c41"
     },
     {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "data(arena): 공식 경기 2026-12-10 21:30",
-      "sha": "e8d9807",
-      "date": "2026-12-10T12:40:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/e8d98078ff5260af2822625e88851c6faa4e830b"
-    },
-    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -891,15 +900,6 @@
       "state": "closed",
       "date": "2026-12-10T08:38:34Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/208"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "docs(CLE2-36): add sourced financial model and agreement review draft (#208)",
-      "sha": "b2a4077",
-      "date": "2026-12-10T08:38:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b2a40775847b4c0cedd6349bfe2e91c1d65a8a4e"
     },
     {
       "type": "commit",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 11,
+      "commits": 10,
       "prs": 21,
       "issues": 0,
       "reviews": 0
