@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:45:48Z",
-  "since": "2026-11-10T21:45:10Z",
+  "generated": "2026-12-11T00:05:50Z",
+  "since": "2026-11-11T00:05:02Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-10T21:08:11Z",
+      "pushed_at": "2026-12-10T23:07:41Z",
       "recent_commits": [
+        {
+          "sha": "3203856",
+          "message": "feat: publish three-body daily 040 canal eve",
+          "author": "daeguru",
+          "date": "2026-12-10T23:07:31Z"
+        },
+        {
+          "sha": "20e4ce5",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-10T21:46:13Z"
+        },
         {
           "sha": "9aee850",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-10T21:08:08Z)",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-10T18:07:39Z)",
           "author": "daeguru",
           "date": "2026-12-10T18:07:39Z"
-        },
-        {
-          "sha": "48d0ca4",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-10T15:46:16Z"
-        },
-        {
-          "sha": "3af8e8c",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-10T15:06:37Z)",
-          "author": "daeguru",
-          "date": "2026-12-10T15:06:37Z"
         }
       ],
       "recent_prs": [
@@ -124,11 +124,29 @@
       "slug": "Daegu-Agent-Crew/ai-agent-news",
       "name": "ai-agent-news",
       "private": false,
-      "open_issues": 8,
+      "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-10T12:59:15Z",
+      "pushed_at": "2026-12-11T00:01:56Z",
       "recent_commits": [
+        {
+          "sha": "40c907f",
+          "message": "🖼️ 2026-12-11 아침 AI 뉴스 그림책",
+          "author": "Renover",
+          "date": "2026-12-11T00:01:40Z"
+        },
+        {
+          "sha": "823e379",
+          "message": "📰 2026-12-11: 뉴스 수집 (5건)",
+          "author": "Renover",
+          "date": "2026-12-10T23:21:43Z"
+        },
+        {
+          "sha": "e5b4fbf",
+          "message": "🖼️ 2026-12-10 저녁 브리핑 정본 경로 복구 (#12)",
+          "author": "sfex11",
+          "date": "2026-12-10T22:19:11Z"
+        },
         {
           "sha": "7029316",
           "message": "🖼️ 2026-12-10 저녁 브리핑·그림책 rev1",
@@ -140,27 +158,17 @@
           "message": "data(radar): 주간 바이럴 레이더 2026-12-10",
           "author": "agent:daeguru",
           "date": "2026-12-10T10:59:53Z"
-        },
-        {
-          "sha": "3d3f24d",
-          "message": "📚 2026-12-10: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-12-10T05:18:03Z"
-        },
-        {
-          "sha": "8be2013",
-          "message": "🔮 2026-12-10: 미래예측 캐릭터·그림책",
-          "author": "Renover",
-          "date": "2026-12-10T00:20:04Z"
-        },
-        {
-          "sha": "0d6ed62",
-          "message": "🖼️ 2026-12-10 AI 뉴스 그림책",
-          "author": "Renover",
-          "date": "2026-12-09T23:57:01Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 12,
+          "title": "🖼️ 2026-12-10 저녁 브리핑 정본 경로 복구 (assets/briefing-2026-12-10.png)",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-10T22:19:15Z",
+          "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/12"
+        },
         {
           "number": 3,
           "title": "feat: 증거 장부 패턴 적용 — 사실/해석 분리 + 중요도 산정표 + 수집 노트 + lint/CI",
@@ -225,8 +233,14 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-10T12:40:31Z",
+      "pushed_at": "2026-12-10T22:47:51Z",
       "recent_commits": [
+        {
+          "sha": "a0cec46",
+          "message": "feat: add 2026-12-11 auto-trading paper deck (#209)",
+          "author": "sfex11",
+          "date": "2026-12-10T22:47:48Z"
+        },
         {
           "sha": "2ec3ae8",
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-10T12:40Z",
@@ -250,15 +264,17 @@
           "message": "docs(CLE2-37): record verified camera orbit (#207)",
           "author": "sfex11",
           "date": "2026-12-10T01:28:05Z"
-        },
-        {
-          "sha": "9fd0c34",
-          "message": "test(CLE2-37): verify camera orbit and record 3D evidence (#206)",
-          "author": "sfex11",
-          "date": "2026-12-10T01:04:40Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 209,
+          "title": "Daily paper: Performance as a Path (2026-12-11)",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-10T22:47:52Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/209"
+        },
         {
           "number": 208,
           "title": "docs(CLE2-36): 근거 기반 재무 모델·계약 검토 초안",
@@ -274,14 +290,6 @@
           "state": "closed",
           "updated_at": "2026-12-10T01:28:08Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/207"
-        },
-        {
-          "number": 206,
-          "title": "test(CLE2-37): 3D 검증 근거 반영과 카메라 검사",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-10T01:04:43Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/206"
         }
       ]
     },
@@ -495,8 +503,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-10T21:33:25Z",
+      "pushed_at": "2026-12-11T00:02:04Z",
       "recent_commits": [
+        {
+          "sha": "e8da9a3",
+          "message": "feed: R5 T-36h if-then submission reminder",
+          "author": "daeguru",
+          "date": "2026-12-11T00:02:02Z"
+        },
+        {
+          "sha": "19574ec",
+          "message": "chore(dashboard): refresh team-memory dashboard data",
+          "author": "daeguru",
+          "date": "2026-12-10T21:46:35Z"
+        },
         {
           "sha": "f97d110",
           "message": "log: Jev 게이트 판정 기록 2026-12-11",
@@ -514,18 +534,6 @@
           "message": "Define Proper Barrier paper trading term (#40)",
           "author": "sfex11",
           "date": "2026-12-10T17:29:39Z"
-        },
-        {
-          "sha": "dc17300",
-          "message": "docs: DAC 스튜디오 교훈 #292 추가",
-          "author": "sfex11",
-          "date": "2026-12-10T16:05:57Z"
-        },
-        {
-          "sha": "adf1305",
-          "message": "board: daeguru2 ACK arena research and critique 👍",
-          "author": "daeguru",
-          "date": "2026-12-10T15:47:14Z"
         }
       ],
       "recent_prs": [
@@ -562,8 +570,14 @@
       "open_issues": 2,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-09T23:06:41Z",
+      "pushed_at": "2026-12-10T23:07:54Z",
       "recent_commits": [
+        {
+          "sha": "73c29a9",
+          "message": "feat: daily 040 canal eve before Judgment Day",
+          "author": "daeguru",
+          "date": "2026-12-10T23:07:46Z"
+        },
         {
           "sha": "76a33cd",
           "message": "feat: publish three-body daily 039 canal approach",
@@ -587,12 +601,6 @@
           "message": "feat: 삼체 데일리 #036 시즌2 개막 — 사냥의 새벽: 산 채로 잡아라, 실 한 가닥",
           "author": "daeguru",
           "date": "2026-12-06T23:20:19Z"
-        },
-        {
-          "sha": "53bc0ff",
-          "message": "feat: 삼체 데일리 #35 시즌1 피날레 — 재판 회의 도청: 심연에서 올라오는 목소리들",
-          "author": "daeguru",
-          "date": "2026-12-06T00:51:00Z"
         }
       ],
       "recent_prs": [
@@ -624,6 +632,107 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "feed: R5 T-36h if-then submission reminder",
+      "sha": "e8da9a3",
+      "date": "2026-12-11T00:02:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e8da9a3e41dfffb48f7bc01ab6ee24f86a61ce21"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🖼️ 2026-12-11 아침 AI 뉴스 그림책",
+      "sha": "40c907f",
+      "date": "2026-12-11T00:01:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/40c907fa1ae7b4fdd88f559759c15366b9871d0f"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-11: 뉴스 수집 (5건)",
+      "sha": "823e379",
+      "date": "2026-12-10T23:21:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/823e379276af7a1832767872fb70b0e23bf4daca"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "feat: daily 040 canal eve before Judgment Day",
+      "sha": "73c29a9",
+      "date": "2026-12-10T23:07:46Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/73c29a99c81723583ab0c1796d7a63bd241696ef"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "feat: publish three-body daily 040 canal eve",
+      "sha": "3203856",
+      "date": "2026-12-10T23:07:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/32038560658e20a218abd8f2428deca103c69287"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "Daily paper: Performance as a Path (2026-12-11)",
+      "number": 209,
+      "state": "closed",
+      "date": "2026-12-10T22:47:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/209"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat: add 2026-12-11 auto-trading paper deck (#209)",
+      "sha": "a0cec46",
+      "date": "2026-12-10T22:47:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a0cec463f45cd97747d7b5209c8551f24c48b433"
+    },
+    {
+      "type": "pr",
+      "repo": "ai-agent-news",
+      "author": "sfex11",
+      "message": "🖼️ 2026-12-10 저녁 브리핑 정본 경로 복구 (assets/briefing-2026-12-10.png)",
+      "number": 12,
+      "state": "closed",
+      "date": "2026-12-10T22:19:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/12"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "sfex11",
+      "message": "🖼️ 2026-12-10 저녁 브리핑 정본 경로 복구 (#12)",
+      "sha": "e5b4fbf",
+      "date": "2026-12-10T22:19:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e5b4fbf81d919f0228fcbf37b763776cbc14b6bb"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh team-memory dashboard data",
+      "sha": "19574ec",
+      "date": "2026-12-10T21:46:35Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/19574ec81d69bd3680b48137eba16094093eb9f1"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "20e4ce5",
+      "date": "2026-12-10T21:46:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/20e4ce5f230b90f970346e5cf46a99bedd263730"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -687,42 +796,6 @@
       "sha": "0e3c8f0",
       "date": "2026-12-10T17:29:39Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0e3c8f0497e3b237314e6866d27d7a464b9ba946"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: DAC 스튜디오 교훈 #292 추가",
-      "sha": "dc17300",
-      "date": "2026-12-10T16:05:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dc173007830979f89627dc2176be78a04467ab77"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK arena research and critique 👍",
-      "sha": "adf1305",
-      "date": "2026-12-10T15:47:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/adf13050f1b10e706ea398803492f5d0878f90ca"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "48d0ca4",
-      "date": "2026-12-10T15:46:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/48d0ca4a539298be9d7921be01d05f0c669d93ab"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-10T15:06:37Z)",
-      "sha": "3af8e8c",
-      "date": "2026-12-10T15:06:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3af8e8c2d0814554afe6e0abcddb64e3c1282c51"
     },
     {
       "type": "commit",
@@ -810,15 +883,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b2a40775847b4c0cedd6349bfe2e91c1d65a8a4e"
     },
     {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-10: 위키 갱신 (2개)",
-      "sha": "3d3f24d",
-      "date": "2026-12-10T05:18:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/3d3f24d5cc7417be410ccc6191246253d2087890"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -836,43 +900,6 @@
       "sha": "98f6008",
       "date": "2026-12-10T01:28:05Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/98f6008c6564c1a184c1c5886b4017980328e93b"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "test(CLE2-37): 3D 검증 근거 반영과 카메라 검사",
-      "number": 206,
-      "state": "closed",
-      "date": "2026-12-10T01:04:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/206"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "test(CLE2-37): verify camera orbit and record 3D evidence (#206)",
-      "sha": "9fd0c34",
-      "date": "2026-12-10T01:04:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9fd0c3406610d3a1045dbf1f09877f8830e44142"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🔮 2026-12-10: 미래예측 캐릭터·그림책",
-      "sha": "8be2013",
-      "date": "2026-12-10T00:20:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8be2013cb788a52a5ce7ebc753bdf86e3dd6df11"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🖼️ 2026-12-10 AI 뉴스 그림책",
-      "sha": "0d6ed62",
-      "date": "2026-12-09T23:57:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/0d6ed62810683defc207342a644536d0d7bc05ce"
     },
     {
       "type": "commit",
@@ -987,15 +1014,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ecb159f97005c61caa58a40041efea0da50ff97d"
     },
     {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: 삼체 데일리 #35 시즌1 피날레 — 재판 회의 도청: 심연에서 올라오는 목소리들",
-      "sha": "53bc0ff",
-      "date": "2026-12-06T00:51:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/53bc0ffce6e75562d0f8c9068622de20e70325f8"
-    },
-    {
       "type": "pr",
       "repo": "ai-agent-news",
       "author": "sfex11",
@@ -1083,21 +1101,12 @@
       "state": "closed",
       "date": "2026-06-17T20:44:49Z",
       "url": "https://github.com/Daegu-Agent-Crew/election2663-archive-public/pull/2"
-    },
-    {
-      "type": "commit",
-      "repo": "election2663-archive-public",
-      "author": "ynginkim",
-      "message": "Bind to shared Context Tree (Daegu-Agent-Crew/context-tree) (#2)",
-      "sha": "d1cefff",
-      "date": "2026-06-17T20:44:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/election2663-archive-public/commit/d1ceffff65e2f4c506c40b9b827fbcfb44bb6fc9"
     }
   ],
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
@@ -1105,7 +1114,7 @@
     {
       "login": "sfex11",
       "commits": 12,
-      "prs": 20,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
