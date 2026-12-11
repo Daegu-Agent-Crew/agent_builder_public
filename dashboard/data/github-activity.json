@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T03:08:11Z",
-  "since": "2026-11-11T03:07:16Z",
+  "generated": "2026-12-11T03:46:29Z",
+  "since": "2026-11-11T03:45:53Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-11T00:46:57Z",
+      "pushed_at": "2026-12-11T03:08:15Z",
       "recent_commits": [
+        {
+          "sha": "0693853",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-11T03:08:11Z)",
+          "author": "daeguru",
+          "date": "2026-12-11T03:08:12Z"
+        },
         {
           "sha": "c80537f",
           "message": "chore(dashboard): refresh dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-10T21:46:13Z"
-        },
-        {
-          "sha": "9aee850",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-10T21:08:08Z)",
-          "author": "daeguru",
-          "date": "2026-12-10T21:08:08Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-11T00:02:04Z",
+      "pushed_at": "2026-12-11T03:33:28Z",
       "recent_commits": [
+        {
+          "sha": "33f6374",
+          "message": "log: Jev 게이트 판정 기록 2026-12-11",
+          "author": "대구루 (AI)",
+          "date": "2026-12-11T03:33:21Z"
+        },
+        {
+          "sha": "2384638",
+          "message": "wake: FB-20261211-01 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-11T03:33:13Z"
+        },
         {
           "sha": "e8da9a3",
           "message": "feed: R5 T-36h if-then submission reminder",
@@ -522,18 +534,6 @@
           "message": "log: Jev 게이트 판정 기록 2026-12-11",
           "author": "대구루 (AI)",
           "date": "2026-12-10T21:33:23Z"
-        },
-        {
-          "sha": "10895d5",
-          "message": "chore(dashboard): refresh team-memory dashboard data",
-          "author": "daeguru",
-          "date": "2026-12-10T18:46:55Z"
-        },
-        {
-          "sha": "0e3c8f0",
-          "message": "Define Proper Barrier paper trading term (#40)",
-          "author": "sfex11",
-          "date": "2026-12-10T17:29:39Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,33 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-11",
+      "sha": "33f6374",
+      "date": "2026-12-11T03:33:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/33f637470b6a10138dcb10543f5dcbdb61fade5d"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261211-01 daeguru2 기상 기록",
+      "sha": "2384638",
+      "date": "2026-12-11T03:33:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2384638a15510c824964ba0fb4276ea411c8dd0d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-11T03:08:11Z)",
+      "sha": "0693853",
+      "date": "2026-12-11T03:08:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/069385386c2e6a7a5346763e69283df7a10e0dde"
+    },
     {
       "type": "commit",
       "repo": "agent_builder_public",
@@ -770,24 +797,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f97d110e066602537e50c3bf00be48a43d3b7706"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-10T21:08:08Z)",
-      "sha": "9aee850",
-      "date": "2026-12-10T21:08:08Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9aee85013be7a8f41ccf5f9fda73a28b2b813974"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh team-memory dashboard data",
-      "sha": "10895d5",
-      "date": "2026-12-10T18:46:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/10895d59a00cc4f6e636af54ca0374c691d143bc"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -796,15 +805,6 @@
       "state": "closed",
       "date": "2026-12-10T17:29:40Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/40"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "Define Proper Barrier paper trading term (#40)",
-      "sha": "0e3c8f0",
-      "date": "2026-12-10T17:29:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0e3c8f0497e3b237314e6866d27d7a464b9ba946"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 15,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 12,
+      "commits": 11,
       "prs": 21,
       "issues": 0,
       "reviews": 0
