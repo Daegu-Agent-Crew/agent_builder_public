@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T09:46:16Z",
-  "since": "2026-11-11T09:45:42Z",
+  "generated": "2026-12-11T12:05:53Z",
+  "since": "2026-11-11T12:05:01Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-11T09:06:01Z",
+      "pushed_at": "2026-12-11T09:46:33Z",
       "recent_commits": [
+        {
+          "sha": "bbe1f1a",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity 2026-12-11",
+          "author": "daeguru",
+          "date": "2026-12-11T09:46:32Z"
+        },
         {
           "sha": "4d9abda",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-11T09:05:57Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh data and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-11T03:46:48Z"
-        },
-        {
-          "sha": "0693853",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-11T03:08:11Z)",
-          "author": "daeguru",
-          "date": "2026-12-11T03:08:12Z"
         }
       ],
       "recent_prs": [
@@ -233,8 +233,14 @@
       "open_issues": 29,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-10T22:47:51Z",
+      "pushed_at": "2026-12-11T11:16:41Z",
       "recent_commits": [
+        {
+          "sha": "58903fd",
+          "message": "feat(previz): show Sculta-generated GLB example (#210)",
+          "author": "sfex11",
+          "date": "2026-12-11T11:16:39Z"
+        },
         {
           "sha": "a0cec46",
           "message": "feat: add 2026-12-11 auto-trading paper deck (#209)",
@@ -258,15 +264,17 @@
           "message": "docs(CLE2-36): add sourced financial model and agreement review draft (#208)",
           "author": "sfex11",
           "date": "2026-12-10T08:38:31Z"
-        },
-        {
-          "sha": "98f6008",
-          "message": "docs(CLE2-37): record verified camera orbit (#207)",
-          "author": "sfex11",
-          "date": "2026-12-10T01:28:05Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 210,
+          "title": "feat(previz): show Sculta-generated GLB example",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-11T11:16:42Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/210"
+        },
         {
           "number": 209,
           "title": "Daily paper: Performance as a Path (2026-12-11)",
@@ -282,14 +290,6 @@
           "state": "closed",
           "updated_at": "2026-12-10T08:38:34Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/208"
-        },
-        {
-          "number": 207,
-          "title": "docs(CLE2-37): 카메라 조작 검증 결과 기록",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-10T01:28:08Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/207"
         }
       ]
     },
@@ -633,6 +633,34 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(previz): show Sculta-generated GLB example",
+      "number": 210,
+      "state": "closed",
+      "date": "2026-12-11T11:16:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/210"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(previz): show Sculta-generated GLB example (#210)",
+      "sha": "58903fd",
+      "date": "2026-12-11T11:16:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/58903fdb7ab3b899c564c402a67ce7b449407094"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity 2026-12-11",
+      "sha": "bbe1f1a",
+      "date": "2026-12-11T09:46:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bbe1f1aecc98bdc938e14c1a5bada0a0f337a6ba"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
@@ -721,15 +749,6 @@
       "sha": "33f6374",
       "date": "2026-12-11T03:33:21Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/33f637470b6a10138dcb10543f5dcbdb61fade5d"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-11T03:08:11Z)",
-      "sha": "0693853",
-      "date": "2026-12-11T03:08:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/069385386c2e6a7a5346763e69283df7a10e0dde"
     },
     {
       "type": "commit",
@@ -881,25 +900,6 @@
       "sha": "b2a4077",
       "date": "2026-12-10T08:38:31Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b2a40775847b4c0cedd6349bfe2e91c1d65a8a4e"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "docs(CLE2-37): 카메라 조작 검증 결과 기록",
-      "number": 207,
-      "state": "closed",
-      "date": "2026-12-10T01:28:08Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/207"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "docs(CLE2-37): record verified camera orbit (#207)",
-      "sha": "98f6008",
-      "date": "2026-12-10T01:28:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/98f6008c6564c1a184c1c5886b4017980328e93b"
     },
     {
       "type": "commit",
