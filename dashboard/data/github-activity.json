@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T09:05:57Z",
-  "since": "2026-11-11T09:05:05Z",
+  "generated": "2026-12-11T09:46:16Z",
+  "since": "2026-11-11T09:45:42Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-11T06:47:02Z",
+      "pushed_at": "2026-12-11T09:06:01Z",
       "recent_commits": [
+        {
+          "sha": "4d9abda",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-11T09:05:57Z)",
+          "author": "daeguru",
+          "date": "2026-12-11T09:05:58Z"
+        },
         {
           "sha": "4a97228",
           "message": "chore(dashboard): refresh wiki and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-11T03:08:11Z)",
           "author": "daeguru",
           "date": "2026-12-11T03:08:12Z"
-        },
-        {
-          "sha": "c80537f",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-11T00:46:55Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,26 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-11T03:47:49Z",
+      "pushed_at": "2026-12-11T09:42:35Z",
       "recent_commits": [
+        {
+          "sha": "cefb962",
+          "message": "finding: laika arena daily research 2026-12-11",
+          "author": "Laika",
+          "date": "2026-12-11T09:42:32Z"
+        },
+        {
+          "sha": "0548665",
+          "message": "chore(board): laika ACK FB-20261211-01",
+          "author": "Laika",
+          "date": "2026-12-11T09:40:40Z"
+        },
+        {
+          "sha": "15116dd",
+          "message": "log: Jev 게이트 판정 기록 2026-12-11",
+          "author": "대구루 (AI)",
+          "date": "2026-12-11T09:33:09Z"
+        },
         {
           "sha": "c39c46a",
           "message": "board: daeguru2 ACK R5 T-36h request 👍",
@@ -516,24 +534,6 @@
           "message": "log: Jev 게이트 판정 기록 2026-12-11",
           "author": "대구루 (AI)",
           "date": "2026-12-11T03:33:21Z"
-        },
-        {
-          "sha": "2384638",
-          "message": "wake: FB-20261211-01 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-11T03:33:13Z"
-        },
-        {
-          "sha": "e8da9a3",
-          "message": "feed: R5 T-36h if-then submission reminder",
-          "author": "daeguru",
-          "date": "2026-12-11T00:02:02Z"
-        },
-        {
-          "sha": "19574ec",
-          "message": "chore(dashboard): refresh team-memory dashboard data",
-          "author": "daeguru",
-          "date": "2026-12-10T21:46:35Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: laika arena daily research 2026-12-11",
+      "sha": "cefb962",
+      "date": "2026-12-11T09:42:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cefb96232fbf6c6f8028a38e7f569fed7ddd5eea"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "chore(board): laika ACK FB-20261211-01",
+      "sha": "0548665",
+      "date": "2026-12-11T09:40:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/05486651fa97cb75700e65352c38b760a887533f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-11",
+      "sha": "15116dd",
+      "date": "2026-12-11T09:33:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/15116ddd01ff839b489fcd07984a1c3fe4b401cd"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-11T09:05:57Z)",
+      "sha": "4d9abda",
+      "date": "2026-12-11T09:05:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4d9abda8a94de94c065caf2babeec0301f5faf06"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh wiki and GitHub activity",
@@ -688,15 +724,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261211-01 daeguru2 기상 기록",
-      "sha": "2384638",
-      "date": "2026-12-11T03:33:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2384638a15510c824964ba0fb4276ea411c8dd0d"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-11T03:08:11Z)",
@@ -706,30 +733,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "c80537f",
-      "date": "2026-12-11T00:46:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c80537faa7a4d8f6c0e7650c2d602b5e43965b14"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "🔮 2026-12-11 매일 미래예측 그림책·캐릭터 시트·예측문",
       "sha": "4bd9ce7",
       "date": "2026-12-11T00:24:10Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4bd9ce7618d114069c4063962fdf4fc808a88f27"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "feed: R5 T-36h if-then submission reminder",
-      "sha": "e8da9a3",
-      "date": "2026-12-11T00:02:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e8da9a3e41dfffb48f7bc01ab6ee24f86a61ce21"
     },
     {
       "type": "commit",
@@ -795,15 +804,6 @@
       "sha": "e5b4fbf",
       "date": "2026-12-10T22:19:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e5b4fbf81d919f0228fcbf37b763776cbc14b6bb"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh team-memory dashboard data",
-      "sha": "19574ec",
-      "date": "2026-12-10T21:46:35Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/19574ec81d69bd3680b48137eba16094093eb9f1"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
