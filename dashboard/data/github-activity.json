@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T06:08:24Z",
-  "since": "2026-11-11T06:07:37Z",
+  "generated": "2026-12-11T06:46:35Z",
+  "since": "2026-11-11T06:45:59Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-11T03:46:50Z",
+      "pushed_at": "2026-12-11T06:08:27Z",
       "recent_commits": [
+        {
+          "sha": "604c548",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-11T06:08:24Z)",
+          "author": "daeguru",
+          "date": "2026-12-11T06:08:24Z"
+        },
         {
           "sha": "6c0e208",
           "message": "chore(dashboard): refresh data and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-11T00:05:50Z)",
           "author": "daeguru",
           "date": "2026-12-11T00:05:50Z"
-        },
-        {
-          "sha": "3203856",
-          "message": "feat: publish three-body daily 040 canal eve",
-          "author": "daeguru",
-          "date": "2026-12-10T23:07:31Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-11T06:08:24Z)",
+      "sha": "604c548",
+      "date": "2026-12-11T06:08:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/604c548204fc84c069d0d45c1e5d4c1b2a04fbfe"
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-11: 위키 갱신 (2개)",
@@ -748,15 +757,6 @@
       "sha": "73c29a9",
       "date": "2026-12-10T23:07:46Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/73c29a99c81723583ab0c1796d7a63bd241696ef"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "feat: publish three-body daily 040 canal eve",
-      "sha": "3203856",
-      "date": "2026-12-10T23:07:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/32038560658e20a218abd8f2428deca103c69287"
     },
     {
       "type": "pr",
