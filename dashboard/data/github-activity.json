@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T18:45:55Z",
-  "since": "2026-11-12T18:45:22Z",
+  "generated": "2026-12-12T21:07:27Z",
+  "since": "2026-11-12T21:06:38Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-12T18:05:59Z",
+      "pushed_at": "2026-12-12T18:46:17Z",
       "recent_commits": [
+        {
+          "sha": "918aa8b",
+          "message": "Update dashboard data and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-12T18:46:15Z"
+        },
         {
           "sha": "d726262",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-12T18:05:56Z)",
@@ -85,12 +91,6 @@
           "message": "Refresh dashboard and GitHub activity data",
           "author": "daeguru",
           "date": "2026-12-12T12:47:05Z"
-        },
-        {
-          "sha": "c071795",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-12T12:07:43Z)",
-          "author": "daeguru",
-          "date": "2026-12-12T12:07:43Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-12T16:06:47Z",
+      "pushed_at": "2026-12-12T18:46:14Z",
       "recent_commits": [
+        {
+          "sha": "9ba2c14",
+          "message": "Update dashboard snapshot",
+          "author": "daeguru",
+          "date": "2026-12-12T18:46:12Z"
+        },
         {
           "sha": "28fd63c",
           "message": "docs: add DAC lesson #294 on closing anomalies with reproduction",
@@ -526,12 +532,6 @@
         {
           "sha": "a27f55a",
           "message": "wake: FB-20261212-07 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-12T15:34:25Z"
-        },
-        {
-          "sha": "ae75cf8",
-          "message": "wake: FB-20261212-07 daeguru 기상 기록",
           "author": "대구루 (AI)",
           "date": "2026-12-12T15:34:25Z"
         }
@@ -636,6 +636,24 @@
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
+      "message": "Update dashboard data and GitHub activity",
+      "sha": "918aa8b",
+      "date": "2026-12-12T18:46:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/918aa8b54696c3a6276540beca28bcbec49d4def"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "Update dashboard snapshot",
+      "sha": "9ba2c14",
+      "date": "2026-12-12T18:46:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9ba2c145e7051b2b7ebd83c2db4f24c63fdfd201"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-12T18:05:56Z)",
       "sha": "d726262",
       "date": "2026-12-12T18:05:56Z",
@@ -667,15 +685,6 @@
       "sha": "e3399e3",
       "date": "2026-12-12T15:45:51Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e3399e37436afa023f9ed60128a7920209744319"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261212-07 daeguru 기상 기록",
-      "sha": "ae75cf8",
-      "date": "2026-12-12T15:34:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ae75cf8ccc72ddc576a77bb61359e4f1b663409c"
     },
     {
       "type": "commit",
@@ -739,15 +748,6 @@
       "sha": "9e5576e",
       "date": "2026-12-12T12:40:14Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9e5576eb817e3fb5ce70293b839d7ec1e08d7320"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-12T12:07:43Z)",
-      "sha": "c071795",
-      "date": "2026-12-12T12:07:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c0717955366b6766cac3fd384863091e9765b162"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
