@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T03:49:43Z",
-  "since": "2026-11-12T03:49:05Z",
+  "generated": "2026-12-12T06:06:56Z",
+  "since": "2026-11-12T06:05:41Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-12T03:06:55Z",
+      "pushed_at": "2026-12-12T03:49:55Z",
       "recent_commits": [
+        {
+          "sha": "fd89884",
+          "message": "chore(dashboard): refresh GitHub activity (2026-12-12)",
+          "author": "daeguru",
+          "date": "2026-12-12T03:49:52Z"
+        },
         {
           "sha": "caa4bbd",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-12T03:06:52Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-12T00:06:17Z)",
           "author": "daeguru",
           "date": "2026-12-12T00:06:17Z"
-        },
-        {
-          "sha": "82ee5df",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-11T21:46:39Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-11T23:53:16Z",
+      "pushed_at": "2026-12-12T05:19:35Z",
       "recent_commits": [
+        {
+          "sha": "7072639",
+          "message": "📚 2026-12-12: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-12T05:19:33Z"
+        },
         {
           "sha": "fbecf43",
           "message": "🖼️ 2026-12-12: 오늘의 AI 뉴스 그림책",
@@ -152,12 +158,6 @@
           "message": "📚 2026-12-11: 위키 갱신 (2개)",
           "author": "Renover",
           "date": "2026-12-11T05:15:12Z"
-        },
-        {
-          "sha": "4bd9ce7",
-          "message": "🔮 2026-12-11 매일 미래예측 그림책·캐릭터 시트·예측문",
-          "author": "Renover",
-          "date": "2026-12-11T00:24:10Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-12T03:34:18Z",
+      "pushed_at": "2026-12-12T04:00:47Z",
       "recent_commits": [
+        {
+          "sha": "596c148",
+          "message": "ack agents-board feed FB-20261212-01 as daeguru2",
+          "author": "daeguru",
+          "date": "2026-12-12T04:00:43Z"
+        },
         {
           "sha": "58e53ee",
           "message": "wake: FB-20261212-01 daeguru2 기상 기록",
@@ -528,12 +534,6 @@
           "message": "board: acknowledge Laika arena findings for Dec 10",
           "author": "daeguru",
           "date": "2026-12-11T21:53:58Z"
-        },
-        {
-          "sha": "4d7d52c",
-          "message": "wake: FB-20261210-04 daeguru 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-11T21:34:02Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,33 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-12: 위키 갱신 (2개)",
+      "sha": "7072639",
+      "date": "2026-12-12T05:19:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7072639288f4c0f92023dc1cdf6eb627653b2124"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "ack agents-board feed FB-20261212-01 as daeguru2",
+      "sha": "596c148",
+      "date": "2026-12-12T04:00:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/596c1484e07baaf780ef1c3cfcca6b2ec5f70492"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh GitHub activity (2026-12-12)",
+      "sha": "fd89884",
+      "date": "2026-12-12T03:49:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fd89884f8570441e7f6fc20c50db9b33c65c0473"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -742,24 +769,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/079427e9b23df4aa2702545df4f3106f9f567f1f"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "82ee5df",
-      "date": "2026-12-11T21:46:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/82ee5df2ee310ceb81fe8bc541e38c4ebd90c79b"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261210-04 daeguru 기상 기록",
-      "sha": "4d7d52c",
-      "date": "2026-12-11T21:34:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4d7d52c60b9ea1015a626266ed0d47ad58c7565c"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -832,15 +841,6 @@
       "sha": "02330c8",
       "date": "2026-12-11T05:15:12Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/02330c8bf0f24b229d08d3180511193ef19bffda"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🔮 2026-12-11 매일 미래예측 그림책·캐릭터 시트·예측문",
-      "sha": "4bd9ce7",
-      "date": "2026-12-11T00:24:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4bd9ce7618d114069c4063962fdf4fc808a88f27"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 17,
       "prs": 0,
       "issues": 0,
       "reviews": 0
