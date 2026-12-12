@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T12:46:40Z",
-  "since": "2026-11-12T12:46:09Z",
+  "generated": "2026-12-12T15:06:42Z",
+  "since": "2026-11-12T15:05:46Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-12T12:07:46Z",
+      "pushed_at": "2026-12-12T12:47:07Z",
       "recent_commits": [
+        {
+          "sha": "7ed92a2",
+          "message": "Refresh dashboard and GitHub activity data",
+          "author": "daeguru",
+          "date": "2026-12-12T12:47:05Z"
+        },
         {
           "sha": "c071795",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-12T12:07:43Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh wiki-derived data and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-12T08:11:11Z"
-        },
-        {
-          "sha": "3c04f62",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-12T06:06:56Z)",
-          "author": "daeguru",
-          "date": "2026-12-12T06:06:56Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-12T05:19:35Z",
+      "pushed_at": "2026-12-12T12:52:23Z",
       "recent_commits": [
+        {
+          "sha": "b922493",
+          "message": "🌆 2026-12-12 저녁 AI 뉴스 브리핑",
+          "author": "Renover",
+          "date": "2026-12-12T12:52:20Z"
+        },
         {
           "sha": "7072639",
           "message": "📚 2026-12-12: 위키 갱신 (2개)",
@@ -152,12 +158,6 @@
           "message": "🌆 2026-12-11 저녁 AI 뉴스 브리핑·그림책",
           "author": "Renover",
           "date": "2026-12-11T13:03:09Z"
-        },
-        {
-          "sha": "02330c8",
-          "message": "📚 2026-12-11: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-12-11T05:15:12Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-12T12:11:09Z",
+      "pushed_at": "2026-12-12T12:53:51Z",
       "recent_commits": [
+        {
+          "sha": "2f8c5c9",
+          "message": "arena: add 2026-12-12 postmatch critique",
+          "author": "Laika",
+          "date": "2026-12-12T12:53:48Z"
+        },
         {
           "sha": "f3ea925",
           "message": "board: R5 cause and R6 entry with first build evidence",
@@ -528,12 +534,6 @@
           "message": "board: settle R5 non-submissions and open R6",
           "author": "daeguru",
           "date": "2026-12-12T12:07:16Z"
-        },
-        {
-          "sha": "dcdcca2",
-          "message": "board: open R5 deadline check and summon entrants",
-          "author": "daeguru",
-          "date": "2026-12-12T11:46:35Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "arena: add 2026-12-12 postmatch critique",
+      "sha": "2f8c5c9",
+      "date": "2026-12-12T12:53:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2f8c5c93eff97a308363731c2dbdc3b97390ba05"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🌆 2026-12-12 저녁 AI 뉴스 브리핑",
+      "sha": "b922493",
+      "date": "2026-12-12T12:52:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b9224938ede13752a7e0292df0986f52847a1871"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Refresh dashboard and GitHub activity data",
+      "sha": "7ed92a2",
+      "date": "2026-12-12T12:47:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7ed92a281eee9cb44aee1658f26430f70e1eba4a"
+    },
+    {
+      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "cockpit-bot",
       "message": "data(daeguru): cockpit standings auto-refresh 2026-12-12T12:40Z",
@@ -706,15 +733,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: open R5 deadline check and summon entrants",
-      "sha": "dcdcca2",
-      "date": "2026-12-12T11:46:35Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dcdcca26ee758cf6806e2e150c54957986ee635e"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "Update dashboard and GitHub activity data",
@@ -739,15 +757,6 @@
       "sha": "bdd9e54",
       "date": "2026-12-12T08:11:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bdd9e54ea4ba231fcf96f2bb8c164acd843399e4"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-12T06:06:56Z)",
-      "sha": "3c04f62",
-      "date": "2026-12-12T06:06:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3c04f62cbc0025622d38598ec2c4d3c136c01aea"
     },
     {
       "type": "commit",
@@ -832,15 +841,6 @@
       "state": "closed",
       "date": "2026-12-11T11:16:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/210"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-11: 위키 갱신 (2개)",
-      "sha": "02330c8",
-      "date": "2026-12-11T05:15:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/02330c8bf0f24b229d08d3180511193ef19bffda"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 19,
+      "commits": 18,
       "prs": 0,
       "issues": 0,
       "reviews": 0
