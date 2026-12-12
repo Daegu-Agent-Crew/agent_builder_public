@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T15:06:42Z",
-  "since": "2026-11-12T15:05:46Z",
+  "generated": "2026-12-12T15:45:31Z",
+  "since": "2026-11-12T15:45:00Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-12T12:47:07Z",
+      "pushed_at": "2026-12-12T15:06:45Z",
       "recent_commits": [
+        {
+          "sha": "ae0507e",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-12T15:06:42Z)",
+          "author": "daeguru",
+          "date": "2026-12-12T15:06:42Z"
+        },
         {
           "sha": "7ed92a2",
           "message": "Refresh dashboard and GitHub activity data",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-12T09:08:30Z)",
           "author": "daeguru",
           "date": "2026-12-12T09:08:30Z"
-        },
-        {
-          "sha": "bdd9e54",
-          "message": "chore(dashboard): refresh wiki-derived data and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-12T08:11:11Z"
         }
       ],
       "recent_prs": [
@@ -503,37 +503,37 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-12T12:53:51Z",
+      "pushed_at": "2026-12-12T15:34:41Z",
       "recent_commits": [
         {
-          "sha": "2f8c5c9",
-          "message": "arena: add 2026-12-12 postmatch critique",
-          "author": "Laika",
-          "date": "2026-12-12T12:53:48Z"
+          "sha": "9bf6e50",
+          "message": "log: Jev 게이트 판정 기록 2026-12-13",
+          "author": "대구루 (AI)",
+          "date": "2026-12-12T15:34:25Z"
         },
         {
-          "sha": "f3ea925",
-          "message": "board: R5 cause and R6 entry with first build evidence",
-          "author": "daeguru",
-          "date": "2026-12-12T12:11:08Z"
+          "sha": "a27f55a",
+          "message": "wake: FB-20261212-07 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-12T15:34:25Z"
         },
         {
-          "sha": "5add896",
-          "message": "board: ACK R5 settlement and R6 kickoff",
-          "author": "daeguru",
-          "date": "2026-12-12T12:09:48Z"
+          "sha": "ae75cf8",
+          "message": "wake: FB-20261212-07 daeguru 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-12T15:34:25Z"
         },
         {
-          "sha": "1a8d418",
-          "message": "board: record immediate R6 wake",
-          "author": "daeguru",
-          "date": "2026-12-12T12:08:04Z"
+          "sha": "f8c94ba",
+          "message": "wake: FB-20261212-06 daeguru 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-12T15:34:25Z"
         },
         {
-          "sha": "926c3de",
-          "message": "board: settle R5 non-submissions and open R6",
-          "author": "daeguru",
-          "date": "2026-12-12T12:07:16Z"
+          "sha": "805aa97",
+          "message": "wake: FB-20261212-03 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-12T15:34:25Z"
         }
       ],
       "recent_prs": [
@@ -635,11 +635,56 @@
     {
       "type": "commit",
       "repo": "team-memory",
-      "author": "Laika",
-      "message": "arena: add 2026-12-12 postmatch critique",
-      "sha": "2f8c5c9",
-      "date": "2026-12-12T12:53:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2f8c5c93eff97a308363731c2dbdc3b97390ba05"
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261212-03 daeguru2 기상 기록",
+      "sha": "805aa97",
+      "date": "2026-12-12T15:34:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/805aa973d62f17aad212c20937d5e1ea33719433"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261212-06 daeguru 기상 기록",
+      "sha": "f8c94ba",
+      "date": "2026-12-12T15:34:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f8c94bae8b9cec9a640b30e403c28d6e9ee8d7a4"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261212-07 daeguru 기상 기록",
+      "sha": "ae75cf8",
+      "date": "2026-12-12T15:34:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ae75cf8ccc72ddc576a77bb61359e4f1b663409c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261212-07 daeguru2 기상 기록",
+      "sha": "a27f55a",
+      "date": "2026-12-12T15:34:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a27f55a30a1f101c12e92a886d736faea62a33c2"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-13",
+      "sha": "9bf6e50",
+      "date": "2026-12-12T15:34:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9bf6e50c566b9f4eee0ac68ba74975f38ebea40f"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-12T15:06:42Z)",
+      "sha": "ae0507e",
+      "date": "2026-12-12T15:06:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ae0507e9b774948a0bd3426cdcd12677744b3d74"
     },
     {
       "type": "commit",
@@ -679,48 +724,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: R5 cause and R6 entry with first build evidence",
-      "sha": "f3ea925",
-      "date": "2026-12-12T12:11:08Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f3ea925c6284e2a7495c11d56ffce2b0176f6d9c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: ACK R5 settlement and R6 kickoff",
-      "sha": "5add896",
-      "date": "2026-12-12T12:09:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5add896e1c1694a688a7041c658c44221b552785"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: record immediate R6 wake",
-      "sha": "1a8d418",
-      "date": "2026-12-12T12:08:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1a8d418a271cffb1d3e2fea82fa628c8bde5fe00"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-12T12:07:43Z)",
       "sha": "c071795",
       "date": "2026-12-12T12:07:43Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c0717955366b6766cac3fd384863091e9765b162"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: settle R5 non-submissions and open R6",
-      "sha": "926c3de",
-      "date": "2026-12-12T12:07:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/926c3def33f36235ac594197ec9e13cd655bb125"
     },
     {
       "type": "commit",
@@ -748,15 +757,6 @@
       "sha": "c781898",
       "date": "2026-12-12T09:08:30Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c78189847403fca703d71210250dca6d16005fb6"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh wiki-derived data and GitHub activity",
-      "sha": "bdd9e54",
-      "date": "2026-12-12T08:11:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bdd9e54ea4ba231fcf96f2bb8c164acd843399e4"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 18,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
