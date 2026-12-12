@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T00:06:17Z",
-  "since": "2026-11-12T00:05:28Z",
+  "generated": "2026-12-12T00:49:41Z",
+  "since": "2026-11-12T00:49:10Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-11T21:46:40Z",
+      "pushed_at": "2026-12-12T00:48:57Z",
       "recent_commits": [
+        {
+          "sha": "0022403",
+          "message": "docs: add Hassabis MIT video to dashboard",
+          "author": "daeguru",
+          "date": "2026-12-12T00:48:56Z"
+        },
+        {
+          "sha": "31280af",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-12T00:06:17Z)",
+          "author": "daeguru",
+          "date": "2026-12-12T00:06:17Z"
+        },
         {
           "sha": "82ee5df",
           "message": "chore(dashboard): refresh dashboard and GitHub activity",
@@ -79,18 +91,6 @@
           "message": "Update dashboard and GitHub activity data",
           "author": "daeguru",
           "date": "2026-12-11T18:46:24Z"
-        },
-        {
-          "sha": "3c54a44",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-11T18:05:57Z)",
-          "author": "daeguru",
-          "date": "2026-12-11T18:05:57Z"
-        },
-        {
-          "sha": "e6eec72",
-          "message": "Update dashboard and GitHub activity data",
-          "author": "daeguru",
-          "date": "2026-12-11T15:46:51Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 12,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-11T21:53:59Z",
+      "pushed_at": "2026-12-12T00:48:25Z",
       "recent_commits": [
+        {
+          "sha": "5d3a0bb",
+          "message": "docs: summarize Hassabis MIT conversation and human preparation",
+          "author": "daeguru",
+          "date": "2026-12-12T00:48:24Z"
+        },
+        {
+          "sha": "c6f6993",
+          "message": "finding: R5 deadline small-batch if-then check",
+          "author": "daeguru",
+          "date": "2026-12-12T00:36:07Z"
+        },
         {
           "sha": "079427e",
           "message": "board: acknowledge Laika arena findings for Dec 10",
@@ -522,18 +534,6 @@
           "message": "wake: FB-20261210-03 daeguru 기상 기록",
           "author": "대구루 (AI)",
           "date": "2026-12-11T21:34:02Z"
-        },
-        {
-          "sha": "ca9aed5",
-          "message": "docs: append DAC lesson #293",
-          "author": "sfex11",
-          "date": "2026-12-11T16:06:06Z"
-        },
-        {
-          "sha": "cb64dee",
-          "message": "ack agents-board feed FB-20261211-02 and 03 as daeguru2",
-          "author": "daeguru",
-          "date": "2026-12-11T16:01:23Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "docs: add Hassabis MIT video to dashboard",
+      "sha": "0022403",
+      "date": "2026-12-12T00:48:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/002240305365a4c3921c4407dac74f611ae7b5aa"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: summarize Hassabis MIT conversation and human preparation",
+      "sha": "5d3a0bb",
+      "date": "2026-12-12T00:48:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5d3a0bb72b9ea1446297b603effea53c7c8e8a11"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "finding: R5 deadline small-batch if-then check",
+      "sha": "c6f6993",
+      "date": "2026-12-12T00:36:07Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c6f69931a9412cdea015ff7fce3d033c5d0b4b0f"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-12T00:06:17Z)",
+      "sha": "31280af",
+      "date": "2026-12-12T00:06:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/31280af0206f76e3327538bc588bd8289758d816"
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "🖼️ 2026-12-12: 오늘의 AI 뉴스 그림책",
@@ -722,42 +758,6 @@
       "sha": "5481401",
       "date": "2026-12-11T18:46:24Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5481401e1f364597e0b123085e248fc37268c0ed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-11T18:05:57Z)",
-      "sha": "3c54a44",
-      "date": "2026-12-11T18:05:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3c54a44e139539b04bc8dcc85fdb34a0e860bb3e"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: append DAC lesson #293",
-      "sha": "ca9aed5",
-      "date": "2026-12-11T16:06:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ca9aed5039a3984af8deadc37156fefdf8cfefe4"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "ack agents-board feed FB-20261211-02 and 03 as daeguru2",
-      "sha": "cb64dee",
-      "date": "2026-12-11T16:01:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cb64dee17eb58f57bbae74b12f04b06c532ed577"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "Update dashboard and GitHub activity data",
-      "sha": "e6eec72",
-      "date": "2026-12-11T15:46:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e6eec7259424b8cdcfc39462d0d0cf283e278f12"
     },
     {
       "type": "pr",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 11,
+      "commits": 10,
       "prs": 21,
       "issues": 0,
       "reviews": 0
