@@ -1,16 +1,17 @@
 {
   "meta": {
     "version": 1,
-    "generatedAt": "2026-12-10",
-    "totalVideos": 41,
-    "totalChannels": 30,
+    "generatedAt": "2026-12-12",
+    "totalVideos": 42,
+    "totalChannels": 31,
     "byType": {
+      "영상 요약": 32,
       "기타": 4,
-      "영상 요약": 31,
       "담화 패턴 분석": 5,
       "참가자 분석": 1
     },
     "byChannel": {
+      "McGovern Institute": 1,
       "a16z": 1,
       "김성회의 G식백과 [인디케이터]": 1,
       "미상": 7,
@@ -43,7 +44,7 @@
       "천영록": 1
     },
     "byMonth": {
-      "2026-12": 7,
+      "2026-12": 8,
       "2026-11": 7,
       "2026-10": 2,
       "2026-09": 4,
@@ -53,6 +54,28 @@
     }
   },
   "videos": [
+    {
+      "filename": "2026-12-12-hassabis-mit-human-preparation.md",
+      "title": "데미스 하사비스 × MIT 대담 — 영상 요약과 인간의 준비",
+      "videoUrl": "https://youtu.be/G7MF3xXwti8",
+      "channel": "McGovern Institute",
+      "speaker": "데미스 하사비스, MIT 총장 샐리 콘블루스",
+      "date": "2026-12-12",
+      "summarizer": "",
+      "type": "영상 요약",
+      "coreMessage": "AI가 정답을 빠르게 탐색하는 영역은 넓어지지만, 무엇을 물을지·어떤 결과를 채택할지·현실에서 어떻게 검증하고 이익을 나눌지는 여전히 인간의 중요한 과제다. 하사비스는 기술 진보와 동시에 악용·목표 불일치·개발 경쟁의 속도를 경계한다.",
+      "sections": [
+        "주요 내용",
+        "하사비스 발언의 수준 평가",
+        "인간이 준비할 것",
+        "우리 팀에 적용",
+        "수치·사실 대조",
+        "원문"
+      ],
+      "source": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-12-12-hassabis-mit-human-preparation.md",
+      "exists": true,
+      "thumbnail": "https://img.youtube.com/vi/G7MF3xXwti8/mqdefault.jpg"
+    },
     {
       "filename": "2026-12-10-dhh-agent-builder-daily-brief-plan.md",
       "title": "대구루 성과물·운영 기술을 판별하는 학습 자료와 매일 브리프 계획",

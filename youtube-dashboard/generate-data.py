@@ -10,6 +10,7 @@ import json
 import os
 import re
 import glob
+from datetime import date
 from pathlib import Path
 
 BASE = Path(__file__).parent
@@ -150,7 +151,7 @@ def main():
     data = {
         "meta": {
             "version": 1,
-            "generatedAt": "2026-08-11",
+            "generatedAt": date.today().isoformat(),
             "totalVideos": len(records),
             "totalChannels": len(channels),
             "byType": types,
