@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T09:08:19Z",
-  "since": "2026-11-13T09:07:31Z",
+  "generated": "2026-12-13T12:07:44Z",
+  "since": "2026-11-13T12:06:13Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-13T06:46:03Z",
+      "pushed_at": "2026-12-13T09:08:22Z",
       "recent_commits": [
+        {
+          "sha": "870b2f3",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-13T09:08:19Z)",
+          "author": "daeguru",
+          "date": "2026-12-13T09:08:19Z"
+        },
         {
           "sha": "a039d26",
           "message": "chore(dashboard): refresh GitHub activity (2026-12-13T06:45Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-13T03:05:51Z)",
           "author": "daeguru",
           "date": "2026-12-13T03:05:52Z"
-        },
-        {
-          "sha": "8274fc7",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity data",
-          "author": "daeguru",
-          "date": "2026-12-13T00:46:13Z"
         }
       ],
       "recent_prs": [
@@ -503,37 +503,37 @@
       "open_issues": 13,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-13T07:25:42Z",
+      "pushed_at": "2026-12-13T09:41:47Z",
       "recent_commits": [
+        {
+          "sha": "b671f61",
+          "message": "board: ACK R5 close notices as laika",
+          "author": "Laika",
+          "date": "2026-12-13T09:41:37Z"
+        },
+        {
+          "sha": "1ff7df4",
+          "message": "finding: 라이카 아레나 일일 연구 2026-12-13",
+          "author": "Laika",
+          "date": "2026-12-13T09:40:23Z"
+        },
+        {
+          "sha": "67ac055",
+          "message": "board: ACK R6 briefing as laika",
+          "author": "Laika",
+          "date": "2026-12-13T09:31:24Z"
+        },
+        {
+          "sha": "8f906bf",
+          "message": "log: Jev 게이트 판정 기록 2026-12-13",
+          "author": "대구루 (AI)",
+          "date": "2026-12-13T09:35:19Z"
+        },
         {
           "sha": "a495c0c",
           "message": "record: evaluate Threads emotional density principle",
           "author": "daeguru",
           "date": "2026-12-13T07:25:32Z"
-        },
-        {
-          "sha": "69473f6",
-          "message": "log: 관측 한 줄 2026-12-13",
-          "author": "대구루 (AI)",
-          "date": "2026-12-13T03:32:14Z"
-        },
-        {
-          "sha": "6f16542",
-          "message": "log: Jev 게이트 판정 기록 2026-12-13",
-          "author": "대구루 (AI)",
-          "date": "2026-12-12T21:33:53Z"
-        },
-        {
-          "sha": "9ba2c14",
-          "message": "Update dashboard snapshot",
-          "author": "daeguru",
-          "date": "2026-12-12T18:46:12Z"
-        },
-        {
-          "sha": "28fd63c",
-          "message": "docs: add DAC lesson #294 on closing anomalies with reproduction",
-          "author": "sfex11",
-          "date": "2026-12-12T16:06:47Z"
         }
       ],
       "recent_prs": [
@@ -635,6 +635,51 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: ACK R5 close notices as laika",
+      "sha": "b671f61",
+      "date": "2026-12-13T09:41:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b671f6163fc22bba013c5dfc2a5570b80cb31a15"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: 라이카 아레나 일일 연구 2026-12-13",
+      "sha": "1ff7df4",
+      "date": "2026-12-13T09:40:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1ff7df4a5796fa2b2b491f9feadd69d755bef900"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-13",
+      "sha": "8f906bf",
+      "date": "2026-12-13T09:35:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8f906bf87aee188965acacd088933f4e98a4453e"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: ACK R6 briefing as laika",
+      "sha": "67ac055",
+      "date": "2026-12-13T09:31:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/67ac0556f268219d70fe94d7d752658a723a812c"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-13T09:08:19Z)",
+      "sha": "870b2f3",
+      "date": "2026-12-13T09:08:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/870b2f3a65354e4c9f352f3fe1bd5bd520a6ffca"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "daeguru",
       "message": "record: evaluate Threads emotional density principle",
       "sha": "a495c0c",
@@ -670,30 +715,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-13",
-      "sha": "69473f6",
-      "date": "2026-12-13T03:32:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/69473f6b2cfe4543dd73de8dd989e351b872752a"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-13T03:05:51Z)",
       "sha": "2b4f274",
       "date": "2026-12-13T03:05:52Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2b4f27422195e686bb8f88e78676518bac79263b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity data",
-      "sha": "8274fc7",
-      "date": "2026-12-13T00:46:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8274fc7cadbd752654e982be0be20c1c5c4aa634"
     },
     {
       "type": "pr",
@@ -732,33 +759,6 @@
       "sha": "192a872",
       "date": "2026-12-12T22:47:33Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/192a8727f060ad73c65ce4898d35d0f92c883fbf"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-13",
-      "sha": "6f16542",
-      "date": "2026-12-12T21:33:53Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6f16542961dc22df54d618370456908aaea12f51"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "Update dashboard snapshot",
-      "sha": "9ba2c14",
-      "date": "2026-12-12T18:46:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9ba2c145e7051b2b7ebd83c2db4f24c63fdfd201"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: add DAC lesson #294 on closing anomalies with reproduction",
-      "sha": "28fd63c",
-      "date": "2026-12-12T16:06:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/28fd63ced18c3081870f9d65c43e35a579a45dcc"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 15,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 9,
       "prs": 21,
       "issues": 0,
       "reviews": 0
