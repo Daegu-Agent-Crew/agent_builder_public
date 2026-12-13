@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T00:07:05Z",
-  "since": "2026-11-13T00:06:07Z",
+  "generated": "2026-12-13T00:46:00Z",
+  "since": "2026-11-13T00:45:27Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-12T23:06:22Z",
+      "pushed_at": "2026-12-13T00:07:08Z",
       "recent_commits": [
+        {
+          "sha": "36c8556",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-13T00:07:05Z)",
+          "author": "daeguru",
+          "date": "2026-12-13T00:07:05Z"
+        },
         {
           "sha": "ff1e65b",
           "message": "Publish Three-Body Daily 041 in public archive",
@@ -85,12 +91,6 @@
           "message": "Update dashboard data and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-12T18:46:15Z"
-        },
-        {
-          "sha": "d726262",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-12T18:05:56Z)",
-          "author": "daeguru",
-          "date": "2026-12-12T18:05:56Z"
         }
       ],
       "recent_prs": [
@@ -500,10 +500,10 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 12,
-      "open_prs": 4,
+      "open_issues": 13,
+      "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-12T21:33:55Z",
+      "pushed_at": "2026-12-13T00:12:19Z",
       "recent_commits": [
         {
           "sha": "6f16542",
@@ -538,6 +538,14 @@
       ],
       "recent_prs": [
         {
+          "number": 41,
+          "title": "board: propose R6 catalog integrity check",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-13T00:12:35Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/41"
+        },
+        {
           "number": 40,
           "title": "docs: define Proper Barrier paper trading term",
           "author": "sfex11",
@@ -552,14 +560,6 @@
           "state": "closed",
           "updated_at": "2026-12-09T17:49:03Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/39"
-        },
-        {
-          "number": 38,
-          "title": "feat: bound always-on memory and retrieve cases on demand",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-09T10:36:45Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/38"
         }
       ]
     },
@@ -632,6 +632,25 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "board: propose R6 catalog integrity check",
+      "number": 41,
+      "state": "open",
+      "date": "2026-12-13T00:12:35Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/41"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-13T00:07:05Z)",
+      "sha": "36c8556",
+      "date": "2026-12-13T00:07:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/36c8556b6975a18cfefbc4f621c8eb6b71d67395"
+    },
     {
       "type": "commit",
       "repo": "agent_builder_public",
@@ -713,15 +732,6 @@
       "sha": "9ba2c14",
       "date": "2026-12-12T18:46:12Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9ba2c145e7051b2b7ebd83c2db4f24c63fdfd201"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-12T18:05:56Z)",
-      "sha": "d726262",
-      "date": "2026-12-12T18:05:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d726262af87d1a63dedc2e9b5fbdd0a38ee9b929"
     },
     {
       "type": "commit",
@@ -937,16 +947,6 @@
       "sha": "3e8521e",
       "date": "2026-12-09T17:27:13Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/3e8521e7c0045100927776ca899d9207ad6466b8"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "feat: bound always-on memory and retrieve cases on demand",
-      "number": 38,
-      "state": "closed",
-      "date": "2026-12-09T10:36:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/38"
     },
     {
       "type": "pr",
