@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T21:45:29Z",
-  "since": "2026-11-12T21:44:57Z",
+  "generated": "2026-12-13T00:07:05Z",
+  "since": "2026-11-13T00:06:07Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-12T21:07:30Z",
+      "pushed_at": "2026-12-12T23:06:22Z",
       "recent_commits": [
+        {
+          "sha": "ff1e65b",
+          "message": "Publish Three-Body Daily 041 in public archive",
+          "author": "daeguru",
+          "date": "2026-12-12T23:06:15Z"
+        },
+        {
+          "sha": "6522c33",
+          "message": "Update dashboard snapshot and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-12T21:46:03Z"
+        },
         {
           "sha": "272561b",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-12T21:07:27Z)",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-12T18:05:56Z)",
           "author": "daeguru",
           "date": "2026-12-12T18:05:56Z"
-        },
-        {
-          "sha": "e3399e3",
-          "message": "Update dashboard GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-12T15:45:51Z"
-        },
-        {
-          "sha": "ae0507e",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-12T15:06:42Z)",
-          "author": "daeguru",
-          "date": "2026-12-12T15:06:42Z"
         }
       ],
       "recent_prs": [
@@ -233,8 +233,14 @@
       "open_issues": 31,
       "open_prs": 5,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-12T12:40:33Z",
+      "pushed_at": "2026-12-12T22:47:35Z",
       "recent_commits": [
+        {
+          "sha": "192a872",
+          "message": "add 2026-12-13 auto-trading paper deck (#215)",
+          "author": "sfex11",
+          "date": "2026-12-12T22:47:33Z"
+        },
         {
           "sha": "7fce8e0",
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-12T12:40Z",
@@ -258,15 +264,17 @@
           "message": "feat: add 2026-12-12 auto-trading paper deck (#212)",
           "author": "sfex11",
           "date": "2026-12-11T23:01:18Z"
-        },
-        {
-          "sha": "dd7949b",
-          "message": "feat(previz): add Sculta Sentinel-01 game character (#211)",
-          "author": "sfex11",
-          "date": "2026-12-11T13:31:32Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 215,
+          "title": "2026-12-13 자동매매 논문 발표와 6컷 만화",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-12T22:47:36Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/215"
+        },
         {
           "number": 212,
           "title": "feat: 2026-12-12 자동매매 논문 발표·만화",
@@ -282,14 +290,6 @@
           "state": "closed",
           "updated_at": "2026-12-11T13:31:36Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/211"
-        },
-        {
-          "number": 210,
-          "title": "feat(previz): show Sculta-generated GLB example",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-11T11:16:42Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/210"
         }
       ]
     },
@@ -570,8 +570,14 @@
       "open_issues": 2,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-10T23:07:54Z",
+      "pushed_at": "2026-12-12T23:06:11Z",
       "recent_commits": [
+        {
+          "sha": "8e4399c",
+          "message": "Publish Three-Body Daily 041 silent Judgment Day cut",
+          "author": "daeguru",
+          "date": "2026-12-12T23:06:04Z"
+        },
         {
           "sha": "73c29a9",
           "message": "feat: daily 040 canal eve before Judgment Day",
@@ -595,12 +601,6 @@
           "message": "feat: 삼체 데일리 #037 시즌2 2화 — 구장 작전 설계: 운하의 목에 걸리는 거문줄",
           "author": "daeguru",
           "date": "2026-12-07T23:14:51Z"
-        },
-        {
-          "sha": "ecb159f",
-          "message": "feat: 삼체 데일리 #036 시즌2 개막 — 사냥의 새벽: 산 채로 잡아라, 실 한 가닥",
-          "author": "daeguru",
-          "date": "2026-12-06T23:20:19Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,52 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Publish Three-Body Daily 041 in public archive",
+      "sha": "ff1e65b",
+      "date": "2026-12-12T23:06:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ff1e65b3aaebe168b36844ccaddc5b944ef2c079"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "Publish Three-Body Daily 041 silent Judgment Day cut",
+      "sha": "8e4399c",
+      "date": "2026-12-12T23:06:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/8e4399cdcada1be6b78edf4e090bd134c7531e68"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "2026-12-13 자동매매 논문 발표와 6컷 만화",
+      "number": 215,
+      "state": "closed",
+      "date": "2026-12-12T22:47:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/215"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "add 2026-12-13 auto-trading paper deck (#215)",
+      "sha": "192a872",
+      "date": "2026-12-12T22:47:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/192a8727f060ad73c65ce4898d35d0f92c883fbf"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Update dashboard snapshot and GitHub activity",
+      "sha": "6522c33",
+      "date": "2026-12-12T21:46:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6522c33319439c048eb75c47b1bf4d10bb8f0cd9"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -697,30 +743,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "Update dashboard GitHub activity",
-      "sha": "e3399e3",
-      "date": "2026-12-12T15:45:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e3399e37436afa023f9ed60128a7920209744319"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 기록 2026-12-13",
       "sha": "9bf6e50",
       "date": "2026-12-12T15:34:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9bf6e50c566b9f4eee0ac68ba74975f38ebea40f"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-12T15:06:42Z)",
-      "sha": "ae0507e",
-      "date": "2026-12-12T15:06:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ae0507e9b774948a0bd3426cdcd12677744b3d74"
     },
     {
       "type": "commit",
@@ -816,31 +844,12 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(previz): add Sculta Sentinel-01 game character (#211)",
-      "sha": "dd7949b",
-      "date": "2026-12-11T13:31:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/dd7949b79b294efb95ad87db555d6dec255b6244"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "🌆 2026-12-11 저녁 AI 뉴스 브리핑·그림책",
       "sha": "c890575",
       "date": "2026-12-11T13:03:09Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c89057588cf05b5f062cdb29a236146ec841f82a"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(previz): show Sculta-generated GLB example",
-      "number": 210,
-      "state": "closed",
-      "date": "2026-12-11T11:16:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/210"
     },
     {
       "type": "commit",
@@ -1003,15 +1012,6 @@
       "sha": "3848ccc",
       "date": "2026-12-07T23:14:51Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/3848ccce7024dd655892d7e485ac037b90bb373b"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: 삼체 데일리 #036 시즌2 개막 — 사냥의 새벽: 산 채로 잡아라, 실 한 가닥",
-      "sha": "ecb159f",
-      "date": "2026-12-06T23:20:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ecb159f97005c61caa58a40041efea0da50ff97d"
     },
     {
       "type": "pr",
