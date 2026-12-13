@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T03:05:51Z",
-  "since": "2026-11-13T03:05:01Z",
+  "generated": "2026-12-13T03:45:56Z",
+  "since": "2026-11-13T03:45:24Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-13T00:46:19Z",
+      "pushed_at": "2026-12-13T03:05:54Z",
       "recent_commits": [
+        {
+          "sha": "2b4f274",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-13T03:05:51Z)",
+          "author": "daeguru",
+          "date": "2026-12-13T03:05:52Z"
+        },
         {
           "sha": "8274fc7",
           "message": "chore(dashboard): refresh dashboard and GitHub activity data",
@@ -85,12 +91,6 @@
           "message": "Update dashboard snapshot and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-12T21:46:03Z"
-        },
-        {
-          "sha": "272561b",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-12T21:07:27Z)",
-          "author": "daeguru",
-          "date": "2026-12-12T21:07:27Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 13,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-13T00:12:19Z",
+      "pushed_at": "2026-12-13T03:32:15Z",
       "recent_commits": [
+        {
+          "sha": "69473f6",
+          "message": "log: 관측 한 줄 2026-12-13",
+          "author": "대구루 (AI)",
+          "date": "2026-12-13T03:32:14Z"
+        },
         {
           "sha": "6f16542",
           "message": "log: Jev 게이트 판정 기록 2026-12-13",
@@ -528,12 +534,6 @@
           "message": "board: ACK December 12 arena and R5 feeds",
           "author": "daeguru",
           "date": "2026-12-12T15:47:55Z"
-        },
-        {
-          "sha": "9bf6e50",
-          "message": "log: Jev 게이트 판정 기록 2026-12-13",
-          "author": "대구루 (AI)",
-          "date": "2026-12-12T15:34:25Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-13",
+      "sha": "69473f6",
+      "date": "2026-12-13T03:32:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/69473f6b2cfe4543dd73de8dd989e351b872752a"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-13T03:05:51Z)",
+      "sha": "2b4f274",
+      "date": "2026-12-13T03:05:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2b4f27422195e686bb8f88e78676518bac79263b"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh dashboard and GitHub activity data",
@@ -717,15 +735,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-12T21:07:27Z)",
-      "sha": "272561b",
-      "date": "2026-12-12T21:07:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/272561bc449350f88307b93a34d655b709a06c27"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "Update dashboard snapshot",
@@ -750,15 +759,6 @@
       "sha": "8217fed",
       "date": "2026-12-12T15:47:55Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8217fed298fdff63378e5db168411d0b845e459f"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-13",
-      "sha": "9bf6e50",
-      "date": "2026-12-12T15:34:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9bf6e50c566b9f4eee0ac68ba74975f38ebea40f"
     },
     {
       "type": "commit",
