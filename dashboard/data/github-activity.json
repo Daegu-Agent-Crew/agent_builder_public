@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T15:07:33Z",
-  "since": "2026-11-13T15:06:48Z",
+  "generated": "2026-12-13T17:23:29Z",
+  "since": "2026-11-13T17:23:02Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-13T12:07:47Z",
+      "pushed_at": "2026-12-13T15:07:36Z",
       "recent_commits": [
+        {
+          "sha": "ba90d0d",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-13T15:07:33Z)",
+          "author": "daeguru",
+          "date": "2026-12-13T15:07:33Z"
+        },
         {
           "sha": "5fb151b",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-13T12:07:44Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-13T06:06:25Z)",
           "author": "daeguru",
           "date": "2026-12-13T06:06:25Z"
-        },
-        {
-          "sha": "dc4e6d0",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity data",
-          "author": "daeguru",
-          "date": "2026-12-13T03:46:19Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 13,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-13T12:56:16Z",
+      "pushed_at": "2026-12-13T16:07:46Z",
       "recent_commits": [
+        {
+          "sha": "a342d75",
+          "message": "docs: add DAC lesson #295",
+          "author": "sfex11",
+          "date": "2026-12-13T16:07:46Z"
+        },
         {
           "sha": "4e4ea84",
           "message": "feed: add 12-13 arena postmatch critique",
@@ -528,12 +534,6 @@
           "message": "board: ACK R6 briefing as laika",
           "author": "Laika",
           "date": "2026-12-13T09:31:24Z"
-        },
-        {
-          "sha": "8f906bf",
-          "message": "log: Jev 게이트 판정 기록 2026-12-13",
-          "author": "대구루 (AI)",
-          "date": "2026-12-13T09:35:19Z"
         }
       ],
       "recent_prs": [
@@ -635,6 +635,24 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs: add DAC lesson #295",
+      "sha": "a342d75",
+      "date": "2026-12-13T16:07:46Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a342d750b39c404ff75608a684acf6ebc9a5ee81"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-13T15:07:33Z)",
+      "sha": "ba90d0d",
+      "date": "2026-12-13T15:07:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ba90d0d00656a5fec228be0a1039bbc4818670a7"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "Laika",
       "message": "feed: add 12-13 arena postmatch critique",
       "sha": "4e4ea84",
@@ -671,15 +689,6 @@
     {
       "type": "commit",
       "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-13",
-      "sha": "8f906bf",
-      "date": "2026-12-13T09:35:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8f906bf87aee188965acacd088933f4e98a4453e"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
       "author": "Laika",
       "message": "board: ACK R6 briefing as laika",
       "sha": "67ac055",
@@ -712,15 +721,6 @@
       "sha": "dfbffec",
       "date": "2026-12-13T06:06:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/dfbffecafe190e22c26f78ee0a1e95b7dd6d578b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity data",
-      "sha": "dc4e6d0",
-      "date": "2026-12-13T03:46:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/dc4e6d03549e576b428803edd0a850f1dbe47508"
     },
     {
       "type": "pr",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 9,
+      "commits": 10,
       "prs": 21,
       "issues": 0,
       "reviews": 0
