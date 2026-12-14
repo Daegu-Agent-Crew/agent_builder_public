@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T09:07:00Z",
-  "since": "2026-11-14T09:06:03Z",
+  "generated": "2026-12-14T12:07:09Z",
+  "since": "2026-11-14T12:05:57Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-14T05:57:54Z",
+      "pushed_at": "2026-12-14T09:07:12Z",
       "recent_commits": [
+        {
+          "sha": "9cbae0e",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-14T09:07:00Z)",
+          "author": "daeguru",
+          "date": "2026-12-14T09:07:09Z"
+        },
         {
           "sha": "f9b24f8",
           "message": "Refresh dashboard and GitHub activity data",
@@ -85,12 +91,6 @@
           "message": "chore: refresh dashboard and GitHub activity data",
           "author": "daeguru",
           "date": "2026-12-14T01:31:50Z"
-        },
-        {
-          "sha": "29ca03c",
-          "message": "chore: add Musk interview to YouTube dashboard",
-          "author": "daeguru",
-          "date": "2026-12-14T01:15:29Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-14T05:02:51Z",
+      "pushed_at": "2026-12-14T10:24:42Z",
       "recent_commits": [
+        {
+          "sha": "958d4de",
+          "message": "data(radar): 주간 바이럴 레이더 2026-12-14",
+          "author": "agent:daeguru",
+          "date": "2026-12-14T10:24:41Z"
+        },
         {
           "sha": "8eaff37",
           "message": "📚 2026-12-14: 위키 갱신 (2개)",
@@ -152,12 +158,6 @@
           "message": "📚 2026-12-14: 위키 갱신 (2개)",
           "author": "Renover",
           "date": "2026-12-14T02:18:45Z"
-        },
-        {
-          "sha": "9c4bdf9",
-          "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-14",
-          "author": "대구루",
-          "date": "2026-12-13T23:21:35Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 13,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-14T03:47:26Z",
+      "pushed_at": "2026-12-14T09:43:28Z",
       "recent_commits": [
+        {
+          "sha": "efc2002",
+          "message": "finding: 라이카 아레나 일일 연구 2026-12-14",
+          "author": "Laika",
+          "date": "2026-12-14T09:43:17Z"
+        },
+        {
+          "sha": "55f803b",
+          "message": "log: Jev 게이트 판정 기록 2026-12-14",
+          "author": "대구루 (AI)",
+          "date": "2026-12-14T09:32:31Z"
+        },
         {
           "sha": "79b71d5",
           "message": "board: acknowledge R6 URL CORS finding",
@@ -522,18 +534,6 @@
           "message": "record: summarize Gabriel master prompt thread",
           "author": "daeguru",
           "date": "2026-12-14T03:10:34Z"
-        },
-        {
-          "sha": "3678780",
-          "message": "docs: foreground human experience in Musk interview insight",
-          "author": "daeguru",
-          "date": "2026-12-14T02:30:15Z"
-        },
-        {
-          "sha": "cf8a68a",
-          "message": "docs: label Musk record as video summary",
-          "author": "daeguru",
-          "date": "2026-12-14T01:15:20Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "agent:daeguru",
+      "message": "data(radar): 주간 바이럴 레이더 2026-12-14",
+      "sha": "958d4de",
+      "date": "2026-12-14T10:24:41Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/958d4de5ba6ff2d0b44cfed6c98af762b31528d3"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: 라이카 아레나 일일 연구 2026-12-14",
+      "sha": "efc2002",
+      "date": "2026-12-14T09:43:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/efc200225fba2564e970ca98e42d1201b01d2725"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-14",
+      "sha": "55f803b",
+      "date": "2026-12-14T09:32:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/55f803b424a8fcd1bcb42388b88533590103f472"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-14T09:07:00Z)",
+      "sha": "9cbae0e",
+      "date": "2026-12-14T09:07:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9cbae0ef9e92d67a1a0b42622e72dba807c38887"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "Refresh dashboard and GitHub activity data",
@@ -697,15 +733,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: foreground human experience in Musk interview insight",
-      "sha": "3678780",
-      "date": "2026-12-14T02:30:15Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/367878020aae3774a235505ce619e1ff49ba2385"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "🔍 2026-12-14: 위키 린트 점검",
@@ -739,33 +766,6 @@
       "sha": "872da9a",
       "date": "2026-12-14T01:31:50Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/872da9accab318dd572e37e1acf110798ffcca08"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: add Musk interview to YouTube dashboard",
-      "sha": "29ca03c",
-      "date": "2026-12-14T01:15:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/29ca03c9270319d97f84cdf6d0356cbb76f41f47"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: label Musk record as video summary",
-      "sha": "cf8a68a",
-      "date": "2026-12-14T01:15:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf8a68aa69f014166ecb34e4428026813c8ac863"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "대구루",
-      "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-14",
-      "sha": "9c4bdf9",
-      "date": "2026-12-13T23:21:35Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9c4bdf91fb6d57fe018e2c8a625385cd3c099859"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 18,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
