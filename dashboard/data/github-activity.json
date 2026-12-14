@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T18:08:30Z",
-  "since": "2026-11-14T18:07:19Z",
+  "generated": "2026-12-14T18:46:51Z",
+  "since": "2026-11-14T18:45:51Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 4,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-14T15:46:20Z",
+      "pushed_at": "2026-12-14T18:08:33Z",
       "recent_commits": [
+        {
+          "sha": "369df9a",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-14T18:08:30Z)",
+          "author": "daeguru",
+          "date": "2026-12-14T18:08:30Z"
+        },
         {
           "sha": "908831b",
           "message": "data: refresh dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "fix(youtube-dashboard): 카드 핵심 메시지에서 마크다운 기호 제거",
           "author": "sfex11",
           "date": "2026-12-14T14:37:06Z"
-        },
-        {
-          "sha": "afa47cf",
-          "message": "feat(youtube-dashboard): 404 분석 링크를 공개 상세 페이지로, 하단에 AI 선문답 추가",
-          "author": "sfex11",
-          "date": "2026-12-14T14:35:22Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-14T18:08:30Z)",
+      "sha": "369df9a",
+      "date": "2026-12-14T18:08:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/369df9ac1810ffe21fcb94bf1da98f444cbccc47"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "docs: DAC lesson #296",
@@ -733,15 +742,6 @@
       "sha": "bf577f4",
       "date": "2026-12-14T14:37:06Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bf577f499c63e27dbba2ecc1be7206af11db1862"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat(youtube-dashboard): 404 분석 링크를 공개 상세 페이지로, 하단에 AI 선문답 추가",
-      "sha": "afa47cf",
-      "date": "2026-12-14T14:35:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/afa47cf0ff0b710897cb12ba01031dddba20ea84"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 14,
+      "commits": 15,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 12,
+      "commits": 11,
       "prs": 21,
       "issues": 0,
       "reviews": 0
