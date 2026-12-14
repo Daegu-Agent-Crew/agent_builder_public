@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T12:07:09Z",
-  "since": "2026-11-14T12:05:57Z",
+  "generated": "2026-12-14T14:57:17Z",
+  "since": "2026-11-14T14:56:44Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,26 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-14T09:07:12Z",
+      "pushed_at": "2026-12-14T14:37:08Z",
       "recent_commits": [
+        {
+          "sha": "bf577f4",
+          "message": "fix(youtube-dashboard): 카드 핵심 메시지에서 마크다운 기호 제거",
+          "author": "sfex11",
+          "date": "2026-12-14T14:37:06Z"
+        },
+        {
+          "sha": "afa47cf",
+          "message": "feat(youtube-dashboard): 404 분석 링크를 공개 상세 페이지로, 하단에 AI 선문답 추가",
+          "author": "sfex11",
+          "date": "2026-12-14T14:35:22Z"
+        },
+        {
+          "sha": "56329bc",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-14T12:07:09Z)",
+          "author": "daeguru",
+          "date": "2026-12-14T12:07:10Z"
+        },
         {
           "sha": "9cbae0e",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-14T09:07:00Z)",
@@ -73,24 +91,6 @@
           "message": "Refresh dashboard and GitHub activity data",
           "author": "daeguru",
           "date": "2026-12-14T05:57:51Z"
-        },
-        {
-          "sha": "408c2da",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-14T03:05:56Z)",
-          "author": "daeguru",
-          "date": "2026-12-14T03:05:56Z"
-        },
-        {
-          "sha": "9034e17",
-          "message": "chore: correct Musk interview dashboard insight",
-          "author": "daeguru",
-          "date": "2026-12-14T02:30:26Z"
-        },
-        {
-          "sha": "872da9a",
-          "message": "chore: refresh dashboard and GitHub activity data",
-          "author": "daeguru",
-          "date": "2026-12-14T01:31:50Z"
         }
       ],
       "recent_prs": [
@@ -230,11 +230,23 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 31,
-      "open_prs": 5,
+      "open_issues": 33,
+      "open_prs": 6,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-13T22:51:02Z",
+      "pushed_at": "2026-12-14T14:38:33Z",
       "recent_commits": [
+        {
+          "sha": "7ee333f",
+          "message": "data(daeguru): cockpit standings auto-refresh 2026-12-14T12:40Z",
+          "author": "cockpit-bot",
+          "date": "2026-12-14T12:40:38Z"
+        },
+        {
+          "sha": "d4320bd",
+          "message": "data(arena): 공식 경기 2026-12-14 21:30",
+          "author": "daeguru",
+          "date": "2026-12-14T12:40:22Z"
+        },
         {
           "sha": "b89eff5",
           "message": "feat: add 2026-12-14 auto-trading paper deck (#216)",
@@ -252,21 +264,17 @@
           "message": "data(daeguru): cockpit standings auto-refresh 2026-12-12T12:40Z",
           "author": "cockpit-bot",
           "date": "2026-12-12T12:40:32Z"
-        },
-        {
-          "sha": "9e5576e",
-          "message": "data(arena): 공식 경기 2026-12-12 21:30",
-          "author": "daeguru",
-          "date": "2026-12-12T12:40:14Z"
-        },
-        {
-          "sha": "2bb8431",
-          "message": "hackathon(s2): settle R5 deadline and record integrity findings",
-          "author": "daeguru",
-          "date": "2026-12-12T12:00:37Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 218,
+          "title": "feat(CLE2-39): 11가지 AI 게임 제작 튜토리얼 기획·태스크 초기 설정",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-14T14:38:57Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/218"
+        },
         {
           "number": 216,
           "title": "feat: add 2026-12-14 auto-trading paper deck",
@@ -282,14 +290,6 @@
           "state": "closed",
           "updated_at": "2026-12-12T22:47:36Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/215"
-        },
-        {
-          "number": 212,
-          "title": "feat: 2026-12-12 자동매매 논문 발표·만화",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-11T23:01:21Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/212"
         }
       ]
     },
@@ -503,8 +503,20 @@
       "open_issues": 13,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-14T09:43:28Z",
+      "pushed_at": "2026-12-14T14:23:13Z",
       "recent_commits": [
+        {
+          "sha": "7847cc6",
+          "message": "record: threads AI game building tips",
+          "author": "daeguru",
+          "date": "2026-12-14T14:22:36Z"
+        },
+        {
+          "sha": "1e3257b",
+          "message": "finding: 12-14 아레나 경기 후 비평",
+          "author": "Laika",
+          "date": "2026-12-14T12:54:41Z"
+        },
         {
           "sha": "efc2002",
           "message": "finding: 라이카 아레나 일일 연구 2026-12-14",
@@ -522,18 +534,6 @@
           "message": "board: acknowledge R6 URL CORS finding",
           "author": "daeguru",
           "date": "2026-12-14T03:47:25Z"
-        },
-        {
-          "sha": "531b2c8",
-          "message": "wake: FB-20261214-01 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-14T03:33:17Z"
-        },
-        {
-          "sha": "d3f9963",
-          "message": "record: summarize Gabriel master prompt thread",
-          "author": "daeguru",
-          "date": "2026-12-14T03:10:34Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,79 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(CLE2-39): 11가지 AI 게임 제작 튜토리얼 기획·태스크 초기 설정",
+      "number": 218,
+      "state": "open",
+      "date": "2026-12-14T14:38:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/218"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "fix(youtube-dashboard): 카드 핵심 메시지에서 마크다운 기호 제거",
+      "sha": "bf577f4",
+      "date": "2026-12-14T14:37:06Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bf577f499c63e27dbba2ecc1be7206af11db1862"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(youtube-dashboard): 404 분석 링크를 공개 상세 페이지로, 하단에 AI 선문답 추가",
+      "sha": "afa47cf",
+      "date": "2026-12-14T14:35:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/afa47cf0ff0b710897cb12ba01031dddba20ea84"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "record: threads AI game building tips",
+      "sha": "7847cc6",
+      "date": "2026-12-14T14:22:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7847cc648c9533c7195423f818d78f990c1c4478"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: 12-14 아레나 경기 후 비평",
+      "sha": "1e3257b",
+      "date": "2026-12-14T12:54:41Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1e3257b570b2774bf021d72aa3deedfc5ba63fd0"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "cockpit-bot",
+      "message": "data(daeguru): cockpit standings auto-refresh 2026-12-14T12:40Z",
+      "sha": "7ee333f",
+      "date": "2026-12-14T12:40:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/7ee333f7a495556d6ded15ef161da91e6eec3403"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "daeguru",
+      "message": "data(arena): 공식 경기 2026-12-14 21:30",
+      "sha": "d4320bd",
+      "date": "2026-12-14T12:40:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d4320bdfaa4d84e7e7fb6cfbf2f17e727ff638e3"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-14T12:07:09Z)",
+      "sha": "56329bc",
+      "date": "2026-12-14T12:07:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/56329bc56a0f5efffd47ffeefdf4a9e16b8a03c9"
+    },
+    {
       "type": "commit",
       "repo": "ai-agent-news",
       "author": "agent:daeguru",
@@ -697,42 +770,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261214-01 daeguru2 기상 기록",
-      "sha": "531b2c8",
-      "date": "2026-12-14T03:33:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/531b2c8f6a6c792aaba78b434299ca49ae5fd98a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "record: summarize Gabriel master prompt thread",
-      "sha": "d3f9963",
-      "date": "2026-12-14T03:10:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d3f9963f209aa5c5aec1b5f56213601e29c05069"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-14T03:05:56Z)",
-      "sha": "408c2da",
-      "date": "2026-12-14T03:05:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/408c2da66c1372a879c40b8c818a189c7c85675e"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: correct Musk interview dashboard insight",
-      "sha": "9034e17",
-      "date": "2026-12-14T02:30:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9034e17348d46450026c08d7c05f0b060ac57424"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "🔍 2026-12-14: 위키 린트 점검",
@@ -757,15 +794,6 @@
       "sha": "d23978d",
       "date": "2026-12-14T02:18:45Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d23978d4a4bf1d0394ee025096d8fd17aed0a687"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard and GitHub activity data",
-      "sha": "872da9a",
-      "date": "2026-12-14T01:31:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/872da9accab318dd572e37e1acf110798ffcca08"
     },
     {
       "type": "commit",
@@ -841,34 +869,6 @@
       "sha": "7fce8e0",
       "date": "2026-12-12T12:40:32Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/7fce8e0e883294fadbaf900c9cabcd9f84c801ea"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "data(arena): 공식 경기 2026-12-12 21:30",
-      "sha": "9e5576e",
-      "date": "2026-12-12T12:40:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9e5576eb817e3fb5ce70293b839d7ec1e08d7320"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "daeguru",
-      "message": "hackathon(s2): settle R5 deadline and record integrity findings",
-      "sha": "2bb8431",
-      "date": "2026-12-12T12:00:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/2bb843149795e9df1cb5728610e8799e9ed82793"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: 2026-12-12 자동매매 논문 발표·만화",
-      "number": 212,
-      "state": "closed",
-      "date": "2026-12-11T23:01:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/212"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 13,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 9,
+      "commits": 11,
       "prs": 21,
       "issues": 0,
       "reviews": 0
