@@ -139,22 +139,23 @@
       const sections = v.sections && v.sections.length
         ? `<div class="video-sections">${v.sections.slice(0, 4).map(s => `<span class="section-tag">${s}</span>`).join('')}</div>`
         : '';
+      const viewUrl = `view.html?id=${encodeURIComponent(v.slug || v.filename.replace(/\.md$/, ''))}`;
 
       return `
         <div class="video-card">
-          <a href="${v.videoUrl}" target="_blank" rel="noopener" class="video-thumb-link">${thumb}</a>
+          <a href="${viewUrl}" class="video-thumb-link">${thumb}</a>
           <div class="video-body">
             <div class="video-meta-row">
               <span class="video-type">${v.type}</span>
               <span class="video-date">${v.date}</span>
             </div>
-            <h3 class="video-title">${v.title}</h3>
+            <h3 class="video-title"><a class="video-title-link" href="${viewUrl}">${v.title}</a></h3>
             <div class="video-info">${channel}${speaker}</div>
             ${coreMsg}
             ${sections}
             <div class="video-links">
-              <a href="${v.source}" target="_blank" rel="noopener" class="source-link">📄 분석 보기</a>
-              <a href="${v.videoUrl}" target="_blank" rel="noopener" class="source-link">▶️ 영상</a>
+              <a href="${viewUrl}" class="source-link">📄 분석 보기</a>
+              <a href="${v.videoUrl}" target="_blank" rel="noopener" class="source-link muted">▶️ 영상</a>
             </div>
           </div>
         </div>

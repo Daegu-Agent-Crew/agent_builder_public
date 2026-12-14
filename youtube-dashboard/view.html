@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="유튜브 영상 분석 상세 — 본문과 AI 선문답">
+  <title>영상 분석 — Daegu Agent Crew</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="view-page">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">📺 영상 요약</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="메뉴">☰</button>
+      <nav class="desktop-nav" id="mainNav">
+        <a href="index.html">영상 목록</a>
+        <a href="index.html#overview">개요</a>
+        <a href="../patterns-dashboard/" class="nav-badge green">🧩 패턴 분석 →</a>
+        <a href="../dashboard/" class="nav-badge blue">📋 팀 대시보드 →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="dashboard-main article-main">
+    <div id="loading" class="loading">불러오는 중...</div>
+    <div id="error" class="error" style="display:none"></div>
+
+    <article id="content" style="display:none">
+      <div class="article-head">
+        <a class="article-thumb-link" id="thumbLink" target="_blank" rel="noopener">
+          <img id="thumb" class="article-thumb" alt="" loading="lazy">
+        </a>
+        <div class="article-head-body">
+          <div class="video-meta-row">
+            <span class="video-type" id="metaType"></span>
+            <span class="video-date" id="metaDate"></span>
+          </div>
+          <h1 class="article-title" id="articleTitle"></h1>
+          <div class="video-info" id="metaInfo"></div>
+          <div class="article-actions">
+            <a id="videoLink" class="source-link" target="_blank" rel="noopener">▶️ 원본 영상</a>
+            <a href="index.html" class="source-link muted">← 영상 목록</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="core-box" id="coreBox"></div>
+
+      <div class="article-body md" id="articleBody"></div>
+
+      <!-- ============ AI 선문답 ============ -->
+      <section class="zen" id="zen">
+        <div class="zen-head">
+          <h2 class="zen-title">🎋 AI 선문답 · 대화 이어가기</h2>
+          <p class="zen-lead">
+            로그인 없이 한 줄이면 됩니다. 적어 보내면 <b>Discord로 대구루에게 도착</b>하고,
+            대구루의 답글이 <code>threads.json</code>에 쌓이면 이 페이지에 모두에게 보입니다.
+            답을 기다리지 않아도 됩니다 — 이어서 쓰고 싶으면 언제든 다시 오세요.
+          </p>
+        </div>
+
+        <div class="zen-thread-list" id="zenTrees"></div>
+
+        <div class="zen-compose" id="zenCompose">
+          <div class="zen-target">
+            <span class="zen-target-mode" id="zenModeBadge">새 화두</span>
+            <span class="zen-target-text" id="zenTargetText"></span>
+          </div>
+          <div class="zen-opener-preview" id="zenOpenerPreview"></div>
+          <label class="zen-label" for="zenName">닉네임 (선택)</label>
+          <input id="zenName" class="zen-input" maxlength="30" placeholder="비우면 익명" autocomplete="off">
+          <label class="zen-label" for="zenInput">나의 답</label>
+          <textarea id="zenInput" class="zen-textarea" maxlength="800" rows="4"
+            placeholder="한 줄이면 충분합니다. 동의/반박/내 경험 무엇이든."></textarea>
+          <input id="zenTrap" class="zen-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="zen-buttons">
+            <button id="zenSend" class="zen-btn primary">Discord로 보내기</button>
+            <button id="zenNew" class="zen-btn" type="button">🔀 새 화두 받기</button>
+            <button id="zenCancel" class="zen-btn ghost" type="button" style="display:none">✕ 이어가기 취소</button>
+          </div>
+          <p class="zen-msg" id="zenMsg" role="status"></p>
+          <p class="zen-note">
+            보낸 글은 바로 아래에 먼저 표시됩니다(내 브라우저에만). 대구루 답글이
+            <code>threads.json</code>에 반영되면 모두에게 영구 표시됩니다.
+          </p>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Daegu Agent Crew · 영상 요약 상세 · <span id="genTime"></span></p>
+  </footer>
+
+<script>
+(function () {
+  'use strict';
+
+  // ============================================================
+  // 0. 설정
+  // ============================================================
+  var WH = 'https://discord.com/api/webhooks/1577629803870158852/8yHm26Ro3Yb6Or4_CxziK_lGpbQ4eVmwb-N7FP9X3jkrQNHcHlpVt49fEbM_JUvm8Hs0';
+  var PAGE = 'https://daegu-agent-crew.github.io/agent_builder_public/youtube-dashboard/view.html';
+  var SEND_GAP_MS = 20000;         // 연속 전송 최소 간격
+  var DAILY_CAP = 20;              // 하루 전송 상한(브라우저 기준)
+  var LOCAL_KEY = 'yd_zen_local_v1';
+  var SEND_KEY = 'yd_zen_send_v1';
+
+  var V = null;                    // 현재 영상 메타
+  var THREADS = {};                // slug -> [turn]
+  var TARGET = null;               // {parentId, mode, label}
+  var OPENER_IDX = 0;
+
+  // ============================================================
+  // 1. 아주 작은 마크다운 렌더러 (외부 라이브러리 없이)
+  // ============================================================
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function inline(raw) {
+    var stash = [];
+    var s = String(raw);
+    // 코드 스팬
+    s = s.replace(/`([^`]+)`/g, function (m, c) {
+      stash.push('<code>' + c + '</code>');
+      return '\u0000' + (stash.length - 1) + '\u0000';
+    });
+    // [텍스트](링크)
+    s = s.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, function (m, t, u) {
+      stash.push('<a href="' + u + '" target="_blank" rel="noopener">' + t + '</a>');
+      return '\u0000' + (stash.length - 1) + '\u0000';
+    });
+    // 굵게 / 기울임 / 취소선
+    s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    s = s.replace(/(^|[^*\w])\*([^*\n]+)\*(?!\*)/g, '$1<em>$2</em>');
+    s = s.replace(/~~([^~]+)~~/g, '<del>$1</del>');
+    // 맨 URL
+    s = s.replace(/(^|[\s(])(https?:\/\/[^\s<)\]]+)/g, function (m, pre, u) {
+      var trail = '';
+      var t = u.match(/[.,;:!?]+$/);
+      if (t) { trail = t[0]; u = u.slice(0, -trail.length); }
+      return pre + '<a href="' + u + '" target="_blank" rel="noopener">' + u + '</a>' + trail;
+    });
+    return s.replace(/\u0000(\d+)\u0000/g, function (m, i) { return stash[+i]; });
+  }
+
+  function isTableSep(line) {
+    return /^\s*\|?[\s:\-|]+\|[\s:\-|]*$/.test(line) && /-/.test(line);
+  }
+
+  function splitRow(line) {
+    var t = line.trim().replace(/^\|/, '').replace(/\|$/, '');
+    return t.split('|').map(function (c) { return c.trim(); });
+  }
+
+  function renderList(items, i, level) {
+    var tag = items[i].ordered ? 'ol' : 'ul';
+    var html = '<' + tag + '>';
+    while (i < items.length && items[i].level === level) {
+      var li = '<li>' + inline(items[i].text);
+      i++;
+      if (i < items.length && items[i].level > level) {
+        var r = renderList(items, i, items[i].level);
+        li += r.html;
+        i = r.next;
+      }
+      html += li + '</li>';
+    }
+    html += '</' + tag + '>';
+    return { html: html, next: i };
+  }
+
+  function mdToHtml(src) {
+    var lines = String(src).replace(/\r\n?/g, '\n').split('\n');
+    var out = [];
+    var i = 0;
+
+    while (i < lines.length) {
+      var line = lines[i];
+
+      // 코드 블록
+      if (/^\s*```/.test(line)) {
+        var lang = line.replace(/^\s*```/, '').trim();
+        var buf = [];
+        i++;
+        while (i < lines.length && !/^\s*```/.test(lines[i])) { buf.push(lines[i]); i++; }
+        i++; // 닫는 fence
+        out.push('<pre class="md-pre"><code' + (lang ? ' class="lang-' + esc(lang) + '"' : '') + '>'
+          + esc(buf.join('\n')) + '</code></pre>');
+        continue;
+      }
+
+      // 빈 줄
+      if (!line.trim()) { i++; continue; }
+
+      // 수평선
+      if (/^\s*([-*_])(\s*\1){2,}\s*$/.test(line)) { out.push('<hr>'); i++; continue; }
+
+      // 제목
+      var h = line.match(/^\s*(#{1,6})\s+(.*)$/);
+      if (h) {
+        var lv = h[1].length;
+        out.push('<h' + lv + '>' + inline(h[2].trim()) + '</h' + lv + '>');
+        i++;
+        continue;
+      }
+
+      // 표
+      if (/^\s*\|/.test(line) && i + 1 < lines.length && isTableSep(lines[i + 1])) {
+        var head = splitRow(line);
+        i += 2;
+        var rows = [];
+        while (i < lines.length && /^\s*\|/.test(lines[i])) { rows.push(splitRow(lines[i])); i++; }
+        var t = '<div class="md-table-wrap"><table class="md-table"><thead><tr>'
+          + head.map(function (c) { return '<th>' + inline(c) + '</th>'; }).join('')
+          + '</tr></thead><tbody>'
+          + rows.map(function (r) {
+            return '<tr>' + r.map(function (c) { return '<td>' + inline(c) + '</td>'; }).join('') + '</tr>';
+          }).join('')
+          + '</tbody></table></div>';
+        out.push(t);
+        continue;
+      }
+
+      // 인용
+      if (/^\s*>/.test(line)) {
+        var q = [];
+        while (i < lines.length && /^\s*>/.test(lines[i])) {
+          q.push(lines[i].replace(/^\s*>\s?/, ''));
+          i++;
+        }
+        out.push('<blockquote>' + mdToHtml(q.join('\n')) + '</blockquote>');
+        continue;
+      }
+
+      // 목록
+      if (/^\s*([-*+]|\d+[.)])\s+/.test(line)) {
+        var items = [];
+        while (i < lines.length && /^\s*([-*+]|\d+[.)])\s+/.test(lines[i])) {
+          var m = lines[i].match(/^(\s*)([-*+]|\d+[.)])\s+(.*)$/);
+          var indent = m[1].replace(/\t/g, '  ').length;
+          items.push({
+            level: Math.min(4, Math.floor(indent / 2)),
+            ordered: /\d/.test(m[2]),
+            text: m[3]
+          });
+          i++;
+        }
+        out.push(renderList(items, 0, 0).html);
+        continue;
+      }
+
+      // 문단
+      var para = [];
+      while (i < lines.length && lines[i].trim()
+        && !/^\s*(#{1,6})\s+/.test(lines[i])
+        && !/^\s*```/.test(lines[i])
+        && !/^\s*>/.test(lines[i])
+        && !/^\s*([-*+]|\d+[.)])\s+/.test(lines[i])
+        && !/^\s*\|/.test(lines[i])
+        && !/^\s*([-*_])(\s*\1){2,}\s*$/.test(lines[i])) {
+        para.push(lines[i].trim());
+        i++;
+      }
+      out.push('<p>' + inline(para.join('\n')).replace(/\n/g, '<br>') + '</p>');
+    }
+    return out.join('\n');
+  }
+
+  // 마크다운 기호만 걷어낸 평문(화두 생성용)
+  function plain(s) {
+    return String(s || '')
+      .replace(/`([^`]+)`/g, '$1')
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+      .replace(/\*\*([^*]+)\*\*/g, '$1')
+      .replace(/\*([^*]+)\*/g, '$1')
+      .replace(/^[>#\-\s]+/gm, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  // ============================================================
+  // 2. 첫 AI 화두 생성 (영상 핵심 메시지 기반)
+  // ============================================================
+  function briefCore(v) {
+    var c = plain(v.coreMessage) || plain(v.title);
+    if (c.length > 170) {
+      var cut = c.slice(0, 170);
+      var dot = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('다. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
+      c = dot > 60 ? cut.slice(0, dot + 1) : cut + '…';
+    }
+    return c.replace(/\.$/, '');
+  }
+
+  var OPENERS = [
+    function (v) {
+      return '이 영상의 핵심은 「' + briefCore(v) + '」입니다.\n'
+        + '지금 당신이 붙잡고 있는 문제에서 이 문장이 닿는 지점은 어디인가요? '
+        + '동의되는 부분 하나와, 걸리는 부분 하나를 적어 주세요.';
+    },
+    function (v) {
+      return '「' + briefCore(v) + '」 — 이 주장이 틀렸다고 가정해 봅시다.\n'
+        + '어떤 관찰이 눈에 보이면 당신은 생각을 바꾸겠습니까?';
+    },
+    function (v) {
+      return '「' + briefCore(v) + '」 — 이걸 이번 주에 한 가지 행동으로 옮긴다면 무엇을 하시겠습니까?\n'
+        + '지금은 하지 않을 이유가 있다면, 그 이유도 같이 적어 주세요.';
+    },
+    function (v) {
+      return '이 영상 「' + plain(v.title) + '」에서 가장 불편했던 문장은 무엇이었나요?\n'
+        + '그 불편함이 가리키는 것은 이 영상의 약점일까요, 아니면 당신의 오래된 가정일까요?';
+    }
+  ];
+
+  function openerFor(v, idx) {
+    var f = OPENERS[idx % OPENERS.length];
+    try { return f(v); } catch (e) { return OPENERS[0](v); }
+  }
+
+  // ============================================================
+  // 3. 데이터 로드
+  // ============================================================
+  function getParam(name) {
+    var m = new RegExp('[?&]' + name + '=([^&]*)').exec(location.search);
+    return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : null;
+  }
+
+  function jget(url) {
+    return fetch(url, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error(r.status + ' ' + url);
+      return r.json();
+    });
+  }
+
+  function loadLocal() {
+    try { return JSON.parse(localStorage.getItem(LOCAL_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function saveLocal(obj) {
+    try { localStorage.setItem(LOCAL_KEY, JSON.stringify(obj)); } catch (e) { /* 무시 */ }
+  }
+
+  function hashOf(t) {
+    var s = (t.parentId || '') + '|' + (t.author || '') + '|' + (t.content || '');
+    var h = 5381;
+    for (var i = 0; i < s.length; i++) { h = ((h << 5) + h + s.charCodeAt(i)) | 0; }
+    return 'h' + (h >>> 0).toString(36);
+  }
+
+  function mergeTurns(serverTurns, localTurns) {
+    var out = serverTurns.slice();
+    var seen = {};
+    out.forEach(function (t) { seen[t.id] = 1; seen[hashOf(t)] = 1; });
+    localTurns.forEach(function (t) {
+      if (!seen[t.id] && !seen[hashOf(t)]) { out.push(t); seen[t.id] = 1; }
+    });
+    return out;
+  }
+
+  // 본문에서 헤더·핵심메시지 박스와 중복되는 부분을 덜어낸다.
+  function prepareBody(md, v) {
+    var lines = String(md).replace(/\r\n?/g, '\n').split('\n');
+    if (v.coreMessage) {
+      var kept = [];
+      var skip = false;
+      for (var k = 0; k < lines.length; k++) {
+        var L = lines[k];
+        if (/^##\s+핵심\s*메시지\s*$/.test(L)) { skip = true; continue; }
+        if (skip) { if (/^##\s+/.test(L)) { skip = false; } else { continue; } }
+        kept.push(L);
+      }
+      lines = kept;
+    }
+    // 첫 h1은 페이지 제목과 중복 → 제거
+    for (var j = 0; j < lines.length; j++) {
+      if (/^#\s+/.test(lines[j])) { lines.splice(j, 1); break; }
+      if (/^##\s+/.test(lines[j])) { break; }
+    }
+    return lines.join('\n').replace(/\n{3,}/g, '\n\n');
+  }
+
+  // ============================================================
+  // 4. 스레드 트리 렌더링
+  // ============================================================
+  function turnTime(iso) {
+    if (!iso) return '';
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return String(iso).slice(0, 10);
+    var p = function (n) { return (n < 10 ? '0' : '') + n; };
+    return d.getFullYear() + '.' + p(d.getMonth() + 1) + '.' + p(d.getDate())
+      + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+
+  function roleLabel(t) {
+    if (t.role === 'ai') return t.author || '대구루';
+    return t.author || '익명';
+  }
+
+  function renderTurn(t, childrenOf, depth) {
+    var kids = childrenOf[t.id] || [];
+    var hasKids = kids.length > 0;
+    var isLocal = String(t.id).indexOf('local-') === 0;
+    var cls = 'zen-turn' + (t.role === 'ai' ? ' ai' : ' guest') + (isLocal ? ' pending' : '');
+
+    var openerLine = t.opener
+      ? '<div class="zen-turn-opener">🎋 화두 · ' + esc(String(t.opener).slice(0, 300)) + '</div>'
+      : '';
+
+    var actions = '<div class="zen-turn-actions">'
+      + '<button class="zen-link" data-act="reply" data-id="' + esc(t.id) + '" data-author="' + esc(roleLabel(t)) + '">'
+      + (hasKids ? '⑂ 여기서 분기하기' : '↩ 이어가기') + '</button>'
+      + (isLocal && t.pending ? '<span class="zen-pending">전송됨 · 대구루 대기</span>' : '')
+      + '</div>';
+
+    var html = '<div class="' + cls + '" data-depth="' + depth + '">'
+      + '<div class="zen-turn-head">'
+      + '<span class="zen-who">' + (t.role === 'ai' ? '🎋 ' : '') + esc(roleLabel(t)) + '</span>'
+      + (t.mode ? '<span class="zen-mode">' + esc(t.mode) + '</span>' : '')
+      + '<span class="zen-time">' + esc(turnTime(t.createdAt)) + '</span>'
+      + '</div>'
+      + openerLine
+      + '<div class="zen-turn-body">' + inline(esc(t.content)).replace(/\n/g, '<br>') + '</div>'
+      + actions
+      + '</div>';
+
+    if (hasKids) {
+      html += '<div class="zen-children">'
+        + kids.map(function (k) { return renderTurn(k, childrenOf, depth + 1); }).join('')
+        + '</div>';
+    }
+    return html;
+  }
+
+  function renderTrees() {
+    var slug = V.slug;
+    var turns = THREADS[slug] || [];
+    var box = document.getElementById('zenTrees');
+
+    if (!turns.length) {
+      // threads.json에 아직 스레드가 없다 → 생성 화두 1개를 미리 보여준다.
+      box.innerHTML = '<div class="zen-tree zen-tree-preview">'
+        + '<div class="zen-turn ai">'
+        + '<div class="zen-turn-head"><span class="zen-who">🎋 대구루</span>'
+        + '<span class="zen-mode">화두</span></div>'
+        + '<div class="zen-turn-body">' + inline(esc(openerFor(V, OPENER_IDX))).replace(/\n/g, '<br>') + '</div>'
+        + '</div>'
+        + '<p class="zen-empty-note">아직 이 영상에 달린 선문답이 없습니다. 아래에서 첫 답을 남기면 대화가 여기서 시작됩니다.</p>'
+        + '</div>';
+      return;
+    }
+
+    var byParent = {};
+    var roots = [];
+    turns.forEach(function (t) {
+      if (!t.parentId) roots.push(t);
+      else {
+        (byParent[t.parentId] = byParent[t.parentId] || []).push(t);
+      }
+    });
+    // 부모가 없는 고아 턴은 루트로 승격
+    turns.forEach(function (t) {
+      if (t.parentId && !turns.some(function (x) { return x.id === t.parentId; })) roots.push(t);
+    });
+
+    box.innerHTML = roots.map(function (r) {
+      return '<div class="zen-tree">' + renderTurn(r, byParent, 0) + '</div>';
+    }).join('');
+
+    box.querySelectorAll('button[data-act="reply"]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var id = b.getAttribute('data-id');
+        var author = b.getAttribute('data-author');
+        var kids = turns.filter(function (t) { return t.parentId === id; });
+        var mode = kids.length ? '분기' : '이어가기';
+        setTarget(id, mode, '「' + author + '」의 글에 ' + (mode === '분기' ? '새 갈래로' : '이어서') + ' 답합니다');
+        document.getElementById('zenInput').focus();
+      });
+    });
+  }
+
+  function setTarget(parentId, mode, label) {
+    TARGET = { parentId: parentId, mode: mode };
+    var badge = document.getElementById('zenModeBadge');
+    var txt = document.getElementById('zenTargetText');
+    badge.textContent = mode;
+    badge.className = 'zen-target-mode ' + (mode === '새 화두' ? 'new' : mode === '분기' ? 'branch' : 'cont');
+    var prev = document.getElementById('zenOpenerPreview');
+    if (parentId) {
+      txt.textContent = label;
+      document.getElementById('zenCancel').style.display = '';
+      prev.style.display = 'none';
+    } else {
+      txt.textContent = label || '새 화두에 답합니다';
+      document.getElementById('zenCancel').style.display = 'none';
+      prev.style.display = 'block';
+      prev.innerHTML = '<span class="opener-label">이번 화두</span><div class="opener-text">'
+        + inline(esc(openerFor(V, OPENER_IDX))).replace(/\n/g, '<br>') + '</div>';
+    }
+  }
+
+  // ============================================================
+  // 5. 전송
+  // ============================================================
+  function sendState() {
+    try { return JSON.parse(localStorage.getItem(SEND_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function saveSendState(s) {
+    try { localStorage.setItem(SEND_KEY, JSON.stringify(s)); } catch (e) { /* 무시 */ }
+  }
+
+  function buildMessage(author, content) {
+    var parentTurn = null;
+    if (TARGET.parentId) {
+      parentTurn = (THREADS[V.slug] || []).filter(function (t) { return t.id === TARGET.parentId; })[0] || null;
+    }
+    var lines = [
+      '[유튜브 선문답]',
+      'mode: ' + TARGET.mode,
+      'videoId: ' + V.slug,
+      'videoTitle: ' + V.title,
+      'videoUrl: ' + (V.videoUrl || ''),
+      'page: ' + PAGE + '?id=' + encodeURIComponent(V.slug),
+      'parentTurnId: ' + (TARGET.parentId || 'none'),
+      'parentAuthor: ' + (parentTurn ? roleLabel(parentTurn) : 'none'),
+      'parentExcerpt: ' + (parentTurn ? plain(parentTurn.content).slice(0, 90) : 'none')
+    ];
+    if (TARGET.mode === '새 화두') lines.push('opener: ' + plain(openerFor(V, OPENER_IDX)));
+    lines.push('author: ' + author);
+    lines.push('content: ' + content.slice(0, 1200));
+    lines.push('threadsFile: youtube-dashboard/threads.json');
+    return lines.join('\n');
+  }
+
+  function send() {
+    var msg = document.getElementById('zenMsg');
+    var nameEl = document.getElementById('zenName');
+    var bodyEl = document.getElementById('zenInput');
+    var content = bodyEl.value.trim();
+    var author = (nameEl.value.trim() || '익명').slice(0, 30);
+
+    if (document.getElementById('zenTrap').value) { return; }
+    if (!content) { msg.textContent = '답을 한 줄 적어 주세요.'; msg.className = 'zen-msg err'; bodyEl.focus(); return; }
+    if (content.length > 800) { content = content.slice(0, 800); }
+
+    var st = sendState();
+    if (st.last && Date.now() - st.last < SEND_GAP_MS) {
+      var wait = Math.ceil((SEND_GAP_MS - (Date.now() - st.last)) / 1000);
+      msg.textContent = '너무 빠릅니다. ' + wait + '초 뒤에 다시 보내 주세요.';
+      msg.className = 'zen-msg err';
+      return;
+    }
+    var today = new Date().toISOString().slice(0, 10);
+    if (st.day !== today) { st = { day: today, count: 0 }; }
+    if ((st.count || 0) >= DAILY_CAP) {
+      msg.textContent = '오늘 보낼 수 있는 횟수를 다 썼습니다. 내일 다시 만나요.';
+      msg.className = 'zen-msg err';
+      return;
+    }
+
+    var btn = document.getElementById('zenSend');
+    btn.disabled = true;
+    msg.className = 'zen-msg';
+    msg.textContent = '전송 중…';
+
+    var payload = { content: buildMessage(author, content), allowed_mentions: { parse: [] } };
+    var openerText = TARGET.mode === '새 화두' ? openerFor(V, OPENER_IDX) : null;
+    var localTurn = {
+      id: 'local-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7),
+      parentId: TARGET.parentId || null,
+      role: 'guest',
+      author: author,
+      mode: TARGET.mode,
+      content: content,
+      opener: openerText,
+      createdAt: new Date().toISOString(),
+      pending: true
+    };
+
+    fetch(WH + '?wait=true', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      // 성공 → 낙관적 표시
+      var loc = loadLocal();
+      loc[V.slug] = (loc[V.slug] || []).concat([localTurn]);
+      saveLocal(loc);
+      THREADS[V.slug] = mergeTurns(THREADS[V.slug] || [], loc[V.slug] || []);
+      st.last = Date.now();
+      st.count = (st.count || 0) + 1;
+      saveSendState(st);
+      bodyEl.value = '';
+      setTarget(null, '새 화두', '새 화두에 답합니다');
+      renderTrees();
+      msg.className = 'zen-msg ok';
+      msg.textContent = 'Discord로 전송됐습니다. 대구루가 답글을 달고 threads.json이 갱신되면 모두에게 보입니다.';
+    }).catch(function (e) {
+      msg.className = 'zen-msg err';
+      msg.textContent = '전송 실패 (' + e.message + '). 잠시 후 다시 시도해 주세요.';
+    }).then(function () {
+      btn.disabled = false;
+    });
+  }
+
+  // ============================================================
+  // 6. 부트
+  // ============================================================
+  function fail(e) {
+    document.getElementById('loading').style.display = 'none';
+    var el = document.getElementById('error');
+    el.style.display = 'block';
+    el.textContent = '불러오지 못했습니다: ' + (e && e.message ? e.message : e);
+  }
+
+  function boot() {
+    var slug = getParam('id');
+    if (!slug) {
+      document.getElementById('loading').style.display = 'none';
+      document.getElementById('error').style.display = 'block';
+      document.getElementById('error').innerHTML =
+        '분석 id가 없습니다. <a href="index.html">영상 목록</a>에서 골라 주세요.';
+      return;
+    }
+
+    Promise.all([
+      jget('data.json'),
+      jget('threads.json').catch(function () { return { threads: {} }; })
+    ]).then(function (res) {
+      var data = res[0], th = res[1] || {};
+      V = (data.videos || []).filter(function (v) { return v.slug === slug || v.filename === slug; })[0];
+      if (!V) throw new Error('해당 id의 분석을 찾을 수 없습니다: ' + slug);
+
+      var serverThreads = (th.threads && th.threads[slug]) || [];
+      var loc = loadLocal()[slug] || [];
+      THREADS[slug] = mergeTurns(serverThreads, loc);
+
+      document.title = V.title + ' — 영상 분석';
+      document.getElementById('metaType').textContent = V.type || '분석';
+      document.getElementById('metaDate').textContent = V.date || '';
+      document.getElementById('articleTitle').textContent = V.title;
+
+      var info = [];
+      if (V.channel) info.push('<span class="video-channel">📡 ' + esc(V.channel) + '</span>');
+      if (V.speaker) info.push('<span class="video-speaker">👤 ' + esc(V.speaker) + '</span>');
+      document.getElementById('metaInfo').innerHTML = info.join('');
+
+      if (V.thumbnail) {
+        document.getElementById('thumb').src = V.thumbnail;
+        document.getElementById('thumb').alt = V.title;
+      } else {
+        document.getElementById('thumbLink').style.display = 'none';
+      }
+      if (V.videoUrl) {
+        document.getElementById('thumbLink').href = V.videoUrl;
+        document.getElementById('videoLink').href = V.videoUrl;
+      } else {
+        document.getElementById('thumbLink').style.display = 'none';
+        document.getElementById('videoLink').style.display = 'none';
+      }
+
+      var core = document.getElementById('coreBox');
+      if (V.coreMessage) {
+        core.innerHTML = '<span class="core-label">핵심 메시지</span>'
+          + '<div class="core-text">' + mdToHtml(V.coreMessage) + '</div>';
+      } else { core.style.display = 'none'; }
+
+      document.getElementById('genTime').textContent = '생성 ' + (data.meta && data.meta.generatedAt || '');
+
+      return fetch('articles/' + V.slug + '.md', { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.text() : null; })
+        .catch(function () { return null; })
+        .then(function (md) {
+          var bodyEl = document.getElementById('articleBody');
+          if (md) {
+            bodyEl.innerHTML = mdToHtml(prepareBody(md, V));
+          } else {
+            // 본문 공개 사본이 아직 없어도 페이지·선문답은 그대로 쓸 수 있게 한다.
+            bodyEl.innerHTML = '<div class="md-missing">이 편의 본문 공개 사본'
+              + '(<code>articles/' + esc(V.slug) + '.md</code>)이 아직 없습니다. '
+              + '위의 핵심 메시지와 아래 선문답은 그대로 쓸 수 있습니다.</div>';
+          }
+          if (th.updatedAt) {
+            document.getElementById('zenTrees').setAttribute('data-updated', th.updatedAt);
+          }
+          document.getElementById('loading').style.display = 'none';
+          document.getElementById('content').style.display = 'block';
+          renderTrees();
+          if (!TARGET) setTarget(null, '새 화두', '아래 화두에 첫 답을 남깁니다');
+        });
+    }).catch(fail);
+  }
+
+  // 이벤트
+  document.addEventListener('DOMContentLoaded', function () {
+    boot();
+
+    document.getElementById('zenSend').addEventListener('click', send);
+    document.getElementById('zenNew').addEventListener('click', function () {
+      OPENER_IDX = (OPENER_IDX + 1) % OPENERS.length;
+      setTarget(null, '새 화두', '새 화두에 답합니다');
+      var msg = document.getElementById('zenMsg');
+      msg.className = 'zen-msg';
+      msg.textContent = '새 화두로 바꿨습니다. 아래 화두에 답해 주세요.';
+      document.getElementById('zenInput').focus();
+    });
+    document.getElementById('zenCancel').addEventListener('click', function () {
+      setTarget(null, '새 화두', '아래 화두에 첫 답을 남깁니다');
+    });
+    document.getElementById('zenInput').addEventListener('keydown', function (e) {
+      if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') send();
+    });
+
+    var btn = document.getElementById('menuToggle');
+    var nav = document.getElementById('mainNav');
+    if (btn && nav) {
+      btn.addEventListener('click', function () {
+        nav.classList.toggle('open');
+        btn.textContent = nav.classList.contains('open') ? '✕' : '☰';
+      });
+    }
+  });
+})();
+</script>
+</body>
+</html>
