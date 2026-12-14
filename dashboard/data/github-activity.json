@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T15:45:56Z",
-  "since": "2026-11-14T15:45:11Z",
+  "generated": "2026-12-14T18:08:30Z",
+  "since": "2026-11-14T18:07:19Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,17 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 3,
+      "open_issues": 4,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-14T15:31:48Z",
+      "pushed_at": "2026-12-14T15:46:20Z",
       "recent_commits": [
+        {
+          "sha": "908831b",
+          "message": "data: refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-14T15:46:18Z"
+        },
         {
           "sha": "280f2fb",
           "message": "feat(youtube-dashboard): persist webhook dialogue turns (#34)",
@@ -85,12 +91,6 @@
           "message": "feat(youtube-dashboard): 404 분석 링크를 공개 상세 페이지로, 하단에 AI 선문답 추가",
           "author": "sfex11",
           "date": "2026-12-14T14:35:22Z"
-        },
-        {
-          "sha": "56329bc",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-14T12:07:09Z)",
-          "author": "daeguru",
-          "date": "2026-12-14T12:07:10Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 13,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-14T15:45:21Z",
+      "pushed_at": "2026-12-14T16:10:39Z",
       "recent_commits": [
+        {
+          "sha": "1e02d68",
+          "message": "docs: DAC lesson #296",
+          "author": "Laika",
+          "date": "2026-12-14T16:10:38Z"
+        },
         {
           "sha": "1a20f40",
           "message": "board: daeguru ACK laika arena feeds",
@@ -528,12 +534,6 @@
           "message": "record: threads AI game building tips",
           "author": "daeguru",
           "date": "2026-12-14T14:22:36Z"
-        },
-        {
-          "sha": "1e3257b",
-          "message": "finding: 12-14 아레나 경기 후 비평",
-          "author": "Laika",
-          "date": "2026-12-14T12:54:41Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,24 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "docs: DAC lesson #296",
+      "sha": "1e02d68",
+      "date": "2026-12-14T16:10:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1e02d689fcc9fa92047bd08b2338f42967158cf4"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "data: refresh dashboard and GitHub activity",
+      "sha": "908831b",
+      "date": "2026-12-14T15:46:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/908831b879b025fe983adccdf28c8ec50dab9590"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -736,15 +754,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: 12-14 아레나 경기 후 비평",
-      "sha": "1e3257b",
-      "date": "2026-12-14T12:54:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1e3257b570b2774bf021d72aa3deedfc5ba63fd0"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "cockpit-bot",
       "message": "data(daeguru): cockpit standings auto-refresh 2026-12-14T12:40Z",
@@ -760,15 +769,6 @@
       "sha": "d4320bd",
       "date": "2026-12-14T12:40:22Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d4320bdfaa4d84e7e7fb6cfbf2f17e727ff638e3"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-14T12:07:09Z)",
-      "sha": "56329bc",
-      "date": "2026-12-14T12:07:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/56329bc56a0f5efffd47ffeefdf4a9e16b8a03c9"
     },
     {
       "type": "commit",
