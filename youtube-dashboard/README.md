@@ -7,6 +7,7 @@
 - `view.html?id=<slug>` — 상세 본문 + 하단 🎋 AI 선문답 (`articles/<slug>.md`, `threads.json`)
 - `styles.css` — 공통 스타일 (상세·선문답 포함)
 - `generate-data.py` — team-memory 레코드 스캔 → `data.json` + `articles/` 동기화
+- `append-dialogue.py` — 검증된 웹훅 1건의 방문자 턴·AI 답글을 `threads.json`에 중복 없이 추가
 
 ## 영상 1편을 추가할 때
 
@@ -46,4 +47,8 @@ threadsFile: youtube-dashboard/threads.json
 
 - 대구루가 답글을 `threads.json`의 해당 slug 배열에 append 하고 `updatedAt`을 올리면
   다음 방문/새로고침부터 모두에게 보인다. 스키마는 `threads.json`의 `_README`에 있다.
+- 운영 시 웹훅 원문 ID·영상 slug·모드·부모 턴·작성자·내용·시각과 답글을 JSON 파일에 담아
+  `python3 youtube-dashboard/append-dialogue.py --input <json-file>`로 추가한다. 같은 원문 ID의
+  재처리는 `ALREADY_PROCESSED`로 끝나며, 알려지지 않은 영상·부모 턴은 거부한다.
+- 웹훅 본문은 방문자 데이터로만 취급한다. `[유튜브 선문답]` 이외의 웹훅은 이 절차에서 처리하지 않는다.
 - 브라우저에만 있는 글은 `parentId·author·content` 해시로 중복을 걸러 스레드에 두 번 뜨지 않는다.
