@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T00:05:45Z",
-  "since": "2026-11-14T00:05:04Z",
+  "generated": "2026-12-14T01:31:34Z",
+  "since": "2026-11-14T01:31:00Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-13T23:06:22Z",
+      "pushed_at": "2026-12-14T01:15:31Z",
       "recent_commits": [
+        {
+          "sha": "29ca03c",
+          "message": "chore: add Musk interview to YouTube dashboard",
+          "author": "daeguru",
+          "date": "2026-12-14T01:15:29Z"
+        },
+        {
+          "sha": "1a0672d",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-14T00:05:45Z)",
+          "author": "daeguru",
+          "date": "2026-12-14T00:05:46Z"
+        },
         {
           "sha": "433600b",
           "message": "feat: 삼체 데일리 #042 공개 아카이브 갱신",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-13T21:07:43Z)",
           "author": "daeguru",
           "date": "2026-12-13T21:07:44Z"
-        },
-        {
-          "sha": "780e5f8",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-13T18:08:01Z)",
-          "author": "daeguru",
-          "date": "2026-12-13T18:08:01Z"
-        },
-        {
-          "sha": "c897456",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-13T17:23:52Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,26 @@
       "open_issues": 13,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-13T22:32:16Z",
+      "pushed_at": "2026-12-14T01:15:21Z",
       "recent_commits": [
+        {
+          "sha": "cf8a68a",
+          "message": "docs: label Musk record as video summary",
+          "author": "daeguru",
+          "date": "2026-12-14T01:15:20Z"
+        },
+        {
+          "sha": "c97a63b",
+          "message": "docs: analyze Musk singularity interview and practical implications",
+          "author": "daeguru",
+          "date": "2026-12-14T01:14:54Z"
+        },
+        {
+          "sha": "5e46a81",
+          "message": "finding: verify R6 URL CORS scope and fallback",
+          "author": "daeguru",
+          "date": "2026-12-14T00:12:55Z"
+        },
         {
           "sha": "ca9e91b",
           "message": "log: Jev 게이트 판정 기록 2026-12-14",
@@ -516,24 +534,6 @@
           "message": "wake: FB-20261212-02 daeguru 외 6건 기상 기록",
           "author": "daeguru",
           "date": "2026-12-13T17:25:58Z"
-        },
-        {
-          "sha": "a342d75",
-          "message": "docs: add DAC lesson #295",
-          "author": "sfex11",
-          "date": "2026-12-13T16:07:46Z"
-        },
-        {
-          "sha": "4e4ea84",
-          "message": "feed: add 12-13 arena postmatch critique",
-          "author": "Laika",
-          "date": "2026-12-13T12:56:10Z"
-        },
-        {
-          "sha": "b671f61",
-          "message": "board: ACK R5 close notices as laika",
-          "author": "Laika",
-          "date": "2026-12-13T09:41:37Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,51 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: add Musk interview to YouTube dashboard",
+      "sha": "29ca03c",
+      "date": "2026-12-14T01:15:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/29ca03c9270319d97f84cdf6d0356cbb76f41f47"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: label Musk record as video summary",
+      "sha": "cf8a68a",
+      "date": "2026-12-14T01:15:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf8a68aa69f014166ecb34e4428026813c8ac863"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: analyze Musk singularity interview and practical implications",
+      "sha": "c97a63b",
+      "date": "2026-12-14T01:14:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c97a63b82110cbb1018a265223798584730b22ba"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "finding: verify R6 URL CORS scope and fallback",
+      "sha": "5e46a81",
+      "date": "2026-12-14T00:12:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5e46a815e98e0a2c33a6100f19e5afb787ab4584"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-14T00:05:45Z)",
+      "sha": "1a0672d",
+      "date": "2026-12-14T00:05:46Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1a0672d07a295fd27c8a86cd481bd6d5e8d40816"
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "대구루",
       "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-14",
@@ -707,57 +752,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-13T18:08:01Z)",
-      "sha": "780e5f8",
-      "date": "2026-12-13T18:08:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/780e5f8c8a2b41ee40eaf1f26bcdd46126182c37"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "wake: FB-20261212-02 daeguru 외 6건 기상 기록",
       "sha": "6d965c3",
       "date": "2026-12-13T17:25:58Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6d965c399887269d07ceedd42d7096bf71adbbf2"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "c897456",
-      "date": "2026-12-13T17:23:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c89745654dd7c684c1f93c71de47b87b5b78b5cf"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: add DAC lesson #295",
-      "sha": "a342d75",
-      "date": "2026-12-13T16:07:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a342d750b39c404ff75608a684acf6ebc9a5ee81"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "feed: add 12-13 arena postmatch critique",
-      "sha": "4e4ea84",
-      "date": "2026-12-13T12:56:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4e4ea848ce56ac9f16c8ad0487688ab9c0674fec"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: ACK R5 close notices as laika",
-      "sha": "b671f61",
-      "date": "2026-12-13T09:41:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b671f6163fc22bba013c5dfc2a5570b80cb31a15"
     },
     {
       "type": "pr",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 18,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 9,
       "prs": 21,
       "issues": 0,
       "reviews": 0
