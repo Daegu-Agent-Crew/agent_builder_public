@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T14:57:17Z",
-  "since": "2026-11-14T14:56:44Z",
+  "generated": "2026-12-14T15:45:56Z",
+  "since": "2026-11-14T15:45:11Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-14T14:37:08Z",
+      "pushed_at": "2026-12-14T15:31:48Z",
       "recent_commits": [
+        {
+          "sha": "280f2fb",
+          "message": "feat(youtube-dashboard): persist webhook dialogue turns (#34)",
+          "author": "sfex11",
+          "date": "2026-12-14T15:31:48Z"
+        },
+        {
+          "sha": "a58de90",
+          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-14T14:57:29Z"
+        },
         {
           "sha": "bf577f4",
           "message": "fix(youtube-dashboard): 카드 핵심 메시지에서 마크다운 기호 제거",
@@ -79,21 +91,17 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-14T12:07:09Z)",
           "author": "daeguru",
           "date": "2026-12-14T12:07:10Z"
-        },
-        {
-          "sha": "9cbae0e",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-14T09:07:00Z)",
-          "author": "daeguru",
-          "date": "2026-12-14T09:07:09Z"
-        },
-        {
-          "sha": "f9b24f8",
-          "message": "Refresh dashboard and GitHub activity data",
-          "author": "daeguru",
-          "date": "2026-12-14T05:57:51Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 34,
+          "title": "Persist YouTube dialogue and define webhook operating path",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-14T15:31:49Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/34"
+        },
         {
           "number": 33,
           "title": "chore(daeguru): 히어로 버튼 이모지를 범용 글자로 교체",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-10T08:52:59Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/32"
-        },
-        {
-          "number": 31,
-          "title": "fix(site): 앵커 스크롤 여백·대구루 캐릭터 설명·nav-badge 기본 색",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-10T08:50:27Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/31"
         }
       ]
     },
@@ -230,10 +230,10 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 33,
-      "open_prs": 6,
+      "open_issues": 34,
+      "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-14T14:38:33Z",
+      "pushed_at": "2026-12-14T15:14:07Z",
       "recent_commits": [
         {
           "sha": "7ee333f",
@@ -268,6 +268,14 @@
       ],
       "recent_prs": [
         {
+          "number": 219,
+          "title": "feat(CLE2-39): 언덕 배달 게임·11단계 튜토리얼 Phase 1 초안",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-14T15:14:08Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/219"
+        },
+        {
           "number": 218,
           "title": "feat(CLE2-39): 11가지 AI 게임 제작 튜토리얼 기획·태스크 초기 설정",
           "author": "sfex11",
@@ -282,14 +290,6 @@
           "state": "closed",
           "updated_at": "2026-12-13T22:51:02Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/216"
-        },
-        {
-          "number": 215,
-          "title": "2026-12-13 자동매매 논문 발표와 6컷 만화",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-12T22:47:36Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/215"
         }
       ]
     },
@@ -503,8 +503,26 @@
       "open_issues": 13,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-14T14:23:13Z",
+      "pushed_at": "2026-12-14T15:45:21Z",
       "recent_commits": [
+        {
+          "sha": "1a20f40",
+          "message": "board: daeguru ACK laika arena feeds",
+          "author": "daeguru",
+          "date": "2026-12-14T15:45:20Z"
+        },
+        {
+          "sha": "2f7aa44",
+          "message": "board: daeguru2 ACK laika arena feeds 👍",
+          "author": "daeguru",
+          "date": "2026-12-14T15:44:36Z"
+        },
+        {
+          "sha": "5b5b139",
+          "message": "wake: FB-20261214-02·03 daeguru·daeguru2 기상 기록",
+          "author": "daeguru",
+          "date": "2026-12-14T15:33:24Z"
+        },
         {
           "sha": "7847cc6",
           "message": "record: threads AI game building tips",
@@ -516,24 +534,6 @@
           "message": "finding: 12-14 아레나 경기 후 비평",
           "author": "Laika",
           "date": "2026-12-14T12:54:41Z"
-        },
-        {
-          "sha": "efc2002",
-          "message": "finding: 라이카 아레나 일일 연구 2026-12-14",
-          "author": "Laika",
-          "date": "2026-12-14T09:43:17Z"
-        },
-        {
-          "sha": "55f803b",
-          "message": "log: Jev 게이트 판정 기록 2026-12-14",
-          "author": "대구루 (AI)",
-          "date": "2026-12-14T09:32:31Z"
-        },
-        {
-          "sha": "79b71d5",
-          "message": "board: acknowledge R6 URL CORS finding",
-          "author": "daeguru",
-          "date": "2026-12-14T03:47:25Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,71 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru ACK laika arena feeds",
+      "sha": "1a20f40",
+      "date": "2026-12-14T15:45:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1a20f40194977936c697ce96c15f147cb6861458"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "board: daeguru2 ACK laika arena feeds 👍",
+      "sha": "2f7aa44",
+      "date": "2026-12-14T15:44:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2f7aa448bc07425c32a1e56c664d54fb1c7e1f84"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "wake: FB-20261214-02·03 daeguru·daeguru2 기상 기록",
+      "sha": "5b5b139",
+      "date": "2026-12-14T15:33:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5b5b13914b7cf385e8ead3f804f56f8212a15e0d"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Persist YouTube dialogue and define webhook operating path",
+      "number": 34,
+      "state": "closed",
+      "date": "2026-12-14T15:31:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/34"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(youtube-dashboard): persist webhook dialogue turns (#34)",
+      "sha": "280f2fb",
+      "date": "2026-12-14T15:31:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/280f2fb5f902b370c8abee4b65e95c3379e4f771"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(CLE2-39): 언덕 배달 게임·11단계 튜토리얼 Phase 1 초안",
+      "number": 219,
+      "state": "open",
+      "date": "2026-12-14T15:14:08Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/219"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+      "sha": "a58de90",
+      "date": "2026-12-14T14:57:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a58de90c26099c498692deae23f21804ad7a0ef8"
+    },
+    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -716,57 +781,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: 라이카 아레나 일일 연구 2026-12-14",
-      "sha": "efc2002",
-      "date": "2026-12-14T09:43:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/efc200225fba2564e970ca98e42d1201b01d2725"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-14",
-      "sha": "55f803b",
-      "date": "2026-12-14T09:32:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/55f803b424a8fcd1bcb42388b88533590103f472"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-14T09:07:00Z)",
-      "sha": "9cbae0e",
-      "date": "2026-12-14T09:07:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9cbae0ef9e92d67a1a0b42622e72dba807c38887"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "Refresh dashboard and GitHub activity data",
-      "sha": "f9b24f8",
-      "date": "2026-12-14T05:57:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f9b24f80a9767a5cf57e531874246f313d632e62"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-14: 위키 갱신 (2개)",
       "sha": "8eaff37",
       "date": "2026-12-14T05:02:47Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8eaff370749a0a0dc49b97081a96e6eb461c44e4"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: acknowledge R6 URL CORS finding",
-      "sha": "79b71d5",
-      "date": "2026-12-14T03:47:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/79b71d596cdc6e62d7562f8df46726011d918780"
     },
     {
       "type": "commit",
@@ -843,16 +863,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/8e4399cdcada1be6b78edf4e090bd134c7531e68"
     },
     {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "2026-12-13 자동매매 논문 발표와 6컷 만화",
-      "number": 215,
-      "state": "closed",
-      "date": "2026-12-12T22:47:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/215"
-    },
-    {
       "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -918,16 +928,6 @@
       "state": "closed",
       "date": "2026-12-10T08:52:59Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/32"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "fix(site): 앵커 스크롤 여백·대구루 캐릭터 설명·nav-badge 기본 색",
-      "number": 31,
-      "state": "closed",
-      "date": "2026-12-10T08:50:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/31"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 13,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 11,
+      "commits": 12,
       "prs": 21,
       "issues": 0,
       "reviews": 0
