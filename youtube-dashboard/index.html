@@ -121,6 +121,15 @@
     document.getElementById('monthChart').innerHTML = html;
   }
 
+  function plainText(s) {
+    return String(s || '')
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+      .replace(/\*\*([^*]+)\*\*/g, '$1')
+      .replace(/\*([^*]+)\*/g, '$1')
+      .replace(/`([^`]+)`/g, '$1')
+      .trim();
+  }
+
   function renderVideos(typeFilter) {
     let videos = DATA.videos;
     if (typeFilter !== 'all') {
@@ -133,8 +142,9 @@
         : `<div class="video-thumb-placeholder">🎬</div>`;
       const channel = v.channel ? `<span class="video-channel">${v.channel}</span>` : '';
       const speaker = v.speaker ? `<span class="video-speaker">👤 ${v.speaker}</span>` : '';
-      const coreMsg = v.coreMessage
-        ? `<p class="video-core">${v.coreMessage.substring(0, 150)}${v.coreMessage.length > 150 ? '…' : ''}</p>`
+      const coreText = plainText(v.coreMessage);
+      const coreMsg = coreText
+        ? `<p class="video-core">${coreText.substring(0, 150)}${coreText.length > 150 ? '…' : ''}</p>`
         : '';
       const sections = v.sections && v.sections.length
         ? `<div class="video-sections">${v.sections.slice(0, 4).map(s => `<span class="section-tag">${s}</span>`).join('')}</div>`
