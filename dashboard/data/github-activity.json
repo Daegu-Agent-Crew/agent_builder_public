@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T03:48:57Z",
-  "since": "2026-11-15T03:48:26Z",
+  "generated": "2026-12-15T06:06:25Z",
+  "since": "2026-11-15T06:05:44Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 4,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-15T03:06:48Z",
+      "pushed_at": "2026-12-15T03:49:51Z",
       "recent_commits": [
+        {
+          "sha": "6ebf5a5",
+          "message": "chore(dashboard): refresh wiki and GitHub activity data",
+          "author": "daeguru",
+          "date": "2026-12-15T03:49:49Z"
+        },
         {
           "sha": "48adc11",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-15T03:06:45Z)",
@@ -85,12 +91,6 @@
           "message": "feat: publish three-body daily 043",
           "author": "daeguru",
           "date": "2026-12-14T23:09:21Z"
-        },
-        {
-          "sha": "35e6481",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-14T21:46:44Z"
         }
       ],
       "recent_prs": [
@@ -500,66 +500,66 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 7,
+      "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-15T03:35:10Z",
+      "pushed_at": "2026-12-15T04:41:07Z",
       "recent_commits": [
         {
-          "sha": "cf935ee",
-          "message": "Merge pull request #49 from Daegu-Agent-Crew/fix/scan-log-blocking-gate",
+          "sha": "904243f",
+          "message": "Merge pull request #52 from Daegu-Agent-Crew/feat/agent-behavior-layers-ttl",
           "author": "sfex11",
-          "date": "2026-12-15T03:35:08Z"
+          "date": "2026-12-15T04:41:05Z"
         },
         {
-          "sha": "dd155fa",
-          "message": "log: Jev 게이트 판정 기록 2026-12-15",
-          "author": "대구루 (AI)",
-          "date": "2026-12-15T03:34:02Z"
+          "sha": "ef7639b",
+          "message": "record: threads AI OS commerce and distribution",
+          "author": "daeguru",
+          "date": "2026-12-15T04:38:38Z"
         },
         {
-          "sha": "c32ff43",
-          "message": "wake: FB-20261215-02 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-15T03:34:02Z"
-        },
-        {
-          "sha": "1b8ede0",
-          "message": "wake: FB-20261215-01 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-15T03:34:02Z"
-        },
-        {
-          "sha": "4f6dbc6",
-          "message": "fix: scan-log 비JSON 줄을 경고에서 차단 게이트로 복원",
+          "sha": "7973402",
+          "message": "feat(policy): 6계층 행동 구조·전술 TTL 공유 락과 verify 차단 게이트",
           "author": "sfex11",
-          "date": "2026-12-15T03:33:32Z"
+          "date": "2026-12-15T04:37:52Z"
+        },
+        {
+          "sha": "6907dff",
+          "message": "Merge pull request #51 from Daegu-Agent-Crew/docs/board-lifecycle-evidence",
+          "author": "sfex11",
+          "date": "2026-12-15T04:19:14Z"
+        },
+        {
+          "sha": "6f40690",
+          "message": "docs(record): 게시판 생명주기 기록에 PR #50·merge b6a13c2·lesson #298 근거 추가",
+          "author": "sfex11",
+          "date": "2026-12-15T04:16:54Z"
         }
       ],
       "recent_prs": [
         {
-          "number": 49,
-          "title": "fix: scan-log 비JSON 줄을 경고에서 차단 게이트로 복원",
+          "number": 52,
+          "title": "feat(policy): 6계층 행동 구조·전술 TTL 공유 락과 verify 차단 게이트",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2026-12-15T03:35:10Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/49"
+          "updated_at": "2026-12-15T04:41:07Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/52"
         },
         {
-          "number": 48,
-          "title": "fix: use POSIX sed for board ID allocation on Termux",
+          "number": 51,
+          "title": "docs(record): 게시판 생명주기 기록에 PR #50·CI 근거 추가",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2026-12-15T03:30:28Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/48"
+          "updated_at": "2026-12-15T04:19:15Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/51"
         },
         {
-          "number": 47,
-          "title": "docs: 에이전트 5대 덕목·1:1 자문 지침 등록 (agent-virtues.md)",
+          "number": 50,
+          "title": "fix(board): 라이카 이슈 6건(#25 #26 #27 #29 #30 #31) — 생명주기 v3·관측/회차 명령·기상 실패 원장·외부 손님 감지",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2026-12-15T02:36:30Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/47"
+          "updated_at": "2026-12-15T04:14:43Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/50"
         }
       ]
     },
@@ -636,66 +636,85 @@
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
-      "message": "fix: scan-log 비JSON 줄을 경고에서 차단 게이트로 복원",
-      "number": 49,
+      "message": "feat(policy): 6계층 행동 구조·전술 TTL 공유 락과 verify 차단 게이트",
+      "number": 52,
       "state": "closed",
-      "date": "2026-12-15T03:35:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/49"
+      "date": "2026-12-15T04:41:07Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/52"
     },
     {
       "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
-      "message": "Merge pull request #49 from Daegu-Agent-Crew/fix/scan-log-blocking-gate",
-      "sha": "cf935ee",
-      "date": "2026-12-15T03:35:08Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf935eee9b3db571c72dcbc869420efcee5e8f48"
+      "message": "Merge pull request #52 from Daegu-Agent-Crew/feat/agent-behavior-layers-ttl",
+      "sha": "904243f",
+      "date": "2026-12-15T04:41:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/904243fa70fcfc2677c06311566184c0fa74b8bb"
     },
     {
       "type": "commit",
       "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261215-01 daeguru2 기상 기록",
-      "sha": "1b8ede0",
-      "date": "2026-12-15T03:34:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1b8ede0135f43396402b543b6f58ff028a93dbbf"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261215-02 daeguru2 기상 기록",
-      "sha": "c32ff43",
-      "date": "2026-12-15T03:34:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c32ff43f73f5059edc3107a3c7684436156ac799"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-15",
-      "sha": "dd155fa",
-      "date": "2026-12-15T03:34:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dd155fadecc82278c8d42552f5f27399a2123a6a"
+      "author": "daeguru",
+      "message": "record: threads AI OS commerce and distribution",
+      "sha": "ef7639b",
+      "date": "2026-12-15T04:38:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ef7639b0cfab522af88932c64d154d5d0c2738c9"
     },
     {
       "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
-      "message": "fix: scan-log 비JSON 줄을 경고에서 차단 게이트로 복원",
-      "sha": "4f6dbc6",
-      "date": "2026-12-15T03:33:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4f6dbc600021970a6febce848af96dd43864430d"
+      "message": "feat(policy): 6계층 행동 구조·전술 TTL 공유 락과 verify 차단 게이트",
+      "sha": "7973402",
+      "date": "2026-12-15T04:37:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/797340224508440f5abb0b2f1478a7097c7408c0"
     },
     {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
-      "message": "fix: use POSIX sed for board ID allocation on Termux",
-      "number": 48,
+      "message": "docs(record): 게시판 생명주기 기록에 PR #50·CI 근거 추가",
+      "number": 51,
       "state": "closed",
-      "date": "2026-12-15T03:30:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/48"
+      "date": "2026-12-15T04:19:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/51"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "Merge pull request #51 from Daegu-Agent-Crew/docs/board-lifecycle-evidence",
+      "sha": "6907dff",
+      "date": "2026-12-15T04:19:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6907dff7b13379ec450b391a954fb415fd14178b"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(record): 게시판 생명주기 기록에 PR #50·merge b6a13c2·lesson #298 근거 추가",
+      "sha": "6f40690",
+      "date": "2026-12-15T04:16:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6f40690805e471913e4c50d65446008cca490620"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "fix(board): 라이카 이슈 6건(#25 #26 #27 #29 #30 #31) — 생명주기 v3·관측/회차 명령·기상 실패 원장·외부 손님 감지",
+      "number": 50,
+      "state": "closed",
+      "date": "2026-12-15T04:14:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/50"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki and GitHub activity data",
+      "sha": "6ebf5a5",
+      "date": "2026-12-15T03:49:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6ebf5a58a80fbf0ae2dfbce0575c4f668fb44926"
     },
     {
       "type": "commit",
@@ -705,16 +724,6 @@
       "sha": "48adc11",
       "date": "2026-12-15T03:06:45Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/48adc11acba2538d87cb55cd795745fa4f75bf90"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: 에이전트 5대 덕목·1:1 자문 지침 등록 (agent-virtues.md)",
-      "number": 47,
-      "state": "closed",
-      "date": "2026-12-15T02:36:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/47"
     },
     {
       "type": "commit",
@@ -770,15 +779,6 @@
       "sha": "9862a4c",
       "date": "2026-12-14T22:46:59Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9862a4ccf9363b24d72077854998e3081f9a8a1b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "35e6481",
-      "date": "2026-12-14T21:46:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/35e6481684d64c8158ea8e5bc89ec84be1528dc0"
     },
     {
       "type": "pr",
@@ -1105,16 +1105,16 @@
   ],
   "member_stats": [
     {
-      "login": "daeguru",
-      "commits": 13,
-      "prs": 0,
+      "login": "sfex11",
+      "commits": 14,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "sfex11",
-      "commits": 12,
-      "prs": 21,
+      "login": "daeguru",
+      "commits": 14,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
