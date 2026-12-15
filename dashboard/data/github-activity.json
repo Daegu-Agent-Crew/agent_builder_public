@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T15:06:40Z",
-  "since": "2026-11-15T15:05:47Z",
+  "generated": "2026-12-15T15:48:53Z",
+  "since": "2026-11-15T15:48:12Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 4,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-15T12:49:12Z",
+      "pushed_at": "2026-12-15T15:06:45Z",
       "recent_commits": [
+        {
+          "sha": "8c35965",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-15T15:06:40Z)",
+          "author": "daeguru",
+          "date": "2026-12-15T15:06:40Z"
+        },
         {
           "sha": "e709b09",
           "message": "chore(dashboard): refresh GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-15T09:08:13Z)",
           "author": "daeguru",
           "date": "2026-12-15T09:08:14Z"
-        },
-        {
-          "sha": "0fbebb1",
-          "message": "data: refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-15T06:49:58Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-15T13:10:44Z",
+      "pushed_at": "2026-12-15T15:35:11Z",
       "recent_commits": [
+        {
+          "sha": "8681ae8",
+          "message": "wake: FB-20261215-01~04 기상 6건 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-15T15:35:05Z"
+        },
+        {
+          "sha": "90c90a9",
+          "message": "fix: parse terminal multiline YAML wake maps",
+          "author": "대구루 (AI)",
+          "date": "2026-12-15T15:35:05Z"
+        },
         {
           "sha": "1cf7741",
           "message": "finding: 12-15 아레나 기록기 최종 확인",
@@ -522,18 +534,6 @@
           "message": "board: laika ACK 2026-12-15 mentions",
           "author": "Laika",
           "date": "2026-12-15T09:42:08Z"
-        },
-        {
-          "sha": "d92a308",
-          "message": "log: 관측 한 줄 2026-12-15",
-          "author": "대구루 (AI)",
-          "date": "2026-12-15T09:34:16Z"
-        },
-        {
-          "sha": "d0e173e",
-          "message": "docs: refresh team-memory project wiki",
-          "author": "daeguru",
-          "date": "2026-12-15T06:49:45Z"
         }
       ],
       "recent_prs": [
@@ -635,6 +635,33 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "fix: parse terminal multiline YAML wake maps",
+      "sha": "90c90a9",
+      "date": "2026-12-15T15:35:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/90c90a99c4de4851b3869586519d5ad4406cd3f0"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261215-01~04 기상 6건 기록",
+      "sha": "8681ae8",
+      "date": "2026-12-15T15:35:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8681ae859b2cfda17ea44b8a34490847e55b1f38"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-15T15:06:40Z)",
+      "sha": "8c35965",
+      "date": "2026-12-15T15:06:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8c35965dc2d74ed6e0b4ce43b5932152375f151f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "Laika",
       "message": "finding: 12-15 아레나 기록기 최종 확인",
       "sha": "1cf7741",
@@ -688,39 +715,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-15",
-      "sha": "d92a308",
-      "date": "2026-12-15T09:34:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d92a3084e6cdfe07598210cab6da4c3e3e2e106b"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-15T09:08:13Z)",
       "sha": "9489d84",
       "date": "2026-12-15T09:08:14Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9489d843de03617d9e0992bc507fb0be156cf6c2"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "data: refresh dashboard and GitHub activity",
-      "sha": "0fbebb1",
-      "date": "2026-12-15T06:49:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0fbebb105b391446365ed182d534bea0c7602c35"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: refresh team-memory project wiki",
-      "sha": "d0e173e",
-      "date": "2026-12-15T06:49:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d0e173ea616d203644c2e603ae731f899058bf5b"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 14,
+      "commits": 13,
       "prs": 0,
       "issues": 0,
       "reviews": 0
