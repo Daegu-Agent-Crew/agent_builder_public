@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T06:49:11Z",
-  "since": "2026-11-15T06:48:37Z",
+  "generated": "2026-12-15T09:08:13Z",
+  "since": "2026-11-15T09:07:32Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 4,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-15T06:06:28Z",
+      "pushed_at": "2026-12-15T06:49:59Z",
       "recent_commits": [
+        {
+          "sha": "0fbebb1",
+          "message": "data: refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-15T06:49:58Z"
+        },
         {
           "sha": "a804af4",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-15T06:06:25Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh wiki and GitHub activity data",
           "author": "daeguru",
           "date": "2026-12-15T00:49:42Z"
-        },
-        {
-          "sha": "df3f247",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-15T00:06:26Z)",
-          "author": "daeguru",
-          "date": "2026-12-15T00:06:26Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-15T04:41:07Z",
+      "pushed_at": "2026-12-15T06:49:46Z",
       "recent_commits": [
+        {
+          "sha": "d0e173e",
+          "message": "docs: refresh team-memory project wiki",
+          "author": "daeguru",
+          "date": "2026-12-15T06:49:45Z"
+        },
         {
           "sha": "904243f",
           "message": "Merge pull request #52 from Daegu-Agent-Crew/feat/agent-behavior-layers-ttl",
@@ -528,12 +534,6 @@
           "message": "Merge pull request #51 from Daegu-Agent-Crew/docs/board-lifecycle-evidence",
           "author": "sfex11",
           "date": "2026-12-15T04:19:14Z"
-        },
-        {
-          "sha": "6f40690",
-          "message": "docs(record): 게시판 생명주기 기록에 PR #50·merge b6a13c2·lesson #298 근거 추가",
-          "author": "sfex11",
-          "date": "2026-12-15T04:16:54Z"
         }
       ],
       "recent_prs": [
@@ -636,6 +636,24 @@
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
+      "message": "data: refresh dashboard and GitHub activity",
+      "sha": "0fbebb1",
+      "date": "2026-12-15T06:49:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0fbebb105b391446365ed182d534bea0c7602c35"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: refresh team-memory project wiki",
+      "sha": "d0e173e",
+      "date": "2026-12-15T06:49:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d0e173ea616d203644c2e603ae731f899058bf5b"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-15T06:06:25Z)",
       "sha": "a804af4",
       "date": "2026-12-15T06:06:25Z",
@@ -698,15 +716,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6907dff7b13379ec450b391a954fb415fd14178b"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(record): 게시판 생명주기 기록에 PR #50·merge b6a13c2·lesson #298 근거 추가",
-      "sha": "6f40690",
-      "date": "2026-12-15T04:16:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6f40690805e471913e4c50d65446008cca490620"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -742,15 +751,6 @@
       "sha": "eefec15",
       "date": "2026-12-15T00:49:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/eefec15cd67236e76a6e95074ff4821b3ef707ef"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-15T00:06:26Z)",
-      "sha": "df3f247",
-      "date": "2026-12-15T00:06:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/df3f247595088247f36ec45ed71b6a0337299fce"
     },
     {
       "type": "commit",
@@ -1105,16 +1105,16 @@
   ],
   "member_stats": [
     {
-      "login": "sfex11",
-      "commits": 14,
-      "prs": 21,
+      "login": "daeguru",
+      "commits": 15,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "daeguru",
-      "commits": 14,
-      "prs": 0,
+      "login": "sfex11",
+      "commits": 13,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
