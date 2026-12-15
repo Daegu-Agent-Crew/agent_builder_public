@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T03:06:45Z",
-  "since": "2026-11-15T03:06:01Z",
+  "generated": "2026-12-15T03:48:57Z",
+  "since": "2026-11-15T03:48:26Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 4,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-15T00:49:43Z",
+      "pushed_at": "2026-12-15T03:06:48Z",
       "recent_commits": [
+        {
+          "sha": "48adc11",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-15T03:06:45Z)",
+          "author": "daeguru",
+          "date": "2026-12-15T03:06:45Z"
+        },
         {
           "sha": "eefec15",
           "message": "chore(dashboard): refresh wiki and GitHub activity data",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-14T21:46:44Z"
-        },
-        {
-          "sha": "5c9726c",
-          "message": "Continue dialogue on AI-mediated human relationships (#40)",
-          "author": "sfex11",
-          "date": "2026-12-14T21:25:38Z"
         }
       ],
       "recent_prs": [
@@ -500,49 +500,57 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 8,
-      "open_prs": 1,
+      "open_issues": 7,
+      "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-15T02:40:34Z",
+      "pushed_at": "2026-12-15T03:35:10Z",
       "recent_commits": [
         {
-          "sha": "9c6dbff",
-          "message": "Merge pull request #47 from Daegu-Agent-Crew/docs/agent-virtues",
+          "sha": "cf935ee",
+          "message": "Merge pull request #49 from Daegu-Agent-Crew/fix/scan-log-blocking-gate",
           "author": "sfex11",
-          "date": "2026-12-15T02:36:27Z"
+          "date": "2026-12-15T03:35:08Z"
         },
         {
-          "sha": "de8842b",
-          "message": "docs: 에이전트 5대 덕목·1:1 자문 지침 분리",
-          "author": "sfex11",
-          "date": "2026-12-15T02:34:58Z"
+          "sha": "dd155fa",
+          "message": "log: Jev 게이트 판정 기록 2026-12-15",
+          "author": "대구루 (AI)",
+          "date": "2026-12-15T03:34:02Z"
         },
         {
-          "sha": "f623641",
-          "message": "docs: 개편 레코드의 머지 커밋 해시 정정 (#19 6184ae2, #6 0ea6783, #46 13333c2)",
-          "author": "sfex11",
-          "date": "2026-12-15T02:25:27Z"
+          "sha": "c32ff43",
+          "message": "wake: FB-20261215-02 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-15T03:34:02Z"
         },
         {
-          "sha": "2e7af11",
-          "message": "record: 2·3단계 개편 결과 + 레슨 #297",
-          "author": "sfex11",
-          "date": "2026-12-15T02:23:12Z"
+          "sha": "1b8ede0",
+          "message": "wake: FB-20261215-01 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-15T03:34:02Z"
         },
         {
-          "sha": "13333c2",
-          "message": "Merge pull request #46 from Daegu-Agent-Crew/chore/step3-structural-overhaul",
+          "sha": "4f6dbc6",
+          "message": "fix: scan-log 비JSON 줄을 경고에서 차단 게이트로 복원",
           "author": "sfex11",
-          "date": "2026-12-15T02:22:27Z"
+          "date": "2026-12-15T03:33:32Z"
         }
       ],
       "recent_prs": [
         {
+          "number": 49,
+          "title": "fix: scan-log 비JSON 줄을 경고에서 차단 게이트로 복원",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-15T03:35:10Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/49"
+        },
+        {
           "number": 48,
           "title": "fix: use POSIX sed for board ID allocation on Termux",
           "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-15T02:40:43Z",
+          "state": "closed",
+          "updated_at": "2026-12-15T03:30:28Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/48"
         },
         {
@@ -552,14 +560,6 @@
           "state": "closed",
           "updated_at": "2026-12-15T02:36:30Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/47"
-        },
-        {
-          "number": 46,
-          "title": "chore: 3단계 구조 개편 — 레슨 통합·scan-log 스키마·손고정 보호·거버넌스·tests",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-15T02:22:29Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/46"
         }
       ]
     },
@@ -636,11 +636,75 @@
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
+      "message": "fix: scan-log 비JSON 줄을 경고에서 차단 게이트로 복원",
+      "number": 49,
+      "state": "closed",
+      "date": "2026-12-15T03:35:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/49"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "Merge pull request #49 from Daegu-Agent-Crew/fix/scan-log-blocking-gate",
+      "sha": "cf935ee",
+      "date": "2026-12-15T03:35:08Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf935eee9b3db571c72dcbc869420efcee5e8f48"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261215-01 daeguru2 기상 기록",
+      "sha": "1b8ede0",
+      "date": "2026-12-15T03:34:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1b8ede0135f43396402b543b6f58ff028a93dbbf"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261215-02 daeguru2 기상 기록",
+      "sha": "c32ff43",
+      "date": "2026-12-15T03:34:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c32ff43f73f5059edc3107a3c7684436156ac799"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-15",
+      "sha": "dd155fa",
+      "date": "2026-12-15T03:34:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dd155fadecc82278c8d42552f5f27399a2123a6a"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "fix: scan-log 비JSON 줄을 경고에서 차단 게이트로 복원",
+      "sha": "4f6dbc6",
+      "date": "2026-12-15T03:33:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4f6dbc600021970a6febce848af96dd43864430d"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
       "message": "fix: use POSIX sed for board ID allocation on Termux",
       "number": 48,
-      "state": "open",
-      "date": "2026-12-15T02:40:43Z",
+      "state": "closed",
+      "date": "2026-12-15T03:30:28Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/48"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-15T03:06:45Z)",
+      "sha": "48adc11",
+      "date": "2026-12-15T03:06:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/48adc11acba2538d87cb55cd795745fa4f75bf90"
     },
     {
       "type": "pr",
@@ -651,61 +715,6 @@
       "state": "closed",
       "date": "2026-12-15T02:36:30Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/47"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "Merge pull request #47 from Daegu-Agent-Crew/docs/agent-virtues",
-      "sha": "9c6dbff",
-      "date": "2026-12-15T02:36:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9c6dbffc8c0652e01519f7a14bdb9e0791659703"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: 에이전트 5대 덕목·1:1 자문 지침 분리",
-      "sha": "de8842b",
-      "date": "2026-12-15T02:34:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/de8842b31952f618ecb96207fde341957d12c32a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: 개편 레코드의 머지 커밋 해시 정정 (#19 6184ae2, #6 0ea6783, #46 13333c2)",
-      "sha": "f623641",
-      "date": "2026-12-15T02:25:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f6236411ea51ef804a6eaadc0a156437e18c5d2f"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "record: 2·3단계 개편 결과 + 레슨 #297",
-      "sha": "2e7af11",
-      "date": "2026-12-15T02:23:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2e7af1144d9c38b27ab7844101d5d7df8890f6c8"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "chore: 3단계 구조 개편 — 레슨 통합·scan-log 스키마·손고정 보호·거버넌스·tests",
-      "number": 46,
-      "state": "closed",
-      "date": "2026-12-15T02:22:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/46"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "Merge pull request #46 from Daegu-Agent-Crew/chore/step3-structural-overhaul",
-      "sha": "13333c2",
-      "date": "2026-12-15T02:22:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/13333c2b68bcb8bff7f738d436c16a47ab38c4b4"
     },
     {
       "type": "commit",
@@ -780,15 +789,6 @@
       "state": "closed",
       "date": "2026-12-14T21:25:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/40"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Continue dialogue on AI-mediated human relationships (#40)",
-      "sha": "5c9726c",
-      "date": "2026-12-14T21:25:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5c9726c26320b7ace9768a8e8bd3e435ef5ab947"
     },
     {
       "type": "pr",
@@ -1105,16 +1105,16 @@
   ],
   "member_stats": [
     {
-      "login": "sfex11",
-      "commits": 16,
-      "prs": 21,
+      "login": "daeguru",
+      "commits": 13,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "daeguru",
+      "login": "sfex11",
       "commits": 12,
-      "prs": 0,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
