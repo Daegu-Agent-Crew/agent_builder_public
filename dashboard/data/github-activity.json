@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T15:48:53Z",
-  "since": "2026-11-15T15:48:12Z",
+  "generated": "2026-12-15T18:06:10Z",
+  "since": "2026-11-15T18:05:23Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 4,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-15T15:06:45Z",
+      "pushed_at": "2026-12-15T15:49:14Z",
       "recent_commits": [
+        {
+          "sha": "df8595e",
+          "message": "chore(dashboard): refresh GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-15T15:49:12Z"
+        },
         {
           "sha": "8c35965",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-15T15:06:40Z)",
@@ -85,12 +91,6 @@
           "message": "Refresh dashboard and GitHub activity data",
           "author": "daeguru",
           "date": "2026-12-15T09:49:21Z"
-        },
-        {
-          "sha": "9489d84",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-15T09:08:13Z)",
-          "author": "daeguru",
-          "date": "2026-12-15T09:08:14Z"
         }
       ],
       "recent_prs": [
@@ -500,7 +500,7 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 1,
+      "open_issues": 2,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
       "pushed_at": "2026-12-15T15:35:11Z",
@@ -634,6 +634,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh GitHub activity",
+      "sha": "df8595e",
+      "date": "2026-12-15T15:49:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/df8595e23aa12098137482bbc3320d601f6980e9"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "fix: parse terminal multiline YAML wake maps",
@@ -712,15 +721,6 @@
       "sha": "ad9a3ae",
       "date": "2026-12-15T09:42:08Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ad9a3ae3722f30934e2e32c481e2c91902cc585f"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-15T09:08:13Z)",
-      "sha": "9489d84",
-      "date": "2026-12-15T09:08:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9489d843de03617d9e0992bc507fb0be156cf6c2"
     },
     {
       "type": "pr",
