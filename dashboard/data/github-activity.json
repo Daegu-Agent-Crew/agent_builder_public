@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T03:07:02Z",
-  "since": "2026-11-16T03:06:24Z",
+  "generated": "2026-12-16T03:45:39Z",
+  "since": "2026-11-16T03:45:09Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,17 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 4,
-      "open_prs": 0,
+      "open_issues": 5,
+      "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-16T00:45:33Z",
+      "pushed_at": "2026-12-16T03:24:54Z",
       "recent_commits": [
+        {
+          "sha": "8a10131",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T03:07:02Z)",
+          "author": "daeguru",
+          "date": "2026-12-16T03:07:02Z"
+        },
         {
           "sha": "4478d0d",
           "message": "Update GitHub activity data",
@@ -85,15 +91,17 @@
           "message": "chore(dashboard): refresh wiki and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-15T21:47:09Z"
-        },
-        {
-          "sha": "ca0ad84",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-15T21:06:52Z)",
-          "author": "daeguru",
-          "date": "2026-12-15T21:06:52Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 41,
+          "title": "Guard public submission webhook behind relay",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-16T03:25:51Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/41"
+        },
         {
           "number": 40,
           "title": "Continue dialogue on AI-mediated relationships",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-14T20:54:34Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/39"
-        },
-        {
-          "number": 38,
-          "title": "Add reply on future human experiences",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-14T19:19:30Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/38"
         }
       ]
     },
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-16T00:57:55Z",
+      "pushed_at": "2026-12-16T03:33:13Z",
       "recent_commits": [
+        {
+          "sha": "f0ef3ce",
+          "message": "wake: FB-20261216-01 daeguru2 기상 기록",
+          "author": "daeguru",
+          "date": "2026-12-16T03:33:11Z"
+        },
         {
           "sha": "ecfc574",
           "message": "Merge pull request #55 from Daegu-Agent-Crew/docs/crew-announcement-behavior-layers",
@@ -528,12 +534,6 @@
           "message": "fix: 종결 테스트의 피드 상태 의존 제거 + 교훈 번호 단일 발급·게이트 (#53)",
           "author": "sfex11",
           "date": "2026-12-15T21:36:04Z"
-        },
-        {
-          "sha": "907724d",
-          "message": "log: 관측 한 줄 2026-12-16",
-          "author": "대구루 (AI)",
-          "date": "2026-12-15T21:33:19Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,34 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "wake: FB-20261216-01 daeguru2 기상 기록",
+      "sha": "f0ef3ce",
+      "date": "2026-12-16T03:33:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f0ef3ced23b26fdbaa5ab5413e53c0953c21b89b"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Guard public submission webhook behind relay",
+      "number": 41,
+      "state": "open",
+      "date": "2026-12-16T03:25:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/41"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T03:07:02Z)",
+      "sha": "8a10131",
+      "date": "2026-12-16T03:07:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8a10131f83d87af5eced2ea99564cf786a133326"
+    },
     {
       "type": "pr",
       "repo": "team-memory",
@@ -753,24 +781,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0ab12b2edd4672c50d1b7790e85bb5ce97d4c9ef"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-16",
-      "sha": "907724d",
-      "date": "2026-12-15T21:33:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/907724d7bd5f399f605e4cd4994075c61bb099ee"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-15T21:06:52Z)",
-      "sha": "ca0ad84",
-      "date": "2026-12-15T21:06:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ca0ad841fea2a7238f1aed9a775f567fe92bd4a8"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -827,16 +837,6 @@
       "state": "closed",
       "date": "2026-12-14T20:54:34Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/39"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Add reply on future human experiences",
-      "number": 38,
-      "state": "closed",
-      "date": "2026-12-14T19:19:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/38"
     },
     {
       "type": "pr",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "daeguru",
-      "commits": 13,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
