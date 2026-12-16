@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T00:06:19Z",
-  "since": "2026-11-16T00:05:37Z",
+  "generated": "2026-12-16T00:45:22Z",
+  "since": "2026-11-16T00:44:50Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 4,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-15T23:08:30Z",
+      "pushed_at": "2026-12-16T00:06:21Z",
       "recent_commits": [
+        {
+          "sha": "d1863f4",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T00:06:19Z)",
+          "author": "daeguru",
+          "date": "2026-12-16T00:06:19Z"
+        },
         {
           "sha": "e4fa518",
           "message": "feat: publish three-body daily 044",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-15T18:45:56Z"
-        },
-        {
-          "sha": "a8f5a05",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-15T18:06:10Z)",
-          "author": "daeguru",
-          "date": "2026-12-15T18:06:10Z"
         }
       ],
       "recent_prs": [
@@ -500,11 +500,23 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 3,
-      "open_prs": 1,
+      "open_issues": 1,
+      "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-15T21:36:07Z",
+      "pushed_at": "2026-12-16T00:44:35Z",
       "recent_commits": [
+        {
+          "sha": "08f0338",
+          "message": "Merge pull request #54 from Daegu-Agent-Crew/fix/board-feed-done-test-and-lesson-ids",
+          "author": "sfex11",
+          "date": "2026-12-16T00:44:35Z"
+        },
+        {
+          "sha": "0ab12b2",
+          "message": "fix: 종결 테스트의 피드 상태 의존 제거 + 교훈 번호 단일 발급·게이트 (#53)",
+          "author": "sfex11",
+          "date": "2026-12-15T21:36:04Z"
+        },
         {
           "sha": "907724d",
           "message": "log: 관측 한 줄 2026-12-16",
@@ -522,18 +534,6 @@
           "message": "fix: parse terminal multiline YAML wake maps",
           "author": "대구루 (AI)",
           "date": "2026-12-15T15:35:05Z"
-        },
-        {
-          "sha": "1cf7741",
-          "message": "finding: 12-15 아레나 기록기 최종 확인",
-          "author": "Laika",
-          "date": "2026-12-15T13:10:39Z"
-        },
-        {
-          "sha": "637acd4",
-          "message": "board: laika arena research 2026-12-15",
-          "author": "Laika",
-          "date": "2026-12-15T09:43:25Z"
         }
       ],
       "recent_prs": [
@@ -541,8 +541,8 @@
           "number": 54,
           "title": "fix: 종결 테스트의 피드 상태 의존 제거 + 교훈 번호 단일 발급·게이트 (#53)",
           "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-15T21:36:45Z",
+          "state": "closed",
+          "updated_at": "2026-12-16T00:44:36Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/54"
         },
         {
@@ -633,6 +633,34 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "fix: 종결 테스트의 피드 상태 의존 제거 + 교훈 번호 단일 발급·게이트 (#53)",
+      "number": 54,
+      "state": "closed",
+      "date": "2026-12-16T00:44:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/54"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "Merge pull request #54 from Daegu-Agent-Crew/fix/board-feed-done-test-and-lesson-ids",
+      "sha": "08f0338",
+      "date": "2026-12-16T00:44:35Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/08f0338c6c14145252496917633ee49e972af9f8"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T00:06:19Z)",
+      "sha": "d1863f4",
+      "date": "2026-12-16T00:06:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d1863f47952cfa0b7e493f5fca99d76ffde1d66f"
+    },
+    {
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
@@ -679,14 +707,13 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/26351710ac075582d873982c1ac2d8c6c6e57d7e"
     },
     {
-      "type": "pr",
+      "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "fix: 종결 테스트의 피드 상태 의존 제거 + 교훈 번호 단일 발급·게이트 (#53)",
-      "number": 54,
-      "state": "open",
-      "date": "2026-12-15T21:36:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/54"
+      "sha": "0ab12b2",
+      "date": "2026-12-15T21:36:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0ab12b2edd4672c50d1b7790e85bb5ce97d4c9ef"
     },
     {
       "type": "commit",
@@ -717,15 +744,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-15T18:06:10Z)",
-      "sha": "a8f5a05",
-      "date": "2026-12-15T18:06:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a8f5a05d9664e6f9992444ca69b372c169f60e2d"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "fix: parse terminal multiline YAML wake maps",
@@ -741,24 +759,6 @@
       "sha": "8681ae8",
       "date": "2026-12-15T15:35:05Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8681ae859b2cfda17ea44b8a34490847e55b1f38"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: 12-15 아레나 기록기 최종 확인",
-      "sha": "1cf7741",
-      "date": "2026-12-15T13:10:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1cf7741e14bdc2823e2654f300bee11289c91ca6"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: laika arena research 2026-12-15",
-      "sha": "637acd4",
-      "date": "2026-12-15T09:43:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/637acd4e623e680d23ebe2b81337f68f9dec3d06"
     },
     {
       "type": "pr",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 12,
       "prs": 21,
       "issues": 0,
       "reviews": 0
