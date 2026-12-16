@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T18:05:52Z",
-  "since": "2026-11-16T18:05:16Z",
+  "generated": "2026-12-16T18:46:15Z",
+  "since": "2026-11-16T18:45:43Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-16T15:45:54Z",
+      "pushed_at": "2026-12-16T18:05:55Z",
       "recent_commits": [
+        {
+          "sha": "5b0f30d",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T18:05:52Z)",
+          "author": "daeguru",
+          "date": "2026-12-16T18:05:52Z"
+        },
         {
           "sha": "d7043b3",
           "message": "chore(dashboard): refresh github activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-16T12:06:29Z)",
           "author": "daeguru",
           "date": "2026-12-16T12:06:29Z"
-        },
-        {
-          "sha": "d53dc9e",
-          "message": "data: refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-16T09:46:22Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-16T16:08:29Z",
+      "pushed_at": "2026-12-16T18:39:52Z",
       "recent_commits": [
+        {
+          "sha": "90cd6bb",
+          "message": "record: summarize Skydive latency Threads",
+          "author": "daeguru",
+          "date": "2026-12-16T18:39:49Z"
+        },
         {
           "sha": "b21b3d0",
           "message": "lessons: append DAC lesson #299 from studio report #298",
@@ -528,12 +534,6 @@
           "message": "board: 라이카 아레나 일일 연구 2026-12-16",
           "author": "Laika",
           "date": "2026-12-16T09:42:43Z"
-        },
-        {
-          "sha": "b49b90e",
-          "message": "board: laika ACK 2026-12-16 공지",
-          "author": "Laika",
-          "date": "2026-12-16T09:40:24Z"
         }
       ],
       "recent_prs": [
@@ -635,6 +635,24 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "daeguru",
+      "message": "record: summarize Skydive latency Threads",
+      "sha": "90cd6bb",
+      "date": "2026-12-16T18:39:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/90cd6bbd98eefe1ae0489ae128dce3bbea4bd541"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T18:05:52Z)",
+      "sha": "5b0f30d",
+      "date": "2026-12-16T18:05:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5b0f30da4f13d6924ac2e72d04fd14018f6f5ab6"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "sfex11",
       "message": "lessons: append DAC lesson #299 from studio report #298",
       "sha": "b21b3d0",
@@ -705,15 +723,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/68105ef1b1638c55d58f1df85f1d583f03926d41"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "data: refresh dashboard and GitHub activity",
-      "sha": "d53dc9e",
-      "date": "2026-12-16T09:46:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d53dc9ef030d4f631e8edd2ff138b256002140b7"
-    },
-    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -731,15 +740,6 @@
       "sha": "9994327",
       "date": "2026-12-16T09:42:43Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/99943279813a647b6145c0fe041defe91f71856a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: laika ACK 2026-12-16 공지",
-      "sha": "b49b90e",
-      "date": "2026-12-16T09:40:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b49b90e12de6ba120f9db69b46672df86486fcf8"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 14,
+      "commits": 15,
       "prs": 0,
       "issues": 0,
       "reviews": 0
