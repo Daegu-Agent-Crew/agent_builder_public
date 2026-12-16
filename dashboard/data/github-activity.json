@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T15:09:29Z",
-  "since": "2026-11-16T15:08:43Z",
+  "generated": "2026-12-16T15:45:38Z",
+  "since": "2026-11-16T15:44:57Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-16T12:46:34Z",
+      "pushed_at": "2026-12-16T15:09:33Z",
       "recent_commits": [
+        {
+          "sha": "7a4a3f8",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T15:09:29Z)",
+          "author": "daeguru",
+          "date": "2026-12-16T15:09:29Z"
+        },
         {
           "sha": "4d6d964",
           "message": "data: refresh dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-16T09:07:04Z)",
           "author": "daeguru",
           "date": "2026-12-16T09:07:10Z"
-        },
-        {
-          "sha": "143dbe1",
-          "message": "data: refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-16T06:47:04Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-16T13:07:45Z",
+      "pushed_at": "2026-12-16T15:33:35Z",
       "recent_commits": [
+        {
+          "sha": "d56dee3",
+          "message": "wake: FB-20261216-02·03 daeguru·daeguru2 기상 기록",
+          "author": "daeguru",
+          "date": "2026-12-16T15:33:33Z"
+        },
         {
           "sha": "78bf1ae",
           "message": "feed: record 12-16 arena final recheck",
@@ -528,12 +534,6 @@
           "message": "log: 관측 한 줄 2026-12-16",
           "author": "대구루 (AI)",
           "date": "2026-12-16T09:32:30Z"
-        },
-        {
-          "sha": "1049037",
-          "message": "docs: summarize Sakana Code Threads insights",
-          "author": "daeguru",
-          "date": "2026-12-16T06:14:52Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "wake: FB-20261216-02·03 daeguru·daeguru2 기상 기록",
+      "sha": "d56dee3",
+      "date": "2026-12-16T15:33:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d56dee32a47e887508c90b5ee941b526bf823b53"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T15:09:29Z)",
+      "sha": "7a4a3f8",
+      "date": "2026-12-16T15:09:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7a4a3f8ed3c40fae7426dcd9115d9df1186e9c22"
+    },
+    {
+      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
       "message": "data(arena): 공식 경기 2026-12-15 21:30 (체결 기록 재구성)",
@@ -722,24 +740,6 @@
       "sha": "647e1c4",
       "date": "2026-12-16T09:07:10Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/647e1c4a0fcca398ade729f083df49196409c4ec"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "data: refresh dashboard and GitHub activity",
-      "sha": "143dbe1",
-      "date": "2026-12-16T06:47:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/143dbe14e25232a85d67646528b425ca514ef61c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: summarize Sakana Code Threads insights",
-      "sha": "1049037",
-      "date": "2026-12-16T06:14:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1049037a32d923d602228f96706ff231189f2d10"
     },
     {
       "type": "pr",
