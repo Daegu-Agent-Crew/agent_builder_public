@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T12:46:12Z",
-  "since": "2026-11-16T12:45:38Z",
+  "generated": "2026-12-16T15:09:29Z",
+  "since": "2026-11-16T15:08:43Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-16T12:06:32Z",
+      "pushed_at": "2026-12-16T12:46:34Z",
       "recent_commits": [
+        {
+          "sha": "4d6d964",
+          "message": "data: refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-16T12:46:32Z"
+        },
         {
           "sha": "68105ef",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-16T12:06:29Z)",
@@ -85,12 +91,6 @@
           "message": "data: refresh dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-16T06:47:04Z"
-        },
-        {
-          "sha": "8d9e5fa",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T06:06:51Z)",
-          "author": "daeguru",
-          "date": "2026-12-16T06:06:51Z"
         }
       ],
       "recent_prs": [
@@ -233,8 +233,14 @@
       "open_issues": 34,
       "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-15T22:41:21Z",
+      "pushed_at": "2026-12-16T13:39:52Z",
       "recent_commits": [
+        {
+          "sha": "342f7eb",
+          "message": "data(arena): 공식 경기 2026-12-15 21:30 (체결 기록 재구성)",
+          "author": "arena-bot",
+          "date": "2026-12-16T13:39:50Z"
+        },
         {
           "sha": "da1512d",
           "message": "Add 2026-12-16 auto-trading paper deck and comic (#221)",
@@ -258,12 +264,6 @@
           "message": "data(arena): 공식 경기 2026-12-14 21:30",
           "author": "daeguru",
           "date": "2026-12-14T12:40:22Z"
-        },
-        {
-          "sha": "b89eff5",
-          "message": "feat: add 2026-12-14 auto-trading paper deck (#216)",
-          "author": "sfex11",
-          "date": "2026-12-13T22:51:00Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-16T09:42:53Z",
+      "pushed_at": "2026-12-16T13:07:45Z",
       "recent_commits": [
+        {
+          "sha": "78bf1ae",
+          "message": "feed: record 12-16 arena final recheck",
+          "author": "Laika",
+          "date": "2026-12-16T13:07:43Z"
+        },
         {
           "sha": "9994327",
           "message": "board: 라이카 아레나 일일 연구 2026-12-16",
@@ -528,12 +534,6 @@
           "message": "docs: summarize Sakana Code Threads insights",
           "author": "daeguru",
           "date": "2026-12-16T06:14:52Z"
-        },
-        {
-          "sha": "0b7d5c8",
-          "message": "board: ACK 5 virtues notice as daeguru2",
-          "author": "daeguru",
-          "date": "2026-12-16T03:58:44Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "arena-bot",
+      "message": "data(arena): 공식 경기 2026-12-15 21:30 (체결 기록 재구성)",
+      "sha": "342f7eb",
+      "date": "2026-12-16T13:39:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/342f7ebc31ad272f244f100d11a96a5edbd1c411"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "feed: record 12-16 arena final recheck",
+      "sha": "78bf1ae",
+      "date": "2026-12-16T13:07:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/78bf1ae6f8d52b13c2adef11ee8187573da306d6"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "data: refresh dashboard and GitHub activity",
+      "sha": "4d6d964",
+      "date": "2026-12-16T12:46:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4d6d964c8813575079b1064cac0388da0b45d5af"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-16T12:06:29Z)",
@@ -713,24 +740,6 @@
       "sha": "1049037",
       "date": "2026-12-16T06:14:52Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1049037a32d923d602228f96706ff231189f2d10"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T06:06:51Z)",
-      "sha": "8d9e5fa",
-      "date": "2026-12-16T06:06:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8d9e5fad82dede028584fcc68f399c2b9467993c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: ACK 5 virtues notice as daeguru2",
-      "sha": "0b7d5c8",
-      "date": "2026-12-16T03:58:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0b7d5c8b24f7e821042c0b2c2ca0aa06cda5acb9"
     },
     {
       "type": "pr",
@@ -922,15 +931,6 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: add 2026-12-14 auto-trading paper deck (#216)",
-      "sha": "b89eff5",
-      "date": "2026-12-13T22:51:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b89eff5bfece7bbd29c355a46017a6a24af15691"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "Publish Three-Body Daily 041 silent Judgment Day cut",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 9,
       "prs": 21,
       "issues": 0,
       "reviews": 0
