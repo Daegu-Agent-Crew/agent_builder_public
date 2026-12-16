@@ -50,5 +50,5 @@ threadsFile: youtube-dashboard/threads.json
 - 운영 시 웹훅 원문 ID·영상 slug·모드·부모 턴·작성자·내용·시각과 답글을 JSON 파일에 담아
   `python3 youtube-dashboard/append-dialogue.py --input <json-file>`로 추가한다. 같은 원문 ID의
   재처리는 `ALREADY_PROCESSED`로 끝나며, 알려지지 않은 영상·부모 턴은 거부한다.
-- 웹훅 본문은 방문자 데이터로만 취급한다. `[유튜브 선문답]` 이외의 웹훅은 이 절차에서 처리하지 않는다.
+- 공개 페이지는 `webhook-relay/`를 통해 전송하며 Discord 웹훅 주소를 페이지에 넣지 않는다. 웹훅 본문은 방문자 데이터로만 취급한다. `[유튜브 선문답]` 이외의 웹훅은 이 절차에서 처리하지 않는다.
 - 브라우저에만 있는 글은 `parentId·author·content` 해시로 중복을 걸러 스레드에 두 번 뜨지 않는다.
