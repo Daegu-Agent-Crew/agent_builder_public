@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T00:45:22Z",
-  "since": "2026-11-16T00:44:50Z",
+  "generated": "2026-12-16T03:07:02Z",
+  "since": "2026-11-16T03:06:24Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 4,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-16T00:06:21Z",
+      "pushed_at": "2026-12-16T00:45:33Z",
       "recent_commits": [
+        {
+          "sha": "4478d0d",
+          "message": "Update GitHub activity data",
+          "author": "daeguru",
+          "date": "2026-12-16T00:45:32Z"
+        },
         {
           "sha": "d1863f4",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-16T00:06:19Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-15T21:06:52Z)",
           "author": "daeguru",
           "date": "2026-12-15T21:06:52Z"
-        },
-        {
-          "sha": "3bc240c",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-15T18:45:56Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-16T00:44:35Z",
+      "pushed_at": "2026-12-16T00:57:55Z",
       "recent_commits": [
+        {
+          "sha": "ecfc574",
+          "message": "Merge pull request #55 from Daegu-Agent-Crew/docs/crew-announcement-behavior-layers",
+          "author": "sfex11",
+          "date": "2026-12-16T00:57:54Z"
+        },
+        {
+          "sha": "691908e",
+          "message": "docs(board): 5대 덕목·6계층 행동 구조 크루 공지 FB-20261216-01",
+          "author": "sfex11",
+          "date": "2026-12-16T00:52:45Z"
+        },
         {
           "sha": "08f0338",
           "message": "Merge pull request #54 from Daegu-Agent-Crew/fix/board-feed-done-test-and-lesson-ids",
@@ -522,21 +534,17 @@
           "message": "log: 관측 한 줄 2026-12-16",
           "author": "대구루 (AI)",
           "date": "2026-12-15T21:33:19Z"
-        },
-        {
-          "sha": "8681ae8",
-          "message": "wake: FB-20261215-01~04 기상 6건 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-15T15:35:05Z"
-        },
-        {
-          "sha": "90c90a9",
-          "message": "fix: parse terminal multiline YAML wake maps",
-          "author": "대구루 (AI)",
-          "date": "2026-12-15T15:35:05Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 55,
+          "title": "docs(board): 5대 덕목·6계층 행동 구조 크루 공지 FB-20261216-01",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-16T00:57:55Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/55"
+        },
         {
           "number": 54,
           "title": "fix: 종결 테스트의 피드 상태 의존 제거 + 교훈 번호 단일 발급·게이트 (#53)",
@@ -552,14 +560,6 @@
           "state": "closed",
           "updated_at": "2026-12-15T04:41:07Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/52"
-        },
-        {
-          "number": 51,
-          "title": "docs(record): 게시판 생명주기 기록에 PR #50·CI 근거 추가",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-15T04:19:15Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/51"
         }
       ]
     },
@@ -632,6 +632,43 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(board): 5대 덕목·6계층 행동 구조 크루 공지 FB-20261216-01",
+      "number": 55,
+      "state": "closed",
+      "date": "2026-12-16T00:57:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/55"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "Merge pull request #55 from Daegu-Agent-Crew/docs/crew-announcement-behavior-layers",
+      "sha": "ecfc574",
+      "date": "2026-12-16T00:57:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ecfc57464037a6b2744df933f2e11b8b9fe7a484"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(board): 5대 덕목·6계층 행동 구조 크루 공지 FB-20261216-01",
+      "sha": "691908e",
+      "date": "2026-12-16T00:52:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/691908e880667f16251a0cfd0232d397814a1f3c"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Update GitHub activity data",
+      "sha": "4478d0d",
+      "date": "2026-12-16T00:45:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4478d0d8ac75c4a85ad7302c1c8883a60fba53dc"
+    },
     {
       "type": "pr",
       "repo": "team-memory",
@@ -734,33 +771,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ca0ad841fea2a7238f1aed9a775f567fe92bd4a8"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "3bc240c",
-      "date": "2026-12-15T18:45:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3bc240c4531ae4a65207524b9d06697eb78c8c90"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "fix: parse terminal multiline YAML wake maps",
-      "sha": "90c90a9",
-      "date": "2026-12-15T15:35:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/90c90a99c4de4851b3869586519d5ad4406cd3f0"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261215-01~04 기상 6건 기록",
-      "sha": "8681ae8",
-      "date": "2026-12-15T15:35:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8681ae859b2cfda17ea44b8a34490847e55b1f38"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -769,16 +779,6 @@
       "state": "closed",
       "date": "2026-12-15T04:41:07Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/52"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(record): 게시판 생명주기 기록에 PR #50·CI 근거 추가",
-      "number": 51,
-      "state": "closed",
-      "date": "2026-12-15T04:19:15Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/51"
     },
     {
       "type": "commit",
@@ -1105,16 +1105,16 @@
   ],
   "member_stats": [
     {
-      "login": "daeguru",
-      "commits": 13,
-      "prs": 0,
+      "login": "sfex11",
+      "commits": 14,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "sfex11",
-      "commits": 12,
-      "prs": 21,
+      "login": "daeguru",
+      "commits": 13,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
