@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T09:07:04Z",
-  "since": "2026-11-16T09:06:11Z",
+  "generated": "2026-12-16T09:45:52Z",
+  "since": "2026-11-16T09:45:21Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-16T06:47:06Z",
+      "pushed_at": "2026-12-16T09:07:12Z",
       "recent_commits": [
+        {
+          "sha": "647e1c4",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T09:07:04Z)",
+          "author": "daeguru",
+          "date": "2026-12-16T09:07:10Z"
+        },
         {
           "sha": "143dbe1",
           "message": "data: refresh dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-16T03:07:02Z)",
           "author": "daeguru",
           "date": "2026-12-16T03:07:02Z"
-        },
-        {
-          "sha": "4478d0d",
-          "message": "Update GitHub activity data",
-          "author": "daeguru",
-          "date": "2026-12-16T00:45:32Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,26 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-16T06:14:58Z",
+      "pushed_at": "2026-12-16T09:42:53Z",
       "recent_commits": [
+        {
+          "sha": "9994327",
+          "message": "board: 라이카 아레나 일일 연구 2026-12-16",
+          "author": "Laika",
+          "date": "2026-12-16T09:42:43Z"
+        },
+        {
+          "sha": "b49b90e",
+          "message": "board: laika ACK 2026-12-16 공지",
+          "author": "Laika",
+          "date": "2026-12-16T09:40:24Z"
+        },
+        {
+          "sha": "693f2d3",
+          "message": "log: 관측 한 줄 2026-12-16",
+          "author": "대구루 (AI)",
+          "date": "2026-12-16T09:32:30Z"
+        },
         {
           "sha": "1049037",
           "message": "docs: summarize Sakana Code Threads insights",
@@ -516,24 +534,6 @@
           "message": "board: ACK 5 virtues notice as daeguru2",
           "author": "daeguru",
           "date": "2026-12-16T03:58:44Z"
-        },
-        {
-          "sha": "f0ef3ce",
-          "message": "wake: FB-20261216-01 daeguru2 기상 기록",
-          "author": "daeguru",
-          "date": "2026-12-16T03:33:11Z"
-        },
-        {
-          "sha": "ecfc574",
-          "message": "Merge pull request #55 from Daegu-Agent-Crew/docs/crew-announcement-behavior-layers",
-          "author": "sfex11",
-          "date": "2026-12-16T00:57:54Z"
-        },
-        {
-          "sha": "691908e",
-          "message": "docs(board): 5대 덕목·6계층 행동 구조 크루 공지 FB-20261216-01",
-          "author": "sfex11",
-          "date": "2026-12-16T00:52:45Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: 라이카 아레나 일일 연구 2026-12-16",
+      "sha": "9994327",
+      "date": "2026-12-16T09:42:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/99943279813a647b6145c0fe041defe91f71856a"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: laika ACK 2026-12-16 공지",
+      "sha": "b49b90e",
+      "date": "2026-12-16T09:40:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b49b90e12de6ba120f9db69b46672df86486fcf8"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-16",
+      "sha": "693f2d3",
+      "date": "2026-12-16T09:32:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/693f2d33d01cc19690ae21c5e6d0eba7d099e8ad"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T09:07:04Z)",
+      "sha": "647e1c4",
+      "date": "2026-12-16T09:07:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/647e1c4a0fcca398ade729f083df49196409c4ec"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "data: refresh dashboard and GitHub activity",
@@ -689,15 +725,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "wake: FB-20261216-01 daeguru2 기상 기록",
-      "sha": "f0ef3ce",
-      "date": "2026-12-16T03:33:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f0ef3ced23b26fdbaa5ab5413e53c0953c21b89b"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-16T03:07:02Z)",
@@ -714,33 +741,6 @@
       "state": "closed",
       "date": "2026-12-16T00:57:55Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/55"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "Merge pull request #55 from Daegu-Agent-Crew/docs/crew-announcement-behavior-layers",
-      "sha": "ecfc574",
-      "date": "2026-12-16T00:57:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ecfc57464037a6b2744df933f2e11b8b9fe7a484"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(board): 5대 덕목·6계층 행동 구조 크루 공지 FB-20261216-01",
-      "sha": "691908e",
-      "date": "2026-12-16T00:52:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/691908e880667f16251a0cfd0232d397814a1f3c"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "Update GitHub activity data",
-      "sha": "4478d0d",
-      "date": "2026-12-16T00:45:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4478d0d8ac75c4a85ad7302c1c8883a60fba53dc"
     },
     {
       "type": "pr",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 15,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 12,
+      "commits": 10,
       "prs": 21,
       "issues": 0,
       "reviews": 0
