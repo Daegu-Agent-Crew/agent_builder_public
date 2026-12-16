@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T15:45:38Z",
-  "since": "2026-11-16T15:44:57Z",
+  "generated": "2026-12-16T18:05:52Z",
+  "since": "2026-11-16T18:05:16Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-16T15:09:33Z",
+      "pushed_at": "2026-12-16T15:45:54Z",
       "recent_commits": [
+        {
+          "sha": "d7043b3",
+          "message": "chore(dashboard): refresh github activity",
+          "author": "daeguru",
+          "date": "2026-12-16T15:45:52Z"
+        },
         {
           "sha": "7a4a3f8",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-16T15:09:29Z)",
@@ -85,12 +91,6 @@
           "message": "data: refresh dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-16T09:46:22Z"
-        },
-        {
-          "sha": "647e1c4",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T09:07:04Z)",
-          "author": "daeguru",
-          "date": "2026-12-16T09:07:10Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-16T15:33:35Z",
+      "pushed_at": "2026-12-16T16:08:29Z",
       "recent_commits": [
+        {
+          "sha": "b21b3d0",
+          "message": "lessons: append DAC lesson #299 from studio report #298",
+          "author": "sfex11",
+          "date": "2026-12-16T16:08:29Z"
+        },
         {
           "sha": "d56dee3",
           "message": "wake: FB-20261216-02·03 daeguru·daeguru2 기상 기록",
@@ -528,12 +534,6 @@
           "message": "board: laika ACK 2026-12-16 공지",
           "author": "Laika",
           "date": "2026-12-16T09:40:24Z"
-        },
-        {
-          "sha": "693f2d3",
-          "message": "log: 관측 한 줄 2026-12-16",
-          "author": "대구루 (AI)",
-          "date": "2026-12-16T09:32:30Z"
         }
       ],
       "recent_prs": [
@@ -635,6 +635,24 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "sfex11",
+      "message": "lessons: append DAC lesson #299 from studio report #298",
+      "sha": "b21b3d0",
+      "date": "2026-12-16T16:08:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b21b3d03e9abfbab6f36c043b7cb15b8939c7ddb"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh github activity",
+      "sha": "d7043b3",
+      "date": "2026-12-16T15:45:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d7043b394c2ad8706ab4ff362822399c1dd6094d"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "daeguru",
       "message": "wake: FB-20261216-02·03 daeguru·daeguru2 기상 기록",
       "sha": "d56dee3",
@@ -722,24 +740,6 @@
       "sha": "b49b90e",
       "date": "2026-12-16T09:40:24Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b49b90e12de6ba120f9db69b46672df86486fcf8"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-16",
-      "sha": "693f2d3",
-      "date": "2026-12-16T09:32:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/693f2d33d01cc19690ae21c5e6d0eba7d099e8ad"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T09:07:04Z)",
-      "sha": "647e1c4",
-      "date": "2026-12-16T09:07:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/647e1c4a0fcca398ade729f083df49196409c4ec"
     },
     {
       "type": "pr",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 9,
+      "commits": 10,
       "prs": 21,
       "issues": 0,
       "reviews": 0
