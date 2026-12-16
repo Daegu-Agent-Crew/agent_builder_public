@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T18:46:15Z",
-  "since": "2026-11-16T18:45:43Z",
+  "generated": "2026-12-16T21:06:01Z",
+  "since": "2026-11-16T21:05:13Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-16T18:05:55Z",
+      "pushed_at": "2026-12-16T18:46:50Z",
       "recent_commits": [
+        {
+          "sha": "e96ad87",
+          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-16T18:46:45Z"
+        },
         {
           "sha": "5b0f30d",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-16T18:05:52Z)",
@@ -85,12 +91,6 @@
           "message": "data: refresh dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-16T12:46:32Z"
-        },
-        {
-          "sha": "68105ef",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T12:06:29Z)",
-          "author": "daeguru",
-          "date": "2026-12-16T12:06:29Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+      "sha": "e96ad87",
+      "date": "2026-12-16T18:46:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e96ad872ae65282efe639cc66f87ae0b45775266"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "record: summarize Skydive latency Threads",
@@ -712,15 +721,6 @@
       "sha": "4d6d964",
       "date": "2026-12-16T12:46:32Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4d6d964c8813575079b1064cac0388da0b45d5af"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T12:06:29Z)",
-      "sha": "68105ef",
-      "date": "2026-12-16T12:06:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/68105ef1b1638c55d58f1df85f1d583f03926d41"
     },
     {
       "type": "pr",
