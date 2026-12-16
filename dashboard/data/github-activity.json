@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T09:45:52Z",
-  "since": "2026-11-16T09:45:21Z",
+  "generated": "2026-12-16T12:06:29Z",
+  "since": "2026-11-16T12:05:30Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-16T09:07:12Z",
+      "pushed_at": "2026-12-16T09:46:23Z",
       "recent_commits": [
+        {
+          "sha": "d53dc9e",
+          "message": "data: refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-16T09:46:22Z"
+        },
         {
           "sha": "647e1c4",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-16T09:07:04Z)",
@@ -85,12 +91,6 @@
           "message": "Update dashboard and GitHub activity data",
           "author": "daeguru",
           "date": "2026-12-16T03:46:38Z"
-        },
-        {
-          "sha": "8a10131",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T03:07:02Z)",
-          "author": "daeguru",
-          "date": "2026-12-16T03:07:02Z"
         }
       ],
       "recent_prs": [
@@ -99,7 +99,7 @@
           "title": "Guard public submission webhook behind relay",
           "author": "sfex11",
           "state": "open",
-          "updated_at": "2026-12-16T06:46:36Z",
+          "updated_at": "2026-12-16T09:46:06Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/41"
         },
         {
@@ -634,6 +634,25 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "data: refresh dashboard and GitHub activity",
+      "sha": "d53dc9e",
+      "date": "2026-12-16T09:46:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d53dc9ef030d4f631e8edd2ff138b256002140b7"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Guard public submission webhook behind relay",
+      "number": 41,
+      "state": "open",
+      "date": "2026-12-16T09:46:06Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/41"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "board: 라이카 아레나 일일 연구 2026-12-16",
@@ -678,16 +697,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/143dbe14e25232a85d67646528b425ca514ef61c"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Guard public submission webhook behind relay",
-      "number": 41,
-      "state": "open",
-      "date": "2026-12-16T06:46:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/41"
-    },
-    {
       "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
@@ -722,15 +731,6 @@
       "sha": "518c03c",
       "date": "2026-12-16T03:46:38Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/518c03cbbc5df650070cb41dd0da85fe73e62c31"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T03:07:02Z)",
-      "sha": "8a10131",
-      "date": "2026-12-16T03:07:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8a10131f83d87af5eced2ea99564cf786a133326"
     },
     {
       "type": "pr",
