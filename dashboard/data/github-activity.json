@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T18:45:25Z",
-  "since": "2026-11-17T18:44:56Z",
+  "generated": "2026-12-17T21:06:11Z",
+  "since": "2026-11-17T21:05:30Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-17T18:07:10Z",
+      "pushed_at": "2026-12-17T18:46:25Z",
       "recent_commits": [
+        {
+          "sha": "c1a30b6",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-17T18:46:24Z"
+        },
         {
           "sha": "40eedd7",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-17T18:07:07Z)",
@@ -85,12 +91,6 @@
           "message": "Publish xQc AI aha moments video summary",
           "author": "daeguru",
           "date": "2026-12-17T15:47:03Z"
-        },
-        {
-          "sha": "181b35d",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-17T15:06:09Z)",
-          "author": "daeguru",
-          "date": "2026-12-17T15:06:09Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-17T16:19:27Z",
+      "pushed_at": "2026-12-17T18:47:21Z",
       "recent_commits": [
+        {
+          "sha": "986e3dc",
+          "message": "docs(lessons): record Termux dashboard temp path recovery",
+          "author": "daeguru",
+          "date": "2026-12-17T18:47:20Z"
+        },
+        {
+          "sha": "708f67e",
+          "message": "docs(wiki): refresh project contexts",
+          "author": "daeguru",
+          "date": "2026-12-17T18:46:25Z"
+        },
         {
           "sha": "dc4df8c",
           "message": "Merge pull request #58 from Daegu-Agent-Crew/docs/lesson-record-triggers-audit",
@@ -522,18 +534,6 @@
           "message": "feat(lessons): 교훈 기록 트리거 4종 명문화 + 주간 회고 감사 bin/memory-lesson audit",
           "author": "sfex11",
           "date": "2026-12-17T16:09:18Z"
-        },
-        {
-          "sha": "0f5d74f",
-          "message": "log: 관측 한 줄 2026-12-18",
-          "author": "대구루 (AI)",
-          "date": "2026-12-17T15:34:20Z"
-        },
-        {
-          "sha": "379016e",
-          "message": "board: add 2026-12-17 arena postmatch critique",
-          "author": "Laika",
-          "date": "2026-12-17T13:05:58Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs(lessons): record Termux dashboard temp path recovery",
+      "sha": "986e3dc",
+      "date": "2026-12-17T18:47:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/986e3dc6db9815ff75813f218af35f298380d681"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs(wiki): refresh project contexts",
+      "sha": "708f67e",
+      "date": "2026-12-17T18:46:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/708f67e9717027761058b6c798fbf712f9816069"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "c1a30b6",
+      "date": "2026-12-17T18:46:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c1a30b61043ad90876d071537ed66521b58f1844"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-17T18:07:07Z)",
@@ -714,33 +741,6 @@
       "sha": "4bcb676",
       "date": "2026-12-17T15:47:03Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4bcb676d2603d35d4d4de6f7dfec1641daf6b1e7"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-18",
-      "sha": "0f5d74f",
-      "date": "2026-12-17T15:34:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0f5d74f4d0c2168c12ac748649f3e7bcf3f329ab"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-17T15:06:09Z)",
-      "sha": "181b35d",
-      "date": "2026-12-17T15:06:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/181b35dfc5300e85fae6fad30bcf741b82563a1b"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: add 2026-12-17 arena postmatch critique",
-      "sha": "379016e",
-      "date": "2026-12-17T13:05:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/379016eb8d67f78cef936ad2c0846e8c507f0a0d"
     },
     {
       "type": "commit",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "daeguru",
-      "commits": 11,
+      "commits": 13,
       "prs": 0,
       "issues": 0,
       "reviews": 0
