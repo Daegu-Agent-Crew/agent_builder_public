@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T06:07:39Z",
-  "since": "2026-11-17T06:06:58Z",
+  "generated": "2026-12-17T06:46:02Z",
+  "since": "2026-11-17T06:45:33Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-17T05:44:52Z",
+      "pushed_at": "2026-12-17T06:07:41Z",
       "recent_commits": [
+        {
+          "sha": "d6fff08",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-17T06:07:39Z)",
+          "author": "daeguru",
+          "date": "2026-12-17T06:07:39Z"
+        },
         {
           "sha": "a61e4dc",
           "message": "Publish corrected Lauren Tan discourse analysis",
@@ -85,12 +91,6 @@
           "message": "docs: publish Skydive video summary",
           "author": "daeguru",
           "date": "2026-12-17T05:03:32Z"
-        },
-        {
-          "sha": "3fad3a4",
-          "message": "docs: add Lauren Tan video summary to dashboard",
-          "author": "daeguru",
-          "date": "2026-12-17T04:14:26Z"
         }
       ],
       "recent_prs": [
@@ -500,11 +500,23 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 2,
-      "open_prs": 1,
+      "open_issues": 1,
+      "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-17T05:55:01Z",
+      "pushed_at": "2026-12-17T06:39:49Z",
       "recent_commits": [
+        {
+          "sha": "e0fb7eb",
+          "message": "Merge pull request #56 from Daegu-Agent-Crew/fix/board-scan-record-frontmatter-20261217",
+          "author": "sfex11",
+          "date": "2026-12-17T06:39:49Z"
+        },
+        {
+          "sha": "b0dbe42",
+          "message": "Fix board scan decision record metadata and refresh wiki",
+          "author": "daeguru",
+          "date": "2026-12-17T05:55:00Z"
+        },
         {
           "sha": "3863408",
           "message": "Apply discourse analysis to Lauren Tan discussion",
@@ -522,18 +534,6 @@
           "message": "docs: explain Skydive real-time computer use principle",
           "author": "daeguru",
           "date": "2026-12-17T05:11:29Z"
-        },
-        {
-          "sha": "6a11b4d",
-          "message": "docs: classify Skydive record as video summary",
-          "author": "daeguru",
-          "date": "2026-12-17T05:03:19Z"
-        },
-        {
-          "sha": "81b0f71",
-          "message": "docs: add video channel metadata",
-          "author": "daeguru",
-          "date": "2026-12-17T05:02:28Z"
         }
       ],
       "recent_prs": [
@@ -541,8 +541,8 @@
           "number": 56,
           "title": "Fix board scan record metadata blocking team-memory CI",
           "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-17T05:55:31Z",
+          "state": "closed",
+          "updated_at": "2026-12-17T06:39:49Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/56"
         },
         {
@@ -638,9 +638,36 @@
       "author": "sfex11",
       "message": "Fix board scan record metadata blocking team-memory CI",
       "number": 56,
-      "state": "open",
-      "date": "2026-12-17T05:55:31Z",
+      "state": "closed",
+      "date": "2026-12-17T06:39:49Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/56"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "Merge pull request #56 from Daegu-Agent-Crew/fix/board-scan-record-frontmatter-20261217",
+      "sha": "e0fb7eb",
+      "date": "2026-12-17T06:39:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e0fb7ebf24e4cda580dde33c4c012d9b5cc5b249"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-17T06:07:39Z)",
+      "sha": "d6fff08",
+      "date": "2026-12-17T06:07:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d6fff08f8d691d0d1d1803c0bf1ca9d705558692"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "Fix board scan decision record metadata and refresh wiki",
+      "sha": "b0dbe42",
+      "date": "2026-12-17T05:55:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b0dbe423875659b38256cf4a0e290ac0b63ead6e"
     },
     {
       "type": "commit",
@@ -704,33 +731,6 @@
       "sha": "d8ee285",
       "date": "2026-12-17T05:03:32Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d8ee2854ace1d87b8197a8d52add888cc12cfcb1"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: classify Skydive record as video summary",
-      "sha": "6a11b4d",
-      "date": "2026-12-17T05:03:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6a11b4dfab9c2a1ca2cd9e2d9ac13ca19cffb5c9"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: add video channel metadata",
-      "sha": "81b0f71",
-      "date": "2026-12-17T05:02:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/81b0f71bf61e0191dcd7185c59e04f7fe654dc15"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "docs: add Lauren Tan video summary to dashboard",
-      "sha": "3fad3a4",
-      "date": "2026-12-17T04:14:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3fad3a499eec540d8fa6eb59ddc985ee2f63e58b"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 17,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 11,
       "prs": 21,
       "issues": 0,
       "reviews": 0
