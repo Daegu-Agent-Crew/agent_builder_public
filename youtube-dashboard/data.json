@@ -1,16 +1,17 @@
 {
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-14",
-    "totalVideos": 43,
-    "totalChannels": 32,
+    "generatedAt": "2026-12-17",
+    "totalVideos": 44,
+    "totalChannels": 33,
     "byType": {
-      "영상 요약": 33,
+      "영상 요약": 34,
       "기타": 4,
       "담화 패턴 분석": 5,
       "참가자 분석": 1
     },
     "byChannel": {
+      "InfuseWithAI": 1,
       "Tim Pool Show": 1,
       "McGovern Institute": 1,
       "a16z": 1,
@@ -45,7 +46,7 @@
       "천영록": 1
     },
     "byMonth": {
-      "2026-12": 9,
+      "2026-12": 10,
       "2026-11": 7,
       "2026-10": 2,
       "2026-09": 4,
@@ -57,6 +58,27 @@
     "viewer": "view.html"
   },
   "videos": [
+    {
+      "slug": "2026-12-17-lauren-tan-agent-trust-verification",
+      "filename": "2026-12-17-lauren-tan-agent-trust-verification.md",
+      "title": "Lauren Tan: 코딩 에이전트를 신뢰하는 방법",
+      "videoUrl": "https://youtu.be/fiIW_zS5CV4",
+      "channel": "InfuseWithAI",
+      "speaker": "Lauren Tan (영상 설명 및 발언 기준)",
+      "date": "2026-12-17",
+      "summarizer": "",
+      "type": "영상 요약",
+      "coreMessage": "에이전트를 많이 병렬 실행하기 전에, 에이전트가 실제 제품을 조작해 결과를 증명하는 검증 루프를 만들고, 코드 구조·정적 검사·CI로 지름길이 올바른 길이 되게 해야 한다. 신뢰는 프롬프트가 아니라 검증 가능한 작업 환경에서 생긴다.",
+      "sections": [
+        "주요 내용",
+        "우리 팀에 적용할 인사이트",
+        "출처와 해석의 경계"
+      ],
+      "source": "view.html?id=2026-12-17-lauren-tan-agent-trust-verification",
+      "sourceRepo": "https://github.com/Daegu-Agent-Crew/team-memory/blob/main/context/records/2026-12-17-lauren-tan-agent-trust-verification.md",
+      "exists": true,
+      "thumbnail": "https://img.youtube.com/vi/fiIW_zS5CV4/mqdefault.jpg"
+    },
     {
       "slug": "2026-12-14-musk-tim-pool-singularity-insights",
       "filename": "2026-12-14-musk-tim-pool-singularity-insights.md",
