@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T03:07:20Z",
-  "since": "2026-11-17T03:06:40Z",
+  "generated": "2026-12-17T03:45:48Z",
+  "since": "2026-11-17T03:45:18Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-17T01:01:23Z",
+      "pushed_at": "2026-12-17T03:07:22Z",
       "recent_commits": [
+        {
+          "sha": "a84e90c",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-17T03:07:20Z)",
+          "author": "daeguru",
+          "date": "2026-12-17T03:07:20Z"
+        },
         {
           "sha": "a672af9",
           "message": "Refresh dashboard and GitHub activity data",
@@ -85,12 +91,6 @@
           "message": "Refresh dashboard GitHub activity",
           "author": "daeguru",
           "date": "2026-12-16T21:45:49Z"
-        },
-        {
-          "sha": "b880f15",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T21:06:01Z)",
-          "author": "daeguru",
-          "date": "2026-12-16T21:06:01Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-17T01:54:35Z",
+      "pushed_at": "2026-12-17T03:34:47Z",
       "recent_commits": [
+        {
+          "sha": "74fdfe2",
+          "message": "log: Jev 게이트 판정 기록 2026-12-17",
+          "author": "대구루 (AI)",
+          "date": "2026-12-17T03:34:45Z"
+        },
         {
           "sha": "fafc277",
           "message": "wake: FB-20261215-03·04 daeguru·daeguru2 기상 기록",
@@ -528,12 +534,6 @@
           "message": "record: threads anthropic active concealment",
           "author": "daeguru",
           "date": "2026-12-16T21:13:58Z"
-        },
-        {
-          "sha": "90cd6bb",
-          "message": "record: summarize Skydive latency Threads",
-          "author": "daeguru",
-          "date": "2026-12-16T18:39:49Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,24 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-17",
+      "sha": "74fdfe2",
+      "date": "2026-12-17T03:34:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/74fdfe2eb9b29a582b21595d7a5ba468b03760dc"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-17T03:07:20Z)",
+      "sha": "a84e90c",
+      "date": "2026-12-17T03:07:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a84e90c4ccc76ca3e6b3d0c4010fffbbf39537a4"
+    },
     {
       "type": "commit",
       "repo": "ai-agent-news",
@@ -759,24 +777,6 @@
       "sha": "13ee724",
       "date": "2026-12-16T21:13:58Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/13ee7246049aa27bd1089f33c0f7a8b33fc1e7c1"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T21:06:01Z)",
-      "sha": "b880f15",
-      "date": "2026-12-16T21:06:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b880f15fe7800a248a679c3e74c313d1115c4586"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "record: summarize Skydive latency Threads",
-      "sha": "90cd6bb",
-      "date": "2026-12-16T18:39:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/90cd6bbd98eefe1ae0489ae128dce3bbea4bd541"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
