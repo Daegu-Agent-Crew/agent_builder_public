@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T21:45:34Z",
-  "since": "2026-11-16T21:44:56Z",
+  "generated": "2026-12-17T00:06:13Z",
+  "since": "2026-11-17T00:05:32Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-16T21:06:04Z",
+      "pushed_at": "2026-12-16T23:07:08Z",
       "recent_commits": [
+        {
+          "sha": "b995e14",
+          "message": "Publish three-body daily 045 page",
+          "author": "daeguru",
+          "date": "2026-12-16T23:06:58Z"
+        },
+        {
+          "sha": "4b495fe",
+          "message": "Refresh dashboard GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-16T21:45:49Z"
+        },
         {
           "sha": "b880f15",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-16T21:06:01Z)",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-16T18:05:52Z)",
           "author": "daeguru",
           "date": "2026-12-16T18:05:52Z"
-        },
-        {
-          "sha": "d7043b3",
-          "message": "chore(dashboard): refresh github activity",
-          "author": "daeguru",
-          "date": "2026-12-16T15:45:52Z"
-        },
-        {
-          "sha": "7a4a3f8",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-16T15:09:29Z)",
-          "author": "daeguru",
-          "date": "2026-12-16T15:09:29Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-14T10:24:42Z",
+      "pushed_at": "2026-12-16T23:22:42Z",
       "recent_commits": [
+        {
+          "sha": "7b72d2a",
+          "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-17",
+          "author": "대구루",
+          "date": "2026-12-16T23:22:38Z"
+        },
         {
           "sha": "958d4de",
           "message": "data(radar): 주간 바이럴 레이더 2026-12-14",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-14: 뉴스 수집 (5건)",
           "author": "Renover",
           "date": "2026-12-14T02:22:52Z"
-        },
-        {
-          "sha": "d23978d",
-          "message": "📚 2026-12-14: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-12-14T02:18:45Z"
         }
       ],
       "recent_prs": [
@@ -570,8 +570,14 @@
       "open_issues": 2,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-15T23:08:15Z",
+      "pushed_at": "2026-12-16T23:06:48Z",
       "recent_commits": [
+        {
+          "sha": "05c5b04",
+          "message": "Publish three-body daily 045",
+          "author": "daeguru",
+          "date": "2026-12-16T23:06:33Z"
+        },
         {
           "sha": "5c84310",
           "message": "feat: 삼체 데일리 #044 대화록 해독 개시",
@@ -595,12 +601,6 @@
           "message": "Publish Three-Body Daily 041 silent Judgment Day cut",
           "author": "daeguru",
           "date": "2026-12-12T23:06:04Z"
-        },
-        {
-          "sha": "73c29a9",
-          "message": "feat: daily 040 canal eve before Judgment Day",
-          "author": "daeguru",
-          "date": "2026-12-10T23:07:46Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,42 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "대구루",
+      "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-17",
+      "sha": "7b72d2a",
+      "date": "2026-12-16T23:22:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7b72d2a05c14b7babee664a9070457a2555fe4a9"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Publish three-body daily 045 page",
+      "sha": "b995e14",
+      "date": "2026-12-16T23:06:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b995e142a2e9637ad97a0d3b32c89c24ed0ff242"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "Publish three-body daily 045",
+      "sha": "05c5b04",
+      "date": "2026-12-16T23:06:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/05c5b043be545034d83292bc6dc347192194854f"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Refresh dashboard GitHub activity",
+      "sha": "4b495fe",
+      "date": "2026-12-16T21:45:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4b495fef4f58df6bfd2558bdf43588de7f314d1b"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -703,24 +739,6 @@
       "sha": "b21b3d0",
       "date": "2026-12-16T16:08:29Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b21b3d03e9abfbab6f36c043b7cb15b8939c7ddb"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh github activity",
-      "sha": "d7043b3",
-      "date": "2026-12-16T15:45:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d7043b394c2ad8706ab4ff362822399c1dd6094d"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-16T15:09:29Z)",
-      "sha": "7a4a3f8",
-      "date": "2026-12-16T15:09:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7a4a3f8ed3c40fae7426dcd9115d9df1186e9c22"
     },
     {
       "type": "commit",
@@ -913,15 +931,6 @@
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-14: 위키 갱신 (2개)",
-      "sha": "d23978d",
-      "date": "2026-12-14T02:18:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d23978d4a4bf1d0394ee025096d8fd17aed0a687"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "feat: 삼체 데일리 #042 폐허 수색 발행",
@@ -937,15 +946,6 @@
       "sha": "8e4399c",
       "date": "2026-12-12T23:06:04Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/8e4399cdcada1be6b78edf4e090bd134c7531e68"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: daily 040 canal eve before Judgment Day",
-      "sha": "73c29a9",
-      "date": "2026-12-10T23:07:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/73c29a99c81723583ab0c1796d7a63bd241696ef"
     },
     {
       "type": "pr",
