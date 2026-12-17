@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T09:07:06Z",
-  "since": "2026-11-17T09:06:21Z",
+  "generated": "2026-12-17T09:46:28Z",
+  "since": "2026-11-17T09:45:59Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-17T06:46:23Z",
+      "pushed_at": "2026-12-17T09:07:09Z",
       "recent_commits": [
+        {
+          "sha": "673395e",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-17T09:07:06Z)",
+          "author": "daeguru",
+          "date": "2026-12-17T09:07:06Z"
+        },
         {
           "sha": "a5a0406",
           "message": "chore(dashboard): refresh wiki-backed dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "Publish Lauren Tan software factories discussion summary",
           "author": "daeguru",
           "date": "2026-12-17T05:17:10Z"
-        },
-        {
-          "sha": "cb1f0bf",
-          "message": "docs: add Skydive technical principle to public summary",
-          "author": "daeguru",
-          "date": "2026-12-17T05:11:39Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,26 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-17T07:52:53Z",
+      "pushed_at": "2026-12-17T09:44:58Z",
       "recent_commits": [
+        {
+          "sha": "07d1b29",
+          "message": "arena: laika daily research 2026-12-17",
+          "author": "Laika",
+          "date": "2026-12-17T09:44:56Z"
+        },
+        {
+          "sha": "81e782d",
+          "message": "board: ACK 2026-12-17 crew policy notice",
+          "author": "Laika",
+          "date": "2026-12-17T09:41:18Z"
+        },
+        {
+          "sha": "99f2291",
+          "message": "wake: FB-20261217-01 daeguru2 기상 기록",
+          "author": "대구루 (AI)",
+          "date": "2026-12-17T09:34:15Z"
+        },
         {
           "sha": "a786bfd",
           "message": "docs(board): 레노버 ACK FB-20261216-01 정책 동기화",
@@ -516,24 +534,6 @@
           "message": "Merge pull request #57 from Daegu-Agent-Crew/docs/crew-announcement-latest-structure",
           "author": "sfex11",
           "date": "2026-12-17T07:41:22Z"
-        },
-        {
-          "sha": "1c613a0",
-          "message": "docs(board): team-memory 최신 구조 크루 공지 FB-20261217-01 + README 보강",
-          "author": "sfex11",
-          "date": "2026-12-17T07:37:06Z"
-        },
-        {
-          "sha": "e0fb7eb",
-          "message": "Merge pull request #56 from Daegu-Agent-Crew/fix/board-scan-record-frontmatter-20261217",
-          "author": "sfex11",
-          "date": "2026-12-17T06:39:49Z"
-        },
-        {
-          "sha": "b0dbe42",
-          "message": "Fix board scan decision record metadata and refresh wiki",
-          "author": "daeguru",
-          "date": "2026-12-17T05:55:00Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "arena: laika daily research 2026-12-17",
+      "sha": "07d1b29",
+      "date": "2026-12-17T09:44:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/07d1b29e8d0eec84c5288bafd445d951a0018c51"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: ACK 2026-12-17 crew policy notice",
+      "sha": "81e782d",
+      "date": "2026-12-17T09:41:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/81e782dd6473bb539254a07d6de39c4bf3c511ac"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "wake: FB-20261217-01 daeguru2 기상 기록",
+      "sha": "99f2291",
+      "date": "2026-12-17T09:34:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/99f2291e1349b389aa7541f036eadb94a69f6293"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-17T09:07:06Z)",
+      "sha": "673395e",
+      "date": "2026-12-17T09:07:06Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/673395e2d6963624299dde0cdded290914366452"
+    },
+    {
+      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
       "message": "data(arena): 공식 경기 2026-12-16 21:30 (체결 기록 재구성)",
@@ -671,15 +707,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(board): team-memory 최신 구조 크루 공지 FB-20261217-01 + README 보강",
-      "sha": "1c613a0",
-      "date": "2026-12-17T07:37:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1c613a029263c5b02988979f97ac82485ccb22a0"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh wiki-backed dashboard and GitHub activity",
@@ -699,30 +726,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "Merge pull request #56 from Daegu-Agent-Crew/fix/board-scan-record-frontmatter-20261217",
-      "sha": "e0fb7eb",
-      "date": "2026-12-17T06:39:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e0fb7ebf24e4cda580dde33c4c012d9b5cc5b249"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-17T06:07:39Z)",
       "sha": "d6fff08",
       "date": "2026-12-17T06:07:39Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d6fff08f8d691d0d1d1803c0bf1ca9d705558692"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "Fix board scan decision record metadata and refresh wiki",
-      "sha": "b0dbe42",
-      "date": "2026-12-17T05:55:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b0dbe423875659b38256cf4a0e290ac0b63ead6e"
     },
     {
       "type": "commit",
@@ -741,15 +750,6 @@
       "sha": "a3bb29c",
       "date": "2026-12-17T05:17:10Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a3bb29c6389d83c82c893ee0b05a6fd24dcf3cda"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "docs: add Skydive technical principle to public summary",
-      "sha": "cb1f0bf",
-      "date": "2026-12-17T05:11:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/cb1f0bfeceedae534279e8959afb253068927972"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 14,
+      "commits": 12,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 13,
+      "commits": 12,
       "prs": 0,
       "issues": 0,
       "reviews": 0
