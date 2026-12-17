@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T12:45:43Z",
-  "since": "2026-11-17T12:45:11Z",
+  "generated": "2026-12-17T15:06:09Z",
+  "since": "2026-11-17T15:05:25Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-17T12:06:35Z",
+      "pushed_at": "2026-12-17T12:46:39Z",
       "recent_commits": [
+        {
+          "sha": "ac32bc3",
+          "message": "chore(dashboard): refresh wiki snapshots and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-17T12:46:38Z"
+        },
         {
           "sha": "3494be7",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-17T12:06:32Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh wiki-backed dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-17T06:46:22Z"
-        },
-        {
-          "sha": "d6fff08",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-17T06:07:39Z)",
-          "author": "daeguru",
-          "date": "2026-12-17T06:07:39Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-17T09:59:17Z",
+      "pushed_at": "2026-12-17T13:06:09Z",
       "recent_commits": [
+        {
+          "sha": "379016e",
+          "message": "board: add 2026-12-17 arena postmatch critique",
+          "author": "Laika",
+          "date": "2026-12-17T13:05:58Z"
+        },
         {
           "sha": "ff8d81c",
           "message": "board: ACK team-memory standards notice as daeguru2",
@@ -528,12 +534,6 @@
           "message": "board: ACK 2026-12-17 crew policy notice",
           "author": "Laika",
           "date": "2026-12-17T09:41:18Z"
-        },
-        {
-          "sha": "99f2291",
-          "message": "wake: FB-20261217-01 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-17T09:34:15Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: add 2026-12-17 arena postmatch critique",
+      "sha": "379016e",
+      "date": "2026-12-17T13:05:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/379016eb8d67f78cef936ad2c0846e8c507f0a0d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki snapshots and GitHub activity",
+      "sha": "ac32bc3",
+      "date": "2026-12-17T12:46:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ac32bc304684c8f9694361c5c4b29002d07c7907"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-17T12:06:32Z)",
@@ -688,15 +706,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261217-01 daeguru2 기상 기록",
-      "sha": "99f2291",
-      "date": "2026-12-17T09:34:15Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/99f2291e1349b389aa7541f036eadb94a69f6293"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-17T09:07:06Z)",
@@ -741,15 +750,6 @@
       "state": "closed",
       "date": "2026-12-17T06:39:49Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/56"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-17T06:07:39Z)",
-      "sha": "d6fff08",
-      "date": "2026-12-17T06:07:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d6fff08f8d691d0d1d1803c0bf1ca9d705558692"
     },
     {
       "type": "commit",
