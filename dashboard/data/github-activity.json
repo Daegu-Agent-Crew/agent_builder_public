@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T15:45:41Z",
-  "since": "2026-11-18T15:45:11Z",
+  "generated": "2026-12-18T18:08:10Z",
+  "since": "2026-11-18T18:07:29Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-18T15:06:23Z",
+      "pushed_at": "2026-12-18T15:46:20Z",
       "recent_commits": [
+        {
+          "sha": "dab5b7f",
+          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-18T15:46:19Z"
+        },
         {
           "sha": "5b6897c",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-18T15:06:21Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-18T09:46:10Z"
-        },
-        {
-          "sha": "c5f358c",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-18T09:05:40Z)",
-          "author": "daeguru",
-          "date": "2026-12-18T09:05:40Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-18T04:47:29Z",
+      "pushed_at": "2026-12-18T15:56:01Z",
       "recent_commits": [
+        {
+          "sha": "67219c8",
+          "message": "📰 2026-12-19: 레노버 수동 복구 수집 (2건)",
+          "author": "Renover",
+          "date": "2026-12-18T15:56:00Z"
+        },
         {
           "sha": "e494451",
           "message": "docs: publish AI agent practices research briefing (#13)",
@@ -152,12 +158,6 @@
           "message": "data(radar): 주간 바이럴 레이더 2026-12-14",
           "author": "agent:daeguru",
           "date": "2026-12-14T10:24:41Z"
-        },
-        {
-          "sha": "8eaff37",
-          "message": "📚 2026-12-14: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-12-14T05:02:47Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-19: 레노버 수동 복구 수집 (2건)",
+      "sha": "67219c8",
+      "date": "2026-12-18T15:56:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/67219c8c4f6edb0919873b6cf4d5d75f8fda94e3"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+      "sha": "dab5b7f",
+      "date": "2026-12-18T15:46:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/dab5b7fed8f6b2cfe0df11eb18939e0237f15343"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "log: 관측 한 줄 2026-12-19",
@@ -712,15 +730,6 @@
       "sha": "e796c03",
       "date": "2026-12-18T09:35:52Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e796c03bbaf2e9a08ebc140d5a0638ab28f0fd48"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-18T09:05:40Z)",
-      "sha": "c5f358c",
-      "date": "2026-12-18T09:05:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c5f358c6b976066ad80f3ffb146e841ed932e5a6"
     },
     {
       "type": "commit",
@@ -938,15 +947,6 @@
       "sha": "958d4de",
       "date": "2026-12-14T10:24:41Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/958d4de5ba6ff2d0b44cfed6c98af762b31528d3"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-14: 위키 갱신 (2개)",
-      "sha": "8eaff37",
-      "date": "2026-12-14T05:02:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8eaff370749a0a0dc49b97081a96e6eb461c44e4"
     },
     {
       "type": "commit",
