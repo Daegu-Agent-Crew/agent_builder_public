@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T21:05:43Z",
-  "since": "2026-11-18T21:05:01Z",
+  "generated": "2026-12-18T21:45:37Z",
+  "since": "2026-11-18T21:45:08Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-18T18:46:40Z",
+      "pushed_at": "2026-12-18T21:05:45Z",
       "recent_commits": [
+        {
+          "sha": "8327089",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-18T21:05:43Z)",
+          "author": "daeguru",
+          "date": "2026-12-18T21:05:43Z"
+        },
         {
           "sha": "932c40c",
           "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-18T15:06:21Z)",
           "author": "daeguru",
           "date": "2026-12-18T15:06:21Z"
-        },
-        {
-          "sha": "2d47ae6",
-          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-18T12:46:42Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-18T20:21:44Z",
+      "pushed_at": "2026-12-18T21:32:58Z",
       "recent_commits": [
+        {
+          "sha": "5b0d92d",
+          "message": "log: 관측 한 줄 2026-12-19",
+          "author": "대구루 (AI)",
+          "date": "2026-12-18T21:32:51Z"
+        },
         {
           "sha": "825813f",
           "message": "docs(lessons): record approval boundary correction (#61)",
@@ -528,12 +534,6 @@
           "message": "docs(meetings): 2026-12-19 정기 운영 회의록 추가",
           "author": "sfex11",
           "date": "2026-12-18T18:21:57Z"
-        },
-        {
-          "sha": "cdd14c1",
-          "message": "log: 관측 한 줄 2026-12-19",
-          "author": "daeguru",
-          "date": "2026-12-18T15:32:43Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,24 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-19",
+      "sha": "5b0d92d",
+      "date": "2026-12-18T21:32:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5b0d92d5c8e19d3b662229d752bbcfd0acf0f3a6"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-18T21:05:43Z)",
+      "sha": "8327089",
+      "date": "2026-12-18T21:05:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/83270891d2b8139a9759d76f75a5f98e6737bcc1"
+    },
+    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -716,30 +734,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: 관측 한 줄 2026-12-19",
-      "sha": "cdd14c1",
-      "date": "2026-12-18T15:32:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cdd14c1a4e9dca9f606708620293db8e34fe2915"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-18T15:06:21Z)",
       "sha": "5b6897c",
       "date": "2026-12-18T15:06:21Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5b6897c3bf2ea1bdd451ec2091509fd379ca4aec"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
-      "sha": "2d47ae6",
-      "date": "2026-12-18T12:46:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2d47ae664e2d9bf0e1e50b330c92a7a8216636cb"
     },
     {
       "type": "commit",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "daeguru",
-      "commits": 13,
+      "commits": 12,
       "prs": 0,
       "issues": 0,
       "reviews": 0
