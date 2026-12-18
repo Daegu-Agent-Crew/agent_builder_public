@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T18:46:00Z",
-  "since": "2026-11-18T18:45:31Z",
+  "generated": "2026-12-18T21:05:43Z",
+  "since": "2026-11-18T21:05:01Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-18T18:08:13Z",
+      "pushed_at": "2026-12-18T18:46:40Z",
       "recent_commits": [
+        {
+          "sha": "932c40c",
+          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-18T18:46:38Z"
+        },
         {
           "sha": "6138a27",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-18T18:08:10Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-18T12:46:42Z"
-        },
-        {
-          "sha": "fd3ec73",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-18T12:06:54Z)",
-          "author": "daeguru",
-          "date": "2026-12-18T12:06:55Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,26 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-18T18:21:58Z",
+      "pushed_at": "2026-12-18T20:21:44Z",
       "recent_commits": [
+        {
+          "sha": "825813f",
+          "message": "docs(lessons): record approval boundary correction (#61)",
+          "author": "sfex11",
+          "date": "2026-12-18T20:21:42Z"
+        },
+        {
+          "sha": "a1311cd",
+          "message": "docs(meetings): 승인 요청 기준을 원복 불가 사안 중심으로 수정",
+          "author": "sfex11",
+          "date": "2026-12-18T20:17:21Z"
+        },
+        {
+          "sha": "6f68782",
+          "message": "docs(meetings): 회장님 지시사항 반영(보고 기호 금지·승인 축소·규칙 가지치기)",
+          "author": "sfex11",
+          "date": "2026-12-18T20:10:08Z"
+        },
         {
           "sha": "c29f570",
           "message": "docs(meetings): 2026-12-19 정기 운영 회의록 추가",
@@ -516,27 +534,17 @@
           "message": "log: 관측 한 줄 2026-12-19",
           "author": "daeguru",
           "date": "2026-12-18T15:32:43Z"
-        },
-        {
-          "sha": "d1ec5d1",
-          "message": "arena: record 2026-12-18 postmatch review",
-          "author": "Laika",
-          "date": "2026-12-18T13:07:43Z"
-        },
-        {
-          "sha": "f2e0f0a",
-          "message": "finding: 라이카 아레나 일일 연구 2026-12-18",
-          "author": "Laika",
-          "date": "2026-12-18T09:40:17Z"
-        },
-        {
-          "sha": "7e5fd47",
-          "message": "board: ACK 2026-12-18 공지",
-          "author": "Laika",
-          "date": "2026-12-18T09:39:16Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 61,
+          "title": "docs(lessons): record approval boundary correction",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-18T20:21:45Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/61"
+        },
         {
           "number": 60,
           "title": "feat: meetings/ 회의록 디렉터리·템플릿·검색 연동·회귀 테스트",
@@ -552,14 +560,6 @@
           "state": "closed",
           "updated_at": "2026-12-18T04:18:40Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/59"
-        },
-        {
-          "number": 58,
-          "title": "feat(lessons): 교훈 기록 트리거 4종 + 주간 회고 감사 + 5계층 선제공 §8.4",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-17T16:19:28Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/58"
         }
       ]
     },
@@ -633,6 +633,52 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(lessons): record approval boundary correction",
+      "number": 61,
+      "state": "closed",
+      "date": "2026-12-18T20:21:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/61"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(lessons): record approval boundary correction (#61)",
+      "sha": "825813f",
+      "date": "2026-12-18T20:21:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/825813f26c15527f590a47ea7f1ccc45c7bff789"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 승인 요청 기준을 원복 불가 사안 중심으로 수정",
+      "sha": "a1311cd",
+      "date": "2026-12-18T20:17:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a1311cdc886ef7fe2d2aec493f69039a080e443c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 회장님 지시사항 반영(보고 기호 금지·승인 축소·규칙 가지치기)",
+      "sha": "6f68782",
+      "date": "2026-12-18T20:10:08Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6f6878218558251921589212d91d3662e8e2897a"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
+      "sha": "932c40c",
+      "date": "2026-12-18T18:46:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/932c40c42df41f0a294fed8d9adba46ed249c41f"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
@@ -688,48 +734,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "arena: record 2026-12-18 postmatch review",
-      "sha": "d1ec5d1",
-      "date": "2026-12-18T13:07:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d1ec5d123df54adbf37229a445d6a3219b43beed"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
       "sha": "2d47ae6",
       "date": "2026-12-18T12:46:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2d47ae664e2d9bf0e1e50b330c92a7a8216636cb"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-18T12:06:54Z)",
-      "sha": "fd3ec73",
-      "date": "2026-12-18T12:06:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fd3ec732f306b3f8c55a134279d6875bebd0253e"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: 라이카 아레나 일일 연구 2026-12-18",
-      "sha": "f2e0f0a",
-      "date": "2026-12-18T09:40:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f2e0f0a77804e3ca48c2f1aff2b97e97762320fe"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "board: ACK 2026-12-18 공지",
-      "sha": "7e5fd47",
-      "date": "2026-12-18T09:39:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7e5fd47d43d3c89f6fc411dd6305ce247b8c3904"
     },
     {
       "type": "commit",
@@ -826,16 +836,6 @@
       "state": "closed",
       "date": "2026-12-17T22:12:51Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/43"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "feat(lessons): 교훈 기록 트리거 4종 + 주간 회고 감사 + 5계층 선제공 §8.4",
-      "number": 58,
-      "state": "closed",
-      "date": "2026-12-17T16:19:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/58"
     },
     {
       "type": "pr",
@@ -1105,16 +1105,16 @@
   ],
   "member_stats": [
     {
-      "login": "daeguru",
-      "commits": 13,
-      "prs": 0,
+      "login": "sfex11",
+      "commits": 14,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "sfex11",
-      "commits": 11,
-      "prs": 21,
+      "login": "daeguru",
+      "commits": 13,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
