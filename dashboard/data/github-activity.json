@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T03:46:01Z",
-  "since": "2026-11-18T03:45:26Z",
+  "generated": "2026-12-18T06:06:16Z",
+  "since": "2026-11-18T06:05:34Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,26 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-18T03:09:26Z",
+      "pushed_at": "2026-12-18T03:56:31Z",
       "recent_commits": [
+        {
+          "sha": "cfc24f5",
+          "message": "Merge pull request #44 from Daegu-Agent-Crew/video-agent-user-needs-20261218",
+          "author": "sfex11",
+          "date": "2026-12-18T03:56:19Z"
+        },
+        {
+          "sha": "bdb4fce",
+          "message": "Document agent user needs from Lauren Tan interview",
+          "author": "daeguru",
+          "date": "2026-12-18T03:55:54Z"
+        },
+        {
+          "sha": "538ae4f",
+          "message": "chore(dashboard): refresh data and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-18T03:51:33Z"
+        },
         {
           "sha": "735bfb2",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-18T03:09:23Z)",
@@ -73,27 +91,17 @@
           "message": "chore(dashboard): refresh data and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-18T00:47:15Z"
-        },
-        {
-          "sha": "9a8d7db",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-18T00:06:28Z)",
-          "author": "daeguru",
-          "date": "2026-12-18T00:06:28Z"
-        },
-        {
-          "sha": "46dabe6",
-          "message": "feat: publish Three-Body daily 046 to public archive",
-          "author": "daeguru",
-          "date": "2026-12-17T23:06:33Z"
-        },
-        {
-          "sha": "4ab41d7",
-          "message": "docs: publish Three-Body comic season 1 full story (#43)",
-          "author": "sfex11",
-          "date": "2026-12-17T22:12:48Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 44,
+          "title": "Document what users want from AI agents in Lauren Tan interview",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-18T03:56:32Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/44"
+        },
         {
           "number": 43,
           "title": "docs: publish Three-Body comic season 1 full story",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-17T15:49:15Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/42"
-        },
-        {
-          "number": 41,
-          "title": "Guard public submission webhook behind relay",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-17T01:01:24Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/41"
         }
       ]
     },
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-17T02:57:33Z",
+      "pushed_at": "2026-12-18T04:47:29Z",
       "recent_commits": [
+        {
+          "sha": "e494451",
+          "message": "docs: publish AI agent practices research briefing (#13)",
+          "author": "sfex11",
+          "date": "2026-12-18T04:47:27Z"
+        },
         {
           "sha": "f6e4453",
           "message": "data(radar): 주간 바이럴 레이더 2026-12-17",
@@ -152,15 +158,17 @@
           "message": "📚 2026-12-14: 위키 갱신 (2개)",
           "author": "Renover",
           "date": "2026-12-14T05:02:47Z"
-        },
-        {
-          "sha": "deae220",
-          "message": "🔍 2026-12-14: 위키 린트 점검",
-          "author": "Renover",
-          "date": "2026-12-14T02:28:51Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 13,
+          "title": "docs: publish AI agent practices research briefing",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-18T04:47:30Z",
+          "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/13"
+        },
         {
           "number": 12,
           "title": "🖼️ 2026-12-10 저녁 브리핑 정본 경로 복구 (assets/briefing-2026-12-10.png)",
@@ -176,14 +184,6 @@
           "state": "closed",
           "updated_at": "2026-12-07T23:58:53Z",
           "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/3"
-        },
-        {
-          "number": 8,
-          "title": "feat: 주간 바이럴 사례 레이더 MVP (last30days 패턴)",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-02T12:13:16Z",
-          "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/8"
         }
       ]
     },
@@ -503,40 +503,56 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-18T03:34:19Z",
+      "pushed_at": "2026-12-18T05:13:35Z",
       "recent_commits": [
+        {
+          "sha": "8e194b4",
+          "message": "feat: meetings/ 회의록 디렉터리·템플릿·검색 연동·회귀 테스트 (#60)",
+          "author": "sfex11",
+          "date": "2026-12-18T05:13:33Z"
+        },
+        {
+          "sha": "b8bb3a5",
+          "message": "Merge pull request #59 from Daegu-Agent-Crew/lesson-sf-daily-media-delivery-20261218",
+          "author": "sfex11",
+          "date": "2026-12-18T04:18:25Z"
+        },
+        {
+          "sha": "d8f40fa",
+          "message": "Record SF daily media delivery lesson",
+          "author": "daeguru",
+          "date": "2026-12-18T04:13:33Z"
+        },
+        {
+          "sha": "32358cf",
+          "message": "log: dashboard activity refresh observation",
+          "author": "daeguru",
+          "date": "2026-12-18T03:51:25Z"
+        },
         {
           "sha": "d6df83e",
           "message": "log: 관측 한 줄 2026-12-18",
           "author": "대구루 (AI)",
           "date": "2026-12-18T03:34:18Z"
-        },
-        {
-          "sha": "e46d671",
-          "message": "board: daeguru2 ACK FB-20261218-01",
-          "author": "daeguru",
-          "date": "2026-12-18T00:06:54Z"
-        },
-        {
-          "sha": "3b55d39",
-          "message": "docs(lessons): record recurring dashboard temp-path failure",
-          "author": "daeguru",
-          "date": "2026-12-17T21:47:13Z"
-        },
-        {
-          "sha": "762b385",
-          "message": "wake: FB-20261218-01 daeguru2 기상 기록",
-          "author": "대구루 (AI)",
-          "date": "2026-12-17T21:33:23Z"
-        },
-        {
-          "sha": "986e3dc",
-          "message": "docs(lessons): record Termux dashboard temp path recovery",
-          "author": "daeguru",
-          "date": "2026-12-17T18:47:20Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 60,
+          "title": "feat: meetings/ 회의록 디렉터리·템플릿·검색 연동·회귀 테스트",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-18T05:13:36Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/60"
+        },
+        {
+          "number": 59,
+          "title": "Record SF daily automatic-media delivery lesson",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-18T04:18:40Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/59"
+        },
         {
           "number": 58,
           "title": "feat(lessons): 교훈 기록 트리거 4종 + 주간 회고 감사 + 5계층 선제공 §8.4",
@@ -544,22 +560,6 @@
           "state": "closed",
           "updated_at": "2026-12-17T16:19:28Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/58"
-        },
-        {
-          "number": 57,
-          "title": "docs(board): team-memory 최신 구조 크루 공지 FB-20261217-01 + README 보강",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-17T07:41:23Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/57"
-        },
-        {
-          "number": 56,
-          "title": "Fix board scan record metadata blocking team-memory CI",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-17T06:39:49Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/56"
         }
       ]
     },
@@ -633,6 +633,118 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "feat: meetings/ 회의록 디렉터리·템플릿·검색 연동·회귀 테스트",
+      "number": 60,
+      "state": "closed",
+      "date": "2026-12-18T05:13:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/60"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "feat: meetings/ 회의록 디렉터리·템플릿·검색 연동·회귀 테스트 (#60)",
+      "sha": "8e194b4",
+      "date": "2026-12-18T05:13:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8e194b4d8918d12f867a2433e2168ec2bb9ce59c"
+    },
+    {
+      "type": "pr",
+      "repo": "ai-agent-news",
+      "author": "sfex11",
+      "message": "docs: publish AI agent practices research briefing",
+      "number": 13,
+      "state": "closed",
+      "date": "2026-12-18T04:47:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/13"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "sfex11",
+      "message": "docs: publish AI agent practices research briefing (#13)",
+      "sha": "e494451",
+      "date": "2026-12-18T04:47:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e494451c2fc59b719df170dc6c3536689231de03"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "Record SF daily automatic-media delivery lesson",
+      "number": 59,
+      "state": "closed",
+      "date": "2026-12-18T04:18:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/59"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "Merge pull request #59 from Daegu-Agent-Crew/lesson-sf-daily-media-delivery-20261218",
+      "sha": "b8bb3a5",
+      "date": "2026-12-18T04:18:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b8bb3a525337c887d69f473e222bc4793ff658ca"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "Record SF daily media delivery lesson",
+      "sha": "d8f40fa",
+      "date": "2026-12-18T04:13:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d8f40fae4f38e5e9680b0ebca05d3355c0758d29"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Document what users want from AI agents in Lauren Tan interview",
+      "number": 44,
+      "state": "closed",
+      "date": "2026-12-18T03:56:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/44"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Merge pull request #44 from Daegu-Agent-Crew/video-agent-user-needs-20261218",
+      "sha": "cfc24f5",
+      "date": "2026-12-18T03:56:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/cfc24f560ee28e5e0f5550dc2547205c1af410dc"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Document agent user needs from Lauren Tan interview",
+      "sha": "bdb4fce",
+      "date": "2026-12-18T03:55:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bdb4fcece0fdacbb6facdeda7007d5ca629ca10b"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh data and GitHub activity",
+      "sha": "538ae4f",
+      "date": "2026-12-18T03:51:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/538ae4fe49934e1f5c90379257c008da55148ef4"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: dashboard activity refresh observation",
+      "sha": "32358cf",
+      "date": "2026-12-18T03:51:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/32358cf50d0d2d16379f25cd70801c7aa769d004"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
@@ -658,33 +770,6 @@
       "sha": "28236b8",
       "date": "2026-12-18T00:47:15Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/28236b84733eb01261936d07766d3a607bd2079c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "board: daeguru2 ACK FB-20261218-01",
-      "sha": "e46d671",
-      "date": "2026-12-18T00:06:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e46d671dff416bf6005d35d68f5ad09116c6ab70"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-18T00:06:28Z)",
-      "sha": "9a8d7db",
-      "date": "2026-12-18T00:06:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9a8d7db7d362524a376cd2df477729e216d8ee3f"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "feat: publish Three-Body daily 046 to public archive",
-      "sha": "46dabe6",
-      "date": "2026-12-17T23:06:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/46dabe6271f0ec94c20f8b8a40cf081e7022720b"
     },
     {
       "type": "commit",
@@ -725,42 +810,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/43"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: publish Three-Body comic season 1 full story (#43)",
-      "sha": "4ab41d7",
-      "date": "2026-12-17T22:12:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4ab41d78b3cb327779417a8897bb91a874c6b9db"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs(lessons): record recurring dashboard temp-path failure",
-      "sha": "3b55d39",
-      "date": "2026-12-17T21:47:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3b55d39629fae16e334b83b0ebbf69362174f6ab"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "wake: FB-20261218-01 daeguru2 기상 기록",
-      "sha": "762b385",
-      "date": "2026-12-17T21:33:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/762b3859105d50b133f18f28fbfa3826fbcc7a49"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs(lessons): record Termux dashboard temp path recovery",
-      "sha": "986e3dc",
-      "date": "2026-12-17T18:47:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/986e3dc6db9815ff75813f218af35f298380d681"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -790,26 +839,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/31c6b2ba706bcbf57fd09a2661f67ed132f72286"
     },
     {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(board): team-memory 최신 구조 크루 공지 FB-20261217-01 + README 보강",
-      "number": 57,
-      "state": "closed",
-      "date": "2026-12-17T07:41:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/57"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "Fix board scan record metadata blocking team-memory CI",
-      "number": 56,
-      "state": "closed",
-      "date": "2026-12-17T06:39:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/56"
-    },
-    {
       "type": "commit",
       "repo": "ai-agent-news",
       "author": "agent:daeguru",
@@ -836,16 +865,6 @@
       "sha": "a703c83",
       "date": "2026-12-17T02:20:23Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a703c835e9ce8b2e654587c1e46ab1259b3ea738"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Guard public submission webhook behind relay",
-      "number": 41,
-      "state": "open",
-      "date": "2026-12-17T01:01:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/41"
     },
     {
       "type": "commit",
@@ -931,15 +950,6 @@
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🔍 2026-12-14: 위키 린트 점검",
-      "sha": "deae220",
-      "date": "2026-12-14T02:28:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/deae220da8b2831e19125d83956899ac5b4aead1"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "feat: 삼체 데일리 #042 폐허 수색 발행",
@@ -1012,16 +1022,6 @@
       "state": "closed",
       "date": "2026-12-07T23:58:53Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/3"
-    },
-    {
-      "type": "pr",
-      "repo": "ai-agent-news",
-      "author": "sfex11",
-      "message": "feat: 주간 바이럴 사례 레이더 MVP (last30days 패턴)",
-      "number": 8,
-      "state": "closed",
-      "date": "2026-12-02T12:13:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/8"
     },
     {
       "type": "pr",
@@ -1105,16 +1105,16 @@
   ],
   "member_stats": [
     {
-      "login": "daeguru",
+      "login": "sfex11",
       "commits": 14,
-      "prs": 0,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "sfex11",
-      "commits": 11,
-      "prs": 21,
+      "login": "daeguru",
+      "commits": 13,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
