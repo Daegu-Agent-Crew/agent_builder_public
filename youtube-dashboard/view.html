@@ -102,7 +102,7 @@
   // ============================================================
   // 0. 설정
   // ============================================================
-  var WH = 'https://discord.com/api/webhooks/1577629803870158852/8yHm26Ro3Yb6Or4_CxziK_lGpbQ4eVmwb-N7FP9X3jkrQNHcHlpVt49fEbM_JUvm8Hs0';
+  var RELAY = 'https://daegu-public-submissions.sfex11.workers.dev/submit';
   var PAGE = 'https://daegu-agent-crew.github.io/agent_builder_public/youtube-dashboard/view.html';
   var SEND_GAP_MS = 20000;         // 연속 전송 최소 간격
   var DAILY_CAP = 20;              // 하루 전송 상한(브라우저 기준)
@@ -566,7 +566,7 @@
     msg.className = 'zen-msg';
     msg.textContent = '전송 중…';
 
-    var payload = { content: buildMessage(author, content), allowed_mentions: { parse: [] } };
+    var payload = { type: 'zen', content: buildMessage(author, content) };
     var openerText = TARGET.mode === '새 화두' ? openerFor(V, OPENER_IDX) : null;
     var localTurn = {
       id: 'local-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7),
@@ -580,7 +580,7 @@
       pending: true
     };
 
-    fetch(WH + '?wait=true', {
+    fetch(RELAY, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload)
