@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T03:09:23Z",
-  "since": "2026-11-18T03:08:45Z",
+  "generated": "2026-12-18T03:46:01Z",
+  "since": "2026-11-18T03:45:26Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-18T00:47:16Z",
+      "pushed_at": "2026-12-18T03:09:26Z",
       "recent_commits": [
+        {
+          "sha": "735bfb2",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-18T03:09:23Z)",
+          "author": "daeguru",
+          "date": "2026-12-18T03:09:23Z"
+        },
         {
           "sha": "28236b8",
           "message": "chore(dashboard): refresh data and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "docs: publish Three-Body comic season 1 full story (#43)",
           "author": "sfex11",
           "date": "2026-12-17T22:12:48Z"
-        },
-        {
-          "sha": "05edd5a",
-          "message": "chore(dashboard): refresh wiki and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-17T21:47:26Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-18T00:06:55Z",
+      "pushed_at": "2026-12-18T03:34:19Z",
       "recent_commits": [
+        {
+          "sha": "d6df83e",
+          "message": "log: 관측 한 줄 2026-12-18",
+          "author": "대구루 (AI)",
+          "date": "2026-12-18T03:34:18Z"
+        },
         {
           "sha": "e46d671",
           "message": "board: daeguru2 ACK FB-20261218-01",
@@ -528,12 +534,6 @@
           "message": "docs(lessons): record Termux dashboard temp path recovery",
           "author": "daeguru",
           "date": "2026-12-17T18:47:20Z"
-        },
-        {
-          "sha": "708f67e",
-          "message": "docs(wiki): refresh project contexts",
-          "author": "daeguru",
-          "date": "2026-12-17T18:46:25Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-18",
+      "sha": "d6df83e",
+      "date": "2026-12-18T03:34:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d6df83e8128b764cb8c3e18f039181aac5eab4aa"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-18T03:09:23Z)",
+      "sha": "735bfb2",
+      "date": "2026-12-18T03:09:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/735bfb24143a1ab41ce7ea0d27e4a1e34bcfb2b0"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh data and GitHub activity",
@@ -717,15 +735,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh wiki and GitHub activity",
-      "sha": "05edd5a",
-      "date": "2026-12-17T21:47:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/05edd5a53efaf559ae7d502d3c418878ded7703e"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "docs(lessons): record recurring dashboard temp-path failure",
@@ -750,15 +759,6 @@
       "sha": "986e3dc",
       "date": "2026-12-17T18:47:20Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/986e3dc6db9815ff75813f218af35f298380d681"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs(wiki): refresh project contexts",
-      "sha": "708f67e",
-      "date": "2026-12-17T18:46:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/708f67e9717027761058b6c798fbf712f9816069"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 15,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
