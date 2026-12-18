@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T15:06:21Z",
-  "since": "2026-11-18T15:05:39Z",
+  "generated": "2026-12-18T15:45:41Z",
+  "since": "2026-11-18T15:45:11Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-18T12:46:43Z",
+      "pushed_at": "2026-12-18T15:06:23Z",
       "recent_commits": [
+        {
+          "sha": "5b6897c",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-18T15:06:21Z)",
+          "author": "daeguru",
+          "date": "2026-12-18T15:06:21Z"
+        },
         {
           "sha": "2d47ae6",
           "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-18T09:05:40Z)",
           "author": "daeguru",
           "date": "2026-12-18T09:05:40Z"
-        },
-        {
-          "sha": "bbbfab3",
-          "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-18T06:46:17Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-18T13:07:49Z",
+      "pushed_at": "2026-12-18T15:32:44Z",
       "recent_commits": [
+        {
+          "sha": "cdd14c1",
+          "message": "log: 관측 한 줄 2026-12-19",
+          "author": "daeguru",
+          "date": "2026-12-18T15:32:43Z"
+        },
         {
           "sha": "d1ec5d1",
           "message": "arena: record 2026-12-18 postmatch review",
@@ -528,12 +534,6 @@
           "message": "log: Jev 게이트 판정 기록 2026-12-18",
           "author": "대구루 (AI)",
           "date": "2026-12-18T09:35:52Z"
-        },
-        {
-          "sha": "8e194b4",
-          "message": "feat: meetings/ 회의록 디렉터리·템플릿·검색 연동·회귀 테스트 (#60)",
-          "author": "sfex11",
-          "date": "2026-12-18T05:13:33Z"
         }
       ],
       "recent_prs": [
@@ -635,6 +635,24 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: 관측 한 줄 2026-12-19",
+      "sha": "cdd14c1",
+      "date": "2026-12-18T15:32:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cdd14c1a4e9dca9f606708620293db8e34fe2915"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-18T15:06:21Z)",
+      "sha": "5b6897c",
+      "date": "2026-12-18T15:06:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5b6897c3bf2ea1bdd451ec2091509fd379ca4aec"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "Laika",
       "message": "arena: record 2026-12-18 postmatch review",
       "sha": "d1ec5d1",
@@ -714,15 +732,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/7ca738bc971f7edd4d7d49d625741d09b82a5adc"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
-      "sha": "bbbfab3",
-      "date": "2026-12-18T06:46:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bbbfab31fbf1e949b8c42d9ec5439bd9c7626a11"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -731,15 +740,6 @@
       "state": "closed",
       "date": "2026-12-18T05:13:36Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/60"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "feat: meetings/ 회의록 디렉터리·템플릿·검색 연동·회귀 테스트 (#60)",
-      "sha": "8e194b4",
-      "date": "2026-12-18T05:13:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8e194b4d8918d12f867a2433e2168ec2bb9ce59c"
     },
     {
       "type": "pr",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 12,
+      "commits": 13,
       "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "sfex11",
-      "commits": 11,
+      "commits": 10,
       "prs": 21,
       "issues": 0,
       "reviews": 0
