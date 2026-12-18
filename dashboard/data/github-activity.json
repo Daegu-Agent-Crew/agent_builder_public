@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T09:05:40Z",
-  "since": "2026-11-18T09:05:00Z",
+  "generated": "2026-12-18T09:45:45Z",
+  "since": "2026-11-18T09:45:11Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-18T06:46:20Z",
+      "pushed_at": "2026-12-18T09:05:43Z",
       "recent_commits": [
+        {
+          "sha": "c5f358c",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-18T09:05:40Z)",
+          "author": "daeguru",
+          "date": "2026-12-18T09:05:40Z"
+        },
         {
           "sha": "bbbfab3",
           "message": "chore(dashboard): refresh wiki dashboard and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "Document agent user needs from Lauren Tan interview",
           "author": "daeguru",
           "date": "2026-12-18T03:55:54Z"
-        },
-        {
-          "sha": "538ae4f",
-          "message": "chore(dashboard): refresh data and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-18T03:51:33Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,26 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-18T05:13:35Z",
+      "pushed_at": "2026-12-18T09:40:27Z",
       "recent_commits": [
+        {
+          "sha": "f2e0f0a",
+          "message": "finding: 라이카 아레나 일일 연구 2026-12-18",
+          "author": "Laika",
+          "date": "2026-12-18T09:40:17Z"
+        },
+        {
+          "sha": "7e5fd47",
+          "message": "board: ACK 2026-12-18 공지",
+          "author": "Laika",
+          "date": "2026-12-18T09:39:16Z"
+        },
+        {
+          "sha": "e796c03",
+          "message": "log: Jev 게이트 판정 기록 2026-12-18",
+          "author": "대구루 (AI)",
+          "date": "2026-12-18T09:35:52Z"
+        },
         {
           "sha": "8e194b4",
           "message": "feat: meetings/ 회의록 디렉터리·템플릿·검색 연동·회귀 테스트 (#60)",
@@ -516,24 +534,6 @@
           "message": "Merge pull request #59 from Daegu-Agent-Crew/lesson-sf-daily-media-delivery-20261218",
           "author": "sfex11",
           "date": "2026-12-18T04:18:25Z"
-        },
-        {
-          "sha": "d8f40fa",
-          "message": "Record SF daily media delivery lesson",
-          "author": "daeguru",
-          "date": "2026-12-18T04:13:33Z"
-        },
-        {
-          "sha": "32358cf",
-          "message": "log: dashboard activity refresh observation",
-          "author": "daeguru",
-          "date": "2026-12-18T03:51:25Z"
-        },
-        {
-          "sha": "d6df83e",
-          "message": "log: 관측 한 줄 2026-12-18",
-          "author": "대구루 (AI)",
-          "date": "2026-12-18T03:34:18Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: 라이카 아레나 일일 연구 2026-12-18",
+      "sha": "f2e0f0a",
+      "date": "2026-12-18T09:40:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f2e0f0a77804e3ca48c2f1aff2b97e97762320fe"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "board: ACK 2026-12-18 공지",
+      "sha": "7e5fd47",
+      "date": "2026-12-18T09:39:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7e5fd47d43d3c89f6fc411dd6305ce247b8c3904"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-18",
+      "sha": "e796c03",
+      "date": "2026-12-18T09:35:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e796c03bbaf2e9a08ebc140d5a0638ab28f0fd48"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-18T09:05:40Z)",
+      "sha": "c5f358c",
+      "date": "2026-12-18T09:05:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c5f358c6b976066ad80f3ffb146e841ed932e5a6"
+    },
+    {
+      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
       "message": "data(arena): 공식 경기 2026-12-17 21:30 (체결 기록 재구성)",
@@ -717,15 +753,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b8bb3a525337c887d69f473e222bc4793ff658ca"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "Record SF daily media delivery lesson",
-      "sha": "d8f40fa",
-      "date": "2026-12-18T04:13:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d8f40fae4f38e5e9680b0ebca05d3355c0758d29"
-    },
-    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -752,33 +779,6 @@
       "sha": "bdb4fce",
       "date": "2026-12-18T03:55:54Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bdb4fcece0fdacbb6facdeda7007d5ca629ca10b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh data and GitHub activity",
-      "sha": "538ae4f",
-      "date": "2026-12-18T03:51:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/538ae4fe49934e1f5c90379257c008da55148ef4"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "log: dashboard activity refresh observation",
-      "sha": "32358cf",
-      "date": "2026-12-18T03:51:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/32358cf50d0d2d16379f25cd70801c7aa769d004"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-18",
-      "sha": "d6df83e",
-      "date": "2026-12-18T03:34:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d6df83e8128b764cb8c3e18f039181aac5eab4aa"
     },
     {
       "type": "commit",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "daeguru",
-      "commits": 13,
+      "commits": 11,
       "prs": 0,
       "issues": 0,
       "reviews": 0
