@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T12:46:00Z",
-  "since": "2026-11-19T12:45:27Z",
+  "generated": "2026-12-19T15:05:45Z",
+  "since": "2026-11-19T15:04:58Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-19T12:07:03Z",
+      "pushed_at": "2026-12-19T12:46:29Z",
       "recent_commits": [
+        {
+          "sha": "39307d5",
+          "message": "chore(dashboard): refresh memory and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-19T12:46:28Z"
+        },
         {
           "sha": "e267599",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-19T12:06:59Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh memory wiki and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-19T06:46:16Z"
-        },
-        {
-          "sha": "6428c25",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-19T06:06:24Z)",
-          "author": "daeguru",
-          "date": "2026-12-19T06:06:24Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,20 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-19T05:11:48Z",
+      "pushed_at": "2026-12-19T12:51:23Z",
       "recent_commits": [
+        {
+          "sha": "d76709e",
+          "message": "저녁 그림책 생성 실패 상태 명시",
+          "author": "Renover",
+          "date": "2026-12-19T12:51:19Z"
+        },
+        {
+          "sha": "51b29a2",
+          "message": "📋 2026-12-19 저녁 뉴스 브리핑",
+          "author": "Renover",
+          "date": "2026-12-19T12:49:53Z"
+        },
         {
           "sha": "e44c0d8",
           "message": "📚 2026-12-19: 위키 갱신 (2개)",
@@ -146,18 +158,6 @@
           "message": "🖼️ 2026-12-19 AI 뉴스 그림책",
           "author": "Renover",
           "date": "2026-12-18T23:53:41Z"
-        },
-        {
-          "sha": "b212e4c",
-          "message": "📰 2026-12-19: 뉴스 수집 (1건)",
-          "author": "Renover",
-          "date": "2026-12-18T23:12:10Z"
-        },
-        {
-          "sha": "67219c8",
-          "message": "📰 2026-12-19: 레노버 수동 복구 수집 (2건)",
-          "author": "Renover",
-          "date": "2026-12-18T15:56:00Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-19T09:39:51Z",
+      "pushed_at": "2026-12-19T13:05:15Z",
       "recent_commits": [
+        {
+          "sha": "2c9c160",
+          "message": "finding: 12월 19일 아레나 경기 후 비평",
+          "author": "Laika",
+          "date": "2026-12-19T13:05:12Z"
+        },
         {
           "sha": "17c9cbd",
           "message": "feed: laika arena daily research 2026-12-19",
@@ -528,12 +534,6 @@
           "message": "log: 관측 한 줄 2026-12-19",
           "author": "대구루 (AI)",
           "date": "2026-12-18T21:32:51Z"
-        },
-        {
-          "sha": "825813f",
-          "message": "docs(lessons): record approval boundary correction (#61)",
-          "author": "sfex11",
-          "date": "2026-12-18T20:21:42Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: 12월 19일 아레나 경기 후 비평",
+      "sha": "2c9c160",
+      "date": "2026-12-19T13:05:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2c9c160212dd9ecbee1f45dab8dbe97c0668c943"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "저녁 그림책 생성 실패 상태 명시",
+      "sha": "d76709e",
+      "date": "2026-12-19T12:51:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d76709ef721416574c22b9057e423908ac989f48"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📋 2026-12-19 저녁 뉴스 브리핑",
+      "sha": "51b29a2",
+      "date": "2026-12-19T12:49:53Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/51b29a2c8a97ac3bdd7058c53875f538789afcf1"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh memory and GitHub activity",
+      "sha": "39307d5",
+      "date": "2026-12-19T12:46:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/39307d5ae68f9994fe206976bb8c7773a6d73734"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-19T12:06:59Z)",
@@ -697,15 +733,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-19T06:06:24Z)",
-      "sha": "6428c25",
-      "date": "2026-12-19T06:06:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6428c252c1b6f3eefc8af83b1cd14b61c80d7314"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-19: 위키 갱신 (2개)",
@@ -739,15 +766,6 @@
       "sha": "8226fc5",
       "date": "2026-12-18T23:53:41Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8226fc5332b822cdbc04e79e82e73f480ae06494"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-19: 뉴스 수집 (1건)",
-      "sha": "b212e4c",
-      "date": "2026-12-18T23:12:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b212e4c93429a688ea7b468a981b8b681c6763f4"
     },
     {
       "type": "commit",
@@ -795,24 +813,6 @@
       "state": "closed",
       "date": "2026-12-18T20:21:45Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/61"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(lessons): record approval boundary correction (#61)",
-      "sha": "825813f",
-      "date": "2026-12-18T20:21:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/825813f26c15527f590a47ea7f1ccc45c7bff789"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-19: 레노버 수동 복구 수집 (2건)",
-      "sha": "67219c8",
-      "date": "2026-12-18T15:56:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/67219c8c4f6edb0919873b6cf4d5d75f8fda94e3"
     },
     {
       "type": "commit",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 9,
       "prs": 21,
       "issues": 0,
       "reviews": 0
