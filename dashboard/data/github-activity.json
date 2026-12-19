@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T15:05:45Z",
-  "since": "2026-11-19T15:04:58Z",
+  "generated": "2026-12-19T15:46:20Z",
+  "since": "2026-11-19T15:45:26Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-19T12:46:29Z",
+      "pushed_at": "2026-12-19T15:05:47Z",
       "recent_commits": [
+        {
+          "sha": "20c3517",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-19T15:05:45Z)",
+          "author": "daeguru",
+          "date": "2026-12-19T15:05:45Z"
+        },
         {
           "sha": "39307d5",
           "message": "chore(dashboard): refresh memory and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-19T09:07:13Z)",
           "author": "daeguru",
           "date": "2026-12-19T09:07:13Z"
-        },
-        {
-          "sha": "16e08fb",
-          "message": "chore(dashboard): refresh memory wiki and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-19T06:46:16Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-19T13:05:15Z",
+      "pushed_at": "2026-12-19T15:33:35Z",
       "recent_commits": [
+        {
+          "sha": "a7863db",
+          "message": "log: 관측 한 줄 2026-12-20",
+          "author": "대구루 (AI)",
+          "date": "2026-12-19T15:33:33Z"
+        },
         {
           "sha": "2c9c160",
           "message": "finding: 12월 19일 아레나 경기 후 비평",
@@ -528,12 +534,6 @@
           "message": "log: 관측 한 줄 2026-12-19",
           "author": "대구루 (AI)",
           "date": "2026-12-19T03:32:41Z"
-        },
-        {
-          "sha": "5b0d92d",
-          "message": "log: 관측 한 줄 2026-12-19",
-          "author": "대구루 (AI)",
-          "date": "2026-12-18T21:32:51Z"
         }
       ],
       "recent_prs": [
@@ -635,6 +635,24 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-20",
+      "sha": "a7863db",
+      "date": "2026-12-19T15:33:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a7863db401c9f7ab80cfa774a1b29fc934f16257"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-19T15:05:45Z)",
+      "sha": "20c3517",
+      "date": "2026-12-19T15:05:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/20c3517808ccd0a1738f797f7f473f2c426299ed"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "Laika",
       "message": "finding: 12월 19일 아레나 경기 후 비평",
       "sha": "2c9c160",
@@ -724,15 +742,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh memory wiki and GitHub activity",
-      "sha": "16e08fb",
-      "date": "2026-12-19T06:46:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/16e08fb3e1b192a5eaa47ba210985100f7b64c4d"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-19: 위키 갱신 (2개)",
@@ -794,15 +803,6 @@
       "sha": "6860cc8",
       "date": "2026-12-18T22:50:55Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/6860cc8458560ae7a50de07c51322a3bbb8eae7c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-19",
-      "sha": "5b0d92d",
-      "date": "2026-12-18T21:32:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5b0d92d5c8e19d3b662229d752bbcfd0acf0f3a6"
     },
     {
       "type": "pr",
