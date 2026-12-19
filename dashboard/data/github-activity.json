@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T18:05:26Z",
-  "since": "2026-11-19T18:04:53Z",
+  "generated": "2026-12-19T18:46:14Z",
+  "since": "2026-11-19T18:45:41Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-19T15:46:41Z",
+      "pushed_at": "2026-12-19T18:05:29Z",
       "recent_commits": [
+        {
+          "sha": "1d1683b",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-19T18:05:26Z)",
+          "author": "daeguru",
+          "date": "2026-12-19T18:05:27Z"
+        },
         {
           "sha": "f83f8b8",
           "message": "chore(dashboard): refresh memory and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-19T12:06:59Z)",
           "author": "daeguru",
           "date": "2026-12-19T12:06:59Z"
-        },
-        {
-          "sha": "2f50b01",
-          "message": "chore(dashboard): refresh memory and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-19T09:46:27Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-19T15:33:35Z",
+      "pushed_at": "2026-12-19T18:23:06Z",
       "recent_commits": [
+        {
+          "sha": "e908aef",
+          "message": "docs(meetings): 2026-12-20 정기 운영 회의록 추가",
+          "author": "sfex11",
+          "date": "2026-12-19T18:23:05Z"
+        },
         {
           "sha": "a7863db",
           "message": "log: 관측 한 줄 2026-12-20",
@@ -528,12 +534,6 @@
           "message": "log: 관측 한 줄 2026-12-19",
           "author": "daeguru",
           "date": "2026-12-19T09:33:28Z"
-        },
-        {
-          "sha": "bd81093",
-          "message": "log: 관측 한 줄 2026-12-19",
-          "author": "대구루 (AI)",
-          "date": "2026-12-19T03:32:41Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 2026-12-20 정기 운영 회의록 추가",
+      "sha": "e908aef",
+      "date": "2026-12-19T18:23:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e908aef9d9bc452f19e54d60e42c5113bd2b0294"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-19T18:05:26Z)",
+      "sha": "1d1683b",
+      "date": "2026-12-19T18:05:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1d1683b0b41d1dc6e0abf9550cf3634c92a35185"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh memory and GitHub activity",
@@ -706,15 +724,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh memory and GitHub activity",
-      "sha": "2f50b01",
-      "date": "2026-12-19T09:46:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2f50b0161b048fd527c7a4f10c7d8eb6528df261"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "feed: laika arena daily research 2026-12-19",
@@ -748,15 +757,6 @@
       "sha": "e44c0d8",
       "date": "2026-12-19T05:11:46Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e44c0d8681e97fd1d2ebf03638026b620dcf630d"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-19",
-      "sha": "bd81093",
-      "date": "2026-12-19T03:32:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/bd81093be4d7f2f23e9ace6dbab38316a959c785"
     },
     {
       "type": "commit",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 9,
+      "commits": 10,
       "prs": 21,
       "issues": 0,
       "reviews": 0
