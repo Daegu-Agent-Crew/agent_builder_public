@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T09:07:13Z",
-  "since": "2026-11-19T09:06:11Z",
+  "generated": "2026-12-19T09:46:11Z",
+  "since": "2026-11-19T09:45:23Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-19T06:46:16Z",
+      "pushed_at": "2026-12-19T09:07:17Z",
       "recent_commits": [
+        {
+          "sha": "b73f4bf",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-19T09:07:13Z)",
+          "author": "daeguru",
+          "date": "2026-12-19T09:07:13Z"
+        },
         {
           "sha": "16e08fb",
           "message": "chore(dashboard): refresh memory wiki and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-19T03:08:19Z)",
           "author": "daeguru",
           "date": "2026-12-19T03:08:19Z"
-        },
-        {
-          "sha": "fb4f99c",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-19T00:05:48Z)",
-          "author": "daeguru",
-          "date": "2026-12-19T00:05:48Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-19T03:32:47Z",
+      "pushed_at": "2026-12-19T09:39:51Z",
       "recent_commits": [
+        {
+          "sha": "17c9cbd",
+          "message": "feed: laika arena daily research 2026-12-19",
+          "author": "Laika",
+          "date": "2026-12-19T09:39:36Z"
+        },
+        {
+          "sha": "07d484c",
+          "message": "log: 관측 한 줄 2026-12-19",
+          "author": "daeguru",
+          "date": "2026-12-19T09:33:28Z"
+        },
         {
           "sha": "bd81093",
           "message": "log: 관측 한 줄 2026-12-19",
@@ -522,18 +534,6 @@
           "message": "docs(lessons): record approval boundary correction (#61)",
           "author": "sfex11",
           "date": "2026-12-18T20:21:42Z"
-        },
-        {
-          "sha": "a1311cd",
-          "message": "docs(meetings): 승인 요청 기준을 원복 불가 사안 중심으로 수정",
-          "author": "sfex11",
-          "date": "2026-12-18T20:17:21Z"
-        },
-        {
-          "sha": "6f68782",
-          "message": "docs(meetings): 회장님 지시사항 반영(보고 기호 금지·승인 축소·규칙 가지치기)",
-          "author": "sfex11",
-          "date": "2026-12-18T20:10:08Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "feed: laika arena daily research 2026-12-19",
+      "sha": "17c9cbd",
+      "date": "2026-12-19T09:39:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/17c9cbd02833d59d6e6dcfaa6ac3197da7b8e234"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "log: 관측 한 줄 2026-12-19",
+      "sha": "07d484c",
+      "date": "2026-12-19T09:33:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/07d484c01f281c4bbab5b32102335220c4657062"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-19T09:07:13Z)",
+      "sha": "b73f4bf",
+      "date": "2026-12-19T09:07:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b73f4bf05187be05871412f50bb5c4d2255cb6ff"
+    },
+    {
+      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
       "message": "data(arena): 공식 경기 2026-12-18 21:30 (체결 기록 재구성)",
@@ -703,15 +730,6 @@
       "sha": "37419aa",
       "date": "2026-12-19T00:06:52Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/37419aa8aa2f6e5d8419dd63363f2759d125e416"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-19T00:05:48Z)",
-      "sha": "fb4f99c",
-      "date": "2026-12-19T00:05:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fb4f99cff5123686bf727556c857131d7d36660e"
     },
     {
       "type": "commit",
@@ -786,24 +804,6 @@
       "sha": "825813f",
       "date": "2026-12-18T20:21:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/825813f26c15527f590a47ea7f1ccc45c7bff789"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(meetings): 승인 요청 기준을 원복 불가 사안 중심으로 수정",
-      "sha": "a1311cd",
-      "date": "2026-12-18T20:17:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a1311cdc886ef7fe2d2aec493f69039a080e443c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(meetings): 회장님 지시사항 반영(보고 기호 금지·승인 축소·규칙 가지치기)",
-      "sha": "6f68782",
-      "date": "2026-12-18T20:10:08Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6f6878218558251921589212d91d3662e8e2897a"
     },
     {
       "type": "commit",
@@ -1105,16 +1105,16 @@
   ],
   "member_stats": [
     {
-      "login": "sfex11",
-      "commits": 12,
-      "prs": 21,
+      "login": "daeguru",
+      "commits": 13,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "daeguru",
-      "commits": 12,
-      "prs": 0,
+      "login": "sfex11",
+      "commits": 10,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
