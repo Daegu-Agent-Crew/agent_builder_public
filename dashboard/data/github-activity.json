@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T03:45:32Z",
-  "since": "2026-11-19T03:45:02Z",
+  "generated": "2026-12-19T06:06:24Z",
+  "since": "2026-11-19T06:05:50Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-19T03:08:21Z",
+      "pushed_at": "2026-12-19T03:47:23Z",
       "recent_commits": [
+        {
+          "sha": "aba75d2",
+          "message": "chore(dashboard): refresh memory wiki and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-19T03:47:22Z"
+        },
         {
           "sha": "8c2d5df",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-19T03:08:19Z)",
@@ -85,12 +91,6 @@
           "message": "Update dashboard and GitHub activity data",
           "author": "daeguru",
           "date": "2026-12-18T21:46:55Z"
-        },
-        {
-          "sha": "8327089",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-18T21:05:43Z)",
-          "author": "daeguru",
-          "date": "2026-12-18T21:05:43Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-19T00:07:13Z",
+      "pushed_at": "2026-12-19T05:11:48Z",
       "recent_commits": [
+        {
+          "sha": "e44c0d8",
+          "message": "📚 2026-12-19: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-19T05:11:46Z"
+        },
         {
           "sha": "37419aa",
           "message": "🖼️ 2026-12-19 조건부 미래예측 그림책",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-19: 레노버 수동 복구 수집 (2건)",
           "author": "Renover",
           "date": "2026-12-18T15:56:00Z"
-        },
-        {
-          "sha": "e494451",
-          "message": "docs: publish AI agent practices research briefing (#13)",
-          "author": "sfex11",
-          "date": "2026-12-18T04:47:27Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-19: 위키 갱신 (2개)",
+      "sha": "e44c0d8",
+      "date": "2026-12-19T05:11:46Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e44c0d8681e97fd1d2ebf03638026b620dcf630d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh memory wiki and GitHub activity",
+      "sha": "aba75d2",
+      "date": "2026-12-19T03:47:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/aba75d2727aed5a87c4b4642cc129bb4b009632c"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: 관측 한 줄 2026-12-19",
@@ -742,15 +760,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5b0d92d5c8e19d3b662229d752bbcfd0acf0f3a6"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-18T21:05:43Z)",
-      "sha": "8327089",
-      "date": "2026-12-18T21:05:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/83270891d2b8139a9759d76f75a5f98e6737bcc1"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -824,15 +833,6 @@
       "state": "closed",
       "date": "2026-12-18T04:47:30Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/13"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "sfex11",
-      "message": "docs: publish AI agent practices research briefing (#13)",
-      "sha": "e494451",
-      "date": "2026-12-18T04:47:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e494451c2fc59b719df170dc6c3536689231de03"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 14,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0
