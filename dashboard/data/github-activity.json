@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T06:45:39Z",
-  "since": "2026-11-19T06:45:01Z",
+  "generated": "2026-12-19T09:07:13Z",
+  "since": "2026-11-19T09:06:11Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-19T06:06:27Z",
+      "pushed_at": "2026-12-19T06:46:16Z",
       "recent_commits": [
+        {
+          "sha": "16e08fb",
+          "message": "chore(dashboard): refresh memory wiki and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-19T06:46:16Z"
+        },
         {
           "sha": "6428c25",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-19T06:06:24Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-19T00:05:48Z)",
           "author": "daeguru",
           "date": "2026-12-19T00:05:48Z"
-        },
-        {
-          "sha": "ae29ff2",
-          "message": "feat: 삼체 데일리 #047 공개",
-          "author": "daeguru",
-          "date": "2026-12-18T23:08:23Z"
         }
       ],
       "recent_prs": [
@@ -233,8 +233,14 @@
       "open_issues": 34,
       "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-18T22:50:57Z",
+      "pushed_at": "2026-12-19T08:19:31Z",
       "recent_commits": [
+        {
+          "sha": "1186288",
+          "message": "data(arena): 공식 경기 2026-12-18 21:30 (체결 기록 재구성)",
+          "author": "arena-bot",
+          "date": "2026-12-19T08:19:30Z"
+        },
         {
           "sha": "6860cc8",
           "message": "feat: add 2026-12-19 paper deck and comic (#224)",
@@ -258,12 +264,6 @@
           "message": "data(arena): 공식 경기 2026-12-16 21:30 (체결 기록 재구성)",
           "author": "arena-bot",
           "date": "2026-12-17T08:42:38Z"
-        },
-        {
-          "sha": "a703c83",
-          "message": "feat: add 2026-12-17 auto-trading paper deck (#222)",
-          "author": "sfex11",
-          "date": "2026-12-17T02:20:23Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "arena-bot",
+      "message": "data(arena): 공식 경기 2026-12-18 21:30 (체결 기록 재구성)",
+      "sha": "1186288",
+      "date": "2026-12-19T08:19:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/118628807c9fc8161ad56c6b1871f8db0a804e7d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh memory wiki and GitHub activity",
+      "sha": "16e08fb",
+      "date": "2026-12-19T06:46:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/16e08fb3e1b192a5eaa47ba210985100f7b64c4d"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): auto-refresh github activity (2026-12-19T06:06:24Z)",
@@ -712,15 +730,6 @@
       "sha": "b212e4c",
       "date": "2026-12-18T23:12:10Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b212e4c93429a688ea7b468a981b8b681c6763f4"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "feat: 삼체 데일리 #047 공개",
-      "sha": "ae29ff2",
-      "date": "2026-12-18T23:08:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ae29ff20cc76d39241689230ec1fa75ff611373e"
     },
     {
       "type": "commit",
@@ -923,15 +932,6 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: add 2026-12-17 auto-trading paper deck (#222)",
-      "sha": "a703c83",
-      "date": "2026-12-17T02:20:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a703c835e9ce8b2e654587c1e46ab1259b3ea738"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "Publish three-body daily 045",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 13,
+      "commits": 12,
       "prs": 21,
       "issues": 0,
       "reviews": 0
