@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T18:06:04Z",
-  "since": "2026-11-20T18:05:27Z",
+  "generated": "2026-12-20T18:45:52Z",
+  "since": "2026-11-20T18:45:17Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-20T15:47:43Z",
+      "pushed_at": "2026-12-20T18:06:07Z",
       "recent_commits": [
+        {
+          "sha": "59a2c25",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-20T18:06:04Z)",
+          "author": "daeguru",
+          "date": "2026-12-20T18:06:04Z"
+        },
         {
           "sha": "7bb5c98",
           "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 00:44 KST)",
@@ -85,12 +91,6 @@
           "message": "docs: summarize AI Frontier EP128 focusing on Noh Jeong-seok (#45)",
           "author": "sfex11",
           "date": "2026-12-20T13:51:22Z"
-        },
-        {
-          "sha": "24a4b7b",
-          "message": "chore: refresh dashboard and GitHub activity data",
-          "author": "daeguru",
-          "date": "2026-12-20T12:46:45Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-20T16:10:29Z",
+      "pushed_at": "2026-12-20T18:20:57Z",
       "recent_commits": [
+        {
+          "sha": "075b076",
+          "message": "docs(meetings): 2026-12-21 제4회 정기 운영 회의록 추가",
+          "author": "sfex11",
+          "date": "2026-12-20T18:20:55Z"
+        },
         {
           "sha": "f66f906",
           "message": "lesson: 독자 기준 실패를 재제작·검사 규칙으로 승격 (#311)",
@@ -528,12 +534,6 @@
           "message": "log: Jev 게이트 판정·관측 한 줄 2026-12-21",
           "author": "대구루 (AI)",
           "date": "2026-12-20T15:32:32Z"
-        },
-        {
-          "sha": "ec37402",
-          "message": "finding: 12-20 아레나 경기 후 검토",
-          "author": "Laika",
-          "date": "2026-12-20T13:20:47Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,24 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 2026-12-21 제4회 정기 운영 회의록 추가",
+      "sha": "075b076",
+      "date": "2026-12-20T18:20:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/075b0764918ee926c606049662b06088c53bbcf5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-20T18:06:04Z)",
+      "sha": "59a2c25",
+      "date": "2026-12-20T18:06:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/59a2c253e2f6174c9bdbb0f662bf704fae67cd37"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -772,15 +790,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: 12-20 아레나 경기 후 검토",
-      "sha": "ec37402",
-      "date": "2026-12-20T13:20:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ec37402992f6220915c54ca582f7f73a6455dfa5"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "art: December 20 evening lighthouse picturebook",
@@ -796,15 +805,6 @@
       "sha": "8fd97de",
       "date": "2026-12-20T12:53:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8fd97de49689499f953b57b76084635dcb8afe0d"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard and GitHub activity data",
-      "sha": "24a4b7b",
-      "date": "2026-12-20T12:46:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/24a4b7bd22b1eb2bc2fdd5e5f2f2a1bf219dc559"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 12,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0
