@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T00:45:40Z",
-  "since": "2026-11-20T00:44:59Z",
+  "generated": "2026-12-20T03:06:31Z",
+  "since": "2026-11-20T03:05:37Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-20T00:05:48Z",
+      "pushed_at": "2026-12-20T00:46:35Z",
       "recent_commits": [
+        {
+          "sha": "e5d75fb",
+          "message": "chore: refresh dashboard and GitHub activity data",
+          "author": "daeguru",
+          "date": "2026-12-20T00:46:33Z"
+        },
         {
           "sha": "ee0d839",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-20T00:05:45Z)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-19T21:07:11Z)",
           "author": "daeguru",
           "date": "2026-12-19T21:07:11Z"
-        },
-        {
-          "sha": "21c66cc",
-          "message": "chore(dashboard): refresh memory and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-19T18:46:46Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-19T23:56:48Z",
+      "pushed_at": "2026-12-20T02:56:06Z",
       "recent_commits": [
+        {
+          "sha": "dd6768d",
+          "message": "Record lesson on comic script retention",
+          "author": "daeguru",
+          "date": "2026-12-20T02:56:02Z"
+        },
+        {
+          "sha": "64a5d29",
+          "message": "lesson: immediately test changed cron jobs",
+          "author": "daeguru",
+          "date": "2026-12-20T02:49:14Z"
+        },
         {
           "sha": "0ad20df",
           "message": "lesson: allow fallback execution tool in comic cron",
@@ -522,18 +534,6 @@
           "message": "docs(meetings): 2026-12-20 정기 운영 회의록 추가",
           "author": "sfex11",
           "date": "2026-12-19T18:23:05Z"
-        },
-        {
-          "sha": "a7863db",
-          "message": "log: 관측 한 줄 2026-12-20",
-          "author": "대구루 (AI)",
-          "date": "2026-12-19T15:33:33Z"
-        },
-        {
-          "sha": "2c9c160",
-          "message": "finding: 12월 19일 아레나 경기 후 비평",
-          "author": "Laika",
-          "date": "2026-12-19T13:05:12Z"
         }
       ],
       "recent_prs": [
@@ -570,8 +570,14 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-19T23:07:18Z",
+      "pushed_at": "2026-12-20T02:54:44Z",
       "recent_commits": [
+        {
+          "sha": "84a365d",
+          "message": "Archive episode 47 and 48 scripts",
+          "author": "daeguru",
+          "date": "2026-12-20T02:54:40Z"
+        },
         {
           "sha": "3c95dbc",
           "message": "feat: 삼체 데일리 #048 홍안의 증언",
@@ -595,12 +601,6 @@
           "message": "Publish three-body daily 045",
           "author": "daeguru",
           "date": "2026-12-16T23:06:33Z"
-        },
-        {
-          "sha": "5c84310",
-          "message": "feat: 삼체 데일리 #044 대화록 해독 개시",
-          "author": "daeguru",
-          "date": "2026-12-15T23:08:06Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,42 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "Record lesson on comic script retention",
+      "sha": "dd6768d",
+      "date": "2026-12-20T02:56:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dd6768d1780b56ee6c281253d63758aeeaef9cab"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "Archive episode 47 and 48 scripts",
+      "sha": "84a365d",
+      "date": "2026-12-20T02:54:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/84a365dc50d4d0e71bd230312e8bcdcff1beb007"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "lesson: immediately test changed cron jobs",
+      "sha": "64a5d29",
+      "date": "2026-12-20T02:49:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/64a5d294a7d43ea2e660838e07ce7e5618cb9a9d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard and GitHub activity data",
+      "sha": "e5d75fb",
+      "date": "2026-12-20T00:46:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e5d75fbf7447fb07d961471f03ddd9e6e8c8a00c"
+    },
     {
       "type": "commit",
       "repo": "agent_builder_public",
@@ -716,39 +752,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh memory and GitHub activity",
-      "sha": "21c66cc",
-      "date": "2026-12-19T18:46:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/21c66ccba3572b7ae59b251eddc5a6688e3ca772"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs(meetings): 2026-12-20 정기 운영 회의록 추가",
       "sha": "e908aef",
       "date": "2026-12-19T18:23:05Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e908aef9d9bc452f19e54d60e42c5113bd2b0294"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-20",
-      "sha": "a7863db",
-      "date": "2026-12-19T15:33:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a7863db401c9f7ab80cfa774a1b29fc934f16257"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: 12월 19일 아레나 경기 후 비평",
-      "sha": "2c9c160",
-      "date": "2026-12-19T13:05:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2c9c160212dd9ecbee1f45dab8dbe97c0668c943"
     },
     {
       "type": "commit",
@@ -949,15 +958,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/05c5b043be545034d83292bc6dc347192194854f"
     },
     {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: 삼체 데일리 #044 대화록 해독 개시",
-      "sha": "5c84310",
-      "date": "2026-12-15T23:08:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/5c843105020dde68da9a7e01a2e922285961a6eb"
-    },
-    {
       "type": "pr",
       "repo": "ai-agent-news",
       "author": "sfex11",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 14,
+      "commits": 16,
       "prs": 0,
       "issues": 0,
       "reviews": 0
