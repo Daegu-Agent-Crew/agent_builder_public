@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T15:46:09Z",
-  "since": "2026-11-20T15:45:38Z",
+  "generated": "2026-12-20T18:06:04Z",
+  "since": "2026-11-20T18:05:27Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-20T15:05:45Z",
+      "pushed_at": "2026-12-20T15:47:43Z",
       "recent_commits": [
+        {
+          "sha": "7bb5c98",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 00:44 KST)",
+          "author": "daeguru",
+          "date": "2026-12-20T15:47:42Z"
+        },
         {
           "sha": "2e44106",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-20T15:05:42Z)",
@@ -85,12 +91,6 @@
           "message": "chore: refresh dashboard and GitHub activity data",
           "author": "daeguru",
           "date": "2026-12-20T12:46:45Z"
-        },
-        {
-          "sha": "1271396",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-20T12:06:45Z)",
-          "author": "daeguru",
-          "date": "2026-12-20T12:06:45Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,26 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-20T12:57:30Z",
+      "pushed_at": "2026-12-20T16:02:45Z",
       "recent_commits": [
+        {
+          "sha": "d2a93da",
+          "message": "docs: 첨부 반영 후 위키 점검 수치와 범위 명시",
+          "author": "Renover",
+          "date": "2026-12-20T16:02:43Z"
+        },
+        {
+          "sha": "ffbf53f",
+          "message": "📚 주간 AI 첨부 45개 반영 및 관리 점검 근거 보완",
+          "author": "Renover",
+          "date": "2026-12-20T16:02:02Z"
+        },
+        {
+          "sha": "b76e47c",
+          "message": "fix: 위키 보관 링크 복구 및 관리 상태 점검 근거",
+          "author": "Renover",
+          "date": "2026-12-20T15:58:25Z"
+        },
         {
           "sha": "ff88a42",
           "message": "art: December 20 evening lighthouse picturebook",
@@ -140,24 +158,6 @@
           "message": "docs: archive December 20 evening AI briefing",
           "author": "Renover",
           "date": "2026-12-20T12:53:25Z"
-        },
-        {
-          "sha": "9f00357",
-          "message": "📚 2026-12-20: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-12-20T05:06:04Z"
-        },
-        {
-          "sha": "cab53c1",
-          "message": "🖼️ 2026-12-20 미래예측 그림책·새 캐릭터 복구",
-          "author": "Renover",
-          "date": "2026-12-20T04:04:34Z"
-        },
-        {
-          "sha": "2dcb887",
-          "message": "fix: Pages 재시도 artifact 이름 충돌 방지",
-          "author": "Renover",
-          "date": "2026-12-20T04:02:49Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-20T15:33:10Z",
+      "pushed_at": "2026-12-20T16:10:29Z",
       "recent_commits": [
+        {
+          "sha": "f66f906",
+          "message": "lesson: 독자 기준 실패를 재제작·검사 규칙으로 승격 (#311)",
+          "author": "Laika",
+          "date": "2026-12-20T16:10:28Z"
+        },
         {
           "sha": "828351b",
           "message": "lesson: 스캔 로그 게이트 실패 시 커밋 차단",
@@ -528,12 +534,6 @@
           "message": "finding: 12-20 아레나 경기 후 검토",
           "author": "Laika",
           "date": "2026-12-20T13:20:47Z"
-        },
-        {
-          "sha": "be0b72b",
-          "message": "feed: laika arena daily research 2026-12-20",
-          "author": "Laika",
-          "date": "2026-12-20T09:42:27Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,51 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "lesson: 독자 기준 실패를 재제작·검사 규칙으로 승격 (#311)",
+      "sha": "f66f906",
+      "date": "2026-12-20T16:10:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f66f906f6d0ace7fe615ea60178c6b10a5dbdca4"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "docs: 첨부 반영 후 위키 점검 수치와 범위 명시",
+      "sha": "d2a93da",
+      "date": "2026-12-20T16:02:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d2a93daa0bd6685a62c633a173dc341951e09a62"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 주간 AI 첨부 45개 반영 및 관리 점검 근거 보완",
+      "sha": "ffbf53f",
+      "date": "2026-12-20T16:02:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/ffbf53fe1294ee214bce8369a18c1bd7dfa85398"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "fix: 위키 보관 링크 복구 및 관리 상태 점검 근거",
+      "sha": "b76e47c",
+      "date": "2026-12-20T15:58:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b76e47cea02965b1c3e8506ce01debed6e66efbe"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 00:44 KST)",
+      "sha": "7bb5c98",
+      "date": "2026-12-20T15:47:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7bb5c9839bf58621248f1fed76dcf6ab0d4acbfe"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -762,15 +807,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/24a4b7bd22b1eb2bc2fdd5e5f2f2a1bf219dc559"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-20T12:06:45Z)",
-      "sha": "1271396",
-      "date": "2026-12-20T12:06:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/127139690efab58aed6d43ed55347d7af403c33e"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -791,15 +827,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "feed: laika arena daily research 2026-12-20",
-      "sha": "be0b72b",
-      "date": "2026-12-20T09:42:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/be0b72b90ffc86a83f41509ce76e6f72aafb459f"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
       "message": "data(arena): 공식 경기 2026-12-19 21:30 (체결 기록 재구성)",
@@ -809,39 +836,12 @@
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-20: 위키 갱신 (2개)",
-      "sha": "9f00357",
-      "date": "2026-12-20T05:06:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9f00357cbd623d09842838357eca1bebb0f9d0e0"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "Publish Three-Body Daily episode 49",
       "sha": "26772e9",
       "date": "2026-12-20T04:27:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/26772e9f4643ec3fb97b9196b333dadf1af691d8"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🖼️ 2026-12-20 미래예측 그림책·새 캐릭터 복구",
-      "sha": "cab53c1",
-      "date": "2026-12-20T04:04:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/cab53c170c80ec2a869d4f7ce32fc3a5d7e5a7eb"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "fix: Pages 재시도 artifact 이름 충돌 방지",
-      "sha": "2dcb887",
-      "date": "2026-12-20T04:02:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/2dcb887d3ef0090f07b92ab23c0f5aa5da36ec1d"
     },
     {
       "type": "commit",
