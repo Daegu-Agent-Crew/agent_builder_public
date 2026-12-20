@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T09:07:42Z",
-  "since": "2026-11-20T09:07:03Z",
+  "generated": "2026-12-20T09:45:51Z",
+  "since": "2026-11-20T09:45:23Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-20T06:47:34Z",
+      "pushed_at": "2026-12-20T09:07:44Z",
       "recent_commits": [
+        {
+          "sha": "cb354bd",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-20T09:07:42Z)",
+          "author": "daeguru",
+          "date": "2026-12-20T09:07:42Z"
+        },
         {
           "sha": "3224888",
           "message": "chore: refresh dashboard and GitHub activity data",
@@ -85,12 +91,6 @@
           "message": "chore: refresh dashboard and GitHub activity data",
           "author": "daeguru",
           "date": "2026-12-20T03:46:21Z"
-        },
-        {
-          "sha": "e3de69d",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-20T03:06:31Z)",
-          "author": "daeguru",
-          "date": "2026-12-20T03:06:31Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-20T04:32:13Z",
+      "pushed_at": "2026-12-20T09:42:30Z",
       "recent_commits": [
+        {
+          "sha": "be0b72b",
+          "message": "feed: laika arena daily research 2026-12-20",
+          "author": "Laika",
+          "date": "2026-12-20T09:42:27Z"
+        },
+        {
+          "sha": "4e1c0c3",
+          "message": "log: Jev 게이트 판정 기록 2026-12-20",
+          "author": "대구루 (AI)",
+          "date": "2026-12-20T09:32:40Z"
+        },
         {
           "sha": "27ffdef",
           "message": "Record image generation recovery lesson",
@@ -522,18 +534,6 @@
           "message": "Record lesson on comic script retention",
           "author": "daeguru",
           "date": "2026-12-20T02:56:02Z"
-        },
-        {
-          "sha": "64a5d29",
-          "message": "lesson: immediately test changed cron jobs",
-          "author": "daeguru",
-          "date": "2026-12-20T02:49:14Z"
-        },
-        {
-          "sha": "0ad20df",
-          "message": "lesson: allow fallback execution tool in comic cron",
-          "author": "daeguru",
-          "date": "2026-12-19T23:56:44Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,33 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "feed: laika arena daily research 2026-12-20",
+      "sha": "be0b72b",
+      "date": "2026-12-20T09:42:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/be0b72b90ffc86a83f41509ce76e6f72aafb459f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-20",
+      "sha": "4e1c0c3",
+      "date": "2026-12-20T09:32:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4e1c0c398148dcaf4e80468976c25d93cbc86745"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-20T09:07:42Z)",
+      "sha": "cb354bd",
+      "date": "2026-12-20T09:07:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/cb354bdcade462839e19f3d35de60ffe2cd12831"
+    },
     {
       "type": "commit",
       "repo": "creative-loop-engineering2",
@@ -760,15 +787,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-20T03:06:31Z)",
-      "sha": "e3de69d",
-      "date": "2026-12-20T03:06:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e3de69d76d18cfb0b42e505f43a3017dd5a1a33d"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "Record lesson on comic script retention",
@@ -784,24 +802,6 @@
       "sha": "84a365d",
       "date": "2026-12-20T02:54:40Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/84a365dc50d4d0e71bd230312e8bcdcff1beb007"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "lesson: immediately test changed cron jobs",
-      "sha": "64a5d29",
-      "date": "2026-12-20T02:49:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/64a5d294a7d43ea2e660838e07ce7e5618cb9a9d"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "lesson: allow fallback execution tool in comic cron",
-      "sha": "0ad20df",
-      "date": "2026-12-19T23:56:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0ad20df197732ee237635a700dcba6f6bfa57565"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "daeguru",
-      "commits": 16,
+      "commits": 14,
       "prs": 0,
       "issues": 0,
       "reviews": 0
