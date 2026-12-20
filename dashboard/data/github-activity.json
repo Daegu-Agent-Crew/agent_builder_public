@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T15:05:42Z",
-  "since": "2026-11-20T15:05:03Z",
+  "generated": "2026-12-20T15:46:09Z",
+  "since": "2026-11-20T15:45:38Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-20T13:59:28Z",
+      "pushed_at": "2026-12-20T15:05:45Z",
       "recent_commits": [
+        {
+          "sha": "2e44106",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-20T15:05:42Z)",
+          "author": "daeguru",
+          "date": "2026-12-20T15:05:42Z"
+        },
         {
           "sha": "c6b9760",
           "message": "docs: add Park Jong-hyun taste insights to EP128 notes (#46)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-20T12:06:45Z)",
           "author": "daeguru",
           "date": "2026-12-20T12:06:45Z"
-        },
-        {
-          "sha": "6e42672",
-          "message": "chore: refresh dashboard and GitHub activity data",
-          "author": "daeguru",
-          "date": "2026-12-20T09:46:26Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,26 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-20T13:20:49Z",
+      "pushed_at": "2026-12-20T15:33:10Z",
       "recent_commits": [
+        {
+          "sha": "828351b",
+          "message": "lesson: 스캔 로그 게이트 실패 시 커밋 차단",
+          "author": "대구루 (AI)",
+          "date": "2026-12-20T15:33:10Z"
+        },
+        {
+          "sha": "c5e32be",
+          "message": "log: 관측 한 줄 2026-12-21",
+          "author": "대구루 (AI)",
+          "date": "2026-12-20T15:32:49Z"
+        },
+        {
+          "sha": "f19e980",
+          "message": "log: Jev 게이트 판정·관측 한 줄 2026-12-21",
+          "author": "대구루 (AI)",
+          "date": "2026-12-20T15:32:32Z"
+        },
         {
           "sha": "ec37402",
           "message": "finding: 12-20 아레나 경기 후 검토",
@@ -516,24 +534,6 @@
           "message": "feed: laika arena daily research 2026-12-20",
           "author": "Laika",
           "date": "2026-12-20T09:42:27Z"
-        },
-        {
-          "sha": "4e1c0c3",
-          "message": "log: Jev 게이트 판정 기록 2026-12-20",
-          "author": "대구루 (AI)",
-          "date": "2026-12-20T09:32:40Z"
-        },
-        {
-          "sha": "27ffdef",
-          "message": "Record image generation recovery lesson",
-          "author": "daeguru",
-          "date": "2026-12-20T04:32:12Z"
-        },
-        {
-          "sha": "d52f60c",
-          "message": "log: Jev 게이트 판정·관측 한 줄 2026-12-20",
-          "author": "대구루 (AI)",
-          "date": "2026-12-20T03:33:06Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,42 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "lesson: 스캔 로그 게이트 실패 시 커밋 차단",
+      "sha": "828351b",
+      "date": "2026-12-20T15:33:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/828351bbb0f62603464e33f71d6fc408d8e2ae63"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-21",
+      "sha": "c5e32be",
+      "date": "2026-12-20T15:32:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c5e32befdb24109e87ee95f1cc9f3cc1090d1fcd"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정·관측 한 줄 2026-12-21",
+      "sha": "f19e980",
+      "date": "2026-12-20T15:32:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f19e980ed6a55839343a58f41908098b05124ec9"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-20T15:05:42Z)",
+      "sha": "2e44106",
+      "date": "2026-12-20T15:05:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2e441060929904d8d2930cb0d476c6c5e357e87e"
+    },
     {
       "type": "pr",
       "repo": "creative-loop-engineering2",
@@ -755,30 +791,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard and GitHub activity data",
-      "sha": "6e42672",
-      "date": "2026-12-20T09:46:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6e42672bd06d59cd581a496f79a19aa4b02f1419"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "feed: laika arena daily research 2026-12-20",
       "sha": "be0b72b",
       "date": "2026-12-20T09:42:27Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/be0b72b90ffc86a83f41509ce76e6f72aafb459f"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-20",
-      "sha": "4e1c0c3",
-      "date": "2026-12-20T09:32:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4e1c0c398148dcaf4e80468976c25d93cbc86745"
     },
     {
       "type": "commit",
@@ -797,15 +815,6 @@
       "sha": "9f00357",
       "date": "2026-12-20T05:06:04Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9f00357cbd623d09842838357eca1bebb0f9d0e0"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "Record image generation recovery lesson",
-      "sha": "27ffdef",
-      "date": "2026-12-20T04:32:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/27ffdef5631dc5c4bf76eee44d60678b17358af1"
     },
     {
       "type": "commit",
@@ -842,15 +851,6 @@
       "sha": "a97f5ba",
       "date": "2026-12-20T03:38:17Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/a97f5ba7f13b3ab8b0dfa63514f78814403cf623"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정·관측 한 줄 2026-12-20",
-      "sha": "d52f60c",
-      "date": "2026-12-20T03:33:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d52f60c9611a78f039a4ccc029f9b79cd3c89d51"
     },
     {
       "type": "commit",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "daeguru",
-      "commits": 11,
+      "commits": 10,
       "prs": 0,
       "issues": 0,
       "reviews": 0
