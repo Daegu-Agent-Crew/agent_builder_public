@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T00:05:45Z",
-  "since": "2026-11-20T00:05:02Z",
+  "generated": "2026-12-20T00:45:40Z",
+  "since": "2026-11-20T00:44:59Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-19T23:07:48Z",
+      "pushed_at": "2026-12-20T00:05:48Z",
       "recent_commits": [
+        {
+          "sha": "ee0d839",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-20T00:05:45Z)",
+          "author": "daeguru",
+          "date": "2026-12-20T00:05:45Z"
+        },
         {
           "sha": "ac90487",
           "message": "feat: publish Three-Body daily 048",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh memory and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-19T18:46:46Z"
-        },
-        {
-          "sha": "1d1683b",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-19T18:05:26Z)",
-          "author": "daeguru",
-          "date": "2026-12-19T18:05:27Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-20T00:05:45Z)",
+      "sha": "ee0d839",
+      "date": "2026-12-20T00:05:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ee0d83970b0efd62cc29f9ea0b3e6e9c8dc405ab"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "lesson: allow fallback execution tool in comic cron",
@@ -722,15 +731,6 @@
       "sha": "e908aef",
       "date": "2026-12-19T18:23:05Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e908aef9d9bc452f19e54d60e42c5113bd2b0294"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-19T18:05:26Z)",
-      "sha": "1d1683b",
-      "date": "2026-12-19T18:05:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1d1683b0b41d1dc6e0abf9550cf3634c92a35185"
     },
     {
       "type": "commit",
