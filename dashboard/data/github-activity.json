@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T18:45:52Z",
-  "since": "2026-11-20T18:45:17Z",
+  "generated": "2026-12-20T21:05:43Z",
+  "since": "2026-11-20T21:04:58Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-20T18:06:07Z",
+      "pushed_at": "2026-12-20T18:46:24Z",
       "recent_commits": [
+        {
+          "sha": "4643bfa",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 03:44 KST)",
+          "author": "daeguru",
+          "date": "2026-12-20T18:46:22Z"
+        },
         {
           "sha": "59a2c25",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-20T18:06:04Z)",
@@ -85,12 +91,6 @@
           "message": "docs: add Park Jong-hyun taste insights to EP128 notes (#46)",
           "author": "sfex11",
           "date": "2026-12-20T13:59:25Z"
-        },
-        {
-          "sha": "11449ee",
-          "message": "docs: summarize AI Frontier EP128 focusing on Noh Jeong-seok (#45)",
-          "author": "sfex11",
-          "date": "2026-12-20T13:51:22Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 03:44 KST)",
+      "sha": "4643bfa",
+      "date": "2026-12-20T18:46:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4643bfab6343ad715ecf31ef5bd26366bebf1c4a"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs(meetings): 2026-12-21 제4회 정기 운영 회의록 추가",
@@ -778,15 +787,6 @@
       "state": "closed",
       "date": "2026-12-20T13:51:26Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/45"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: summarize AI Frontier EP128 focusing on Noh Jeong-seok (#45)",
-      "sha": "11449ee",
-      "date": "2026-12-20T13:51:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/11449eefce4ae472f6fdc49766e1cb223daaa4a1"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 13,
+      "commits": 12,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 10,
+      "commits": 11,
       "prs": 0,
       "issues": 0,
       "reviews": 0
