@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T15:06:23Z",
-  "generated_kst": "2026-12-22 00:06 KST",
+  "generated": "2026-12-21T15:45:51Z",
+  "generated_kst": "2026-12-22 00:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,7 +9,7 @@
   "summary": {
     "commits_24h": 18,
     "prs_24h": 7,
-    "active_agents": 4,
+    "active_agents": 3,
     "total_agents": 8,
     "open_issues": 165,
     "open_prs": 17,
@@ -17,6 +17,34 @@
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: Jev 게이트 판정 기록 12-22",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-21T15:33:02Z",
+      "last_active_kst": "2026-12-22 00:33 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드 활동 데이터 자동 갱신",
+      "repos": [
+        "agent_builder_public",
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-21T15:06:23Z",
+      "last_active_kst": "2026-12-22 00:06 KST"
+    },
     {
       "id": "renover",
       "name": "Renover",
@@ -31,39 +59,11 @@
       "last_active_kst": "2026-12-21 21:55 KST"
     },
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드·활동 데이터 갱신",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-21T12:46:33Z",
-      "last_active_kst": "2026-12-21 21:46 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-21T12:10:36Z",
-      "last_active_kst": "2026-12-21 21:10 KST"
-    },
-    {
       "id": "arena-bot",
       "name": "아레나 봇",
       "role": "경기 기록 자동화",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "경기 기록: 공식 경기 12-20 21:30 (체결 기록 재구성)",
       "repos": [
         "creative-loop-engineering2"
@@ -124,6 +124,39 @@
   "recent_timeline": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: Jev 게이트 판정 기록 12-22",
+      "date": "2026-12-21T15:33:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c768a06f0d528bc6b33bfd5be87590788e6c036d",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-21T15:06:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1f5d85fba6265fc385adf3352a9b043a33950c1c",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "대시보드 활동 데이터 자동 갱신",
+      "date": "2026-12-21T15:06:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/97e37063f968cc6619684cd5d253ce59cab8231b",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "author_id": "renover",
@@ -168,45 +201,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-21T12:10:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a7fcae152fb999ffbeb0b2af63883ca2413ef38a",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루",
       "author_id": "daeguru",
       "summary": "교훈 기록: verify main worktree before dashboard cron publish",
       "date": "2026-12-21T09:48:01Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/03cba40ef0f31ba88ae28c1f00d95911d7ab2fc9",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-21T09:47:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bcb6cc3f0506b97ff45d2b6303a7d5f0a1d461d0",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "feed: 라이카 아레나 일일 연구 12-21",
-      "date": "2026-12-21T09:40:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1a6c01ba7fded53569566246ce286397a79cc348",
       "number": null,
       "state": null
     }
