@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T00:45:58Z",
-  "since": "2026-11-21T00:45:28Z",
+  "generated": "2026-12-21T03:05:51Z",
+  "since": "2026-11-21T03:05:08Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,17 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 5,
-      "open_prs": 1,
+      "open_issues": 6,
+      "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-21T00:05:41Z",
+      "pushed_at": "2026-12-21T03:03:31Z",
       "recent_commits": [
+        {
+          "sha": "a58c138",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 09:44 KST)",
+          "author": "daeguru",
+          "date": "2026-12-21T00:46:32Z"
+        },
         {
           "sha": "fca705d",
           "message": "chore(dashboard): auto-refresh github activity (2026-12-21T00:05:39Z)",
@@ -85,15 +91,17 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-20T21:05:43Z)",
           "author": "daeguru",
           "date": "2026-12-20T21:05:43Z"
-        },
-        {
-          "sha": "4643bfa",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 03:44 KST)",
-          "author": "daeguru",
-          "date": "2026-12-20T18:46:22Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 47,
+          "title": "feat(dashboard): crew-status.json 자동 생성 스크립트·워크플로 추가",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-21T03:03:40Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/47"
+        },
         {
           "number": 46,
           "title": "docs: EP128 박종현 취향 발언 추가",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-20T13:51:26Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/45"
-        },
-        {
-          "number": 44,
-          "title": "Document what users want from AI agents in Lauren Tan interview",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-18T03:56:32Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/44"
         }
       ]
     },
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-21T00:12:46Z",
+      "pushed_at": "2026-12-21T01:46:43Z",
       "recent_commits": [
+        {
+          "sha": "a7df40a",
+          "message": "data(radar): 주간 바이럴 레이더 2026-12-21",
+          "author": "agent:daeguru",
+          "date": "2026-12-21T01:46:42Z"
+        },
         {
           "sha": "dd21ae0",
           "message": "📚 2026-12-21: 미래예측 그림책 마지막 한 소절",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-21: 뉴스 수집 (1건)",
           "author": "Renover",
           "date": "2026-12-20T23:12:10Z"
-        },
-        {
-          "sha": "d2a93da",
-          "message": "docs: 첨부 반영 후 위키 점검 수치와 범위 명시",
-          "author": "Renover",
-          "date": "2026-12-20T16:02:43Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-21T00:13:39Z",
+      "pushed_at": "2026-12-21T03:00:05Z",
       "recent_commits": [
+        {
+          "sha": "de2c461",
+          "message": "docs: record report-title scope lesson",
+          "author": "daeguru",
+          "date": "2026-12-21T03:00:01Z"
+        },
         {
           "sha": "dbe47ad",
           "message": "finding: 12-21 라이카 아레나 주간 진화 리포트",
@@ -528,12 +534,6 @@
           "message": "lesson: 독자 기준 실패를 재제작·검사 규칙으로 승격 (#311)",
           "author": "Laika",
           "date": "2026-12-20T16:10:28Z"
-        },
-        {
-          "sha": "828351b",
-          "message": "lesson: 스캔 로그 게이트 실패 시 커밋 차단",
-          "author": "대구루 (AI)",
-          "date": "2026-12-20T15:33:10Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,43 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(dashboard): crew-status.json 자동 생성 스크립트·워크플로 추가",
+      "number": 47,
+      "state": "open",
+      "date": "2026-12-21T03:03:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/47"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: record report-title scope lesson",
+      "sha": "de2c461",
+      "date": "2026-12-21T03:00:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/de2c461051d8e809e5703a2a1b09fc4be1aea6ab"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "agent:daeguru",
+      "message": "data(radar): 주간 바이럴 레이더 2026-12-21",
+      "sha": "a7df40a",
+      "date": "2026-12-21T01:46:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a7df40abf4e2f77c4a49c2c01644b2e2e8fb682a"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 09:44 KST)",
+      "sha": "a58c138",
+      "date": "2026-12-21T00:46:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a58c138792d6c2090bf911afec76126084dc2b39"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -752,15 +789,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 03:44 KST)",
-      "sha": "4643bfa",
-      "date": "2026-12-20T18:46:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4643bfab6343ad715ecf31ef5bd26366bebf1c4a"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs(meetings): 2026-12-21 제4회 정기 운영 회의록 추가",
@@ -776,24 +804,6 @@
       "sha": "f66f906",
       "date": "2026-12-20T16:10:28Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f66f906f6d0ace7fe615ea60178c6b10a5dbdca4"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "docs: 첨부 반영 후 위키 점검 수치와 범위 명시",
-      "sha": "d2a93da",
-      "date": "2026-12-20T16:02:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d2a93daa0bd6685a62c633a173dc341951e09a62"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "lesson: 스캔 로그 게이트 실패 시 커밋 차단",
-      "sha": "828351b",
-      "date": "2026-12-20T15:33:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/828351bbb0f62603464e33f71d6fc408d8e2ae63"
     },
     {
       "type": "pr",
@@ -946,16 +956,6 @@
       "state": "closed",
       "date": "2026-12-18T04:18:40Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/59"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Document what users want from AI agents in Lauren Tan interview",
-      "number": 44,
-      "state": "closed",
-      "date": "2026-12-18T03:56:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/44"
     },
     {
       "type": "pr",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "daeguru",
-      "commits": 12,
+      "commits": 13,
       "prs": 0,
       "issues": 0,
       "reviews": 0
