@@ -1,22 +1,49 @@
 {
-  "generated": "2026-12-21T03:05:51Z",
-  "generated_kst": "2026-12-21 12:05 KST",
+  "generated": "2026-12-21T03:46:13Z",
+  "generated_kst": "2026-12-21 12:46 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 22,
+    "commits_24h": 21,
     "prs_24h": 6,
     "active_agents": 4,
     "total_agents": 8,
-    "open_issues": 160,
-    "open_prs": 12,
+    "open_issues": 159,
+    "open_prs": 11,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: Jev 게이트 판정 기록 12-21",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-21T03:34:44Z",
+      "last_active_kst": "2026-12-21 12:34 KST"
+    },
+    {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "최근 7일 보충 수집 3건과 공식 소스 탐색 규칙",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-21T03:19:09Z",
+      "last_active_kst": "2026-12-21 12:19 KST"
+    },
     {
       "id": "sfex11",
       "name": "회장님",
@@ -28,22 +55,8 @@
         "agent_builder_public",
         "ai-agent-news"
       ],
-      "last_active_at": "2026-12-21T03:03:40Z",
-      "last_active_kst": "2026-12-21 12:03 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "report-title scope lesson 기록",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-21T03:00:01Z",
-      "last_active_kst": "2026-12-21 12:00 KST"
+      "last_active_at": "2026-12-21T03:07:46Z",
+      "last_active_kst": "2026-12-21 12:07 KST"
     },
     {
       "id": "laika",
@@ -57,19 +70,6 @@
       ],
       "last_active_at": "2026-12-21T00:13:36Z",
       "last_active_kst": "2026-12-21 09:13 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "active",
-      "state_label": "활발",
-      "task": "AI 뉴스 그림책",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-20T23:56:59Z",
-      "last_active_kst": "2026-12-21 08:56 KST"
     },
     {
       "id": "arena-bot",
@@ -122,15 +122,70 @@
   ],
   "recent_timeline": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: Jev 게이트 판정 기록 12-21",
+      "date": "2026-12-21T03:34:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d65171bc65eb5a4afead579e0b255870a1abd17d",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "최근 7일 보충 수집 3건과 공식 소스 탐색 규칙",
+      "date": "2026-12-21T03:19:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d70d814f26c928b478833f4026424f33f0e5cfed",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-21T03:08:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1c2fdd8fc692499e90d8ae658cdf9e52496379a0",
+      "number": null,
+      "state": null
+    },
+    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
       "summary": "crew-status.json 자동 생성 스크립트·워크플로 추가",
-      "date": "2026-12-21T03:03:40Z",
+      "date": "2026-12-21T03:07:46Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/47",
       "number": 47,
-      "state": "open"
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "crew-status.json feed generator and workflow 추가",
+      "date": "2026-12-21T03:07:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2e8e45c0f7630d035575250c6fbd8ac5e61edec4",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드 활동 데이터 자동 갱신",
+      "date": "2026-12-21T03:05:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/61fb4f9218b5bcb12fadf9f58d34867244e87ad2",
+      "number": null,
+      "state": null
     },
     {
       "type": "commit",
@@ -151,61 +206,6 @@
       "summary": "주간 바이럴 레이더 12-21",
       "date": "2026-12-21T01:46:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a7df40abf4e2f77c4a49c2c01644b2e2e8fb682a",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-21T00:46:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a58c138792d6c2090bf911afec76126084dc2b39",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "발견: 라이카 아레나 주간 진화 리포트",
-      "date": "2026-12-21T00:13:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dbe47ad55ea40d944c5d31366a80ae40cdacdfa6",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "미래예측 그림책 마지막 한 소절",
-      "date": "2026-12-21T00:12:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/dd21ae0d2730aa7da979224731f56e31a04b4d9e",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-21T00:05:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fca705deecfa2d836d333e97c2ee1ec81797a7ed",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "AI 뉴스 그림책",
-      "date": "2026-12-20T23:56:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/263e1767379442d2735f9bc89129fa6474290ec4",
       "number": null,
       "state": null
     }
