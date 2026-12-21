@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T15:06:23Z",
-  "since": "2026-11-21T15:05:45Z",
+  "generated": "2026-12-21T15:45:51Z",
+  "since": "2026-11-21T15:45:20Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 7,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-21T12:47:00Z",
+      "pushed_at": "2026-12-21T15:06:49Z",
       "recent_commits": [
+        {
+          "sha": "1f5d85f",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-21T15:06:48Z"
+        },
+        {
+          "sha": "97e3706",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-21T15:06:23Z)",
+          "author": "Laika",
+          "date": "2026-12-21T15:06:23Z"
+        },
         {
           "sha": "856c325",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-21T12:10:59Z"
-        },
-        {
-          "sha": "a7fcae1",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-21T12:10:36Z)",
-          "author": "Laika",
-          "date": "2026-12-21T12:10:36Z"
-        },
-        {
-          "sha": "bcb6cc3",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-21T09:47:16Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 5,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-21T09:48:03Z",
+      "pushed_at": "2026-12-21T15:33:04Z",
       "recent_commits": [
+        {
+          "sha": "c768a06",
+          "message": "log: Jev 게이트 판정 기록 2026-12-22",
+          "author": "대구루 (AI)",
+          "date": "2026-12-21T15:33:02Z"
+        },
         {
           "sha": "03cba40",
           "message": "lesson: verify main worktree before dashboard cron publish",
@@ -528,12 +534,6 @@
           "message": "docs: refresh team-memory wiki for dashboard",
           "author": "daeguru",
           "date": "2026-12-21T06:46:45Z"
-        },
-        {
-          "sha": "f87c8a9",
-          "message": "docs: 레노버 AI 에이전트 커뮤니티 성장 사례 5곳 조사 (#67)",
-          "author": "sfex11",
-          "date": "2026-12-21T05:41:51Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-22",
+      "sha": "c768a06",
+      "date": "2026-12-21T15:33:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c768a06f0d528bc6b33bfd5be87590788e6c036d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "1f5d85f",
+      "date": "2026-12-21T15:06:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1f5d85fba6265fc385adf3352a9b043a33950c1c"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-21T15:06:23Z)",
+      "sha": "97e3706",
+      "date": "2026-12-21T15:06:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/97e37063f968cc6619684cd5d253ce59cab8231b"
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "docs: archive December 21 evening briefing and wiki question",
@@ -670,30 +697,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-21T12:10:36Z)",
-      "sha": "a7fcae1",
-      "date": "2026-12-21T12:10:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a7fcae152fb999ffbeb0b2af63883ca2413ef38a"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "lesson: verify main worktree before dashboard cron publish",
       "sha": "03cba40",
       "date": "2026-12-21T09:48:01Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/03cba40ef0f31ba88ae28c1f00d95911d7ab2fc9"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "bcb6cc3",
-      "date": "2026-12-21T09:47:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bcb6cc3f0506b97ff45d2b6303a7d5f0a1d461d0"
     },
     {
       "type": "commit",
@@ -770,15 +779,6 @@
       "state": "closed",
       "date": "2026-12-21T05:41:54Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/67"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: 레노버 AI 에이전트 커뮤니티 성장 사례 5곳 조사 (#67)",
-      "sha": "f87c8a9",
-      "date": "2026-12-21T05:41:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f87c8a94de3685c84974ace2e1c176dcf7d166f4"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 11,
+      "commits": 10,
       "prs": 21,
       "issues": 0,
       "reviews": 0
