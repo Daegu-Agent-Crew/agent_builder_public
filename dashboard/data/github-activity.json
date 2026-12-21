@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T21:06:24Z",
-  "since": "2026-11-21T21:05:42Z",
+  "generated": "2026-12-21T21:46:05Z",
+  "since": "2026-11-21T21:45:35Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 7,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-21T18:46:45Z",
+      "pushed_at": "2026-12-21T21:06:51Z",
       "recent_commits": [
+        {
+          "sha": "186f0e3",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-21T21:06:50Z"
+        },
+        {
+          "sha": "a229c99",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-21T21:06:24Z)",
+          "author": "Laika",
+          "date": "2026-12-21T21:06:24Z"
+        },
         {
           "sha": "8cefe67",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-21T18:06:43Z"
-        },
-        {
-          "sha": "465b721",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-21T18:06:13Z)",
-          "author": "Laika",
-          "date": "2026-12-21T18:06:13Z"
-        },
-        {
-          "sha": "45f6757",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-21T15:46:26Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-21T20:54:38Z",
+      "pushed_at": "2026-12-21T21:33:23Z",
       "recent_commits": [
+        {
+          "sha": "4720c86",
+          "message": "log: Jev 게이트 판정 기록 2026-12-22",
+          "author": "대구루 (AI)",
+          "date": "2026-12-21T21:33:12Z"
+        },
+        {
+          "sha": "cf158cf",
+          "message": "docs(strategy): 2027 전략 1단계 통합 요약본 추가",
+          "author": "sfex11",
+          "date": "2026-12-21T21:32:31Z"
+        },
         {
           "sha": "8fe1a88",
           "message": "docs(lessons): backfill source and author metadata (#296–#311) (#62)",
@@ -522,18 +534,6 @@
           "message": "docs(meetings): 2026-12-22 제1회 전략 회의록 추가",
           "author": "sfex11",
           "date": "2026-12-21T20:38:55Z"
-        },
-        {
-          "sha": "b9da9b4",
-          "message": "feat: search feed and summarize operational logs (#69)",
-          "author": "sfex11",
-          "date": "2026-12-21T20:11:47Z"
-        },
-        {
-          "sha": "6e493de",
-          "message": "feat: make lesson triggers explicit and prune audit cadence (#68)",
-          "author": "sfex11",
-          "date": "2026-12-21T20:11:30Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,42 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-22",
+      "sha": "4720c86",
+      "date": "2026-12-21T21:33:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4720c861f677e706b10808c99b89b6ad6b3cb1ba"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(strategy): 2027 전략 1단계 통합 요약본 추가",
+      "sha": "cf158cf",
+      "date": "2026-12-21T21:32:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf158cff01bd360012a2bab5d5796c20580d3345"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "186f0e3",
+      "date": "2026-12-21T21:06:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/186f0e384cc7976d54dd92c3d5611636007284e8"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-21T21:06:24Z)",
+      "sha": "a229c99",
+      "date": "2026-12-21T21:06:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a229c997d8849d74a035c025a99d00291bf22271"
+    },
+    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -691,24 +727,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "feat: search feed and summarize operational logs (#69)",
-      "sha": "b9da9b4",
-      "date": "2026-12-21T20:11:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b9da9b4be9d19cbc640f9e86ee67b14e4c7d0b8c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "feat: make lesson triggers explicit and prune audit cadence (#68)",
-      "sha": "6e493de",
-      "date": "2026-12-21T20:11:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6e493de9a9c473e5d85852d9af40abd2bbc088fd"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "github-actions[bot]",
       "message": "chore(dashboard): update crew-status.json",
@@ -733,24 +751,6 @@
       "sha": "b6036de",
       "date": "2026-12-21T18:06:43Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b6036dec0724adc96e97b05e56da17181e9ead6d"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-21T18:06:13Z)",
-      "sha": "465b721",
-      "date": "2026-12-21T18:06:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/465b7210b73b5174bcf33b5b33219ee2debb3ede"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "45f6757",
-      "date": "2026-12-21T15:46:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/45f6757bfcd4d4982d90b076ff1ac4f3950d5a43"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 15,
+      "commits": 14,
       "prs": 21,
       "issues": 0,
       "reviews": 0
