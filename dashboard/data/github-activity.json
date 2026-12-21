@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T06:05:38Z",
-  "since": "2026-11-21T06:05:00Z",
+  "generated": "2026-12-21T06:46:05Z",
+  "since": "2026-11-21T06:45:28Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,23 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 6,
-      "open_prs": 2,
+      "open_issues": 7,
+      "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-21T05:18:46Z",
+      "pushed_at": "2026-12-21T06:06:12Z",
       "recent_commits": [
+        {
+          "sha": "6bb7151",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-21T06:06:11Z"
+        },
+        {
+          "sha": "f0eb505",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-21T06:05:38Z)",
+          "author": "Laika",
+          "date": "2026-12-21T06:05:38Z"
+        },
         {
           "sha": "c2c0f8d",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,21 +91,17 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-21T03:08:38Z"
-        },
-        {
-          "sha": "2e8e45c",
-          "message": "feat(dashboard): add crew-status.json feed generator and workflow (#47)",
-          "author": "sfex11",
-          "date": "2026-12-21T03:07:43Z"
-        },
-        {
-          "sha": "61fb4f9",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-21T03:05:51Z)",
-          "author": "daeguru",
-          "date": "2026-12-21T03:05:52Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 49,
+          "title": "docs: review Palantir AI sovereignty Threads post",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-21T06:06:09Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/49"
+        },
         {
           "number": 48,
           "title": "docs: review Threads claim on AI and IP value",
@@ -109,14 +117,6 @@
           "state": "open",
           "updated_at": "2026-12-21T05:15:02Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/41"
-        },
-        {
-          "number": 47,
-          "title": "feat(dashboard): crew-status.json 자동 생성 스크립트·워크플로 추가",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-21T03:07:46Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/47"
         }
       ]
     },
@@ -500,10 +500,10 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 3,
-      "open_prs": 2,
+      "open_issues": 4,
+      "open_prs": 3,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-21T05:41:53Z",
+      "pushed_at": "2026-12-21T06:28:58Z",
       "recent_commits": [
         {
           "sha": "f87c8a9",
@@ -538,6 +538,14 @@
       ],
       "recent_prs": [
         {
+          "number": 68,
+          "title": "feat: make lesson triggers explicit and prune audit cadence",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-21T06:28:59Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/68"
+        },
+        {
           "number": 67,
           "title": "전략 1단계: 레노버 커뮤니티 성장 사례와 즉시 실행 액션",
           "author": "sfex11",
@@ -552,14 +560,6 @@
           "state": "closed",
           "updated_at": "2026-12-21T05:41:34Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/65"
-        },
-        {
-          "number": 63,
-          "title": "docs: 주간 수동 교훈 판정표를 감사·회의 액션에 통합",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-21T05:41:15Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/63"
         }
       ]
     },
@@ -636,6 +636,44 @@
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
+      "message": "feat: make lesson triggers explicit and prune audit cadence",
+      "number": 68,
+      "state": "open",
+      "date": "2026-12-21T06:28:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/68"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "6bb7151",
+      "date": "2026-12-21T06:06:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6bb7151fdec008d5b6dbb0e0e31cf5e27879fa76"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: review Palantir AI sovereignty Threads post",
+      "number": 49,
+      "state": "open",
+      "date": "2026-12-21T06:06:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/49"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-21T06:05:38Z)",
+      "sha": "f0eb505",
+      "date": "2026-12-21T06:05:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f0eb505d677dade76c65350b902818bb969f7b48"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
       "message": "전략 1단계: 레노버 커뮤니티 성장 사례와 즉시 실행 액션",
       "number": 67,
       "state": "closed",
@@ -669,16 +707,6 @@
       "sha": "63d9781",
       "date": "2026-12-21T05:41:31Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/63d9781b4dd54c5beedbc2baf50ba4efc9cc4d5c"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: 주간 수동 교훈 판정표를 감사·회의 액션에 통합",
-      "number": 63,
-      "state": "closed",
-      "date": "2026-12-21T05:41:15Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/63"
     },
     {
       "type": "commit",
@@ -780,34 +808,6 @@
       "sha": "1c2fdd8",
       "date": "2026-12-21T03:08:38Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1c2fdd8fc692499e90d8ae658cdf9e52496379a0"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat(dashboard): crew-status.json 자동 생성 스크립트·워크플로 추가",
-      "number": 47,
-      "state": "closed",
-      "date": "2026-12-21T03:07:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/47"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat(dashboard): add crew-status.json feed generator and workflow (#47)",
-      "sha": "2e8e45c",
-      "date": "2026-12-21T03:07:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2e8e45c0f7630d035575250c6fbd8ac5e61edec4"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-21T03:05:51Z)",
-      "sha": "61fb4f9",
-      "date": "2026-12-21T03:05:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/61fb4f9218b5bcb12fadf9f58d34867244e87ad2"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 18,
+      "commits": 17,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 9,
+      "commits": 8,
       "prs": 0,
       "issues": 0,
       "reviews": 0
