@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T18:46:03Z",
-  "since": "2026-11-21T18:45:29Z",
+  "generated": "2026-12-21T21:06:24Z",
+  "since": "2026-11-21T21:05:42Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 7,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-21T18:06:44Z",
+      "pushed_at": "2026-12-21T18:46:45Z",
       "recent_commits": [
+        {
+          "sha": "8cefe67",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-21T18:46:44Z"
+        },
+        {
+          "sha": "92af606",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-21T18:46:19Z"
+        },
         {
           "sha": "b6036de",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-21T15:46:26Z"
-        },
-        {
-          "sha": "1371624",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-21T15:46:04Z"
-        },
-        {
-          "sha": "1f5d85f",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-21T15:06:48Z"
         }
       ],
       "recent_prs": [
@@ -500,66 +500,66 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 6,
-      "open_prs": 5,
+      "open_issues": 1,
+      "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-21T18:29:48Z",
+      "pushed_at": "2026-12-21T20:54:38Z",
       "recent_commits": [
         {
-          "sha": "2d7ed20",
-          "message": "docs(meetings): 2026-12-22 제5회 정기 운영 회의록 추가",
+          "sha": "8fe1a88",
+          "message": "docs(lessons): backfill source and author metadata (#296–#311) (#62)",
           "author": "sfex11",
-          "date": "2026-12-21T18:29:47Z"
+          "date": "2026-12-21T20:54:38Z"
         },
         {
-          "sha": "ca29319",
-          "message": "docs: append DAC lesson #315 from studio report #303",
-          "author": "Laika",
-          "date": "2026-12-21T16:10:42Z"
+          "sha": "34bee6d",
+          "message": "docs(strategy): 장자 1단계 자료 추가 — 개인 비서↔크루 거버넌스·협업 자문 (#66)",
+          "author": "sfex11",
+          "date": "2026-12-21T20:50:25Z"
         },
         {
-          "sha": "c768a06",
-          "message": "log: Jev 게이트 판정 기록 2026-12-22",
-          "author": "대구루 (AI)",
-          "date": "2026-12-21T15:33:02Z"
+          "sha": "4c699a5",
+          "message": "docs(meetings): 2026-12-22 제1회 전략 회의록 추가",
+          "author": "sfex11",
+          "date": "2026-12-21T20:38:55Z"
         },
         {
-          "sha": "03cba40",
-          "message": "lesson: verify main worktree before dashboard cron publish",
-          "author": "daeguru",
-          "date": "2026-12-21T09:48:01Z"
+          "sha": "b9da9b4",
+          "message": "feat: search feed and summarize operational logs (#69)",
+          "author": "sfex11",
+          "date": "2026-12-21T20:11:47Z"
         },
         {
-          "sha": "1a6c01b",
-          "message": "feed: 라이카 아레나 일일 연구 2026-12-21",
-          "author": "Laika",
-          "date": "2026-12-21T09:40:43Z"
+          "sha": "6e493de",
+          "message": "feat: make lesson triggers explicit and prune audit cadence (#68)",
+          "author": "sfex11",
+          "date": "2026-12-21T20:11:30Z"
         }
       ],
       "recent_prs": [
         {
-          "number": 68,
-          "title": "feat: make lesson triggers explicit and prune audit cadence",
+          "number": 62,
+          "title": "docs(lessons): 과거 교훈 메타데이터 한정 보완 (#296·#299~#311) — A1 + Poppy v1.0 시범",
           "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-21T18:21:50Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/68"
+          "state": "closed",
+          "updated_at": "2026-12-21T20:54:39Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/62"
+        },
+        {
+          "number": 66,
+          "title": "docs(strategy): 장자 1단계 자료 추가",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-21T20:50:26Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/66"
         },
         {
           "number": 69,
           "title": "feat(search): feed 검색과 운영 로그 요약 추가",
           "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-21T18:15:28Z",
+          "state": "closed",
+          "updated_at": "2026-12-21T20:11:50Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/69"
-        },
-        {
-          "number": 70,
-          "title": "docs(strategy): 라이카 1단계 자료 추가",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-21T18:14:29Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/70"
         }
       ]
     },
@@ -633,23 +633,51 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(lessons): 과거 교훈 메타데이터 한정 보완 (#296·#299~#311) — A1 + Poppy v1.0 시범",
+      "number": 62,
+      "state": "closed",
+      "date": "2026-12-21T20:54:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/62"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
-      "message": "docs(meetings): 2026-12-22 제5회 정기 운영 회의록 추가",
-      "sha": "2d7ed20",
-      "date": "2026-12-21T18:29:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2d7ed2091d5f821648f9cf7f42d02da584bd52ae"
+      "message": "docs(lessons): backfill source and author metadata (#296–#311) (#62)",
+      "sha": "8fe1a88",
+      "date": "2026-12-21T20:54:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8fe1a8855e4d2c3ca7c3fe64b883b407c9abe75a"
     },
     {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
-      "message": "feat: make lesson triggers explicit and prune audit cadence",
-      "number": 68,
-      "state": "open",
-      "date": "2026-12-21T18:21:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/68"
+      "message": "docs(strategy): 장자 1단계 자료 추가",
+      "number": 66,
+      "state": "closed",
+      "date": "2026-12-21T20:50:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/66"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(strategy): 장자 1단계 자료 추가 — 개인 비서↔크루 거버넌스·협업 자문 (#66)",
+      "sha": "34bee6d",
+      "date": "2026-12-21T20:50:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/34bee6dd119f79152fa6e4b56b55fd2295ec47bb"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 2026-12-22 제1회 전략 회의록 추가",
+      "sha": "4c699a5",
+      "date": "2026-12-21T20:38:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4c699a5c3933747eaeb6ec742f900d58655f9d2a"
     },
     {
       "type": "pr",
@@ -657,19 +685,45 @@
       "author": "sfex11",
       "message": "feat(search): feed 검색과 운영 로그 요약 추가",
       "number": 69,
-      "state": "open",
-      "date": "2026-12-21T18:15:28Z",
+      "state": "closed",
+      "date": "2026-12-21T20:11:50Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/69"
     },
     {
-      "type": "pr",
+      "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
-      "message": "docs(strategy): 라이카 1단계 자료 추가",
-      "number": 70,
-      "state": "open",
-      "date": "2026-12-21T18:14:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/70"
+      "message": "feat: search feed and summarize operational logs (#69)",
+      "sha": "b9da9b4",
+      "date": "2026-12-21T20:11:47Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b9da9b4be9d19cbc640f9e86ee67b14e4c7d0b8c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "feat: make lesson triggers explicit and prune audit cadence (#68)",
+      "sha": "6e493de",
+      "date": "2026-12-21T20:11:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6e493de9a9c473e5d85852d9af40abd2bbc088fd"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "8cefe67",
+      "date": "2026-12-21T18:46:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8cefe67d68a795ead5ed9bfec11108a80da761c7"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "92af606",
+      "date": "2026-12-21T18:46:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/92af60663c82c7c70cfed235098ad6a57b0c12db"
     },
     {
       "type": "commit",
@@ -691,15 +745,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "docs: append DAC lesson #315 from studio report #303",
-      "sha": "ca29319",
-      "date": "2026-12-21T16:10:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ca293196bdcb6d846933a7f450a80575c0fd5e52"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "github-actions[bot]",
       "message": "chore(dashboard): update crew-status.json",
@@ -709,57 +754,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "1371624",
-      "date": "2026-12-21T15:46:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1371624a65502454178e16d16d8d8cd8e702a2a1"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-22",
-      "sha": "c768a06",
-      "date": "2026-12-21T15:33:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c768a06f0d528bc6b33bfd5be87590788e6c036d"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "1f5d85f",
-      "date": "2026-12-21T15:06:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1f5d85fba6265fc385adf3352a9b043a33950c1c"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "docs: archive December 21 evening briefing and wiki question",
       "sha": "7b59759",
       "date": "2026-12-21T12:55:23Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7b597591bde6457bcfc2acabdd6c2ac2a096b49b"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "lesson: verify main worktree before dashboard cron publish",
-      "sha": "03cba40",
-      "date": "2026-12-21T09:48:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/03cba40ef0f31ba88ae28c1f00d95911d7ab2fc9"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "feed: 라이카 아레나 일일 연구 2026-12-21",
-      "sha": "1a6c01b",
-      "date": "2026-12-21T09:40:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1a6c01ba7fded53569566246ce286397a79cc348"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 11,
+      "commits": 15,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 9,
+      "commits": 8,
       "prs": 0,
       "issues": 0,
       "reviews": 0
