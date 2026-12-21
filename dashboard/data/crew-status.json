@@ -1,22 +1,50 @@
 {
-  "generated": "2026-12-21T00:45:58Z",
-  "generated_kst": "2026-12-21 09:45 KST",
+  "generated": "2026-12-21T03:05:51Z",
+  "generated_kst": "2026-12-21 12:05 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 23,
-    "prs_24h": 5,
+    "commits_24h": 22,
+    "prs_24h": 6,
     "active_agents": 4,
     "total_agents": 8,
-    "open_issues": 159,
-    "open_prs": 11,
+    "open_issues": 160,
+    "open_prs": 12,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "sfex11",
+      "name": "회장님",
+      "role": "sfex11 · 크루 운영",
+      "state": "active",
+      "state_label": "활발",
+      "task": "crew-status.json 자동 생성 스크립트·워크플로 추가",
+      "repos": [
+        "agent_builder_public",
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-21T03:03:40Z",
+      "last_active_kst": "2026-12-21 12:03 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "report-title scope lesson 기록",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-21T03:00:01Z",
+      "last_active_kst": "2026-12-21 12:00 KST"
+    },
     {
       "id": "laika",
       "name": "라이카",
@@ -29,34 +57,6 @@
       ],
       "last_active_at": "2026-12-21T00:13:36Z",
       "last_active_kst": "2026-12-21 09:13 KST"
-    },
-    {
-      "id": "sfex11",
-      "name": "회장님",
-      "role": "sfex11 · 크루 운영",
-      "state": "active",
-      "state_label": "활발",
-      "task": "미래예측 그림책 마지막 한 소절",
-      "repos": [
-        "ai-agent-news",
-        "creative-loop-engineering2"
-      ],
-      "last_active_at": "2026-12-21T00:12:05Z",
-      "last_active_kst": "2026-12-21 09:12 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
-        "agent_builder_public",
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-21T00:05:39Z",
-      "last_active_kst": "2026-12-21 09:05 KST"
     },
     {
       "id": "renover",
@@ -122,6 +122,50 @@
   ],
   "recent_timeline": [
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "crew-status.json 자동 생성 스크립트·워크플로 추가",
+      "date": "2026-12-21T03:03:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/47",
+      "number": 47,
+      "state": "open"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "report-title scope lesson 기록",
+      "date": "2026-12-21T03:00:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/de2c461051d8e809e5703a2a1b09fc4be1aea6ab",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "agent:daeguru",
+      "author_id": null,
+      "summary": "주간 바이럴 레이더 12-21",
+      "date": "2026-12-21T01:46:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a7df40abf4e2f77c4a49c2c01644b2e2e8fb682a",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-21T00:46:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a58c138792d6c2090bf911afec76126084dc2b39",
+      "number": null,
+      "state": null
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "라이카",
@@ -162,50 +206,6 @@
       "summary": "AI 뉴스 그림책",
       "date": "2026-12-20T23:56:59Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/263e1767379442d2735f9bc89129fa6474290ec4",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "한국어 요약·실행 후보·아티팩트 초안 12-21",
-      "date": "2026-12-20T23:23:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/34773dfc4c36f93f8c9a2e54a0c79478d3d4902d",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "뉴스 수집 1건",
-      "date": "2026-12-20T23:12:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a01e2214aebaf7634669cfcf6827bcb1db563e8a",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "삼체 데일리 50화",
-      "date": "2026-12-20T23:11:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/047ec0624ad14c5424049d3a565e9c2afd346b31",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "삼체 데일리 50화 발행",
-      "date": "2026-12-20T23:09:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e7db5b62c3d65612c297b5621e96957f3cde9f29",
       "number": null,
       "state": null
     }
