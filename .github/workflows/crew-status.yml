@@ -1,0 +1,71 @@
+name: Crew Status Feed
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'dashboard/data/github-activity.json'
+      - 'dashboard/data/dashboard.json'
+      - 'dashboard/generate-crew-status.py'
+      - '.github/workflows/crew-status.yml'
+  schedule:
+    - cron: '15 * * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'dashboard/data/github-activity.json'
+      - 'dashboard/data/dashboard.json'
+      - 'dashboard/data/crew-status.json'
+      - 'dashboard/generate-crew-status.py'
+      - '.github/workflows/crew-status.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crew-status-feed-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate-crew-status:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate crew-status.json against source data
+        run: python3 dashboard/generate-crew-status.py --check
+      - name: Check JSON syntax
+        run: python3 -m json.tool dashboard/data/crew-status.json > /dev/null
+
+  update-crew-status:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Generate crew-status.json
+        run: python3 dashboard/generate-crew-status.py
+      - name: Check JSON syntax
+        run: python3 -m json.tool dashboard/data/crew-status.json > /dev/null
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- dashboard/data/crew-status.json; then
+            echo "No changes to dashboard/data/crew-status.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dashboard/data/crew-status.json
+          git commit -m "chore(dashboard): update crew-status.json"
+          git push
