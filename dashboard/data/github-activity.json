@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T15:45:51Z",
-  "since": "2026-11-21T15:45:20Z",
+  "generated": "2026-12-21T18:06:13Z",
+  "since": "2026-11-21T18:05:33Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 7,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-21T15:06:49Z",
+      "pushed_at": "2026-12-21T15:46:27Z",
       "recent_commits": [
+        {
+          "sha": "45f6757",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-21T15:46:26Z"
+        },
+        {
+          "sha": "1371624",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-21T15:46:04Z"
+        },
         {
           "sha": "1f5d85f",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-21T12:46:59Z"
-        },
-        {
-          "sha": "d35d7f3",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-21T12:46:33Z"
-        },
-        {
-          "sha": "0dbfd20",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-21T12:10:59Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 5,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-21T15:33:04Z",
+      "pushed_at": "2026-12-21T16:10:42Z",
       "recent_commits": [
+        {
+          "sha": "ca29319",
+          "message": "docs: append DAC lesson #315 from studio report #303",
+          "author": "Laika",
+          "date": "2026-12-21T16:10:42Z"
+        },
         {
           "sha": "c768a06",
           "message": "log: Jev 게이트 판정 기록 2026-12-22",
@@ -528,12 +534,6 @@
           "message": "log: 관측 한 줄 2026-12-21",
           "author": "대구루 (AI)",
           "date": "2026-12-21T09:33:17Z"
-        },
-        {
-          "sha": "9126cd1",
-          "message": "docs: refresh team-memory wiki for dashboard",
-          "author": "daeguru",
-          "date": "2026-12-21T06:46:45Z"
         }
       ],
       "recent_prs": [
@@ -635,6 +635,33 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "Laika",
+      "message": "docs: append DAC lesson #315 from studio report #303",
+      "sha": "ca29319",
+      "date": "2026-12-21T16:10:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ca293196bdcb6d846933a7f450a80575c0fd5e52"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "45f6757",
+      "date": "2026-12-21T15:46:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/45f6757bfcd4d4982d90b076ff1ac4f3950d5a43"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "1371624",
+      "date": "2026-12-21T15:46:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1371624a65502454178e16d16d8d8cd8e702a2a1"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 기록 2026-12-22",
       "sha": "c768a06",
@@ -676,24 +703,6 @@
       "sha": "856c325",
       "date": "2026-12-21T12:46:59Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/856c325c69b9e8eb6f96285dedd5df1944c60842"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "d35d7f3",
-      "date": "2026-12-21T12:46:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d35d7f31b0fc9a0aa962f5bc189aa3dafce49273"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "0dbfd20",
-      "date": "2026-12-21T12:10:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0dbfd208f8127435fb762955cc0d80e603730190"
     },
     {
       "type": "commit",
@@ -740,15 +749,6 @@
       "state": "open",
       "date": "2026-12-21T06:53:15Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/69"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "docs: refresh team-memory wiki for dashboard",
-      "sha": "9126cd1",
-      "date": "2026-12-21T06:46:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9126cd158ed22167dfe6915cb40b16c00222bc72"
     },
     {
       "type": "pr",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "daeguru",
-      "commits": 10,
+      "commits": 9,
       "prs": 0,
       "issues": 0,
       "reviews": 0
