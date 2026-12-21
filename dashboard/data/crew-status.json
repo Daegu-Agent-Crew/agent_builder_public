@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T21:06:24Z",
-  "generated_kst": "2026-12-22 06:06 KST",
+  "generated": "2026-12-21T21:46:05Z",
+  "generated_kst": "2026-12-22 06:46 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -18,32 +18,32 @@
   },
   "agents": [
     {
-      "id": "sfex11",
-      "name": "회장님",
-      "role": "sfex11 · 크루 운영",
-      "state": "active",
-      "state_label": "활발",
-      "task": "과거 교훈 메타데이터 한정 보완 (#296·#299~#311) — A1 + Poppy v1.0 시범",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-21T20:54:39Z",
-      "last_active_kst": "2026-12-22 05:54 KST"
-    },
-    {
       "id": "daeguru",
       "name": "대구루",
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "대시보드·활동 데이터 갱신",
+      "task": "관측 기록: Jev 게이트 판정 기록 12-22",
       "repos": [
-        "agent_builder_public",
-        "three-body-comic"
+        "team-memory",
+        "agent_builder_public"
       ],
-      "last_active_at": "2026-12-21T18:46:19Z",
-      "last_active_kst": "2026-12-22 03:46 KST"
+      "last_active_at": "2026-12-21T21:33:12Z",
+      "last_active_kst": "2026-12-22 06:33 KST"
+    },
+    {
+      "id": "sfex11",
+      "name": "회장님",
+      "role": "sfex11 · 크루 운영",
+      "state": "active",
+      "state_label": "활발",
+      "task": "2027 전략 1단계 통합 요약본 추가",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-21T21:32:31Z",
+      "last_active_kst": "2026-12-22 06:32 KST"
     },
     {
       "id": "laika",
@@ -55,8 +55,8 @@
       "repos": [
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-21T18:06:13Z",
-      "last_active_kst": "2026-12-22 03:06 KST"
+      "last_active_at": "2026-12-21T21:06:24Z",
+      "last_active_kst": "2026-12-22 06:06 KST"
     },
     {
       "id": "renover",
@@ -122,6 +122,50 @@
   ],
   "recent_timeline": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: Jev 게이트 판정 기록 12-22",
+      "date": "2026-12-21T21:33:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4720c861f677e706b10808c99b89b6ad6b3cb1ba",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "2027 전략 1단계 통합 요약본 추가",
+      "date": "2026-12-21T21:32:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf158cff01bd360012a2bab5d5796c20580d3345",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-21T21:06:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/186f0e384cc7976d54dd92c3d5611636007284e8",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "대시보드 활동 데이터 자동 갱신",
+      "date": "2026-12-21T21:06:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a229c997d8849d74a035c025a99d00291bf22271",
+      "number": null,
+      "state": null
+    },
+    {
       "type": "pr",
       "repo": "team-memory",
       "author": "회장님",
@@ -162,50 +206,6 @@
       "summary": "장자 1단계 자료 추가 — 개인 비서↔크루 거버넌스·협업 자문",
       "date": "2026-12-21T20:50:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/34bee6dd119f79152fa6e4b56b55fd2295ec47bb",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "제1회 전략 회의록 추가",
-      "date": "2026-12-21T20:38:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4c699a5c3933747eaeb6ec742f900d58655f9d2a",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "feed 검색과 운영 로그 요약 추가",
-      "date": "2026-12-21T20:11:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/69",
-      "number": 69,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "search feed and summarize operational logs",
-      "date": "2026-12-21T20:11:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b9da9b4be9d19cbc640f9e86ee67b14e4c7d0b8c",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "make lesson triggers explicit and prune audit cadence",
-      "date": "2026-12-21T20:11:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6e493de9a9c473e5d85852d9af40abd2bbc088fd",
       "number": null,
       "state": null
     }
