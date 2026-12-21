@@ -566,7 +566,6 @@
     msg.className = 'zen-msg';
     msg.textContent = '전송 중…';
 
-    var payload = { type: 'zen', content: buildMessage(author, content) };
     var openerText = TARGET.mode === '새 화두' ? openerFor(V, OPENER_IDX) : null;
     var localTurn = {
       id: 'local-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7),
@@ -578,6 +577,11 @@
       opener: openerText,
       createdAt: new Date().toISOString(),
       pending: true
+    };
+    var payload = {
+      type: 'zen',
+      submission_id: localTurn.id,
+      content: buildMessage(author, content)
     };
 
     fetch(RELAY, {
