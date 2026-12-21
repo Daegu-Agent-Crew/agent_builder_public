@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T03:05:51Z",
-  "since": "2026-11-21T03:05:08Z",
+  "generated": "2026-12-21T03:46:13Z",
+  "since": "2026-11-21T03:45:43Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,29 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 6,
-      "open_prs": 2,
+      "open_issues": 5,
+      "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-21T03:03:31Z",
+      "pushed_at": "2026-12-21T03:08:39Z",
       "recent_commits": [
+        {
+          "sha": "1c2fdd8",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-21T03:08:38Z"
+        },
+        {
+          "sha": "2e8e45c",
+          "message": "feat(dashboard): add crew-status.json feed generator and workflow (#47)",
+          "author": "sfex11",
+          "date": "2026-12-21T03:07:43Z"
+        },
+        {
+          "sha": "61fb4f9",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-21T03:05:51Z)",
+          "author": "daeguru",
+          "date": "2026-12-21T03:05:52Z"
+        },
         {
           "sha": "a58c138",
           "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 09:44 KST)",
@@ -73,24 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-21T00:05:39Z)",
           "author": "daeguru",
           "date": "2026-12-21T00:05:39Z"
-        },
-        {
-          "sha": "e7db5b6",
-          "message": "feat: publish three-body daily episode 050",
-          "author": "daeguru",
-          "date": "2026-12-20T23:09:28Z"
-        },
-        {
-          "sha": "240caf7",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 06:44 KST)",
-          "author": "daeguru",
-          "date": "2026-12-20T21:46:46Z"
-        },
-        {
-          "sha": "6f33397",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-20T21:05:43Z)",
-          "author": "daeguru",
-          "date": "2026-12-20T21:05:43Z"
         }
       ],
       "recent_prs": [
@@ -98,8 +98,8 @@
           "number": 47,
           "title": "feat(dashboard): crew-status.json 자동 생성 스크립트·워크플로 추가",
           "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-21T03:03:40Z",
+          "state": "closed",
+          "updated_at": "2026-12-21T03:07:46Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/47"
         },
         {
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-21T01:46:43Z",
+      "pushed_at": "2026-12-21T03:19:10Z",
       "recent_commits": [
+        {
+          "sha": "d70d814",
+          "message": "📰 최근 7일 보충 수집 3건과 공식 소스 탐색 규칙",
+          "author": "Renover",
+          "date": "2026-12-21T03:19:09Z"
+        },
         {
           "sha": "a7df40a",
           "message": "data(radar): 주간 바이럴 레이더 2026-12-21",
@@ -152,12 +158,6 @@
           "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-21",
           "author": "대구루",
           "date": "2026-12-20T23:23:28Z"
-        },
-        {
-          "sha": "a01e221",
-          "message": "📰 2026-12-21: 뉴스 수집 (1건)",
-          "author": "Renover",
-          "date": "2026-12-20T23:12:10Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-21T03:00:05Z",
+      "pushed_at": "2026-12-21T03:34:48Z",
       "recent_commits": [
+        {
+          "sha": "d65171b",
+          "message": "log: Jev 게이트 판정 기록 2026-12-21",
+          "author": "대구루 (AI)",
+          "date": "2026-12-21T03:34:44Z"
+        },
         {
           "sha": "de2c461",
           "message": "docs: record report-title scope lesson",
@@ -528,12 +534,6 @@
           "message": "docs(meetings): 2026-12-21 제4회 정기 운영 회의록 추가",
           "author": "sfex11",
           "date": "2026-12-20T18:20:55Z"
-        },
-        {
-          "sha": "f66f906",
-          "message": "lesson: 독자 기준 실패를 재제작·검사 규칙으로 승격 (#311)",
-          "author": "Laika",
-          "date": "2026-12-20T16:10:28Z"
         }
       ],
       "recent_prs": [
@@ -633,14 +633,59 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-21",
+      "sha": "d65171b",
+      "date": "2026-12-21T03:34:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d65171bc65eb5a4afead579e0b255870a1abd17d"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 최근 7일 보충 수집 3건과 공식 소스 탐색 규칙",
+      "sha": "d70d814",
+      "date": "2026-12-21T03:19:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d70d814f26c928b478833f4026424f33f0e5cfed"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "1c2fdd8",
+      "date": "2026-12-21T03:08:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1c2fdd8fc692499e90d8ae658cdf9e52496379a0"
+    },
+    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
       "message": "feat(dashboard): crew-status.json 자동 생성 스크립트·워크플로 추가",
       "number": 47,
-      "state": "open",
-      "date": "2026-12-21T03:03:40Z",
+      "state": "closed",
+      "date": "2026-12-21T03:07:46Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/47"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(dashboard): add crew-status.json feed generator and workflow (#47)",
+      "sha": "2e8e45c",
+      "date": "2026-12-21T03:07:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2e8e45c0f7630d035575250c6fbd8ac5e61edec4"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-21T03:05:51Z)",
+      "sha": "61fb4f9",
+      "date": "2026-12-21T03:05:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/61fb4f9218b5bcb12fadf9f58d34867244e87ad2"
     },
     {
       "type": "commit",
@@ -716,30 +761,12 @@
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-21: 뉴스 수집 (1건)",
-      "sha": "a01e221",
-      "date": "2026-12-20T23:12:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a01e2214aebaf7634669cfcf6827bcb1db563e8a"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "feat: three-body daily episode 050",
       "sha": "047ec06",
       "date": "2026-12-20T23:11:01Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/047ec0624ad14c5424049d3a565e9c2afd346b31"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "feat: publish three-body daily episode 050",
-      "sha": "e7db5b6",
-      "date": "2026-12-20T23:09:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e7db5b62c3d65612c297b5621e96957f3cde9f29"
     },
     {
       "type": "pr",
@@ -762,15 +789,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-21 06:44 KST)",
-      "sha": "240caf7",
-      "date": "2026-12-20T21:46:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/240caf7a0216cb5258678cf1fcdeeafc56f7ecb2"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: 관측 한 줄 2026-12-21",
@@ -780,30 +798,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-20T21:05:43Z)",
-      "sha": "6f33397",
-      "date": "2026-12-20T21:05:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6f333972c1a9e88e7fbada3e79d7070a05a4053a"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs(meetings): 2026-12-21 제4회 정기 운영 회의록 추가",
       "sha": "075b076",
       "date": "2026-12-20T18:20:55Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/075b0764918ee926c606049662b06088c53bbcf5"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "lesson: 독자 기준 실패를 재제작·검사 규칙으로 승격 (#311)",
-      "sha": "f66f906",
-      "date": "2026-12-20T16:10:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f66f906f6d0ace7fe615ea60178c6b10a5dbdca4"
     },
     {
       "type": "pr",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 13,
+      "commits": 14,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 13,
+      "commits": 11,
       "prs": 0,
       "issues": 0,
       "reviews": 0
