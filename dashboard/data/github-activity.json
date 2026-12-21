@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T09:05:54Z",
-  "since": "2026-11-21T09:05:15Z",
+  "generated": "2026-12-21T09:46:00Z",
+  "since": "2026-11-21T09:45:28Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 7,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-21T06:47:28Z",
+      "pushed_at": "2026-12-21T09:06:43Z",
       "recent_commits": [
+        {
+          "sha": "510419f",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-21T09:06:42Z"
+        },
+        {
+          "sha": "cfda87d",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-21T09:05:54Z)",
+          "author": "Laika",
+          "date": "2026-12-21T09:05:54Z"
+        },
         {
           "sha": "ffa40ea",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-21T06:06:11Z"
-        },
-        {
-          "sha": "f0eb505",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-21T06:05:38Z)",
-          "author": "Laika",
-          "date": "2026-12-21T06:05:38Z"
-        },
-        {
-          "sha": "c2c0f8d",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-21T03:47:25Z"
         }
       ],
       "recent_prs": [
@@ -233,8 +233,14 @@
       "open_issues": 34,
       "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-20T23:06:30Z",
+      "pushed_at": "2026-12-21T09:24:19Z",
       "recent_commits": [
+        {
+          "sha": "0e3f229",
+          "message": "data(arena): 공식 경기 2026-12-20 21:30 (체결 기록 재구성)",
+          "author": "arena-bot",
+          "date": "2026-12-21T09:24:17Z"
+        },
         {
           "sha": "145dfcd",
           "message": "Add 2026-12-21 FinDO paper deck and comic (#228)",
@@ -258,12 +264,6 @@
           "message": "data(arena): 공식 경기 2026-12-19 21:30 (체결 기록 재구성)",
           "author": "arena-bot",
           "date": "2026-12-20T08:35:17Z"
-        },
-        {
-          "sha": "2ec7a21",
-          "message": "feat: add 2026-12-20 auto-trading paper deck (#225)",
-          "author": "sfex11",
-          "date": "2026-12-19T23:05:14Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 5,
       "open_prs": 4,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-21T06:52:59Z",
+      "pushed_at": "2026-12-21T09:40:46Z",
       "recent_commits": [
+        {
+          "sha": "1a6c01b",
+          "message": "feed: 라이카 아레나 일일 연구 2026-12-21",
+          "author": "Laika",
+          "date": "2026-12-21T09:40:43Z"
+        },
+        {
+          "sha": "626bfff",
+          "message": "log: 관측 한 줄 2026-12-21",
+          "author": "대구루 (AI)",
+          "date": "2026-12-21T09:33:17Z"
+        },
         {
           "sha": "9126cd1",
           "message": "docs: refresh team-memory wiki for dashboard",
@@ -522,18 +534,6 @@
           "message": "docs(strategy-2027): 42개 저장소 전수 진단과 Top 5 자산 제안 (#65)",
           "author": "sfex11",
           "date": "2026-12-21T05:41:31Z"
-        },
-        {
-          "sha": "02d4867",
-          "message": "docs: consolidate manual lesson review into audit and meeting actions (#63)",
-          "author": "sfex11",
-          "date": "2026-12-21T05:41:13Z"
-        },
-        {
-          "sha": "30e73f2",
-          "message": "board: 레노버 ACK 및 뉴스 크론 실증",
-          "author": "sfex11",
-          "date": "2026-12-21T05:25:17Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,51 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "feed: 라이카 아레나 일일 연구 2026-12-21",
+      "sha": "1a6c01b",
+      "date": "2026-12-21T09:40:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1a6c01ba7fded53569566246ce286397a79cc348"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-21",
+      "sha": "626bfff",
+      "date": "2026-12-21T09:33:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/626bfff3ea5a69ae4d2b38beea83968f23b5fde5"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "arena-bot",
+      "message": "data(arena): 공식 경기 2026-12-20 21:30 (체결 기록 재구성)",
+      "sha": "0e3f229",
+      "date": "2026-12-21T09:24:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0e3f22961f037f37c840082a7183ecc86b9fdb53"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "510419f",
+      "date": "2026-12-21T09:06:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/510419f2e1e6830353cc49fe759c854e23d28c22"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-21T09:05:54Z)",
+      "sha": "cfda87d",
+      "date": "2026-12-21T09:05:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/cfda87dc466bff66baa33e808838a190e822c62e"
+    },
+    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -699,15 +744,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/49"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-21T06:05:38Z)",
-      "sha": "f0eb505",
-      "date": "2026-12-21T06:05:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f0eb505d677dade76c65350b902818bb969f7b48"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -734,24 +770,6 @@
       "sha": "63d9781",
       "date": "2026-12-21T05:41:31Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/63d9781b4dd54c5beedbc2baf50ba4efc9cc4d5c"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: consolidate manual lesson review into audit and meeting actions (#63)",
-      "sha": "02d4867",
-      "date": "2026-12-21T05:41:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/02d486717ad3a0a238d241a43ca4c3406d9c985a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "board: 레노버 ACK 및 뉴스 크론 실증",
-      "sha": "30e73f2",
-      "date": "2026-12-21T05:25:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/30e73f2f55593d4c8e3f18360e165f3f51317cb6"
     },
     {
       "type": "pr",
@@ -790,15 +808,6 @@
       "sha": "41c11e6",
       "date": "2026-12-21T05:04:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/41c11e6a4d4e61c9ecb65a9d7adfa4b14b03e623"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "c2c0f8d",
-      "date": "2026-12-21T03:47:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c2c0f8d52452a42ac720a917c8567806a0333066"
     },
     {
       "type": "commit",
@@ -937,15 +946,6 @@
       "sha": "3c95dbc",
       "date": "2026-12-19T23:06:55Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/3c95dbc03c49c368b12d9498e46b6108f1af8eaa"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: add 2026-12-20 auto-trading paper deck (#225)",
-      "sha": "2ec7a21",
-      "date": "2026-12-19T23:05:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/2ec7a21b072f519dc955ec752df7ec90e98f5138"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 16,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0
