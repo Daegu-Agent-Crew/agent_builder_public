@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T18:46:03Z",
-  "generated_kst": "2026-12-22 03:46 KST",
+  "generated": "2026-12-21T21:06:24Z",
+  "generated_kst": "2026-12-22 06:06 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,10 +9,10 @@
   "summary": {
     "commits_24h": 18,
     "prs_24h": 7,
-    "active_agents": 4,
+    "active_agents": 3,
     "total_agents": 8,
-    "open_issues": 166,
-    "open_prs": 18,
+    "open_issues": 161,
+    "open_prs": 13,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
@@ -23,27 +23,13 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "제5회 정기 운영 회의록 추가",
+      "task": "과거 교훈 메타데이터 한정 보완 (#296·#299~#311) — A1 + Poppy v1.0 시범",
       "repos": [
         "team-memory",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-21T18:29:47Z",
-      "last_active_kst": "2026-12-22 03:29 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-21T18:06:13Z",
-      "last_active_kst": "2026-12-22 03:06 KST"
+      "last_active_at": "2026-12-21T20:54:39Z",
+      "last_active_kst": "2026-12-22 05:54 KST"
     },
     {
       "id": "daeguru",
@@ -54,17 +40,30 @@
       "task": "대시보드·활동 데이터 갱신",
       "repos": [
         "agent_builder_public",
-        "team-memory"
+        "three-body-comic"
       ],
-      "last_active_at": "2026-12-21T15:46:04Z",
-      "last_active_kst": "2026-12-22 00:46 KST"
+      "last_active_at": "2026-12-21T18:46:19Z",
+      "last_active_kst": "2026-12-22 03:46 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드 활동 데이터 자동 갱신",
+      "repos": [
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-21T18:06:13Z",
+      "last_active_kst": "2026-12-22 03:06 KST"
     },
     {
       "id": "renover",
       "name": "Renover",
       "role": "뉴스 수집·그림책",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "archive December 21 evening briefing and wiki question",
       "repos": [
         "ai-agent-news"
@@ -123,13 +122,24 @@
   ],
   "recent_timeline": [
     {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "과거 교훈 메타데이터 한정 보완 (#296·#299~#311) — A1 + Poppy v1.0 시범",
+      "date": "2026-12-21T20:54:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/62",
+      "number": 62,
+      "state": "closed"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "제5회 정기 운영 회의록 추가",
-      "date": "2026-12-21T18:29:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2d7ed2091d5f821648f9cf7f42d02da584bd52ae",
+      "summary": "backfill source and author metadata (#296–#311)",
+      "date": "2026-12-21T20:54:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8fe1a8855e4d2c3ca7c3fe64b883b407c9abe75a",
       "number": null,
       "state": null
     },
@@ -138,11 +148,33 @@
       "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "make lesson triggers explicit and prune audit cadence",
-      "date": "2026-12-21T18:21:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/68",
-      "number": 68,
-      "state": "open"
+      "summary": "장자 1단계 자료 추가",
+      "date": "2026-12-21T20:50:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/66",
+      "number": 66,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "장자 1단계 자료 추가 — 개인 비서↔크루 거버넌스·협업 자문",
+      "date": "2026-12-21T20:50:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/34bee6dd119f79152fa6e4b56b55fd2295ec47bb",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "제1회 전략 회의록 추가",
+      "date": "2026-12-21T20:38:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4c699a5c3933747eaeb6ec742f900d58655f9d2a",
+      "number": null,
+      "state": null
     },
     {
       "type": "pr",
@@ -150,63 +182,30 @@
       "author": "회장님",
       "author_id": "sfex11",
       "summary": "feed 검색과 운영 로그 요약 추가",
-      "date": "2026-12-21T18:15:28Z",
+      "date": "2026-12-21T20:11:50Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/69",
       "number": 69,
-      "state": "open"
+      "state": "closed"
     },
     {
-      "type": "pr",
+      "type": "commit",
       "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "라이카 1단계 자료 추가",
-      "date": "2026-12-21T18:14:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/70",
-      "number": 70,
-      "state": "open"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-21T18:06:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b6036dec0724adc96e97b05e56da17181e9ead6d",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-21T18:06:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/465b7210b73b5174bcf33b5b33219ee2debb3ede",
+      "summary": "search feed and summarize operational logs",
+      "date": "2026-12-21T20:11:47Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b9da9b4be9d19cbc640f9e86ee67b14e4c7d0b8c",
       "number": null,
       "state": null
     },
     {
       "type": "commit",
       "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "append DAC lesson #315 from studio report #303",
-      "date": "2026-12-21T16:10:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ca293196bdcb6d846933a7f450a80575c0fd5e52",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-21T15:46:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/45f6757bfcd4d4982d90b076ff1ac4f3950d5a43",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "make lesson triggers explicit and prune audit cadence",
+      "date": "2026-12-21T20:11:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6e493de9a9c473e5d85852d9af40abd2bbc088fd",
       "number": null,
       "state": null
     }
