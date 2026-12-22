@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T18:05:31Z",
-  "since": "2026-11-22T18:04:54Z",
+  "generated": "2026-12-22T18:45:41Z",
+  "since": "2026-11-22T18:45:09Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 9,
       "open_prs": 5,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-22T15:46:49Z",
+      "pushed_at": "2026-12-22T18:06:03Z",
       "recent_commits": [
+        {
+          "sha": "73d8e1b",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-22T18:06:02Z"
+        },
+        {
+          "sha": "0cb0aa8",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-22T18:05:31Z)",
+          "author": "Laika",
+          "date": "2026-12-22T18:05:31Z"
+        },
         {
           "sha": "1f5aab3",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-22T15:10:10Z"
-        },
-        {
-          "sha": "abaa1fd",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-22T15:09:44Z)",
-          "author": "Laika",
-          "date": "2026-12-22T15:09:44Z"
-        },
-        {
-          "sha": "265c2cb",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-22T12:46:55Z"
         }
       ],
       "recent_prs": [
@@ -230,10 +230,10 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 34,
-      "open_prs": 7,
+      "open_issues": 35,
+      "open_prs": 8,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-22T09:22:01Z",
+      "pushed_at": "2026-12-22T18:07:07Z",
       "recent_commits": [
         {
           "sha": "79fa98b",
@@ -268,6 +268,14 @@
       ],
       "recent_prs": [
         {
+          "number": 230,
+          "title": "fix(arena): wait for completed UTC day and unpublished bars",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-22T18:07:33Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/230"
+        },
+        {
           "number": 229,
           "title": "2026-12-22 자동매매 논문 발표와 6컷 만화",
           "author": "sfex11",
@@ -282,14 +290,6 @@
           "state": "closed",
           "updated_at": "2026-12-20T23:06:31Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/228"
-        },
-        {
-          "number": 227,
-          "title": "논문 만화를 중학생용 이야기로 다시 만들기",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-20T14:14:34Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/227"
         }
       ]
     },
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-22T16:12:22Z",
+      "pushed_at": "2026-12-22T18:19:34Z",
       "recent_commits": [
+        {
+          "sha": "ea272c7",
+          "message": "docs(meetings): 2026-12-23 제1회 오류·운영 회의록 추가",
+          "author": "sfex11",
+          "date": "2026-12-22T18:19:33Z"
+        },
         {
           "sha": "9290998",
           "message": "docs(lessons): add DAC studio lesson #320",
@@ -528,12 +534,6 @@
           "message": "Record Android backup compatibility CI lesson",
           "author": "daeguru",
           "date": "2026-12-22T11:36:02Z"
-        },
-        {
-          "sha": "3af206d",
-          "message": "finding: 라이카 아레나 일일 연구 2026-12-22",
-          "author": "Laika",
-          "date": "2026-12-22T09:44:11Z"
         }
       ],
       "recent_prs": [
@@ -636,6 +636,43 @@
       "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
+      "message": "docs(meetings): 2026-12-23 제1회 오류·운영 회의록 추가",
+      "sha": "ea272c7",
+      "date": "2026-12-22T18:19:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ea272c739d93c476a184348793a885bdc844a8fb"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix(arena): wait for completed UTC day and unpublished bars",
+      "number": 230,
+      "state": "open",
+      "date": "2026-12-22T18:07:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/230"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "73d8e1b",
+      "date": "2026-12-22T18:06:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/73d8e1be827b6da03b8a89ba669b84720c564d6a"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-22T18:05:31Z)",
+      "sha": "0cb0aa8",
+      "date": "2026-12-22T18:05:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0cb0aa871450c1def8c7a77f3bb739baafc2e077"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
       "message": "docs(lessons): add DAC studio lesson #320",
       "sha": "9290998",
       "date": "2026-12-22T16:12:22Z",
@@ -678,15 +715,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e79a26016c5350e19fb4819e82eccea42d5a2f2f"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-22T15:09:44Z)",
-      "sha": "abaa1fd",
-      "date": "2026-12-22T15:09:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/abaa1fdd436a85ffaaae7ffd42cf4c9640cd6cfe"
-    },
-    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -695,15 +723,6 @@
       "state": "open",
       "date": "2026-12-22T14:34:27Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/51"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "265c2cb",
-      "date": "2026-12-22T12:46:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/265c2cb61998b9944c43a491a9a19a62911a3679"
     },
     {
       "type": "commit",
@@ -722,15 +741,6 @@
       "sha": "e282963",
       "date": "2026-12-22T11:36:02Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e282963c67adefe8efef32a864dab76e954b65d6"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: 라이카 아레나 일일 연구 2026-12-22",
-      "sha": "3af206d",
-      "date": "2026-12-22T09:44:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3af206d2af977deda04d7af23307f54dda679694"
     },
     {
       "type": "commit",
@@ -900,16 +910,6 @@
       "sha": "145dfcd",
       "date": "2026-12-20T23:06:28Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/145dfcd898a80f44940a98ec129e32b6af8d89cc"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "논문 만화를 중학생용 이야기로 다시 만들기",
-      "number": 227,
-      "state": "closed",
-      "date": "2026-12-20T14:14:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/227"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 11,
+      "commits": 12,
       "prs": 21,
       "issues": 0,
       "reviews": 0
