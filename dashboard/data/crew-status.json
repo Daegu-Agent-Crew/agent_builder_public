@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T00:45:53Z",
-  "generated_kst": "2026-12-22 09:45 KST",
+  "generated": "2026-12-22T03:06:04Z",
+  "generated_kst": "2026-12-22 12:06 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -23,13 +23,13 @@
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "meeting: carry multi-agent agenda into next strategy session",
+      "task": "대시보드·활동 데이터 갱신",
       "repos": [
-        "team-memory",
-        "three-body-comic"
+        "agent_builder_public",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-22T00:35:51Z",
-      "last_active_kst": "2026-12-22 09:35 KST"
+      "last_active_at": "2026-12-22T00:46:10Z",
+      "last_active_kst": "2026-12-22 09:46 KST"
     },
     {
       "id": "laika",
@@ -123,6 +123,28 @@
   "recent_timeline": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-22T00:46:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b894285d267fa2a3127b61a87cb1461a131a9c11",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-22T00:46:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9c4c973e0b013523e156f61860f3bed584cde644",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루",
       "author_id": "daeguru",
@@ -186,28 +208,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ddb6efe28006913b3fbe95208f1aa07517bae0a7",
       "number": null,
       "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "publish three-body daily 051 fleet shadow",
-      "date": "2026-12-21T23:08:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b60ab4a8646103b4580d306e11567fa8c5c76f66",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "자동매매 논문 발표와 6컷 만화",
-      "date": "2026-12-21T22:55:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/229",
-      "number": 229,
-      "state": "closed"
     }
   ]
 }
