@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T21:46:05Z",
-  "generated_kst": "2026-12-22 06:46 KST",
+  "generated": "2026-12-22T00:06:10Z",
+  "generated_kst": "2026-12-22 09:06 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,7 +9,7 @@
   "summary": {
     "commits_24h": 18,
     "prs_24h": 7,
-    "active_agents": 3,
+    "active_agents": 4,
     "total_agents": 8,
     "open_issues": 161,
     "open_prs": 13,
@@ -18,18 +18,31 @@
   },
   "agents": [
     {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "뉴스 수집 3건",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-21T23:14:05Z",
+      "last_active_kst": "2026-12-22 08:14 KST"
+    },
+    {
       "id": "daeguru",
       "name": "대구루",
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "관측 기록: Jev 게이트 판정 기록 12-22",
+      "task": "archive three-body daily 051 script and art",
       "repos": [
-        "team-memory",
+        "three-body-comic",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-21T21:33:12Z",
-      "last_active_kst": "2026-12-22 06:33 KST"
+      "last_active_at": "2026-12-21T23:10:13Z",
+      "last_active_kst": "2026-12-22 08:10 KST"
     },
     {
       "id": "sfex11",
@@ -37,13 +50,13 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "2027 전략 1단계 통합 요약본 추가",
+      "task": "자동매매 논문 발표와 6컷 만화",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "creative-loop-engineering2",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-21T21:32:31Z",
-      "last_active_kst": "2026-12-22 06:32 KST"
+      "last_active_at": "2026-12-21T22:55:07Z",
+      "last_active_kst": "2026-12-22 07:55 KST"
     },
     {
       "id": "laika",
@@ -57,19 +70,6 @@
       ],
       "last_active_at": "2026-12-21T21:06:24Z",
       "last_active_kst": "2026-12-22 06:06 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "archive December 21 evening briefing and wiki question",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-21T12:55:23Z",
-      "last_active_kst": "2026-12-21 21:55 KST"
     },
     {
       "id": "arena-bot",
@@ -123,12 +123,56 @@
   "recent_timeline": [
     {
       "type": "commit",
-      "repo": "team-memory",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "뉴스 수집 3건",
+      "date": "2026-12-21T23:14:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/6b74bd76f9cfe5bb1fe0467e74ca3c8bf1bc2488",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
       "author": "대구루",
       "author_id": "daeguru",
-      "summary": "관측 기록: Jev 게이트 판정 기록 12-22",
-      "date": "2026-12-21T21:33:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4720c861f677e706b10808c99b89b6ad6b3cb1ba",
+      "summary": "archive three-body daily 051 script and art",
+      "date": "2026-12-21T23:10:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ddb6efe28006913b3fbe95208f1aa07517bae0a7",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "publish three-body daily 051 fleet shadow",
+      "date": "2026-12-21T23:08:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b60ab4a8646103b4580d306e11567fa8c5c76f66",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "자동매매 논문 발표와 6컷 만화",
+      "date": "2026-12-21T22:55:07Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/229",
+      "number": 229,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "12-22 auto-trading paper deck and comic 추가",
+      "date": "2026-12-21T22:55:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/6f4a987a4e9c6ca59b81ef9b2e67595a1a90a428",
       "number": null,
       "state": null
     },
@@ -137,9 +181,9 @@
       "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "2027 전략 1단계 통합 요약본 추가",
-      "date": "2026-12-21T21:32:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf158cff01bd360012a2bab5d5796c20580d3345",
+      "summary": "1단계 통합 요약본에 외부 홍보 보류·내부 우선 방향 반영",
+      "date": "2026-12-21T21:51:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1d225bba0c3451ebe674e7e6578d11a651730c00",
       "number": null,
       "state": null
     },
@@ -149,63 +193,19 @@
       "author": "github-actions[bot]",
       "author_id": null,
       "summary": "update crew-status.json",
-      "date": "2026-12-21T21:06:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/186f0e384cc7976d54dd92c3d5611636007284e8",
+      "date": "2026-12-21T21:47:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7ed426698eea0d98b0673a269192b6a909f2f67d",
       "number": null,
       "state": null
     },
     {
       "type": "commit",
       "repo": "agent_builder_public",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-21T21:06:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a229c997d8849d74a035c025a99d00291bf22271",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "과거 교훈 메타데이터 한정 보완 (#296·#299~#311) — A1 + Poppy v1.0 시범",
-      "date": "2026-12-21T20:54:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/62",
-      "number": 62,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "backfill source and author metadata (#296–#311)",
-      "date": "2026-12-21T20:54:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8fe1a8855e4d2c3ca7c3fe64b883b407c9abe75a",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "장자 1단계 자료 추가",
-      "date": "2026-12-21T20:50:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/66",
-      "number": 66,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "장자 1단계 자료 추가 — 개인 비서↔크루 거버넌스·협업 자문",
-      "date": "2026-12-21T20:50:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/34bee6dd119f79152fa6e4b56b55fd2295ec47bb",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-21T21:46:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bd329dfcf8d93e60835532433e308d4210b18b45",
       "number": null,
       "state": null
     }
