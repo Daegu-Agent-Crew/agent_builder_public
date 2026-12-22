@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T09:07:34Z",
-  "since": "2026-11-22T09:06:52Z",
+  "generated": "2026-12-22T09:45:49Z",
+  "since": "2026-11-22T09:45:21Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 8,
       "open_prs": 4,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-22T08:57:18Z",
+      "pushed_at": "2026-12-22T09:08:03Z",
       "recent_commits": [
+        {
+          "sha": "e77c952",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-22T09:08:02Z"
+        },
+        {
+          "sha": "41a18cd",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-22T09:07:34Z)",
+          "author": "Laika",
+          "date": "2026-12-22T09:07:34Z"
+        },
         {
           "sha": "a88a7be",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-22T06:07:43Z"
-        },
-        {
-          "sha": "80516be",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-22T06:07:06Z)",
-          "author": "Laika",
-          "date": "2026-12-22T06:07:06Z"
-        },
-        {
-          "sha": "de7db52",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-22T03:46:28Z"
         }
       ],
       "recent_prs": [
@@ -233,8 +233,14 @@
       "open_issues": 34,
       "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-21T22:55:07Z",
+      "pushed_at": "2026-12-22T09:22:01Z",
       "recent_commits": [
+        {
+          "sha": "79fa98b",
+          "message": "data(arena): 공식 경기 2026-12-21 21:30 (체결 기록 재구성)",
+          "author": "arena-bot",
+          "date": "2026-12-22T09:22:00Z"
+        },
         {
           "sha": "6f4a987",
           "message": "Add 2026-12-22 auto-trading paper deck and comic (#229)",
@@ -258,12 +264,6 @@
           "message": "fix: rebuild paper comic as a middle-school story (#227)",
           "author": "sfex11",
           "date": "2026-12-20T14:14:31Z"
-        },
-        {
-          "sha": "f292687",
-          "message": "feat: rotate daily paper comic cast from future news (#226)",
-          "author": "sfex11",
-          "date": "2026-12-20T10:12:20Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-22T07:24:33Z",
+      "pushed_at": "2026-12-22T09:44:22Z",
       "recent_commits": [
+        {
+          "sha": "3af206d",
+          "message": "finding: 라이카 아레나 일일 연구 2026-12-22",
+          "author": "Laika",
+          "date": "2026-12-22T09:44:11Z"
+        },
+        {
+          "sha": "081d999",
+          "message": "log: 관측 한 줄 2026-12-22",
+          "author": "대구루 (AI)",
+          "date": "2026-12-22T09:33:21Z"
+        },
         {
           "sha": "563b4a3",
           "message": "Record Android WebView CI render verification lesson",
@@ -522,18 +534,6 @@
           "message": "log: Jev 게이트 판정 기록 2026-12-22",
           "author": "대구루 (AI)",
           "date": "2026-12-22T03:33:30Z"
-        },
-        {
-          "sha": "f7843c1",
-          "message": "meeting: carry multi-agent agenda into next strategy session",
-          "author": "daeguru",
-          "date": "2026-12-22T00:35:51Z"
-        },
-        {
-          "sha": "51c6a7b",
-          "message": "meeting: propose multi-agent authority verification agenda",
-          "author": "daeguru",
-          "date": "2026-12-22T00:34:30Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,51 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: 라이카 아레나 일일 연구 2026-12-22",
+      "sha": "3af206d",
+      "date": "2026-12-22T09:44:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3af206d2af977deda04d7af23307f54dda679694"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-22",
+      "sha": "081d999",
+      "date": "2026-12-22T09:33:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/081d999fcac2534ddb31033650dc80c82c3728cc"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "arena-bot",
+      "message": "data(arena): 공식 경기 2026-12-21 21:30 (체결 기록 재구성)",
+      "sha": "79fa98b",
+      "date": "2026-12-22T09:22:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/79fa98bd65c43bd78aa28df6f16104fd2cc43b88"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "e77c952",
+      "date": "2026-12-22T09:08:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e77c952a09e563df79401153a3a4a73f83a2577a"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-22T09:07:34Z)",
+      "sha": "41a18cd",
+      "date": "2026-12-22T09:07:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/41a18cda7a429a247fe1a84e914efb62858cab66"
+    },
+    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -707,15 +752,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-22T06:07:06Z)",
-      "sha": "80516be",
-      "date": "2026-12-22T06:07:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/80516be7bffcf699c5621a641cf350c92221c3db"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📚 2026-12-22: 위키 갱신 (2개)",
@@ -725,39 +761,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "de7db52",
-      "date": "2026-12-22T03:46:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/de7db52019a3c8cb2f4a8913898094b9583aa4b5"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 기록 2026-12-22",
       "sha": "fd4e4bf",
       "date": "2026-12-22T03:33:30Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fd4e4bfa01738dcb4c094269a9bd3a94debd673b"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "meeting: carry multi-agent agenda into next strategy session",
-      "sha": "f7843c1",
-      "date": "2026-12-22T00:35:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f7843c16025df75b81a0427b7550f3aa34de062b"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "meeting: propose multi-agent authority verification agenda",
-      "sha": "51c6a7b",
-      "date": "2026-12-22T00:34:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/51c6a7be7d69a8133de464fa35095a68006907f0"
     },
     {
       "type": "commit",
@@ -910,15 +919,6 @@
       "sha": "e550ba5",
       "date": "2026-12-20T14:14:31Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/e550ba57a884e741bd79a5f8e9eb79852806ad24"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: rotate daily paper comic cast from future news (#226)",
-      "sha": "f292687",
-      "date": "2026-12-20T10:12:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/f292687ba4bc488ad634f82df603dc01c64a1afe"
     },
     {
       "type": "commit",
@@ -1105,16 +1105,16 @@
   ],
   "member_stats": [
     {
-      "login": "daeguru",
-      "commits": 12,
-      "prs": 0,
+      "login": "sfex11",
+      "commits": 10,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "sfex11",
-      "commits": 11,
-      "prs": 21,
+      "login": "daeguru",
+      "commits": 10,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
