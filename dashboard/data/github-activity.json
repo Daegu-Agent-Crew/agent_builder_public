@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T12:45:55Z",
-  "since": "2026-11-22T12:45:28Z",
+  "generated": "2026-12-22T15:09:44Z",
+  "since": "2026-11-22T15:08:53Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,23 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 8,
-      "open_prs": 4,
+      "open_issues": 9,
+      "open_prs": 5,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-22T12:07:35Z",
+      "pushed_at": "2026-12-22T14:34:16Z",
       "recent_commits": [
+        {
+          "sha": "265c2cb",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-22T12:46:55Z"
+        },
+        {
+          "sha": "67205fe",
+          "message": "Refresh dashboard and GitHub activity data",
+          "author": "daeguru",
+          "date": "2026-12-22T12:46:32Z"
+        },
         {
           "sha": "0e583b9",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,21 +91,17 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-22T09:46:33Z"
-        },
-        {
-          "sha": "c1a383a",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-22T09:46:10Z"
-        },
-        {
-          "sha": "e77c952",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-22T09:08:02Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 51,
+          "title": "docs: Claude 30 use cases and ideation principles",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-22T14:34:27Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/51"
+        },
         {
           "number": 50,
           "title": "Add Addy Osmani app-building video notes",
@@ -109,14 +117,6 @@
           "state": "open",
           "updated_at": "2026-12-21T06:06:09Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/49"
-        },
-        {
-          "number": 48,
-          "title": "docs: review Threads claim on AI and IP value",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-21T05:18:59Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/48"
         }
       ]
     },
@@ -633,6 +633,34 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: Claude 30 use cases and ideation principles",
+      "number": 51,
+      "state": "open",
+      "date": "2026-12-22T14:34:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/51"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "265c2cb",
+      "date": "2026-12-22T12:46:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/265c2cb61998b9944c43a491a9a19a62911a3679"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Refresh dashboard and GitHub activity data",
+      "sha": "67205fe",
+      "date": "2026-12-22T12:46:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/67205fe6cffb6ae498cae1663a30ad903e77449b"
+    },
+    {
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "github-actions[bot]",
@@ -679,15 +707,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "c1a383a",
-      "date": "2026-12-22T09:46:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c1a383a0cfbbc92e559c2a3f746a129b9802e503"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "finding: 라이카 아레나 일일 연구 2026-12-22",
@@ -712,15 +731,6 @@
       "sha": "79fa98b",
       "date": "2026-12-22T09:22:00Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/79fa98bd65c43bd78aa28df6f16104fd2cc43b88"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "e77c952",
-      "date": "2026-12-22T09:08:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e77c952a09e563df79401153a3a4a73f83a2577a"
     },
     {
       "type": "pr",
@@ -862,16 +872,6 @@
       "state": "open",
       "date": "2026-12-21T06:06:09Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/49"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: review Threads claim on AI and IP value",
-      "number": 48,
-      "state": "open",
-      "date": "2026-12-21T05:18:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/48"
     },
     {
       "type": "commit",
