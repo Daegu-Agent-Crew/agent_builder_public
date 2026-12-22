@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T09:45:49Z",
-  "generated_kst": "2026-12-22 18:45 KST",
+  "generated": "2026-12-22T12:07:02Z",
+  "generated_kst": "2026-12-22 21:07 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -18,6 +18,20 @@
   },
   "agents": [
     {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "Observe Android backup CI lesson registration",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-22T11:36:43Z",
+      "last_active_kst": "2026-12-22 20:36 KST"
+    },
+    {
       "id": "laika",
       "name": "라이카",
       "role": "아레나·스토리 리포터",
@@ -30,20 +44,6 @@
       ],
       "last_active_at": "2026-12-22T09:44:11Z",
       "last_active_kst": "2026-12-22 18:44 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "관측 기록: 관측 한 줄 12-22",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-22T09:33:21Z",
-      "last_active_kst": "2026-12-22 18:33 KST"
     },
     {
       "id": "arena-bot",
@@ -125,6 +125,50 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "Observe Android backup CI lesson registration",
+      "date": "2026-12-22T11:36:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/87bc11f9aab5f7bac325b2f6341b66b236a785c8",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "Android backup compatibility CI lesson 기록",
+      "date": "2026-12-22T11:36:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e282963c67adefe8efef32a864dab76e954b65d6",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-22T09:46:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9ee0f274d54d9c4b7fcb4fd9e901fdc404d50bb4",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-22T09:46:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c1a383a0cfbbc92e559c2a3f746a129b9802e503",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "라이카",
       "author_id": "laika",
       "summary": "발견: 라이카 아레나 일일 연구 12-22",
@@ -163,50 +207,6 @@
       "summary": "update crew-status.json",
       "date": "2026-12-22T09:08:02Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e77c952a09e563df79401153a3a4a73f83a2577a",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-22T09:07:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/41a18cda7a429a247fe1a84e914efb62858cab66",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "Addy Osmani app-building video notes 추가",
-      "date": "2026-12-22T08:57:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/50",
-      "number": 50,
-      "state": "open"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "Android WebView CI render verification lesson 기록",
-      "date": "2026-12-22T07:24:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/563b4a3b0b0475133db72ccf70f6895bcb9f6bfa",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "미래예측 후속편 완성 및 회수 절차 기록",
-      "date": "2026-12-22T06:56:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8a2b5fb7e4add39aaae1d9ed0aac20443f9c61dd",
       "number": null,
       "state": null
     }
