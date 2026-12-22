@@ -1,22 +1,50 @@
 {
-  "generated": "2026-12-22T12:45:55Z",
-  "generated_kst": "2026-12-22 21:45 KST",
+  "generated": "2026-12-22T15:09:44Z",
+  "generated_kst": "2026-12-23 00:09 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 18,
-    "prs_24h": 5,
-    "active_agents": 5,
+    "commits_24h": 17,
+    "prs_24h": 6,
+    "active_agents": 4,
     "total_agents": 8,
-    "open_issues": 162,
-    "open_prs": 14,
+    "open_issues": 163,
+    "open_prs": 15,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "sfex11",
+      "name": "회장님",
+      "role": "sfex11 · 크루 운영",
+      "state": "active",
+      "state_label": "활발",
+      "task": "Claude 30 use cases and ideation principles",
+      "repos": [
+        "agent_builder_public",
+        "creative-loop-engineering2"
+      ],
+      "last_active_at": "2026-12-22T14:34:27Z",
+      "last_active_kst": "2026-12-22 23:34 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드·활동 데이터 갱신",
+      "repos": [
+        "agent_builder_public",
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-22T12:46:32Z",
+      "last_active_kst": "2026-12-22 21:46 KST"
+    },
     {
       "id": "laika",
       "name": "라이카",
@@ -32,20 +60,6 @@
       "last_active_kst": "2026-12-22 21:07 KST"
     },
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "Observe Android backup CI lesson registration",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-22T11:36:43Z",
-      "last_active_kst": "2026-12-22 20:36 KST"
-    },
-    {
       "id": "arena-bot",
       "name": "아레나 봇",
       "role": "경기 기록 자동화",
@@ -59,25 +73,11 @@
       "last_active_kst": "2026-12-22 18:22 KST"
     },
     {
-      "id": "sfex11",
-      "name": "회장님",
-      "role": "sfex11 · 크루 운영",
-      "state": "active",
-      "state_label": "활발",
-      "task": "Addy Osmani app-building video notes 추가",
-      "repos": [
-        "agent_builder_public",
-        "creative-loop-engineering2"
-      ],
-      "last_active_at": "2026-12-22T08:57:31Z",
-      "last_active_kst": "2026-12-22 17:57 KST"
-    },
-    {
       "id": "renover",
       "name": "Renover",
       "role": "뉴스 수집·그림책",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "미래예측 후속편 완성 및 회수 절차 기록",
       "repos": [
         "ai-agent-news"
@@ -122,6 +122,39 @@
     }
   ],
   "recent_timeline": [
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "Claude 30 use cases and ideation principles",
+      "date": "2026-12-22T14:34:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/51",
+      "number": 51,
+      "state": "open"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-22T12:46:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/265c2cb61998b9944c43a491a9a19a62911a3679",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-22T12:46:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/67205fe6cffb6ae498cae1663a30ad903e77449b",
+      "number": null,
+      "state": null
+    },
     {
       "type": "commit",
       "repo": "agent_builder_public",
@@ -174,39 +207,6 @@
       "summary": "update crew-status.json",
       "date": "2026-12-22T09:46:33Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9ee0f274d54d9c4b7fcb4fd9e901fdc404d50bb4",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-22T09:46:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c1a383a0cfbbc92e559c2a3f746a129b9802e503",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "발견: 라이카 아레나 일일 연구 12-22",
-      "date": "2026-12-22T09:44:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/3af206d2af977deda04d7af23307f54dda679694",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "관측 기록: 관측 한 줄 12-22",
-      "date": "2026-12-22T09:33:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/081d999fcac2534ddb31033650dc80c82c3728cc",
       "number": null,
       "state": null
     }
