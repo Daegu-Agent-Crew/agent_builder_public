@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T00:06:10Z",
-  "since": "2026-11-22T00:05:28Z",
+  "generated": "2026-12-22T00:45:53Z",
+  "since": "2026-11-22T00:45:18Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 7,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-21T23:08:27Z",
+      "pushed_at": "2026-12-22T00:06:39Z",
       "recent_commits": [
+        {
+          "sha": "92ac2f1",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-22T00:06:38Z"
+        },
+        {
+          "sha": "b3ff1e7",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-22T00:06:10Z)",
+          "author": "Laika",
+          "date": "2026-12-22T00:06:10Z"
+        },
         {
           "sha": "b60ab4a",
           "message": "feat: publish three-body daily 051 fleet shadow",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): refresh dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-21T21:46:40Z"
-        },
-        {
-          "sha": "186f0e3",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-21T21:06:50Z"
-        },
-        {
-          "sha": "a229c99",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-21T21:06:24Z)",
-          "author": "Laika",
-          "date": "2026-12-21T21:06:24Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-21T21:51:49Z",
+      "pushed_at": "2026-12-22T00:36:01Z",
       "recent_commits": [
+        {
+          "sha": "f7843c1",
+          "message": "meeting: carry multi-agent agenda into next strategy session",
+          "author": "daeguru",
+          "date": "2026-12-22T00:35:51Z"
+        },
+        {
+          "sha": "51c6a7b",
+          "message": "meeting: propose multi-agent authority verification agenda",
+          "author": "daeguru",
+          "date": "2026-12-22T00:34:30Z"
+        },
         {
           "sha": "1d225bb",
           "message": "docs(strategy): 1단계 통합 요약본에 외부 홍보 보류·내부 우선 방향 반영",
@@ -522,18 +534,6 @@
           "message": "docs(strategy): 2027 전략 1단계 통합 요약본 추가",
           "author": "sfex11",
           "date": "2026-12-21T21:32:31Z"
-        },
-        {
-          "sha": "8fe1a88",
-          "message": "docs(lessons): backfill source and author metadata (#296–#311) (#62)",
-          "author": "sfex11",
-          "date": "2026-12-21T20:54:38Z"
-        },
-        {
-          "sha": "34bee6d",
-          "message": "docs(strategy): 장자 1단계 자료 추가 — 개인 비서↔크루 거버넌스·협업 자문 (#66)",
-          "author": "sfex11",
-          "date": "2026-12-21T20:50:25Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "meeting: carry multi-agent agenda into next strategy session",
+      "sha": "f7843c1",
+      "date": "2026-12-22T00:35:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f7843c16025df75b81a0427b7550f3aa34de062b"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "meeting: propose multi-agent authority verification agenda",
+      "sha": "51c6a7b",
+      "date": "2026-12-22T00:34:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/51c6a7be7d69a8133de464fa35095a68006907f0"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "92ac2f1",
+      "date": "2026-12-22T00:06:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/92ac2f19271d2033eb56261f4db62bd4e774a316"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-22T00:06:10Z)",
+      "sha": "b3ff1e7",
+      "date": "2026-12-22T00:06:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b3ff1e7b8acfcb727db7a39125e7f5fb64b91e11"
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📰 2026-12-22: 뉴스 수집 (3건)",
@@ -724,24 +760,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf158cff01bd360012a2bab5d5796c20580d3345"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "186f0e3",
-      "date": "2026-12-21T21:06:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/186f0e384cc7976d54dd92c3d5611636007284e8"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-21T21:06:24Z)",
-      "sha": "a229c99",
-      "date": "2026-12-21T21:06:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a229c997d8849d74a035c025a99d00291bf22271"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -752,15 +770,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/62"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(lessons): backfill source and author metadata (#296–#311) (#62)",
-      "sha": "8fe1a88",
-      "date": "2026-12-21T20:54:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8fe1a8855e4d2c3ca7c3fe64b883b407c9abe75a"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -769,15 +778,6 @@
       "state": "closed",
       "date": "2026-12-21T20:50:26Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/66"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(strategy): 장자 1단계 자료 추가 — 개인 비서↔크루 거버넌스·협업 자문 (#66)",
-      "sha": "34bee6d",
-      "date": "2026-12-21T20:50:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/34bee6dd119f79152fa6e4b56b55fd2295ec47bb"
     },
     {
       "type": "pr",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 15,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 9,
+      "commits": 11,
       "prs": 0,
       "issues": 0,
       "reviews": 0
