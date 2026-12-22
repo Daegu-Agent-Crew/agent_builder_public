@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T18:45:41Z",
-  "since": "2026-11-22T18:45:09Z",
+  "generated": "2026-12-22T21:06:02Z",
+  "since": "2026-11-22T21:05:24Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,23 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 9,
-      "open_prs": 5,
+      "open_issues": 10,
+      "open_prs": 6,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-22T18:06:03Z",
+      "pushed_at": "2026-12-22T19:24:52Z",
       "recent_commits": [
+        {
+          "sha": "af1916f",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-22T18:46:18Z"
+        },
+        {
+          "sha": "6508421",
+          "message": "Refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-22T18:45:53Z"
+        },
         {
           "sha": "73d8e1b",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,21 +91,17 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-22T15:46:48Z"
-        },
-        {
-          "sha": "22f5256",
-          "message": "Refresh dashboard, GitHub activity, and team-memory wiki",
-          "author": "daeguru",
-          "date": "2026-12-22T15:46:23Z"
-        },
-        {
-          "sha": "e79a260",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-22T15:10:10Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 52,
+          "title": "docs: AI access divide Threads summary",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-22T19:25:01Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/52"
+        },
         {
           "number": 51,
           "title": "docs: Claude 30 use cases and ideation principles",
@@ -109,14 +117,6 @@
           "state": "open",
           "updated_at": "2026-12-22T08:57:31Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/50"
-        },
-        {
-          "number": 49,
-          "title": "docs: review Palantir AI sovereignty Threads post",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-21T06:06:09Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/49"
         }
       ]
     },
@@ -127,37 +127,37 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-22T06:56:32Z",
+      "pushed_at": "2026-12-22T20:10:42Z",
       "recent_commits": [
         {
-          "sha": "8a2b5fb",
-          "message": "🖼️ 2026-12-22 미래예측 후속편 완성 및 회수 절차 기록",
+          "sha": "c6f4069",
+          "message": "🖼️ 2026-12-22: 뉴스 그림책 복구 결과",
           "author": "Renover",
-          "date": "2026-12-22T06:56:02Z"
+          "date": "2026-12-22T20:10:28Z"
         },
         {
-          "sha": "7483c83",
-          "message": "🖼️ 2026-12-22 뉴스 그림책 복구",
+          "sha": "fb37bd8",
+          "message": "fix: gate picturebook cron success on real artifacts",
           "author": "Renover",
-          "date": "2026-12-22T06:46:10Z"
+          "date": "2026-12-22T19:57:46Z"
         },
         {
-          "sha": "063decb",
-          "message": "📚 2026-12-22: 위키 갱신 (2개)",
+          "sha": "e3f2333",
+          "message": "🔍 2026-12-23: 위키 린트 점검",
           "author": "Renover",
-          "date": "2026-12-22T05:13:56Z"
+          "date": "2026-12-22T19:40:25Z"
         },
         {
-          "sha": "6b74bd7",
-          "message": "📰 2026-12-22: 뉴스 수집 (3건)",
+          "sha": "b399d3a",
+          "message": "📝 브리핑 원본 전달 확인 기록",
           "author": "Renover",
-          "date": "2026-12-21T23:14:05Z"
+          "date": "2026-12-22T19:10:37Z"
         },
         {
-          "sha": "7b59759",
-          "message": "docs: archive December 21 evening briefing and wiki question",
+          "sha": "1917c91",
+          "message": "📰 2026-12-23 데일리 브리핑과 그림책",
           "author": "Renover",
-          "date": "2026-12-21T12:55:23Z"
+          "date": "2026-12-22T19:10:04Z"
         }
       ],
       "recent_prs": [
@@ -500,11 +500,17 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 1,
-      "open_prs": 0,
+      "open_issues": 2,
+      "open_prs": 1,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-22T18:19:34Z",
+      "pushed_at": "2026-12-22T20:16:08Z",
       "recent_commits": [
+        {
+          "sha": "940eace",
+          "message": "docs(meetings): 2026-12-23 제2회 전략 회의록 추가",
+          "author": "sfex11",
+          "date": "2026-12-22T20:16:05Z"
+        },
         {
           "sha": "ea272c7",
           "message": "docs(meetings): 2026-12-23 제1회 오류·운영 회의록 추가",
@@ -528,15 +534,17 @@
           "message": "Observe Android backup CI lesson registration",
           "author": "daeguru",
           "date": "2026-12-22T11:36:43Z"
-        },
-        {
-          "sha": "e282963",
-          "message": "Record Android backup compatibility CI lesson",
-          "author": "daeguru",
-          "date": "2026-12-22T11:36:02Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 71,
+          "title": "docs: 뉴스 크론 계정 경로·실패 판정 복구 교훈",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-22T20:17:48Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/71"
+        },
         {
           "number": 62,
           "title": "docs(lessons): 과거 교훈 메타데이터 한정 보완 (#296·#299~#311) — A1 + Poppy v1.0 시범",
@@ -552,14 +560,6 @@
           "state": "closed",
           "updated_at": "2026-12-21T20:50:26Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/66"
-        },
-        {
-          "number": 69,
-          "title": "feat(search): feed 검색과 운영 로그 요약 추가",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-21T20:11:50Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/69"
         }
       ]
     },
@@ -633,6 +633,98 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs: 뉴스 크론 계정 경로·실패 판정 복구 교훈",
+      "number": 71,
+      "state": "open",
+      "date": "2026-12-22T20:17:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/71"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 2026-12-23 제2회 전략 회의록 추가",
+      "sha": "940eace",
+      "date": "2026-12-22T20:16:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/940eacecab51cd369150527ef3ea50821aaa81bd"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🖼️ 2026-12-22: 뉴스 그림책 복구 결과",
+      "sha": "c6f4069",
+      "date": "2026-12-22T20:10:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c6f40695f0b4ffc016313812c34b2cd9809ded96"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "fix: gate picturebook cron success on real artifacts",
+      "sha": "fb37bd8",
+      "date": "2026-12-22T19:57:46Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/fb37bd8263c0a115ff3d744619cbf2c9d7a46d4b"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🔍 2026-12-23: 위키 린트 점검",
+      "sha": "e3f2333",
+      "date": "2026-12-22T19:40:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e3f2333f6a83d566e3537a0cbe4e61acaef01bae"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: AI access divide Threads summary",
+      "number": 52,
+      "state": "open",
+      "date": "2026-12-22T19:25:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/52"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📝 브리핑 원본 전달 확인 기록",
+      "sha": "b399d3a",
+      "date": "2026-12-22T19:10:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b399d3a403df7884e8b52dc48cb52d4c047fd645"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-23 데일리 브리핑과 그림책",
+      "sha": "1917c91",
+      "date": "2026-12-22T19:10:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1917c91794b784c667b7923c099ab8822b481b5b"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "af1916f",
+      "date": "2026-12-22T18:46:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/af1916fbb7ad3b34497f127bf2246298a5a474a3"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Refresh dashboard and GitHub activity",
+      "sha": "6508421",
+      "date": "2026-12-22T18:45:53Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6508421d16b9541c4efd9c81aab8b9264fb70b68"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
@@ -689,30 +781,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "Refresh dashboard, GitHub activity, and team-memory wiki",
-      "sha": "22f5256",
-      "date": "2026-12-22T15:46:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/22f5256575288380a369a7fe57a60b0fc2e80722"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "log: 관측 한 줄 2026-12-23",
       "sha": "4068c48",
       "date": "2026-12-22T15:33:31Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4068c48222d23455a032036c7220a52fc09a28de"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "e79a260",
-      "date": "2026-12-22T15:10:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e79a26016c5350e19fb4819e82eccea42d5a2f2f"
     },
     {
       "type": "pr",
@@ -735,15 +809,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "Record Android backup compatibility CI lesson",
-      "sha": "e282963",
-      "date": "2026-12-22T11:36:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e282963c67adefe8efef32a864dab76e954b65d6"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
       "message": "data(arena): 공식 경기 2026-12-21 21:30 (체결 기록 재구성)",
@@ -760,42 +825,6 @@
       "state": "open",
       "date": "2026-12-22T08:57:31Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/50"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🖼️ 2026-12-22 미래예측 후속편 완성 및 회수 절차 기록",
-      "sha": "8a2b5fb",
-      "date": "2026-12-22T06:56:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8a2b5fb7e4add39aaae1d9ed0aac20443f9c61dd"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🖼️ 2026-12-22 뉴스 그림책 복구",
-      "sha": "7483c83",
-      "date": "2026-12-22T06:46:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7483c83ec9de6c702d7c641d47c4c6735ecd7b7e"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-22: 위키 갱신 (2개)",
-      "sha": "063decb",
-      "date": "2026-12-22T05:13:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/063decb8f9222a78a8da0720b462118ee9bd9f4d"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-22: 뉴스 수집 (3건)",
-      "sha": "6b74bd7",
-      "date": "2026-12-21T23:14:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/6b74bd76f9cfe5bb1fe0467e74ca3c8bf1bc2488"
     },
     {
       "type": "commit",
@@ -846,25 +875,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/66"
     },
     {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "feat(search): feed 검색과 운영 로그 요약 추가",
-      "number": 69,
-      "state": "closed",
-      "date": "2026-12-21T20:11:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/69"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "docs: archive December 21 evening briefing and wiki question",
-      "sha": "7b59759",
-      "date": "2026-12-21T12:55:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7b597591bde6457bcfc2acabdd6c2ac2a096b49b"
-    },
-    {
       "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
@@ -872,16 +882,6 @@
       "sha": "0e3f229",
       "date": "2026-12-21T09:24:17Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0e3f22961f037f37c840082a7183ecc86b9fdb53"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: review Palantir AI sovereignty Threads post",
-      "number": 49,
-      "state": "open",
-      "date": "2026-12-21T06:06:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/49"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 12,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 11,
+      "commits": 10,
       "prs": 0,
       "issues": 0,
       "reviews": 0
