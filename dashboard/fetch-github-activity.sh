@@ -49,7 +49,7 @@ fi
 
 ORG="Daegu-Agent-Crew"
 API="https://api.github.com"
-AUTH_HEADER="Authorization: token $GITHUB_TOKEN"
+AUTH_HEADER="Authorization: token ${GITHUB_TOKEN}"
 
 # Rate limit check
 RATE_REMAINING=$(curl -sS -H "$AUTH_HEADER" "$API/rate_limit" | jq '.resources.core.remaining')
