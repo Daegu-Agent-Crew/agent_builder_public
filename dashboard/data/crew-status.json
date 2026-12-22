@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T21:06:02Z",
-  "generated_kst": "2026-12-23 06:06 KST",
+  "generated": "2026-12-22T21:46:40Z",
+  "generated_kst": "2026-12-23 06:46 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -18,18 +18,45 @@
   },
   "agents": [
     {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: 관측 한 줄 12-23",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-22T21:34:42Z",
+      "last_active_kst": "2026-12-23 06:34 KST"
+    },
+    {
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "뉴스 크론 계정 경로·실패 판정 복구 교훈",
+      "task": "제2회 전략 회의록에 철현 님 직접 회신 확정 반영",
       "repos": [
         "team-memory",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-22T20:17:48Z",
-      "last_active_kst": "2026-12-23 05:17 KST"
+      "last_active_at": "2026-12-22T21:15:03Z",
+      "last_active_kst": "2026-12-23 06:15 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드 활동 데이터 자동 갱신",
+      "repos": [
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-22T21:06:03Z",
+      "last_active_kst": "2026-12-23 06:06 KST"
     },
     {
       "id": "renover",
@@ -43,33 +70,6 @@
       ],
       "last_active_at": "2026-12-22T20:10:28Z",
       "last_active_kst": "2026-12-23 05:10 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드·활동 데이터 갱신",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-22T18:45:53Z",
-      "last_active_kst": "2026-12-23 03:45 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-22T18:05:31Z",
-      "last_active_kst": "2026-12-23 03:05 KST"
     },
     {
       "id": "arena-bot",
@@ -122,6 +122,50 @@
   ],
   "recent_timeline": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: 관측 한 줄 12-23",
+      "date": "2026-12-22T21:34:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a2f9452e4aa4fb30859d8ea4cf5f5f6dcb6d3303",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "제2회 전략 회의록에 철현 님 직접 회신 확정 반영",
+      "date": "2026-12-22T21:15:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/43976bb188601503aa23b0e2f4b542dc47f8749a",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-22T21:06:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0d3f80b563f941a13574ba8bfb3f834cc1c0a2a0",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "대시보드 활동 데이터 자동 갱신",
+      "date": "2026-12-22T21:06:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3c0d213051933393b19cbe7b82b35a385a0dd890",
+      "number": null,
+      "state": null
+    },
+    {
       "type": "pr",
       "repo": "team-memory",
       "author": "회장님",
@@ -162,50 +206,6 @@
       "summary": "수정: gate picturebook cron success on real artifacts",
       "date": "2026-12-22T19:57:46Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/fb37bd8263c0a115ff3d744619cbf2c9d7a46d4b",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "위키 린트 점검",
-      "date": "2026-12-22T19:40:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e3f2333f6a83d566e3537a0cbe4e61acaef01bae",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "AI access divide Threads summary",
-      "date": "2026-12-22T19:25:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/52",
-      "number": 52,
-      "state": "open"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "브리핑 원본 전달 확인 기록",
-      "date": "2026-12-22T19:10:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b399d3a403df7884e8b52dc48cb52d4c047fd645",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "데일리 브리핑과 그림책",
-      "date": "2026-12-22T19:10:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1917c91794b784c667b7923c099ab8822b481b5b",
       "number": null,
       "state": null
     }
