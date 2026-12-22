@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-22T03:45:46Z",
-  "generated_kst": "2026-12-22 12:45 KST",
+  "generated": "2026-12-22T06:07:06Z",
+  "generated_kst": "2026-12-22 15:07 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 17,
-    "prs_24h": 7,
-    "active_agents": 4,
+    "commits_24h": 16,
+    "prs_24h": 4,
+    "active_agents": 3,
     "total_agents": 8,
     "open_issues": 161,
     "open_prs": 13,
@@ -18,18 +18,31 @@
   },
   "agents": [
     {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "위키 갱신 (2개)",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-22T05:13:56Z",
+      "last_active_kst": "2026-12-22 14:13 KST"
+    },
+    {
       "id": "daeguru",
       "name": "대구루",
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "관측 기록: Jev 게이트 판정 기록 12-22",
+      "task": "대시보드·활동 데이터 갱신",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-22T03:33:30Z",
-      "last_active_kst": "2026-12-22 12:33 KST"
+      "last_active_at": "2026-12-22T03:46:04Z",
+      "last_active_kst": "2026-12-22 12:46 KST"
     },
     {
       "id": "laika",
@@ -45,24 +58,11 @@
       "last_active_kst": "2026-12-22 12:06 KST"
     },
     {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "active",
-      "state_label": "활발",
-      "task": "뉴스 수집 3건",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-21T23:14:05Z",
-      "last_active_kst": "2026-12-22 08:14 KST"
-    },
-    {
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "자동매매 논문 발표와 6컷 만화",
       "repos": [
         "creative-loop-engineering2",
@@ -123,6 +123,39 @@
   "recent_timeline": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "위키 갱신 (2개)",
+      "date": "2026-12-22T05:13:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/063decb8f9222a78a8da0720b462118ee9bd9f4d",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-22T03:46:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/de7db52019a3c8cb2f4a8913898094b9583aa4b5",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-22T03:46:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/430c35eef8ef7d096a1d3c3d1c203a5757f1de50",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루",
       "author_id": "daeguru",
@@ -167,45 +200,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-22T00:46:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9c4c973e0b013523e156f61860f3bed584cde644",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루",
       "author_id": "daeguru",
       "summary": "meeting: carry multi-agent agenda into next strategy session",
       "date": "2026-12-22T00:35:51Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f7843c16025df75b81a0427b7550f3aa34de062b",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "meeting: propose multi-agent authority verification agenda",
-      "date": "2026-12-22T00:34:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/51c6a7be7d69a8133de464fa35095a68006907f0",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-22T00:06:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/92ac2f19271d2033eb56261f4db62bd4e774a316",
       "number": null,
       "state": null
     }
