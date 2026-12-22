@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T12:07:02Z",
-  "generated_kst": "2026-12-22 21:07 KST",
+  "generated": "2026-12-22T12:45:55Z",
+  "generated_kst": "2026-12-22 21:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -18,6 +18,20 @@
   },
   "agents": [
     {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드 활동 데이터 자동 갱신",
+      "repos": [
+        "agent_builder_public",
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-22T12:07:02Z",
+      "last_active_kst": "2026-12-22 21:07 KST"
+    },
+    {
       "id": "daeguru",
       "name": "대구루",
       "role": "크루 AI 리더",
@@ -30,20 +44,6 @@
       ],
       "last_active_at": "2026-12-22T11:36:43Z",
       "last_active_kst": "2026-12-22 20:36 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "발견: 라이카 아레나 일일 연구 12-22",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-22T09:44:11Z",
-      "last_active_kst": "2026-12-22 18:44 KST"
     },
     {
       "id": "arena-bot",
@@ -124,6 +124,28 @@
   "recent_timeline": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-22T12:07:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0e583b9f013b3e34a79cd7c1d438901710a01099",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "대시보드 활동 데이터 자동 갱신",
+      "date": "2026-12-22T12:07:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/ccec3ce9b9328a2a6449a928f82589270635792e",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루",
       "author_id": "daeguru",
@@ -185,28 +207,6 @@
       "summary": "관측 기록: 관측 한 줄 12-22",
       "date": "2026-12-22T09:33:21Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/081d999fcac2534ddb31033650dc80c82c3728cc",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "아레나 봇",
-      "author_id": "arena-bot",
-      "summary": "경기 기록: 공식 경기 12-21 21:30 (체결 기록 재구성)",
-      "date": "2026-12-22T09:22:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/79fa98bd65c43bd78aa28df6f16104fd2cc43b88",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-22T09:08:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e77c952a09e563df79401153a3a4a73f83a2577a",
       "number": null,
       "state": null
     }
