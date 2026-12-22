@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T03:06:04Z",
-  "since": "2026-11-22T03:05:26Z",
+  "generated": "2026-12-22T03:45:46Z",
+  "since": "2026-11-22T03:45:17Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 7,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-22T00:46:39Z",
+      "pushed_at": "2026-12-22T03:06:53Z",
       "recent_commits": [
+        {
+          "sha": "f562c31",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-22T03:06:52Z"
+        },
+        {
+          "sha": "862db7f",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-22T03:06:04Z)",
+          "author": "Laika",
+          "date": "2026-12-22T03:06:04Z"
+        },
         {
           "sha": "b894285",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-22T00:06:38Z"
-        },
-        {
-          "sha": "b3ff1e7",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-22T00:06:10Z)",
-          "author": "Laika",
-          "date": "2026-12-22T00:06:10Z"
-        },
-        {
-          "sha": "b60ab4a",
-          "message": "feat: publish three-body daily 051 fleet shadow",
-          "author": "daeguru",
-          "date": "2026-12-21T23:08:10Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-22T00:36:01Z",
+      "pushed_at": "2026-12-22T03:33:31Z",
       "recent_commits": [
+        {
+          "sha": "fd4e4bf",
+          "message": "log: Jev 게이트 판정 기록 2026-12-22",
+          "author": "대구루 (AI)",
+          "date": "2026-12-22T03:33:30Z"
+        },
         {
           "sha": "f7843c1",
           "message": "meeting: carry multi-agent agenda into next strategy session",
@@ -528,12 +534,6 @@
           "message": "log: Jev 게이트 판정 기록 2026-12-22",
           "author": "대구루 (AI)",
           "date": "2026-12-21T21:33:12Z"
-        },
-        {
-          "sha": "cf158cf",
-          "message": "docs(strategy): 2027 전략 1단계 통합 요약본 추가",
-          "author": "sfex11",
-          "date": "2026-12-21T21:32:31Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2026-12-22",
+      "sha": "fd4e4bf",
+      "date": "2026-12-22T03:33:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fd4e4bfa01738dcb4c094269a9bd3a94debd673b"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "f562c31",
+      "date": "2026-12-22T03:06:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f562c311a452d3fbccc9a6ff4a61e7fce45f791e"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-22T03:06:04Z)",
+      "sha": "862db7f",
+      "date": "2026-12-22T03:06:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/862db7f52276644d7be3546dcf083ca4b8afc6f1"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "github-actions[bot]",
       "message": "chore(dashboard): update crew-status.json",
@@ -679,15 +706,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-22T00:06:10Z)",
-      "sha": "b3ff1e7",
-      "date": "2026-12-22T00:06:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b3ff1e7b8acfcb727db7a39125e7f5fb64b91e11"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📰 2026-12-22: 뉴스 수집 (3건)",
@@ -703,15 +721,6 @@
       "sha": "ddb6efe",
       "date": "2026-12-21T23:10:13Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ddb6efe28006913b3fbe95208f1aa07517bae0a7"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "feat: publish three-body daily 051 fleet shadow",
-      "sha": "b60ab4a",
-      "date": "2026-12-21T23:08:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b60ab4a8646103b4580d306e11567fa8c5c76f66"
     },
     {
       "type": "pr",
@@ -749,15 +758,6 @@
       "sha": "4720c86",
       "date": "2026-12-21T21:33:12Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4720c861f677e706b10808c99b89b6ad6b3cb1ba"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(strategy): 2027 전략 1단계 통합 요약본 추가",
-      "sha": "cf158cf",
-      "date": "2026-12-21T21:32:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf158cff01bd360012a2bab5d5796c20580d3345"
     },
     {
       "type": "pr",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 13,
+      "commits": 12,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 11,
+      "commits": 10,
       "prs": 0,
       "issues": 0,
       "reviews": 0
