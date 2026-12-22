@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-22T18:45:41Z",
-  "generated_kst": "2026-12-23 03:45 KST",
+  "generated": "2026-12-22T21:06:02Z",
+  "generated_kst": "2026-12-23 06:06 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 17,
-    "prs_24h": 7,
-    "active_agents": 3,
+    "commits_24h": 18,
+    "prs_24h": 6,
+    "active_agents": 4,
     "total_agents": 8,
-    "open_issues": 164,
-    "open_prs": 16,
+    "open_issues": 166,
+    "open_prs": 18,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
@@ -23,13 +23,40 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "제1회 오류·운영 회의록 추가",
+      "task": "뉴스 크론 계정 경로·실패 판정 복구 교훈",
       "repos": [
         "team-memory",
-        "creative-loop-engineering2"
+        "agent_builder_public"
       ],
-      "last_active_at": "2026-12-22T18:19:33Z",
-      "last_active_kst": "2026-12-23 03:19 KST"
+      "last_active_at": "2026-12-22T20:17:48Z",
+      "last_active_kst": "2026-12-23 05:17 KST"
+    },
+    {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "뉴스 그림책 복구 결과",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-22T20:10:28Z",
+      "last_active_kst": "2026-12-23 05:10 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드·활동 데이터 갱신",
+      "repos": [
+        "agent_builder_public",
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-22T18:45:53Z",
+      "last_active_kst": "2026-12-23 03:45 KST"
     },
     {
       "id": "laika",
@@ -45,20 +72,6 @@
       "last_active_kst": "2026-12-23 03:05 KST"
     },
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드·활동 데이터 갱신",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-22T15:46:23Z",
-      "last_active_kst": "2026-12-23 00:46 KST"
-    },
-    {
       "id": "arena-bot",
       "name": "아레나 봇",
       "role": "경기 기록 자동화",
@@ -70,19 +83,6 @@
       ],
       "last_active_at": "2026-12-22T09:22:00Z",
       "last_active_kst": "2026-12-22 18:22 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "미래예측 후속편 완성 및 회수 절차 기록",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-22T06:56:02Z",
-      "last_active_kst": "2026-12-22 15:56 KST"
     },
     {
       "id": "crew-bot",
@@ -122,90 +122,90 @@
   ],
   "recent_timeline": [
     {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "뉴스 크론 계정 경로·실패 판정 복구 교훈",
+      "date": "2026-12-22T20:17:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/71",
+      "number": 71,
+      "state": "open"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "제1회 오류·운영 회의록 추가",
-      "date": "2026-12-22T18:19:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ea272c739d93c476a184348793a885bdc844a8fb",
+      "summary": "제2회 전략 회의록 추가",
+      "date": "2026-12-22T20:16:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/940eacecab51cd369150527ef3ea50821aaa81bd",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "뉴스 그림책 복구 결과",
+      "date": "2026-12-22T20:10:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c6f40695f0b4ffc016313812c34b2cd9809ded96",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "수정: gate picturebook cron success on real artifacts",
+      "date": "2026-12-22T19:57:46Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/fb37bd8263c0a115ff3d744619cbf2c9d7a46d4b",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "위키 린트 점검",
+      "date": "2026-12-22T19:40:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e3f2333f6a83d566e3537a0cbe4e61acaef01bae",
       "number": null,
       "state": null
     },
     {
       "type": "pr",
-      "repo": "creative-loop-engineering2",
+      "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "수정: wait for completed UTC day and unpublished bars",
-      "date": "2026-12-22T18:07:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/230",
-      "number": 230,
+      "summary": "AI access divide Threads summary",
+      "date": "2026-12-22T19:25:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/52",
+      "number": 52,
       "state": "open"
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-22T18:06:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/73d8e1be827b6da03b8a89ba669b84720c564d6a",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "브리핑 원본 전달 확인 기록",
+      "date": "2026-12-22T19:10:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b399d3a403df7884e8b52dc48cb52d4c047fd645",
       "number": null,
       "state": null
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-22T18:05:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0cb0aa871450c1def8c7a77f3bb739baafc2e077",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "DAC studio lesson #320 추가",
-      "date": "2026-12-22T16:12:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9290998cba22042dc7e8a777888296e59ee64fb8",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-22T15:46:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1f5aab3bb88c23196f81f719852335a03f8833e9",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-22T15:46:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/22f5256575288380a369a7fe57a60b0fc2e80722",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "관측 기록: 관측 한 줄 12-23",
-      "date": "2026-12-22T15:33:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4068c48222d23455a032036c7220a52fc09a28de",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "데일리 브리핑과 그림책",
+      "date": "2026-12-22T19:10:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1917c91794b784c667b7923c099ab8822b481b5b",
       "number": null,
       "state": null
     }
