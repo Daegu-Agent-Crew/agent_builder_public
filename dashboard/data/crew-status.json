@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T00:06:10Z",
-  "generated_kst": "2026-12-22 09:06 KST",
+  "generated": "2026-12-22T00:45:53Z",
+  "generated_kst": "2026-12-22 09:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -18,6 +18,33 @@
   },
   "agents": [
     {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "meeting: carry multi-agent agenda into next strategy session",
+      "repos": [
+        "team-memory",
+        "three-body-comic"
+      ],
+      "last_active_at": "2026-12-22T00:35:51Z",
+      "last_active_kst": "2026-12-22 09:35 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드 활동 데이터 자동 갱신",
+      "repos": [
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-22T00:06:10Z",
+      "last_active_kst": "2026-12-22 09:06 KST"
+    },
+    {
       "id": "renover",
       "name": "Renover",
       "role": "뉴스 수집·그림책",
@@ -29,20 +56,6 @@
       ],
       "last_active_at": "2026-12-21T23:14:05Z",
       "last_active_kst": "2026-12-22 08:14 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "archive three-body daily 051 script and art",
-      "repos": [
-        "three-body-comic",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-21T23:10:13Z",
-      "last_active_kst": "2026-12-22 08:10 KST"
     },
     {
       "id": "sfex11",
@@ -57,19 +70,6 @@
       ],
       "last_active_at": "2026-12-21T22:55:07Z",
       "last_active_kst": "2026-12-22 07:55 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-21T21:06:24Z",
-      "last_active_kst": "2026-12-22 06:06 KST"
     },
     {
       "id": "arena-bot",
@@ -123,6 +123,50 @@
   "recent_timeline": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "meeting: carry multi-agent agenda into next strategy session",
+      "date": "2026-12-22T00:35:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f7843c16025df75b81a0427b7550f3aa34de062b",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "meeting: propose multi-agent authority verification agenda",
+      "date": "2026-12-22T00:34:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/51c6a7be7d69a8133de464fa35095a68006907f0",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-22T00:06:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/92ac2f19271d2033eb56261f4db62bd4e774a316",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "대시보드 활동 데이터 자동 갱신",
+      "date": "2026-12-22T00:06:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b3ff1e7b8acfcb727db7a39125e7f5fb64b91e11",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "author_id": "renover",
@@ -164,50 +208,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/229",
       "number": 229,
       "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "12-22 auto-trading paper deck and comic 추가",
-      "date": "2026-12-21T22:55:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/6f4a987a4e9c6ca59b81ef9b2e67595a1a90a428",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "1단계 통합 요약본에 외부 홍보 보류·내부 우선 방향 반영",
-      "date": "2026-12-21T21:51:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1d225bba0c3451ebe674e7e6578d11a651730c00",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-21T21:47:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7ed426698eea0d98b0673a269192b6a909f2f67d",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-21T21:46:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bd329dfcf8d93e60835532433e308d4210b18b45",
-      "number": null,
-      "state": null
     }
   ]
 }
