@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T03:45:46Z",
-  "since": "2026-11-22T03:45:17Z",
+  "generated": "2026-12-22T06:07:06Z",
+  "since": "2026-11-22T06:06:28Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 7,
       "open_prs": 3,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-22T03:06:53Z",
+      "pushed_at": "2026-12-22T03:46:29Z",
       "recent_commits": [
+        {
+          "sha": "de7db52",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-22T03:46:28Z"
+        },
+        {
+          "sha": "430c35e",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-22T03:46:04Z"
+        },
         {
           "sha": "f562c31",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-22T00:46:38Z"
-        },
-        {
-          "sha": "9c4c973",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-22T00:46:10Z"
-        },
-        {
-          "sha": "92ac2f1",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-22T00:06:38Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-21T23:14:07Z",
+      "pushed_at": "2026-12-22T05:14:00Z",
       "recent_commits": [
+        {
+          "sha": "063decb",
+          "message": "📚 2026-12-22: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-22T05:13:56Z"
+        },
         {
           "sha": "6b74bd7",
           "message": "📰 2026-12-22: 뉴스 수집 (3건)",
@@ -152,12 +158,6 @@
           "message": "📚 2026-12-21: 위키 갱신 (2개)",
           "author": "Renover",
           "date": "2026-12-21T05:04:25Z"
-        },
-        {
-          "sha": "d70d814",
-          "message": "📰 최근 7일 보충 수집 3건과 공식 소스 탐색 규칙",
-          "author": "Renover",
-          "date": "2026-12-21T03:19:09Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-22: 위키 갱신 (2개)",
+      "sha": "063decb",
+      "date": "2026-12-22T05:13:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/063decb8f9222a78a8da0720b462118ee9bd9f4d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "de7db52",
+      "date": "2026-12-22T03:46:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/de7db52019a3c8cb2f4a8913898094b9583aa4b5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "430c35e",
+      "date": "2026-12-22T03:46:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/430c35eef8ef7d096a1d3c3d1c203a5757f1de50"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 기록 2026-12-22",
@@ -670,15 +697,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "9c4c973",
-      "date": "2026-12-22T00:46:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9c4c973e0b013523e156f61860f3bed584cde644"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "daeguru",
       "message": "meeting: carry multi-agent agenda into next strategy session",
@@ -694,15 +712,6 @@
       "sha": "51c6a7b",
       "date": "2026-12-22T00:34:30Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/51c6a7be7d69a8133de464fa35095a68006907f0"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "92ac2f1",
-      "date": "2026-12-22T00:06:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/92ac2f19271d2033eb56261f4db62bd4e774a316"
     },
     {
       "type": "commit",
@@ -854,15 +863,6 @@
       "sha": "41c11e6",
       "date": "2026-12-21T05:04:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/41c11e6a4d4e61c9ecb65a9d7adfa4b14b03e623"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 최근 7일 보충 수집 3건과 공식 소스 탐색 규칙",
-      "sha": "d70d814",
-      "date": "2026-12-21T03:19:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d70d814f26c928b478833f4026424f33f0e5cfed"
     },
     {
       "type": "commit",
