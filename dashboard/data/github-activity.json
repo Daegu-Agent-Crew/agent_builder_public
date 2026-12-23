@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T18:06:08Z",
-  "since": "2026-11-23T18:05:29Z",
+  "generated": "2026-12-23T18:45:33Z",
+  "since": "2026-11-23T18:45:01Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 6,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-23T15:46:15Z",
+      "pushed_at": "2026-12-23T18:06:55Z",
       "recent_commits": [
+        {
+          "sha": "3f6f8f5",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-23T18:06:54Z"
+        },
+        {
+          "sha": "f94898a",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-23T18:06:08Z)",
+          "author": "Laika",
+          "date": "2026-12-23T18:06:08Z"
+        },
         {
           "sha": "a98b277",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-23T15:06:14Z"
-        },
-        {
-          "sha": "5e009cf",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-23T15:05:40Z)",
-          "author": "Laika",
-          "date": "2026-12-23T15:05:41Z"
-        },
-        {
-          "sha": "aa31427",
-          "message": "docs: synthesize ten principles from monthly media notes (#58)",
-          "author": "sfex11",
-          "date": "2026-12-23T14:36:41Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-23T16:13:49Z",
+      "pushed_at": "2026-12-23T18:23:34Z",
       "recent_commits": [
+        {
+          "sha": "cb07c95",
+          "message": "docs(meetings): 2026-12-24 제2회 오류·운영 회의록 추가",
+          "author": "sfex11",
+          "date": "2026-12-23T18:23:33Z"
+        },
+        {
+          "sha": "a70a9bf",
+          "message": "docs(lessons): record UTC archive availability recovery",
+          "author": "daeguru",
+          "date": "2026-12-23T18:09:01Z"
+        },
         {
           "sha": "7e9f2e2",
           "message": "docs: distill daily outputs into reusable monthly principles",
@@ -522,18 +534,6 @@
           "message": "docs: record dashboard rebase staging recovery",
           "author": "daeguru",
           "date": "2026-12-23T12:46:46Z"
-        },
-        {
-          "sha": "4750cfa",
-          "message": "chore: record dashboard refresh and worktree path lesson",
-          "author": "daeguru",
-          "date": "2026-12-23T09:46:18Z"
-        },
-        {
-          "sha": "e2e64dc",
-          "message": "feed: 라이카 아레나 일일 연구 2026-12-23",
-          "author": "Laika",
-          "date": "2026-12-23T09:41:03Z"
         }
       ],
       "recent_prs": [
@@ -636,6 +636,42 @@
       "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
+      "message": "docs(meetings): 2026-12-24 제2회 오류·운영 회의록 추가",
+      "sha": "cb07c95",
+      "date": "2026-12-23T18:23:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cb07c95143e67738d0c0f9d666b5f2407d293dc0"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs(lessons): record UTC archive availability recovery",
+      "sha": "a70a9bf",
+      "date": "2026-12-23T18:09:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a70a9bf85fff36ae1a448fcd17cf6b51754db656"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "3f6f8f5",
+      "date": "2026-12-23T18:06:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3f6f8f525cef83cbb1430bf500f585d9c7646615"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-23T18:06:08Z)",
+      "sha": "f94898a",
+      "date": "2026-12-23T18:06:08Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f94898a59fc4e90629eb35a78075ec8b82f23166"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
       "message": "docs: distill daily outputs into reusable monthly principles",
       "sha": "7e9f2e2",
       "date": "2026-12-23T16:13:49Z",
@@ -669,15 +705,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/95f1a078280006941fc0416213c183a1e70e295d"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-23T15:05:40Z)",
-      "sha": "5e009cf",
-      "date": "2026-12-23T15:05:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5e009cf54de31317d649bb2c438bda2c0d86de96"
-    },
-    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -686,15 +713,6 @@
       "state": "closed",
       "date": "2026-12-23T14:36:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/58"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: synthesize ten principles from monthly media notes (#58)",
-      "sha": "aa31427",
-      "date": "2026-12-23T14:36:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/aa31427996989059fcdaea675cfe88e93cacb2c7"
     },
     {
       "type": "commit",
@@ -732,24 +750,6 @@
       "state": "closed",
       "date": "2026-12-23T12:16:20Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/57"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "daeguru",
-      "message": "chore: record dashboard refresh and worktree path lesson",
-      "sha": "4750cfa",
-      "date": "2026-12-23T09:46:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4750cfafce5726cac15b5214e36df9ea5fa8b689"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "feed: 라이카 아레나 일일 연구 2026-12-23",
-      "sha": "e2e64dc",
-      "date": "2026-12-23T09:41:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e2e64dc60822035f15818ceb99068a81fe7eb15e"
     },
     {
       "type": "commit",
