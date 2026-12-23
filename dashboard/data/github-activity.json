@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T03:45:21Z",
-  "since": "2026-11-23T03:44:54Z",
+  "generated": "2026-12-23T06:07:31Z",
+  "since": "2026-11-23T06:06:54Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 6,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-23T03:07:26Z",
+      "pushed_at": "2026-12-23T03:46:05Z",
       "recent_commits": [
+        {
+          "sha": "6f71c66",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-23T03:46:04Z"
+        },
+        {
+          "sha": "aa64070",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-23T03:45:39Z"
+        },
         {
           "sha": "0a13500",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-23T00:46:30Z"
-        },
-        {
-          "sha": "e9f25bb",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-23T00:45:52Z"
-        },
-        {
-          "sha": "c1c8a09",
-          "message": "docs: extract agent control insights and near-term outlook (#55)",
-          "author": "sfex11",
-          "date": "2026-12-23T00:22:10Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-23T00:24:42Z",
+      "pushed_at": "2026-12-23T05:08:35Z",
       "recent_commits": [
+        {
+          "sha": "e2e304c",
+          "message": "📚 2026-12-23: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-23T05:08:32Z"
+        },
         {
           "sha": "7db69bd",
           "message": "🎨 2026-12-23: 미래예측 그림책 마지막 커튼콜",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-23: 뉴스 수집 (1건)",
           "author": "Renover",
           "date": "2026-12-22T23:10:07Z"
-        },
-        {
-          "sha": "c6f4069",
-          "message": "🖼️ 2026-12-22: 뉴스 그림책 복구 결과",
-          "author": "Renover",
-          "date": "2026-12-22T20:10:28Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-23T03:33:58Z",
+      "pushed_at": "2026-12-23T03:46:26Z",
       "recent_commits": [
+        {
+          "sha": "87cb667",
+          "message": "chore: record dashboard refresh verification and sync lesson",
+          "author": "daeguru",
+          "date": "2026-12-23T03:46:26Z"
+        },
         {
           "sha": "88d8a5b",
           "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-23",
@@ -528,12 +534,6 @@
           "message": "log: 관측 한 줄 2026-12-23",
           "author": "대구루 (AI)",
           "date": "2026-12-22T21:34:42Z"
-        },
-        {
-          "sha": "43976bb",
-          "message": "docs(meetings): 2026-12-23 제2회 전략 회의록에 철현 님 직접 회신 확정 반영",
-          "author": "sfex11",
-          "date": "2026-12-22T21:15:03Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-23: 위키 갱신 (2개)",
+      "sha": "e2e304c",
+      "date": "2026-12-23T05:08:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e2e304c4dfed5084b70005da3f3a7a154f87bd30"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "chore: record dashboard refresh verification and sync lesson",
+      "sha": "87cb667",
+      "date": "2026-12-23T03:46:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/87cb6671522a03025d4efe7562e7ba0c4baa1e6f"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "6f71c66",
+      "date": "2026-12-23T03:46:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6f71c669372feb367ea41a6672e0c90fdf18f108"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "aa64070",
+      "date": "2026-12-23T03:45:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/aa640708cfeb258bf576b309b8999db590646129"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-23",
@@ -688,15 +724,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/518941a483ef47ead39348b597e28a5611487843"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "e9f25bb",
-      "date": "2026-12-23T00:45:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e9f25bb1e2e3a4e1b30b6d4e01d887e7ae6509b0"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -733,15 +760,6 @@
       "state": "closed",
       "date": "2026-12-23T00:22:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/55"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: extract agent control insights and near-term outlook (#55)",
-      "sha": "c1c8a09",
-      "date": "2026-12-23T00:22:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c1c8a09a3bd22bc1e2c7427508c20831a6e7e75f"
     },
     {
       "type": "pr",
@@ -844,24 +862,6 @@
       "sha": "a2f9452",
       "date": "2026-12-22T21:34:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a2f9452e4aa4fb30859d8ea4cf5f5f6dcb6d3303"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(meetings): 2026-12-23 제2회 전략 회의록에 철현 님 직접 회신 확정 반영",
-      "sha": "43976bb",
-      "date": "2026-12-22T21:15:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/43976bb188601503aa23b0e2f4b542dc47f8749a"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🖼️ 2026-12-22: 뉴스 그림책 복구 결과",
-      "sha": "c6f4069",
-      "date": "2026-12-22T20:10:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c6f40695f0b4ffc016313812c34b2cd9809ded96"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 13,
+      "commits": 11,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 9,
+      "commits": 10,
       "prs": 0,
       "issues": 0,
       "reviews": 0
