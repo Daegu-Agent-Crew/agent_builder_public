@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T00:06:10Z",
-  "since": "2026-11-23T00:05:30Z",
+  "generated": "2026-12-23T00:45:34Z",
+  "since": "2026-11-23T00:45:05Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,40 +57,40 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 12,
-      "open_prs": 8,
+      "open_issues": 5,
+      "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-22T23:24:08Z",
+      "pushed_at": "2026-12-23T00:22:10Z",
       "recent_commits": [
         {
-          "sha": "1053e81",
-          "message": "feat: publish three-body daily 052 fear in ordinary life (#54)",
+          "sha": "c1c8a09",
+          "message": "docs: extract agent control insights and near-term outlook (#55)",
           "author": "sfex11",
-          "date": "2026-12-22T23:10:37Z"
+          "date": "2026-12-23T00:22:10Z"
         },
         {
-          "sha": "8e15013",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-22T21:47:45Z"
+          "sha": "f53e18c",
+          "message": "docs: summarize alignment evaluation awareness thread (#53)",
+          "author": "sfex11",
+          "date": "2026-12-23T00:22:04Z"
         },
         {
-          "sha": "397737e",
-          "message": "chore(dashboard): refresh wiki-derived data and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-22T21:47:20Z"
+          "sha": "d737d14",
+          "message": "docs: summarize AI access divide thread with source checks (#52)",
+          "author": "sfex11",
+          "date": "2026-12-23T00:21:58Z"
         },
         {
-          "sha": "0d3f80b",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-22T21:06:34Z"
+          "sha": "c075d6e",
+          "message": "docs: analyze 30 Claude use cases and ideation principles (#51)",
+          "author": "sfex11",
+          "date": "2026-12-23T00:21:52Z"
         },
         {
-          "sha": "3c0d213",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-22T21:06:02Z)",
-          "author": "Laika",
-          "date": "2026-12-22T21:06:03Z"
+          "sha": "cf81491",
+          "message": "notes: summarize Addy Osmani app verification workflow (#50)",
+          "author": "sfex11",
+          "date": "2026-12-23T00:21:46Z"
         }
       ],
       "recent_prs": [
@@ -98,25 +98,25 @@
           "number": 55,
           "title": "docs: AI 통제 평가 통찰과 가까운 미래 전망",
           "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-22T23:24:18Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/55"
-        },
-        {
-          "number": 54,
-          "title": "삼체 데일리 52화 — 공포의 세계",
-          "author": "sfex11",
           "state": "closed",
-          "updated_at": "2026-12-22T23:10:38Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/54"
+          "updated_at": "2026-12-23T00:22:11Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/55"
         },
         {
           "number": 53,
           "title": "docs: alignment evaluation awareness Threads summary",
           "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-22T21:57:46Z",
+          "state": "closed",
+          "updated_at": "2026-12-23T00:22:05Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/53"
+        },
+        {
+          "number": 52,
+          "title": "docs: AI access divide Threads summary",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-23T00:21:59Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/52"
         }
       ]
     },
@@ -127,8 +127,20 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-22T23:21:39Z",
+      "pushed_at": "2026-12-23T00:24:42Z",
       "recent_commits": [
+        {
+          "sha": "7db69bd",
+          "message": "🎨 2026-12-23: 미래예측 그림책 마지막 커튼콜",
+          "author": "Renover",
+          "date": "2026-12-23T00:24:00Z"
+        },
+        {
+          "sha": "c3d357d",
+          "message": "🖼️ 2026-12-23: 뉴스 그림책",
+          "author": "Renover",
+          "date": "2026-12-23T00:12:34Z"
+        },
         {
           "sha": "477cb56",
           "message": "📰 2026-12-23: 뉴스 수집 (4건)",
@@ -146,18 +158,6 @@
           "message": "🖼️ 2026-12-22: 뉴스 그림책 복구 결과",
           "author": "Renover",
           "date": "2026-12-22T20:10:28Z"
-        },
-        {
-          "sha": "fb37bd8",
-          "message": "fix: gate picturebook cron success on real artifacts",
-          "author": "Renover",
-          "date": "2026-12-22T19:57:46Z"
-        },
-        {
-          "sha": "e3f2333",
-          "message": "🔍 2026-12-23: 위키 린트 점검",
-          "author": "Renover",
-          "date": "2026-12-22T19:40:25Z"
         }
       ],
       "recent_prs": [
@@ -230,11 +230,17 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 35,
-      "open_prs": 8,
+      "open_issues": 34,
+      "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-22T23:38:11Z",
+      "pushed_at": "2026-12-23T00:21:12Z",
       "recent_commits": [
+        {
+          "sha": "62009f1",
+          "message": "fix(arena): choose completed UTC day and retry unpublished bars (#230)",
+          "author": "sfex11",
+          "date": "2026-12-23T00:21:09Z"
+        },
         {
           "sha": "d131a22",
           "message": "feat: add 2026-12-23 maker rebate paper deck (#231)",
@@ -258,15 +264,17 @@
           "message": "data(arena): 공식 경기 2026-12-20 21:30 (체결 기록 재구성)",
           "author": "arena-bot",
           "date": "2026-12-21T09:24:17Z"
-        },
-        {
-          "sha": "145dfcd",
-          "message": "Add 2026-12-21 FinDO paper deck and comic (#228)",
-          "author": "sfex11",
-          "date": "2026-12-20T23:06:28Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 230,
+          "title": "fix(arena): wait for completed UTC day and unpublished bars",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-23T00:21:12Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/230"
+        },
         {
           "number": 231,
           "title": "feat: 2026-12-23 시장조성 리베이트 논문 덱",
@@ -274,14 +282,6 @@
           "state": "closed",
           "updated_at": "2026-12-22T23:38:12Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/231"
-        },
-        {
-          "number": 230,
-          "title": "fix(arena): wait for completed UTC day and unpublished bars",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-22T18:07:33Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/230"
         },
         {
           "number": 229,
@@ -500,11 +500,17 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 2,
-      "open_prs": 1,
+      "open_issues": 1,
+      "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-22T21:34:43Z",
+      "pushed_at": "2026-12-23T00:24:57Z",
       "recent_commits": [
+        {
+          "sha": "b913e3e",
+          "message": "docs: record cron route and artifact-gate recovery lessons (#71)",
+          "author": "sfex11",
+          "date": "2026-12-23T00:24:57Z"
+        },
         {
           "sha": "a2f9452",
           "message": "log: 관측 한 줄 2026-12-23",
@@ -528,12 +534,6 @@
           "message": "docs(meetings): 2026-12-23 제1회 오류·운영 회의록 추가",
           "author": "sfex11",
           "date": "2026-12-22T18:19:33Z"
-        },
-        {
-          "sha": "9290998",
-          "message": "docs(lessons): add DAC studio lesson #320",
-          "author": "sfex11",
-          "date": "2026-12-22T16:12:22Z"
         }
       ],
       "recent_prs": [
@@ -541,8 +541,8 @@
           "number": 71,
           "title": "docs: 뉴스 크론 계정 경로·실패 판정 복구 교훈",
           "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-22T20:17:48Z",
+          "state": "closed",
+          "updated_at": "2026-12-23T00:24:58Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/71"
         },
         {
@@ -634,6 +634,137 @@
   "activity_feed": [
     {
       "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs: 뉴스 크론 계정 경로·실패 판정 복구 교훈",
+      "number": 71,
+      "state": "closed",
+      "date": "2026-12-23T00:24:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/71"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs: record cron route and artifact-gate recovery lessons (#71)",
+      "sha": "b913e3e",
+      "date": "2026-12-23T00:24:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b913e3e786df7d25bf6826ebea08effc4d3adaf0"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🎨 2026-12-23: 미래예측 그림책 마지막 커튼콜",
+      "sha": "7db69bd",
+      "date": "2026-12-23T00:24:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7db69bde420dd29287a90b6a2a52d329e4b203e8"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: AI 통제 평가 통찰과 가까운 미래 전망",
+      "number": 55,
+      "state": "closed",
+      "date": "2026-12-23T00:22:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/55"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: extract agent control insights and near-term outlook (#55)",
+      "sha": "c1c8a09",
+      "date": "2026-12-23T00:22:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c1c8a09a3bd22bc1e2c7427508c20831a6e7e75f"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: alignment evaluation awareness Threads summary",
+      "number": 53,
+      "state": "closed",
+      "date": "2026-12-23T00:22:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/53"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: summarize alignment evaluation awareness thread (#53)",
+      "sha": "f53e18c",
+      "date": "2026-12-23T00:22:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f53e18c2c815a248784eb787425ebdbc8b114a08"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: AI access divide Threads summary",
+      "number": 52,
+      "state": "closed",
+      "date": "2026-12-23T00:21:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/52"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: summarize AI access divide thread with source checks (#52)",
+      "sha": "d737d14",
+      "date": "2026-12-23T00:21:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d737d149bee3c7d66b2cd226338d2c07ebd71ba5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: analyze 30 Claude use cases and ideation principles (#51)",
+      "sha": "c075d6e",
+      "date": "2026-12-23T00:21:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c075d6ef9011439198d331fda822d92d1c86b228"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "notes: summarize Addy Osmani app verification workflow (#50)",
+      "sha": "cf81491",
+      "date": "2026-12-23T00:21:46Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/cf814917d7215be271c71a0fb70ecb77b8d5c600"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix(arena): wait for completed UTC day and unpublished bars",
+      "number": 230,
+      "state": "closed",
+      "date": "2026-12-23T00:21:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/230"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "fix(arena): choose completed UTC day and retry unpublished bars (#230)",
+      "sha": "62009f1",
+      "date": "2026-12-23T00:21:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/62009f151fe931c2c9606d6925827ceb7a5eeb73"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🖼️ 2026-12-23: 뉴스 그림책",
+      "sha": "c3d357d",
+      "date": "2026-12-23T00:12:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c3d357dbebbb367e06e1e345b20b00737284df4c"
+    },
+    {
+      "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
       "message": "feat: 2026-12-23 시장조성 리베이트 논문 덱",
@@ -650,16 +781,6 @@
       "sha": "d131a22",
       "date": "2026-12-22T23:38:09Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d131a225af9c9a64e9b7cf9694331b2b851e876a"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: AI 통제 평가 통찰과 가까운 미래 전망",
-      "number": 55,
-      "state": "open",
-      "date": "2026-12-22T23:24:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/55"
     },
     {
       "type": "commit",
@@ -680,25 +801,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/a4ca7f3c94784a4168485f1655ac684f8c034042"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "삼체 데일리 52화 — 공포의 세계",
-      "number": 54,
-      "state": "closed",
-      "date": "2026-12-22T23:10:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/54"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat: publish three-body daily 052 fear in ordinary life (#54)",
-      "sha": "1053e81",
-      "date": "2026-12-22T23:10:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1053e810f4a8d6b5af81499b805201bd967a7ffa"
-    },
-    {
       "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
@@ -715,34 +817,6 @@
       "sha": "d3fd783",
       "date": "2026-12-22T23:02:50Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/d3fd78349530a41b9d8b7b86dafc05b83d67c5c9"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: alignment evaluation awareness Threads summary",
-      "number": 53,
-      "state": "open",
-      "date": "2026-12-22T21:57:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/53"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "8e15013",
-      "date": "2026-12-22T21:47:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8e15013ae72b87135791867c31e94c44cdfd592e"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh wiki-derived data and GitHub activity",
-      "sha": "397737e",
-      "date": "2026-12-22T21:47:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/397737e7fe60a211b64292752edbf711b5d62cda"
     },
     {
       "type": "commit",
@@ -764,34 +838,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "0d3f80b",
-      "date": "2026-12-22T21:06:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0d3f80b563f941a13574ba8bfb3f834cc1c0a2a0"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-22T21:06:02Z)",
-      "sha": "3c0d213",
-      "date": "2026-12-22T21:06:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3c0d213051933393b19cbe7b82b35a385a0dd890"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: 뉴스 크론 계정 경로·실패 판정 복구 교훈",
-      "number": 71,
-      "state": "open",
-      "date": "2026-12-22T20:17:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/71"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs(meetings): 2026-12-23 제2회 전략 회의록 추가",
@@ -810,49 +856,12 @@
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "fix: gate picturebook cron success on real artifacts",
-      "sha": "fb37bd8",
-      "date": "2026-12-22T19:57:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/fb37bd8263c0a115ff3d744619cbf2c9d7a46d4b"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🔍 2026-12-23: 위키 린트 점검",
-      "sha": "e3f2333",
-      "date": "2026-12-22T19:40:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e3f2333f6a83d566e3537a0cbe4e61acaef01bae"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs(meetings): 2026-12-23 제1회 오류·운영 회의록 추가",
       "sha": "ea272c7",
       "date": "2026-12-22T18:19:33Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ea272c739d93c476a184348793a885bdc844a8fb"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "fix(arena): wait for completed UTC day and unpublished bars",
-      "number": 230,
-      "state": "open",
-      "date": "2026-12-22T18:07:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/230"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(lessons): add DAC studio lesson #320",
-      "sha": "9290998",
-      "date": "2026-12-22T16:12:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/9290998cba22042dc7e8a777888296e59ee64fb8"
     },
     {
       "type": "commit",
@@ -928,15 +937,6 @@
       "sha": "047ec06",
       "date": "2026-12-20T23:11:01Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/047ec0624ad14c5424049d3a565e9c2afd346b31"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "Add 2026-12-21 FinDO paper deck and comic (#228)",
-      "sha": "145dfcd",
-      "date": "2026-12-20T23:06:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/145dfcd898a80f44940a98ec129e32b6af8d89cc"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 15,
+      "commits": 19,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 8,
+      "commits": 7,
       "prs": 0,
       "issues": 0,
       "reviews": 0
