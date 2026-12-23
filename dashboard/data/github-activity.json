@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T12:06:55Z",
-  "since": "2026-11-23T12:06:17Z",
+  "generated": "2026-12-23T12:45:39Z",
+  "since": "2026-11-23T12:45:11Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,26 @@
       "open_issues": 6,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-23T09:46:44Z",
+      "pushed_at": "2026-12-23T12:16:19Z",
       "recent_commits": [
+        {
+          "sha": "2a9e23f",
+          "message": "docs: summarize Opus usage workflow with practical prompts (#57)",
+          "author": "sfex11",
+          "date": "2026-12-23T12:16:18Z"
+        },
+        {
+          "sha": "db5ea3b",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-23T12:07:23Z"
+        },
+        {
+          "sha": "a15418c",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-23T12:06:55Z)",
+          "author": "Laika",
+          "date": "2026-12-23T12:06:55Z"
+        },
         {
           "sha": "bd260e2",
           "message": "chore(dashboard): update crew-status.json",
@@ -73,27 +91,17 @@
           "message": "chore(dashboard): refresh dashboard and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-23T09:46:21Z"
-        },
-        {
-          "sha": "b782fa5",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-23T09:06:42Z"
-        },
-        {
-          "sha": "3ed0f73",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-23T09:06:18Z)",
-          "author": "Laika",
-          "date": "2026-12-23T09:06:19Z"
-        },
-        {
-          "sha": "61d7aa5",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-23T06:46:13Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 57,
+          "title": "docs: Opus 5.6 사용법과 복사용 요청문",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-23T12:16:20Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/57"
+        },
         {
           "number": 56,
           "title": "docs: 보상·규모 설명과 METR 원인 분석 비교",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-23T00:22:11Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/55"
-        },
-        {
-          "number": 53,
-          "title": "docs: alignment evaluation awareness Threads summary",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-23T00:22:05Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/53"
         }
       ]
     },
@@ -633,6 +633,43 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: Opus 5.6 사용법과 복사용 요청문",
+      "number": 57,
+      "state": "closed",
+      "date": "2026-12-23T12:16:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/57"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: summarize Opus usage workflow with practical prompts (#57)",
+      "sha": "2a9e23f",
+      "date": "2026-12-23T12:16:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2a9e23f385a65fc5015e3ba59a9ba15bbd0440f6"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "db5ea3b",
+      "date": "2026-12-23T12:07:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/db5ea3bb60cd7e9c963fa044fdfb59997240dd03"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-23T12:06:55Z)",
+      "sha": "a15418c",
+      "date": "2026-12-23T12:06:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a15418c030c65935263bd5f3174c7015bb70cf09"
+    },
+    {
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "github-actions[bot]",
@@ -679,39 +716,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "b782fa5",
-      "date": "2026-12-23T09:06:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b782fa562547010e2c41f0e07175d5cb2386a96b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-23T09:06:18Z)",
-      "sha": "3ed0f73",
-      "date": "2026-12-23T09:06:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3ed0f73d2ddabbc3d7480a5f0e901ca81cf3fbbc"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
       "message": "data(arena): 공식 경기 2026-12-22 21:30 (체결 기록 재구성)",
       "sha": "9913974",
       "date": "2026-12-23T08:58:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/99139746854439f6080902c1539a590c00dbb85a"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "61d7aa5",
-      "date": "2026-12-23T06:46:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/61d7aa5e215e67af5335ecda678d54717a441dc2"
     },
     {
       "type": "commit",
@@ -778,16 +788,6 @@
       "state": "closed",
       "date": "2026-12-23T00:22:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/55"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: alignment evaluation awareness Threads summary",
-      "number": 53,
-      "state": "closed",
-      "date": "2026-12-23T00:22:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/53"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 11,
       "prs": 21,
       "issues": 0,
       "reviews": 0
