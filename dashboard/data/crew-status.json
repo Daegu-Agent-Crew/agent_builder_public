@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-23T00:06:10Z",
-  "generated_kst": "2026-12-23 09:06 KST",
+  "generated": "2026-12-23T00:45:34Z",
+  "generated_kst": "2026-12-23 09:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 19,
+    "commits_24h": 20,
     "prs_24h": 6,
-    "active_agents": 4,
+    "active_agents": 3,
     "total_agents": 8,
-    "open_issues": 168,
-    "open_prs": 20,
+    "open_issues": 159,
+    "open_prs": 11,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
@@ -23,13 +23,13 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "시장조성 리베이트 논문 덱",
+      "task": "뉴스 크론 계정 경로·실패 판정 복구 교훈",
       "repos": [
-        "creative-loop-engineering2",
+        "team-memory",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-22T23:38:12Z",
-      "last_active_kst": "2026-12-23 08:38 KST"
+      "last_active_at": "2026-12-23T00:24:58Z",
+      "last_active_kst": "2026-12-23 09:24 KST"
     },
     {
       "id": "renover",
@@ -37,12 +37,12 @@
       "role": "뉴스 수집·그림책",
       "state": "active",
       "state_label": "활발",
-      "task": "뉴스 수집 4건",
+      "task": "미래예측 그림책 마지막 커튼콜",
       "repos": [
         "ai-agent-news"
       ],
-      "last_active_at": "2026-12-22T23:21:37Z",
-      "last_active_kst": "2026-12-23 08:21 KST"
+      "last_active_at": "2026-12-23T00:24:00Z",
+      "last_active_kst": "2026-12-23 09:24 KST"
     },
     {
       "id": "daeguru",
@@ -53,23 +53,10 @@
       "task": "archive published episode 052 and preserve eight-panel script",
       "repos": [
         "three-body-comic",
-        "agent_builder_public"
+        "team-memory"
       ],
       "last_active_at": "2026-12-22T23:12:10Z",
       "last_active_kst": "2026-12-23 08:12 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-22T21:06:03Z",
-      "last_active_kst": "2026-12-23 06:06 KST"
     },
     {
       "id": "arena-bot",
@@ -98,6 +85,17 @@
       "last_active_kst": "2026-12-09 18:05 KST"
     },
     {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "check",
+      "state_label": "확인 필요",
+      "task": null,
+      "repos": [],
+      "last_active_at": null,
+      "last_active_kst": null
+    },
+    {
       "id": "lenovo",
       "name": "레노버",
       "role": "뉴스·자동화 에이전트",
@@ -123,23 +121,34 @@
   "recent_timeline": [
     {
       "type": "pr",
-      "repo": "creative-loop-engineering2",
+      "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "시장조성 리베이트 논문 덱",
-      "date": "2026-12-22T23:38:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/231",
-      "number": 231,
+      "summary": "뉴스 크론 계정 경로·실패 판정 복구 교훈",
+      "date": "2026-12-23T00:24:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/71",
+      "number": 71,
       "state": "closed"
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
+      "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "12-23 maker rebate paper deck 추가",
-      "date": "2026-12-22T23:38:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d131a225af9c9a64e9b7cf9694331b2b851e876a",
+      "summary": "cron route and artifact-gate recovery lessons 기록",
+      "date": "2026-12-23T00:24:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b913e3e786df7d25bf6826ebea08effc4d3adaf0",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "미래예측 그림책 마지막 커튼콜",
+      "date": "2026-12-23T00:24:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7db69bde420dd29287a90b6a2a52d329e4b203e8",
       "number": null,
       "state": null
     },
@@ -149,30 +158,19 @@
       "author": "회장님",
       "author_id": "sfex11",
       "summary": "AI 통제 평가 통찰과 가까운 미래 전망",
-      "date": "2026-12-22T23:24:18Z",
+      "date": "2026-12-23T00:22:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/55",
       "number": 55,
-      "state": "open"
+      "state": "closed"
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "뉴스 수집 4건",
-      "date": "2026-12-22T23:21:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/477cb56e43b85544ef031be977df0aecd15e8ec1",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "archive published episode 052 and preserve eight-panel script",
-      "date": "2026-12-22T23:12:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/a4ca7f3c94784a4168485f1655ac684f8c034042",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "extract agent control insights and near-term outlook",
+      "date": "2026-12-23T00:22:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c1c8a09a3bd22bc1e2c7427508c20831a6e7e75f",
       "number": null,
       "state": null
     },
@@ -181,10 +179,10 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "삼체 데일리 52화 — 공포의 세계",
-      "date": "2026-12-22T23:10:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/54",
-      "number": 54,
+      "summary": "alignment evaluation awareness Threads summary",
+      "date": "2026-12-23T00:22:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/53",
+      "number": 53,
       "state": "closed"
     },
     {
@@ -192,22 +190,22 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "publish three-body daily 052 fear in ordinary life",
-      "date": "2026-12-22T23:10:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1053e810f4a8d6b5af81499b805201bd967a7ffa",
+      "summary": "summarize alignment evaluation awareness thread",
+      "date": "2026-12-23T00:22:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f53e18c2c815a248784eb787425ebdbc8b114a08",
       "number": null,
       "state": null
     },
     {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "뉴스 수집 1건",
-      "date": "2026-12-22T23:10:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4fca5f4dc4040425f0bb8b40e1a33136d99133c2",
-      "number": null,
-      "state": null
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "AI access divide Threads summary",
+      "date": "2026-12-23T00:21:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/52",
+      "number": 52,
+      "state": "closed"
     }
   ]
 }
