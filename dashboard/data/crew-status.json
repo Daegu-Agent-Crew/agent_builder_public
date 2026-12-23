@@ -1,49 +1,62 @@
 {
-  "generated": "2026-12-22T21:46:40Z",
-  "generated_kst": "2026-12-23 06:46 KST",
+  "generated": "2026-12-23T00:06:10Z",
+  "generated_kst": "2026-12-23 09:06 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 18,
+    "commits_24h": 19,
     "prs_24h": 6,
     "active_agents": 4,
     "total_agents": 8,
-    "open_issues": 166,
-    "open_prs": 18,
+    "open_issues": 168,
+    "open_prs": 20,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
   "agents": [
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "관측 기록: 관측 한 줄 12-23",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-22T21:34:42Z",
-      "last_active_kst": "2026-12-23 06:34 KST"
-    },
     {
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "제2회 전략 회의록에 철현 님 직접 회신 확정 반영",
+      "task": "시장조성 리베이트 논문 덱",
       "repos": [
-        "team-memory",
+        "creative-loop-engineering2",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-22T21:15:03Z",
-      "last_active_kst": "2026-12-23 06:15 KST"
+      "last_active_at": "2026-12-22T23:38:12Z",
+      "last_active_kst": "2026-12-23 08:38 KST"
+    },
+    {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "뉴스 수집 4건",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-22T23:21:37Z",
+      "last_active_kst": "2026-12-23 08:21 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "archive published episode 052 and preserve eight-panel script",
+      "repos": [
+        "three-body-comic",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-22T23:12:10Z",
+      "last_active_kst": "2026-12-23 08:12 KST"
     },
     {
       "id": "laika",
@@ -57,19 +70,6 @@
       ],
       "last_active_at": "2026-12-22T21:06:03Z",
       "last_active_kst": "2026-12-23 06:06 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "active",
-      "state_label": "활발",
-      "task": "뉴스 그림책 복구 결과",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-22T20:10:28Z",
-      "last_active_kst": "2026-12-23 05:10 KST"
     },
     {
       "id": "arena-bot",
@@ -122,68 +122,79 @@
   ],
   "recent_timeline": [
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "관측 기록: 관측 한 줄 12-23",
-      "date": "2026-12-22T21:34:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a2f9452e4aa4fb30859d8ea4cf5f5f6dcb6d3303",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "제2회 전략 회의록에 철현 님 직접 회신 확정 반영",
-      "date": "2026-12-22T21:15:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/43976bb188601503aa23b0e2f4b542dc47f8749a",
-      "number": null,
-      "state": null
+      "summary": "시장조성 리베이트 논문 덱",
+      "date": "2026-12-22T23:38:12Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/231",
+      "number": 231,
+      "state": "closed"
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-22T21:06:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0d3f80b563f941a13574ba8bfb3f834cc1c0a2a0",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-22T21:06:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3c0d213051933393b19cbe7b82b35a385a0dd890",
+      "repo": "creative-loop-engineering2",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "12-23 maker rebate paper deck 추가",
+      "date": "2026-12-22T23:38:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d131a225af9c9a64e9b7cf9694331b2b851e876a",
       "number": null,
       "state": null
     },
     {
       "type": "pr",
-      "repo": "team-memory",
+      "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "뉴스 크론 계정 경로·실패 판정 복구 교훈",
-      "date": "2026-12-22T20:17:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/71",
-      "number": 71,
+      "summary": "AI 통제 평가 통찰과 가까운 미래 전망",
+      "date": "2026-12-22T23:24:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/55",
+      "number": 55,
       "state": "open"
     },
     {
       "type": "commit",
-      "repo": "team-memory",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "뉴스 수집 4건",
+      "date": "2026-12-22T23:21:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/477cb56e43b85544ef031be977df0aecd15e8ec1",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "archive published episode 052 and preserve eight-panel script",
+      "date": "2026-12-22T23:12:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/a4ca7f3c94784a4168485f1655ac684f8c034042",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "제2회 전략 회의록 추가",
-      "date": "2026-12-22T20:16:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/940eacecab51cd369150527ef3ea50821aaa81bd",
+      "summary": "삼체 데일리 52화 — 공포의 세계",
+      "date": "2026-12-22T23:10:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/54",
+      "number": 54,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "publish three-body daily 052 fear in ordinary life",
+      "date": "2026-12-22T23:10:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1053e810f4a8d6b5af81499b805201bd967a7ffa",
       "number": null,
       "state": null
     },
@@ -192,20 +203,9 @@
       "repo": "ai-agent-news",
       "author": "Renover",
       "author_id": "renover",
-      "summary": "뉴스 그림책 복구 결과",
-      "date": "2026-12-22T20:10:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c6f40695f0b4ffc016313812c34b2cd9809ded96",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "수정: gate picturebook cron success on real artifacts",
-      "date": "2026-12-22T19:57:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/fb37bd8263c0a115ff3d744619cbf2c9d7a46d4b",
+      "summary": "뉴스 수집 1건",
+      "date": "2026-12-22T23:10:07Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4fca5f4dc4040425f0bb8b40e1a33136d99133c2",
       "number": null,
       "state": null
     }
