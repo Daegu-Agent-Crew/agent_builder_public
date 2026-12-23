@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T00:45:34Z",
-  "since": "2026-11-23T00:45:05Z",
+  "generated": "2026-12-23T03:06:56Z",
+  "since": "2026-11-23T03:06:15Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,23 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 5,
-      "open_prs": 1,
+      "open_issues": 6,
+      "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-23T00:22:10Z",
+      "pushed_at": "2026-12-23T02:35:51Z",
       "recent_commits": [
+        {
+          "sha": "518941a",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-23T00:46:30Z"
+        },
+        {
+          "sha": "e9f25bb",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-23T00:45:52Z"
+        },
         {
           "sha": "c1c8a09",
           "message": "docs: extract agent control insights and near-term outlook (#55)",
@@ -79,21 +91,17 @@
           "message": "docs: summarize AI access divide thread with source checks (#52)",
           "author": "sfex11",
           "date": "2026-12-23T00:21:58Z"
-        },
-        {
-          "sha": "c075d6e",
-          "message": "docs: analyze 30 Claude use cases and ideation principles (#51)",
-          "author": "sfex11",
-          "date": "2026-12-23T00:21:52Z"
-        },
-        {
-          "sha": "cf81491",
-          "message": "notes: summarize Addy Osmani app verification workflow (#50)",
-          "author": "sfex11",
-          "date": "2026-12-23T00:21:46Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 56,
+          "title": "docs: 보상·규모 설명과 METR 원인 분석 비교",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-23T02:36:03Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/56"
+        },
         {
           "number": 55,
           "title": "docs: AI 통제 평가 통찰과 가까운 미래 전망",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-23T00:22:05Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/53"
-        },
-        {
-          "number": 52,
-          "title": "docs: AI access divide Threads summary",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-23T00:21:59Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/52"
         }
       ]
     },
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-23T00:24:57Z",
+      "pushed_at": "2026-12-23T00:46:36Z",
       "recent_commits": [
+        {
+          "sha": "71979e0",
+          "message": "docs: record dashboard refresh and sync-order lesson",
+          "author": "daeguru",
+          "date": "2026-12-23T00:46:34Z"
+        },
         {
           "sha": "b913e3e",
           "message": "docs: record cron route and artifact-gate recovery lessons (#71)",
@@ -528,12 +534,6 @@
           "message": "docs(meetings): 2026-12-23 제2회 전략 회의록 추가",
           "author": "sfex11",
           "date": "2026-12-22T20:16:05Z"
-        },
-        {
-          "sha": "ea272c7",
-          "message": "docs(meetings): 2026-12-23 제1회 오류·운영 회의록 추가",
-          "author": "sfex11",
-          "date": "2026-12-22T18:19:33Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,43 @@
   "activity_feed": [
     {
       "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: 보상·규모 설명과 METR 원인 분석 비교",
+      "number": 56,
+      "state": "open",
+      "date": "2026-12-23T02:36:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/56"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: record dashboard refresh and sync-order lesson",
+      "sha": "71979e0",
+      "date": "2026-12-23T00:46:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/71979e00897e88044b016207853e9d3257ab3b1f"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "518941a",
+      "date": "2026-12-23T00:46:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/518941a483ef47ead39348b597e28a5611487843"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "e9f25bb",
+      "date": "2026-12-23T00:45:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e9f25bb1e2e3a4e1b30b6d4e01d887e7ae6509b0"
+    },
+    {
+      "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs: 뉴스 크론 계정 경로·실패 판정 복구 교훈",
@@ -699,16 +736,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f53e18c2c815a248784eb787425ebdbc8b114a08"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: AI access divide Threads summary",
-      "number": 52,
-      "state": "closed",
-      "date": "2026-12-23T00:21:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/52"
-    },
-    {
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -716,24 +743,6 @@
       "sha": "d737d14",
       "date": "2026-12-23T00:21:58Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d737d149bee3c7d66b2cd226338d2c07ebd71ba5"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: analyze 30 Claude use cases and ideation principles (#51)",
-      "sha": "c075d6e",
-      "date": "2026-12-23T00:21:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c075d6ef9011439198d331fda822d92d1c86b228"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "notes: summarize Addy Osmani app verification workflow (#50)",
-      "sha": "cf81491",
-      "date": "2026-12-23T00:21:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/cf814917d7215be271c71a0fb70ecb77b8d5c600"
     },
     {
       "type": "pr",
@@ -853,15 +862,6 @@
       "sha": "c6f4069",
       "date": "2026-12-22T20:10:28Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c6f40695f0b4ffc016313812c34b2cd9809ded96"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(meetings): 2026-12-23 제1회 오류·운영 회의록 추가",
-      "sha": "ea272c7",
-      "date": "2026-12-22T18:19:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ea272c739d93c476a184348793a885bdc844a8fb"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 19,
+      "commits": 16,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 7,
+      "commits": 9,
       "prs": 0,
       "issues": 0,
       "reviews": 0
