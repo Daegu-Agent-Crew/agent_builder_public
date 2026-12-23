@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T03:06:56Z",
-  "since": "2026-11-23T03:06:15Z",
+  "generated": "2026-12-23T03:45:21Z",
+  "since": "2026-11-23T03:44:54Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 6,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-23T02:35:51Z",
+      "pushed_at": "2026-12-23T03:07:26Z",
       "recent_commits": [
+        {
+          "sha": "0a13500",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-23T03:07:25Z"
+        },
+        {
+          "sha": "1994927",
+          "message": "chore(dashboard): auto-refresh github activity (2026-12-23T03:06:56Z)",
+          "author": "Laika",
+          "date": "2026-12-23T03:07:01Z"
+        },
         {
           "sha": "518941a",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "docs: extract agent control insights and near-term outlook (#55)",
           "author": "sfex11",
           "date": "2026-12-23T00:22:10Z"
-        },
-        {
-          "sha": "f53e18c",
-          "message": "docs: summarize alignment evaluation awareness thread (#53)",
-          "author": "sfex11",
-          "date": "2026-12-23T00:22:04Z"
-        },
-        {
-          "sha": "d737d14",
-          "message": "docs: summarize AI access divide thread with source checks (#52)",
-          "author": "sfex11",
-          "date": "2026-12-23T00:21:58Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-23T00:46:36Z",
+      "pushed_at": "2026-12-23T03:33:58Z",
       "recent_commits": [
+        {
+          "sha": "88d8a5b",
+          "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-23",
+          "author": "대구루 (AI)",
+          "date": "2026-12-23T03:33:57Z"
+        },
         {
           "sha": "71979e0",
           "message": "docs: record dashboard refresh and sync-order lesson",
@@ -528,12 +534,6 @@
           "message": "docs(meetings): 2026-12-23 제2회 전략 회의록에 철현 님 직접 회신 확정 반영",
           "author": "sfex11",
           "date": "2026-12-22T21:15:03Z"
-        },
-        {
-          "sha": "940eace",
-          "message": "docs(meetings): 2026-12-23 제2회 전략 회의록 추가",
-          "author": "sfex11",
-          "date": "2026-12-22T20:16:05Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,33 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-23",
+      "sha": "88d8a5b",
+      "date": "2026-12-23T03:33:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/88d8a5ba7c4ad189b9965b9348cd14078800dccc"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "0a13500",
+      "date": "2026-12-23T03:07:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0a13500197c80292e22b4aec427ff3696508a672"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "Laika",
+      "message": "chore(dashboard): auto-refresh github activity (2026-12-23T03:06:56Z)",
+      "sha": "1994927",
+      "date": "2026-12-23T03:07:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1994927704dd8d677acde4ee36b8c8c996ef6fd0"
+    },
+    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -725,24 +752,6 @@
       "state": "closed",
       "date": "2026-12-23T00:22:05Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/53"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: summarize alignment evaluation awareness thread (#53)",
-      "sha": "f53e18c",
-      "date": "2026-12-23T00:22:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f53e18c2c815a248784eb787425ebdbc8b114a08"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: summarize AI access divide thread with source checks (#52)",
-      "sha": "d737d14",
-      "date": "2026-12-23T00:21:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d737d149bee3c7d66b2cd226338d2c07ebd71ba5"
     },
     {
       "type": "pr",
@@ -844,15 +853,6 @@
       "sha": "43976bb",
       "date": "2026-12-22T21:15:03Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/43976bb188601503aa23b0e2f4b542dc47f8749a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(meetings): 2026-12-23 제2회 전략 회의록 추가",
-      "sha": "940eace",
-      "date": "2026-12-22T20:16:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/940eacecab51cd369150527ef3ea50821aaa81bd"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 16,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0
