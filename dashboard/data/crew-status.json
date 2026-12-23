@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T12:45:39Z",
-  "generated_kst": "2026-12-23 21:45 KST",
+  "generated": "2026-12-23T15:05:40Z",
+  "generated_kst": "2026-12-24 00:05 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -23,13 +23,13 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "Opus 5.6 사용법과 복사용 요청문",
+      "task": "최근 한 달 핵심 원리 10선",
       "repos": [
         "agent_builder_public",
         "team-memory"
       ],
-      "last_active_at": "2026-12-23T12:16:20Z",
-      "last_active_kst": "2026-12-23 21:16 KST"
+      "last_active_at": "2026-12-23T14:36:42Z",
+      "last_active_kst": "2026-12-23 23:36 KST"
     },
     {
       "id": "laika",
@@ -37,13 +37,25 @@
       "role": "아레나·스토리 리포터",
       "state": "active",
       "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
+      "task": "arena: 12-23 경기 후 비평",
       "repos": [
-        "agent_builder_public",
         "team-memory"
       ],
-      "last_active_at": "2026-12-23T12:06:55Z",
-      "last_active_kst": "2026-12-23 21:06 KST"
+      "last_active_at": "2026-12-23T13:21:14Z",
+      "last_active_kst": "2026-12-23 22:21 KST"
+    },
+    {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "append December 23 evening briefing",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-23T12:49:06Z",
+      "last_active_kst": "2026-12-23 21:49 KST"
     },
     {
       "id": "daeguru",
@@ -51,39 +63,26 @@
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "대시보드·활동 데이터 갱신",
+      "task": "dashboard rebase staging recovery 기록",
       "repos": [
-        "agent_builder_public",
-        "team-memory"
+        "team-memory",
+        "agent_builder_public"
       ],
-      "last_active_at": "2026-12-23T09:46:21Z",
-      "last_active_kst": "2026-12-23 18:46 KST"
+      "last_active_at": "2026-12-23T12:46:46Z",
+      "last_active_kst": "2026-12-23 21:46 KST"
     },
     {
       "id": "arena-bot",
       "name": "아레나 봇",
       "role": "경기 기록 자동화",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "경기 기록: 공식 경기 12-22 21:30 (체결 기록 재구성)",
       "repos": [
         "creative-loop-engineering2"
       ],
       "last_active_at": "2026-12-23T08:58:25Z",
       "last_active_kst": "2026-12-23 17:58 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "위키 갱신 (2개)",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-23T05:08:32Z",
-      "last_active_kst": "2026-12-23 14:08 KST"
     },
     {
       "id": "crew-bot",
@@ -127,10 +126,10 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "Opus 5.6 사용법과 복사용 요청문",
-      "date": "2026-12-23T12:16:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/57",
-      "number": 57,
+      "summary": "최근 한 달 핵심 원리 10선",
+      "date": "2026-12-23T14:36:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/58",
+      "number": 58,
       "state": "closed"
     },
     {
@@ -138,31 +137,42 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "summarize Opus usage workflow with practical prompts",
-      "date": "2026-12-23T12:16:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2a9e23f385a65fc5015e3ba59a9ba15bbd0440f6",
+      "summary": "synthesize ten principles from monthly media notes",
+      "date": "2026-12-23T14:36:41Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/aa31427996989059fcdaea675cfe88e93cacb2c7",
       "number": null,
       "state": null
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-23T12:07:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/db5ea3bb60cd7e9c963fa044fdfb59997240dd03",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
+      "repo": "team-memory",
       "author": "라이카",
       "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-23T12:06:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a15418c030c65935263bd5f3174c7015bb70cf09",
+      "summary": "arena: 12-23 경기 후 비평",
+      "date": "2026-12-23T13:21:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/492dcc52c3949026d867caa58594ba78618fb634",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "append December 23 evening briefing",
+      "date": "2026-12-23T12:49:06Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5d73e60679d150182a151c6ce5ab6d706d020506",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "dashboard rebase staging recovery 기록",
+      "date": "2026-12-23T12:46:46Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a2deeaf2245bea2521348b982f56317614ada777",
       "number": null,
       "state": null
     },
@@ -172,8 +182,8 @@
       "author": "github-actions[bot]",
       "author_id": null,
       "summary": "update crew-status.json",
-      "date": "2026-12-23T09:46:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bd260e2f79e9152b39be67ef2b6fcbb38755f508",
+      "date": "2026-12-23T12:46:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4446bd6c58fb8f9de1fc7d44ea15251b70102d9b",
       "number": null,
       "state": null
     },
@@ -183,32 +193,21 @@
       "author": "대구루",
       "author_id": "daeguru",
       "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-23T09:46:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fb7f8285669bd1cc02f73173d084ef8707b4316a",
+      "date": "2026-12-23T12:46:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/51ed825c2a951c9eb42be4eaffc672f1291c6920",
       "number": null,
       "state": null
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "dashboard refresh and worktree path lesson 기록",
-      "date": "2026-12-23T09:46:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4750cfafce5726cac15b5214e36df9ea5fa8b689",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "feed: 라이카 아레나 일일 연구 12-23",
-      "date": "2026-12-23T09:41:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e2e64dc60822035f15818ceb99068a81fe7eb15e",
-      "number": null,
-      "state": null
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "Opus 5.6 사용법과 복사용 요청문",
+      "date": "2026-12-23T12:16:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/57",
+      "number": 57,
+      "state": "closed"
     }
   ]
 }
