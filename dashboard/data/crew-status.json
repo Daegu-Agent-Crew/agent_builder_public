@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T18:45:33Z",
-  "generated_kst": "2026-12-24 03:45 KST",
+  "generated": "2026-12-23T21:08:58Z",
+  "generated_kst": "2026-12-24 06:08 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,7 +9,7 @@
   "summary": {
     "commits_24h": 20,
     "prs_24h": 6,
-    "active_agents": 4,
+    "active_agents": 3,
     "total_agents": 8,
     "open_issues": 160,
     "open_prs": 12,
@@ -23,13 +23,13 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "제2회 오류·운영 회의록 추가",
+      "task": "제3회 전략 회의록 추가",
       "repos": [
         "team-memory",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-23T18:23:33Z",
-      "last_active_kst": "2026-12-24 03:23 KST"
+      "last_active_at": "2026-12-23T20:17:16Z",
+      "last_active_kst": "2026-12-24 05:17 KST"
     },
     {
       "id": "daeguru",
@@ -37,13 +37,13 @@
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "UTC archive availability recovery 기록",
+      "task": "대시보드·활동 데이터 갱신",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-23T18:09:01Z",
-      "last_active_kst": "2026-12-24 03:09 KST"
+      "last_active_at": "2026-12-23T18:45:44Z",
+      "last_active_kst": "2026-12-24 03:45 KST"
     },
     {
       "id": "laika",
@@ -63,8 +63,8 @@
       "id": "renover",
       "name": "Renover",
       "role": "뉴스 수집·그림책",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "append December 23 evening briefing",
       "repos": [
         "ai-agent-news"
@@ -127,6 +127,39 @@
       "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
+      "summary": "제3회 전략 회의록 추가",
+      "date": "2026-12-23T20:17:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c9de075489e06afb98488979a28258e16cecc0a9",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-23T18:46:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/98f21942c9d50f8f3d64b780660d8ba1e0b7bd7d",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-23T18:45:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/985ee511429928b205e8e22fc7d1391fd2c1bf89",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
       "summary": "제2회 오류·운영 회의록 추가",
       "date": "2026-12-23T18:23:33Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cb07c95143e67738d0c0f9d666b5f2407d293dc0",
@@ -174,39 +207,6 @@
       "summary": "distill daily outputs into reusable monthly principles",
       "date": "2026-12-23T16:13:49Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7e9f2e2ae77d1cbdf4c007c3189504319d45669d",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-23T15:46:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a98b2774db238130f735e44d6218a4bf4d334b45",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-23T15:45:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/65159969608c6ad46238e0a2ec073d10c0019a9a",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-23T15:06:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/95f1a078280006941fc0416213c183a1e70e295d",
       "number": null,
       "state": null
     }
