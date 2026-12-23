@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T00:45:34Z",
-  "generated_kst": "2026-12-23 09:45 KST",
+  "generated": "2026-12-23T03:06:56Z",
+  "generated_kst": "2026-12-23 12:06 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -11,8 +11,8 @@
     "prs_24h": 6,
     "active_agents": 3,
     "total_agents": 8,
-    "open_issues": 159,
-    "open_prs": 11,
+    "open_issues": 160,
+    "open_prs": 12,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
@@ -23,13 +23,27 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "뉴스 크론 계정 경로·실패 판정 복구 교훈",
+      "task": "보상·규모 설명과 METR 원인 분석 비교",
+      "repos": [
+        "agent_builder_public",
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-23T02:36:03Z",
+      "last_active_kst": "2026-12-23 11:36 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "dashboard refresh and sync-order lesson 기록",
       "repos": [
         "team-memory",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-23T00:24:58Z",
-      "last_active_kst": "2026-12-23 09:24 KST"
+      "last_active_at": "2026-12-23T00:46:34Z",
+      "last_active_kst": "2026-12-23 09:46 KST"
     },
     {
       "id": "renover",
@@ -43,20 +57,6 @@
       ],
       "last_active_at": "2026-12-23T00:24:00Z",
       "last_active_kst": "2026-12-23 09:24 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "archive published episode 052 and preserve eight-panel script",
-      "repos": [
-        "three-body-comic",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-22T23:12:10Z",
-      "last_active_kst": "2026-12-23 08:12 KST"
     },
     {
       "id": "arena-bot",
@@ -121,6 +121,50 @@
   "recent_timeline": [
     {
       "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "보상·규모 설명과 METR 원인 분석 비교",
+      "date": "2026-12-23T02:36:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/56",
+      "number": 56,
+      "state": "open"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "dashboard refresh and sync-order lesson 기록",
+      "date": "2026-12-23T00:46:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/71979e00897e88044b016207853e9d3257ab3b1f",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-23T00:46:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/518941a483ef47ead39348b597e28a5611487843",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-23T00:45:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e9f25bb1e2e3a4e1b30b6d4e01d887e7ae6509b0",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
       "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
@@ -161,50 +205,6 @@
       "date": "2026-12-23T00:22:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/55",
       "number": 55,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "extract agent control insights and near-term outlook",
-      "date": "2026-12-23T00:22:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c1c8a09a3bd22bc1e2c7427508c20831a6e7e75f",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "alignment evaluation awareness Threads summary",
-      "date": "2026-12-23T00:22:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/53",
-      "number": 53,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "summarize alignment evaluation awareness thread",
-      "date": "2026-12-23T00:22:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f53e18c2c815a248784eb787425ebdbc8b114a08",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "AI access divide Threads summary",
-      "date": "2026-12-23T00:21:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/52",
-      "number": 52,
       "state": "closed"
     }
   ]
