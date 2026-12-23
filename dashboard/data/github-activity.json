@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T15:45:37Z",
-  "since": "2026-11-23T15:45:09Z",
+  "generated": "2026-12-23T18:06:08Z",
+  "since": "2026-11-23T18:05:29Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 6,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-23T15:06:15Z",
+      "pushed_at": "2026-12-23T15:46:15Z",
       "recent_commits": [
+        {
+          "sha": "a98b277",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-23T15:46:14Z"
+        },
+        {
+          "sha": "6515996",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-23T15:45:50Z"
+        },
         {
           "sha": "95f1a07",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "docs: synthesize ten principles from monthly media notes (#58)",
           "author": "sfex11",
           "date": "2026-12-23T14:36:41Z"
-        },
-        {
-          "sha": "4446bd6",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-23T12:46:29Z"
-        },
-        {
-          "sha": "51ed825",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-23T12:46:01Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-23T13:21:18Z",
+      "pushed_at": "2026-12-23T16:13:49Z",
       "recent_commits": [
+        {
+          "sha": "7e9f2e2",
+          "message": "docs: distill daily outputs into reusable monthly principles",
+          "author": "sfex11",
+          "date": "2026-12-23T16:13:49Z"
+        },
         {
           "sha": "492dcc5",
           "message": "arena: 2026-12-23 경기 후 비평",
@@ -528,12 +534,6 @@
           "message": "feed: 라이카 아레나 일일 연구 2026-12-23",
           "author": "Laika",
           "date": "2026-12-23T09:41:03Z"
-        },
-        {
-          "sha": "780dc1a",
-          "message": "log: 관측 한 줄 2026-12-23",
-          "author": "대구루 (AI)",
-          "date": "2026-12-23T09:33:16Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs: distill daily outputs into reusable monthly principles",
+      "sha": "7e9f2e2",
+      "date": "2026-12-23T16:13:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7e9f2e2ae77d1cbdf4c007c3189504319d45669d"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "a98b277",
+      "date": "2026-12-23T15:46:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a98b2774db238130f735e44d6218a4bf4d334b45"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "6515996",
+      "date": "2026-12-23T15:45:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/65159969608c6ad46238e0a2ec073d10c0019a9a"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "github-actions[bot]",
       "message": "chore(dashboard): update crew-status.json",
@@ -697,24 +724,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a2deeaf2245bea2521348b982f56317614ada777"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "4446bd6",
-      "date": "2026-12-23T12:46:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4446bd6c58fb8f9de1fc7d44ea15251b70102d9b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "51ed825",
-      "date": "2026-12-23T12:46:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/51ed825c2a951c9eb42be4eaffc672f1291c6920"
-    },
-    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -741,15 +750,6 @@
       "sha": "e2e64dc",
       "date": "2026-12-23T09:41:03Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e2e64dc60822035f15818ceb99068a81fe7eb15e"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-23",
-      "sha": "780dc1a",
-      "date": "2026-12-23T09:33:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/780dc1a5b49cd847dff0daf39503fd2f7239496e"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 11,
+      "commits": 12,
       "prs": 21,
       "issues": 0,
       "reviews": 0
