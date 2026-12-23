@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:08:58Z",
-  "generated_kst": "2026-12-24 06:08 KST",
+  "generated": "2026-12-23T21:45:33Z",
+  "generated_kst": "2026-12-24 06:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -18,6 +18,33 @@
   },
   "agents": [
     {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: 관측 한 줄 12-24",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-23T21:34:05Z",
+      "last_active_kst": "2026-12-24 06:34 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드 활동 데이터 자동 갱신",
+      "repos": [
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-23T21:08:58Z",
+      "last_active_kst": "2026-12-24 06:08 KST"
+    },
+    {
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
@@ -30,34 +57,6 @@
       ],
       "last_active_at": "2026-12-23T20:17:16Z",
       "last_active_kst": "2026-12-24 05:17 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드·활동 데이터 갱신",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-23T18:45:44Z",
-      "last_active_kst": "2026-12-24 03:45 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-23T18:06:08Z",
-      "last_active_kst": "2026-12-24 03:06 KST"
     },
     {
       "id": "renover",
@@ -125,6 +124,39 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: 관측 한 줄 12-24",
+      "date": "2026-12-23T21:34:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2792ef14f48816a0c835c08f2b8c5eeb58f403a3",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-23T21:09:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8cc7d2a9613f832f6ac986247263adf5d58f28c7",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "대시보드 활동 데이터 자동 갱신",
+      "date": "2026-12-23T21:08:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/341bdd00920e5b1afa7b3d4bfebdc7c9e849ebe1",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
       "summary": "제3회 전략 회의록 추가",
@@ -174,39 +206,6 @@
       "summary": "UTC archive availability recovery 기록",
       "date": "2026-12-23T18:09:01Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a70a9bf85fff36ae1a448fcd17cf6b51754db656",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-23T18:06:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3f6f8f525cef83cbb1430bf500f585d9c7646615",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-23T18:06:08Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f94898a59fc4e90629eb35a78075ec8b82f23166",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "distill daily outputs into reusable monthly principles",
-      "date": "2026-12-23T16:13:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7e9f2e2ae77d1cbdf4c007c3189504319d45669d",
       "number": null,
       "state": null
     }
