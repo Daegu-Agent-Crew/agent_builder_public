@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T03:07:51Z",
-  "generated_kst": "2026-12-24 12:07 KST",
+  "generated": "2026-12-24T03:45:45Z",
+  "generated_kst": "2026-12-24 12:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -23,13 +23,26 @@
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "dashboard refresh and rebase recovery 기록",
+      "task": "관측 기록: 관측 한 줄 12-24",
       "repos": [
         "team-memory",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-24T00:46:50Z",
-      "last_active_kst": "2026-12-24 09:46 KST"
+      "last_active_at": "2026-12-24T03:33:31Z",
+      "last_active_kst": "2026-12-24 12:33 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드 활동 데이터 자동 갱신",
+      "repos": [
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-24T03:07:51Z",
+      "last_active_kst": "2026-12-24 12:07 KST"
     },
     {
       "id": "renover",
@@ -57,19 +70,6 @@
       ],
       "last_active_at": "2026-12-24T00:21:37Z",
       "last_active_kst": "2026-12-24 09:21 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-24T00:05:58Z",
-      "last_active_kst": "2026-12-24 09:05 KST"
     },
     {
       "id": "arena-bot",
@@ -123,6 +123,39 @@
   "recent_timeline": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: 관측 한 줄 12-24",
+      "date": "2026-12-24T03:33:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4e69228f63b7dd669ef0477e6f5b1d9c1b002cf9",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-24T03:08:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/760b464eebbddf1fe0ad77a5147fc93320da681f",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "대시보드 활동 데이터 자동 갱신",
+      "date": "2026-12-24T03:07:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b80636b1c833424f47e020b95609c4619792866f",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "agent:daeguru",
       "author_id": null,
@@ -173,39 +206,6 @@
       "summary": "미래예측 그림책 — 물금이 사라진 아침",
       "date": "2026-12-24T00:25:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5a5810601f8ab67a1ce792ec7808ed6c5311f046",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "피클 무료 전략·데이터 경쟁력·전망 분석",
-      "date": "2026-12-24T00:21:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/60",
-      "number": 60,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "analyze Pickle free strategy data advantages and outlook",
-      "date": "2026-12-24T00:21:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4395351e519ed70e0f8edc9214cbe7eabfe2a3f3",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "뉴스 그림책",
-      "date": "2026-12-24T00:15:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/0764668def56024da8ba6359d60f65c4be7c9186",
       "number": null,
       "state": null
     }
