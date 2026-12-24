@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T03:45:45Z",
-  "since": "2026-11-24T03:45:18Z",
+  "generated": "2026-12-24T06:06:19Z",
+  "since": "2026-11-24T06:05:41Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,26 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-24T03:08:20Z",
+      "pushed_at": "2026-12-24T05:09:40Z",
       "recent_commits": [
+        {
+          "sha": "9e6f76d",
+          "message": "docs: summarize AI power concentration thread with source limits (#61)",
+          "author": "sfex11",
+          "date": "2026-12-24T05:09:39Z"
+        },
+        {
+          "sha": "b0f45e4",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-24T03:46:27Z"
+        },
+        {
+          "sha": "3b65646",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-24T03:46:04Z"
+        },
         {
           "sha": "760b464",
           "message": "chore(dashboard): update crew-status.json",
@@ -73,27 +91,17 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-24T03:07:51Z)",
           "author": "Laika",
           "date": "2026-12-24T03:07:51Z"
-        },
-        {
-          "sha": "6de63e8",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-24T00:46:22Z"
-        },
-        {
-          "sha": "f310bc5",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-24T00:45:59Z"
-        },
-        {
-          "sha": "4395351",
-          "message": "docs: analyze Pickle free strategy data advantages and outlook (#60)",
-          "author": "sfex11",
-          "date": "2026-12-24T00:21:36Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 61,
+          "title": "docs: summarize new-world AI power thread",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-24T05:09:40Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/61"
+        },
         {
           "number": 60,
           "title": "docs: 피클 무료 전략·데이터 경쟁력·전망 분석",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-23T23:51:14Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/56"
-        },
-        {
-          "number": 59,
-          "title": "삼체 데일리 53화 — 한자리에 앉는 일",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-23T23:10:56Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/59"
         }
       ]
     },
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-24T02:59:40Z",
+      "pushed_at": "2026-12-24T05:10:33Z",
       "recent_commits": [
+        {
+          "sha": "0fc52be",
+          "message": "📚 2026-12-24: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-24T05:10:02Z"
+        },
         {
           "sha": "7df6787",
           "message": "data(radar): 주간 바이럴 레이더 2026-12-24",
@@ -152,12 +158,6 @@
           "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-24",
           "author": "대구루",
           "date": "2026-12-23T23:22:23Z"
-        },
-        {
-          "sha": "1a9a40f",
-          "message": "📰 2026-12-24: 뉴스 수집 (5건)",
-          "author": "Renover",
-          "date": "2026-12-23T23:10:41Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,52 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-24: 위키 갱신 (2개)",
+      "sha": "0fc52be",
+      "date": "2026-12-24T05:10:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/0fc52be9dc3b904fab4c1f698d6e2d7eaf5743b2"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: summarize new-world AI power thread",
+      "number": 61,
+      "state": "closed",
+      "date": "2026-12-24T05:09:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/61"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: summarize AI power concentration thread with source limits (#61)",
+      "sha": "9e6f76d",
+      "date": "2026-12-24T05:09:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9e6f76dae5db34f346b2f14ad482cea0342ad426"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "b0f45e4",
+      "date": "2026-12-24T03:46:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b0f45e4632eec2d7e1e659600ed6f819e16e8706"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "3b65646",
+      "date": "2026-12-24T03:46:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3b65646c2fb5d1adcb49d734aaf3d722c65f4cac"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: 관측 한 줄 2026-12-24",
@@ -679,24 +725,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "6de63e8",
-      "date": "2026-12-24T00:46:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6de63e82fda49f2450b67f6ab316acc67594ffbd"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "f310bc5",
-      "date": "2026-12-24T00:45:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f310bc577b0dddbc4b8d95ad40f7a936e5d1f827"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📖 2026-12-24: 미래예측 그림책 — 물금이 사라진 아침",
@@ -713,15 +741,6 @@
       "state": "closed",
       "date": "2026-12-24T00:21:37Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/60"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: analyze Pickle free strategy data advantages and outlook (#60)",
-      "sha": "4395351",
-      "date": "2026-12-24T00:21:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4395351e519ed70e0f8edc9214cbe7eabfe2a3f3"
     },
     {
       "type": "commit",
@@ -759,25 +778,6 @@
       "sha": "4c613ac",
       "date": "2026-12-23T23:12:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/4c613ac6d3f5b4b350722003f97961008b14be2c"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "삼체 데일리 53화 — 한자리에 앉는 일",
-      "number": 59,
-      "state": "closed",
-      "date": "2026-12-23T23:10:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/59"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-24: 뉴스 수집 (5건)",
-      "sha": "1a9a40f",
-      "date": "2026-12-23T23:10:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1a9a40f16f38be4ff13169993643a2cbe9baf41c"
     },
     {
       "type": "commit",
