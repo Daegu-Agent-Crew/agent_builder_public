@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T00:45:33Z",
-  "since": "2026-11-24T00:45:04Z",
+  "generated": "2026-12-24T03:07:51Z",
+  "since": "2026-11-24T03:07:11Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-24T00:21:36Z",
+      "pushed_at": "2026-12-24T00:46:23Z",
       "recent_commits": [
+        {
+          "sha": "6de63e8",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-24T00:46:22Z"
+        },
+        {
+          "sha": "f310bc5",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-24T00:45:59Z"
+        },
         {
           "sha": "4395351",
           "message": "docs: analyze Pickle free strategy data advantages and outlook (#60)",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-24T00:05:58Z)",
           "author": "Laika",
           "date": "2026-12-24T00:05:58Z"
-        },
-        {
-          "sha": "a4243ee",
-          "message": "docs: compare reward and scale explanations of misalignment (#56)",
-          "author": "sfex11",
-          "date": "2026-12-23T23:51:13Z"
-        },
-        {
-          "sha": "8242a2a",
-          "message": "feat: 삼체 데일리 53화 지구 방위 회의 발행 (#59)",
-          "author": "sfex11",
-          "date": "2026-12-23T23:10:56Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-24T00:25:29Z",
+      "pushed_at": "2026-12-24T02:59:40Z",
       "recent_commits": [
+        {
+          "sha": "7df6787",
+          "message": "data(radar): 주간 바이럴 레이더 2026-12-24",
+          "author": "agent:daeguru",
+          "date": "2026-12-24T02:59:39Z"
+        },
         {
           "sha": "5a58106",
           "message": "📖 2026-12-24: 미래예측 그림책 — 물금이 사라진 아침",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-24: 뉴스 수집 (5건)",
           "author": "Renover",
           "date": "2026-12-23T23:10:41Z"
-        },
-        {
-          "sha": "5d73e60",
-          "message": "docs: append December 23 evening briefing",
-          "author": "Renover",
-          "date": "2026-12-23T12:49:06Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-23T21:34:05Z",
+      "pushed_at": "2026-12-24T00:46:50Z",
       "recent_commits": [
+        {
+          "sha": "e83aa7d",
+          "message": "docs: record dashboard refresh and rebase recovery",
+          "author": "daeguru",
+          "date": "2026-12-24T00:46:50Z"
+        },
         {
           "sha": "2792ef1",
           "message": "log: 관측 한 줄 2026-12-24",
@@ -528,12 +534,6 @@
           "message": "docs(lessons): record UTC archive availability recovery",
           "author": "daeguru",
           "date": "2026-12-23T18:09:01Z"
-        },
-        {
-          "sha": "7e9f2e2",
-          "message": "docs: distill daily outputs into reusable monthly principles",
-          "author": "sfex11",
-          "date": "2026-12-23T16:13:49Z"
         }
       ],
       "recent_prs": [
@@ -635,6 +635,42 @@
     {
       "type": "commit",
       "repo": "ai-agent-news",
+      "author": "agent:daeguru",
+      "message": "data(radar): 주간 바이럴 레이더 2026-12-24",
+      "sha": "7df6787",
+      "date": "2026-12-24T02:59:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7df67877d410c394472da69bb7841b3c2872e6f5"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "daeguru",
+      "message": "docs: record dashboard refresh and rebase recovery",
+      "sha": "e83aa7d",
+      "date": "2026-12-24T00:46:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e83aa7db6b52cdc3107ca3e958c388a6aa462d8e"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "6de63e8",
+      "date": "2026-12-24T00:46:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6de63e82fda49f2450b67f6ab316acc67594ffbd"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "f310bc5",
+      "date": "2026-12-24T00:45:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f310bc577b0dddbc4b8d95ad40f7a936e5d1f827"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
       "author": "Renover",
       "message": "📖 2026-12-24: 미래예측 그림책 — 물금이 사라진 아침",
       "sha": "5a58106",
@@ -699,15 +735,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: compare reward and scale explanations of misalignment (#56)",
-      "sha": "a4243ee",
-      "date": "2026-12-23T23:51:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a4243eef2ed7ac647a7493a9b376c4cbcbc54814"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "대구루",
       "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-24",
@@ -733,15 +760,6 @@
       "state": "closed",
       "date": "2026-12-23T23:10:56Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/59"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat: 삼체 데일리 53화 지구 방위 회의 발행 (#59)",
-      "sha": "8242a2a",
-      "date": "2026-12-23T23:10:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8242a2a73dcf0fad8558f63cc96280ec1132991c"
     },
     {
       "type": "commit",
@@ -815,24 +833,6 @@
       "sha": "a70a9bf",
       "date": "2026-12-23T18:09:01Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a70a9bf85fff36ae1a448fcd17cf6b51754db656"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: distill daily outputs into reusable monthly principles",
-      "sha": "7e9f2e2",
-      "date": "2026-12-23T16:13:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7e9f2e2ae77d1cbdf4c007c3189504319d45669d"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "docs: append December 23 evening briefing",
-      "sha": "5d73e60",
-      "date": "2026-12-23T12:49:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5d73e60679d150182a151c6ce5ab6d706d020506"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 16,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 8,
+      "commits": 10,
       "prs": 0,
       "issues": 0,
       "reviews": 0
