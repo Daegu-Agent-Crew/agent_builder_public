@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T03:45:45Z",
-  "generated_kst": "2026-12-24 12:45 KST",
+  "generated": "2026-12-24T06:06:19Z",
+  "generated_kst": "2026-12-24 15:06 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -18,18 +18,45 @@
   },
   "agents": [
     {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "위키 갱신 (2개)",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-24T05:10:02Z",
+      "last_active_kst": "2026-12-24 14:10 KST"
+    },
+    {
+      "id": "sfex11",
+      "name": "회장님",
+      "role": "sfex11 · 크루 운영",
+      "state": "active",
+      "state_label": "활발",
+      "task": "summarize new-world AI power thread",
+      "repos": [
+        "agent_builder_public",
+        "creative-loop-engineering2"
+      ],
+      "last_active_at": "2026-12-24T05:09:40Z",
+      "last_active_kst": "2026-12-24 14:09 KST"
+    },
+    {
       "id": "daeguru",
       "name": "대구루",
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "관측 기록: 관측 한 줄 12-24",
+      "task": "대시보드·활동 데이터 갱신",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-24T03:33:31Z",
-      "last_active_kst": "2026-12-24 12:33 KST"
+      "last_active_at": "2026-12-24T03:46:04Z",
+      "last_active_kst": "2026-12-24 12:46 KST"
     },
     {
       "id": "laika",
@@ -43,33 +70,6 @@
       ],
       "last_active_at": "2026-12-24T03:07:51Z",
       "last_active_kst": "2026-12-24 12:07 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "active",
-      "state_label": "활발",
-      "task": "미래예측 그림책 — 물금이 사라진 아침",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-24T00:25:11Z",
-      "last_active_kst": "2026-12-24 09:25 KST"
-    },
-    {
-      "id": "sfex11",
-      "name": "회장님",
-      "role": "sfex11 · 크루 운영",
-      "state": "active",
-      "state_label": "활발",
-      "task": "피클 무료 전략·데이터 경쟁력·전망 분석",
-      "repos": [
-        "agent_builder_public",
-        "creative-loop-engineering2"
-      ],
-      "last_active_at": "2026-12-24T00:21:37Z",
-      "last_active_kst": "2026-12-24 09:21 KST"
     },
     {
       "id": "arena-bot",
@@ -123,6 +123,61 @@
   "recent_timeline": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "위키 갱신 (2개)",
+      "date": "2026-12-24T05:10:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/0fc52be9dc3b904fab4c1f698d6e2d7eaf5743b2",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "summarize new-world AI power thread",
+      "date": "2026-12-24T05:09:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/61",
+      "number": 61,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "summarize AI power concentration thread with source limits",
+      "date": "2026-12-24T05:09:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9e6f76dae5db34f346b2f14ad482cea0342ad426",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-24T03:46:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b0f45e4632eec2d7e1e659600ed6f819e16e8706",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-24T03:46:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3b65646c2fb5d1adcb49d734aaf3d722c65f4cac",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루",
       "author_id": "daeguru",
@@ -151,61 +206,6 @@
       "summary": "대시보드 활동 데이터 자동 갱신",
       "date": "2026-12-24T03:07:51Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b80636b1c833424f47e020b95609c4619792866f",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "agent:daeguru",
-      "author_id": null,
-      "summary": "주간 바이럴 레이더 12-24",
-      "date": "2026-12-24T02:59:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7df67877d410c394472da69bb7841b3c2872e6f5",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "dashboard refresh and rebase recovery 기록",
-      "date": "2026-12-24T00:46:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e83aa7db6b52cdc3107ca3e958c388a6aa462d8e",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-24T00:46:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6de63e82fda49f2450b67f6ab316acc67594ffbd",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-24T00:45:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f310bc577b0dddbc4b8d95ad40f7a936e5d1f827",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "미래예측 그림책 — 물금이 사라진 아침",
-      "date": "2026-12-24T00:25:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5a5810601f8ab67a1ce792ec7808ed6c5311f046",
       "number": null,
       "state": null
     }
