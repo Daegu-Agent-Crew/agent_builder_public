@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-24T06:06:19Z",
-  "generated_kst": "2026-12-24 15:06 KST",
+  "generated": "2026-12-24T15:45:50Z",
+  "generated_kst": "2026-12-25 00:45 KST",
   "health": {
-    "level": "warn",
-    "label": "지연",
-    "reason": "데이터 갱신이 몇 시간 지연되고 있습니다"
+    "level": "ok",
+    "label": "정상",
+    "reason": "데이터가 최신입니다"
   },
   "summary": {
     "commits_24h": 19,
-    "prs_24h": 4,
-    "active_agents": 4,
+    "prs_24h": 6,
+    "active_agents": 2,
     "total_agents": 8,
     "open_issues": 159,
     "open_prs": 11,
@@ -18,17 +18,18 @@
   },
   "agents": [
     {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "위키 갱신 (2개)",
+      "task": "board: daeguru ACK 라이카 글 2건(12-23)",
       "repos": [
+        "team-memory",
         "ai-agent-news"
       ],
-      "last_active_at": "2026-12-24T05:10:02Z",
-      "last_active_kst": "2026-12-24 14:10 KST"
+      "last_active_at": "2026-12-24T15:01:18Z",
+      "last_active_kst": "2026-12-25 00:01 KST"
     },
     {
       "id": "sfex11",
@@ -36,40 +37,13 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "summarize new-world AI power thread",
+      "task": "대구루 무한 생성 AI 공장 심층 조사·설계서",
       "repos": [
-        "agent_builder_public",
-        "creative-loop-engineering2"
-      ],
-      "last_active_at": "2026-12-24T05:09:40Z",
-      "last_active_kst": "2026-12-24 14:09 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드·활동 데이터 갱신",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-24T03:46:04Z",
-      "last_active_kst": "2026-12-24 12:46 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
+        "team-memory",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-24T03:07:51Z",
-      "last_active_kst": "2026-12-24 12:07 KST"
+      "last_active_at": "2026-12-24T10:13:59Z",
+      "last_active_kst": "2026-12-24 19:13 KST"
     },
     {
       "id": "arena-bot",
@@ -77,12 +51,38 @@
       "role": "경기 기록 자동화",
       "state": "idle",
       "state_label": "대기",
-      "task": "경기 기록: 공식 경기 12-22 21:30 (체결 기록 재구성)",
+      "task": "경기 기록: 공식 경기 12-23 21:30 (체결 기록 재구성)",
       "repos": [
         "creative-loop-engineering2"
       ],
-      "last_active_at": "2026-12-23T08:58:25Z",
-      "last_active_kst": "2026-12-23 17:58 KST"
+      "last_active_at": "2026-12-24T09:08:24Z",
+      "last_active_kst": "2026-12-24 18:08 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "idle",
+      "state_label": "대기",
+      "task": "대시보드 활동 데이터 자동 갱신",
+      "repos": [
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-24T06:06:19Z",
+      "last_active_kst": "2026-12-24 15:06 KST"
+    },
+    {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "idle",
+      "state_label": "대기",
+      "task": "위키 갱신 (2개)",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-24T05:10:02Z",
+      "last_active_kst": "2026-12-24 14:10 KST"
     },
     {
       "id": "crew-bot",
@@ -123,34 +123,23 @@
   "recent_timeline": [
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "위키 갱신 (2개)",
-      "date": "2026-12-24T05:10:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/0fc52be9dc3b904fab4c1f698d6e2d7eaf5743b2",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "board: daeguru ACK 라이카 글 2건(12-23)",
+      "date": "2026-12-24T15:01:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b5df92b54993fb42c8c8634ed1e89bc1d7d56439",
       "number": null,
       "state": null
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "summarize new-world AI power thread",
-      "date": "2026-12-24T05:09:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/61",
-      "number": 61,
-      "state": "closed"
-    },
-    {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "summarize AI power concentration thread with source limits",
-      "date": "2026-12-24T05:09:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9e6f76dae5db34f346b2f14ad482cea0342ad426",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "교훈 기록: #335 정산 보류 3일 반복 시 입증 경로 교체(M8 일별 HTTP 근거)",
+      "date": "2026-12-24T12:18:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/adb6c621e8cf489affca3e9860e884cb58b26d48",
       "number": null,
       "state": null
     },
@@ -160,19 +149,52 @@
       "author": "github-actions[bot]",
       "author_id": null,
       "summary": "update crew-status.json",
-      "date": "2026-12-24T03:46:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b0f45e4632eec2d7e1e659600ed6f819e16e8706",
+      "date": "2026-12-24T10:36:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1e202c5555fb74b329d9918baf214f14ead79741",
       "number": null,
       "state": null
     },
     {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "대구루 무한 생성 AI 공장 심층 조사·설계서",
+      "date": "2026-12-24T10:13:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/73",
+      "number": 73,
+      "state": "closed"
+    },
+    {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-24T03:46:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3b65646c2fb5d1adcb49d734aaf3d722c65f4cac",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "대구루 무한 생성 AI 공장 심층 조사·설계서",
+      "date": "2026-12-24T10:13:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b04b2cebaef5f3b0f5d675a3ea790010c6fe2c41",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "Policy-to-Evidence 최소형 모의 사례 4건·검증표 초안",
+      "date": "2026-12-24T10:13:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/72",
+      "number": 72,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "Policy-to-Evidence 최소형 모의 사례 4건·검증표 초안",
+      "date": "2026-12-24T10:13:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fbe4fe294b0d6e15e2729c826a9c7a1e2c780391",
       "number": null,
       "state": null
     },
@@ -182,30 +204,8 @@
       "author": "대구루",
       "author_id": "daeguru",
       "summary": "관측 기록: 관측 한 줄 12-24",
-      "date": "2026-12-24T03:33:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4e69228f63b7dd669ef0477e6f5b1d9c1b002cf9",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-24T03:08:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/760b464eebbddf1fe0ad77a5147fc93320da681f",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-24T03:07:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b80636b1c833424f47e020b95609c4619792866f",
+      "date": "2026-12-24T09:39:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/75c679a3e242c227fa2816175e2ac8d8ce3f6186",
       "number": null,
       "state": null
     }
