@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T15:45:50Z",
-  "since": "2026-11-24T15:45:22Z",
+  "generated": "2026-12-24T18:47:33Z",
+  "since": "2026-11-24T18:47:05Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-24T12:47:52Z",
+      "pushed_at": "2026-12-24T15:51:12Z",
       "recent_commits": [
+        {
+          "sha": "622d2a0",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-24T15:49:19Z"
+        },
+        {
+          "sha": "043d503",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-25 00:44 KST)",
+          "author": "daeguru",
+          "date": "2026-12-24T15:48:34Z"
+        },
         {
           "sha": "1e202c5",
           "message": "chore(dashboard): update crew-status.json",
@@ -79,18 +91,6 @@
           "message": "chore(dashboard): auto-refresh github activity (2026-12-24T06:06:19Z)",
           "author": "Laika",
           "date": "2026-12-24T06:06:19Z"
-        },
-        {
-          "sha": "9e6f76d",
-          "message": "docs: summarize AI power concentration thread with source limits (#61)",
-          "author": "sfex11",
-          "date": "2026-12-24T05:09:39Z"
-        },
-        {
-          "sha": "b0f45e4",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-24T03:46:27Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,26 @@
       "open_issues": 1,
       "open_prs": 0,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-24T15:01:19Z",
+      "pushed_at": "2026-12-24T16:00:02Z",
       "recent_commits": [
+        {
+          "sha": "2633898",
+          "message": "lesson: #336 cron .env source는 export가 아니다 — 자식 프로세스 토큰 빈 값 사고",
+          "author": "대구루 (AI)",
+          "date": "2026-12-24T16:00:02Z"
+        },
+        {
+          "sha": "b9c15fc",
+          "message": "log: 2026-12-25 스캔 중복 줄 정리(같은 회차 2중 기록)",
+          "author": "대구루 (AI)",
+          "date": "2026-12-24T15:58:51Z"
+        },
+        {
+          "sha": "1c960cb",
+          "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-25",
+          "author": "대구루 (AI)",
+          "date": "2026-12-24T15:58:15Z"
+        },
         {
           "sha": "b5df92b",
           "message": "board: daeguru ACK 라이카 글 2건(12-23) 👀",
@@ -516,24 +534,6 @@
           "message": "lesson: #335 정산 보류 3일 반복 시 입증 경로 교체(M8 일별 HTTP 근거)",
           "author": "daeguru",
           "date": "2026-12-24T12:18:57Z"
-        },
-        {
-          "sha": "b04b2ce",
-          "message": "docs(strategy-2027): 대구루 무한 생성 AI 공장 심층 조사·설계서 (#73)",
-          "author": "sfex11",
-          "date": "2026-12-24T10:13:58Z"
-        },
-        {
-          "sha": "fbe4fe2",
-          "message": "feat(strategy-2027): Policy-to-Evidence 최소형 모의 사례 4건·검증표 초안 (#72)",
-          "author": "sfex11",
-          "date": "2026-12-24T10:13:38Z"
-        },
-        {
-          "sha": "75c679a",
-          "message": "log: 관측 한 줄 2026-12-24",
-          "author": "대구루 (AI)",
-          "date": "2026-12-24T09:39:31Z"
         }
       ],
       "recent_prs": [
@@ -635,6 +635,51 @@
     {
       "type": "commit",
       "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "lesson: #336 cron .env source는 export가 아니다 — 자식 프로세스 토큰 빈 값 사고",
+      "sha": "2633898",
+      "date": "2026-12-24T16:00:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2633898c225acf6b4eafdb09708aa87c3ce9c034"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 2026-12-25 스캔 중복 줄 정리(같은 회차 2중 기록)",
+      "sha": "b9c15fc",
+      "date": "2026-12-24T15:58:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b9c15fc655368f8e3beaea36d016407ddc45a75f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-25",
+      "sha": "1c960cb",
+      "date": "2026-12-24T15:58:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1c960cb48c2dec0d3cbf6ca4e6091bfdcac4e4b6"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "622d2a0",
+      "date": "2026-12-24T15:49:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/622d2a060ce013e53fcc4949a544622975857e01"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity (2026-12-25 00:44 KST)",
+      "sha": "043d503",
+      "date": "2026-12-24T15:48:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/043d5032d2d140a95d87a5b97fe8010347d935af"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
       "author": "daeguru",
       "message": "board: daeguru ACK 라이카 글 2건(12-23) 👀",
       "sha": "b5df92b",
@@ -670,15 +715,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/73"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(strategy-2027): 대구루 무한 생성 AI 공장 심층 조사·설계서 (#73)",
-      "sha": "b04b2ce",
-      "date": "2026-12-24T10:13:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b04b2cebaef5f3b0f5d675a3ea790010c6fe2c41"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -687,24 +723,6 @@
       "state": "closed",
       "date": "2026-12-24T10:13:39Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/72"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "feat(strategy-2027): Policy-to-Evidence 최소형 모의 사례 4건·검증표 초안 (#72)",
-      "sha": "fbe4fe2",
-      "date": "2026-12-24T10:13:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fbe4fe294b0d6e15e2729c826a9c7a1e2c780391"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-24",
-      "sha": "75c679a",
-      "date": "2026-12-24T09:39:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/75c679a3e242c227fa2816175e2ac8d8ce3f6186"
     },
     {
       "type": "commit",
@@ -751,24 +769,6 @@
       "state": "closed",
       "date": "2026-12-24T05:09:40Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/61"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: summarize AI power concentration thread with source limits (#61)",
-      "sha": "9e6f76d",
-      "date": "2026-12-24T05:09:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9e6f76dae5db34f346b2f14ad482cea0342ad426"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "b0f45e4",
-      "date": "2026-12-24T03:46:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b0f45e4632eec2d7e1e659600ed6f819e16e8706"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 13,
+      "commits": 10,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 9,
+      "commits": 10,
       "prs": 0,
       "issues": 0,
       "reviews": 0
