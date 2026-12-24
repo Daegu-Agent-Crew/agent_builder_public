@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:45:33Z",
-  "since": "2026-11-23T21:45:06Z",
+  "generated": "2026-12-24T00:05:58Z",
+  "since": "2026-11-24T00:05:16Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,43 +57,59 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 6,
-      "open_prs": 2,
+      "open_issues": 5,
+      "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-23T21:09:24Z",
+      "pushed_at": "2026-12-23T23:51:13Z",
       "recent_commits": [
+        {
+          "sha": "a4243ee",
+          "message": "docs: compare reward and scale explanations of misalignment (#56)",
+          "author": "sfex11",
+          "date": "2026-12-23T23:51:13Z"
+        },
+        {
+          "sha": "8242a2a",
+          "message": "feat: 삼체 데일리 53화 지구 방위 회의 발행 (#59)",
+          "author": "sfex11",
+          "date": "2026-12-23T23:10:56Z"
+        },
+        {
+          "sha": "9d080ac",
+          "message": "chore(dashboard): update crew-status.json",
+          "author": "github-actions[bot]",
+          "date": "2026-12-23T21:46:11Z"
+        },
+        {
+          "sha": "fa89bf6",
+          "message": "chore(dashboard): refresh dashboard and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-23T21:45:45Z"
+        },
         {
           "sha": "8cc7d2a",
           "message": "chore(dashboard): update crew-status.json",
           "author": "github-actions[bot]",
           "date": "2026-12-23T21:09:23Z"
-        },
-        {
-          "sha": "341bdd0",
-          "message": "chore(dashboard): auto-refresh github activity (2026-12-23T21:08:58Z)",
-          "author": "Laika",
-          "date": "2026-12-23T21:08:58Z"
-        },
-        {
-          "sha": "98f2194",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-23T18:46:11Z"
-        },
-        {
-          "sha": "985ee51",
-          "message": "chore(dashboard): refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-23T18:45:44Z"
-        },
-        {
-          "sha": "3f6f8f5",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-23T18:06:54Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 56,
+          "title": "docs: 보상·규모 설명과 METR 원인 분석 비교",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-23T23:51:14Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/56"
+        },
+        {
+          "number": 59,
+          "title": "삼체 데일리 53화 — 한자리에 앉는 일",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-23T23:10:56Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/59"
+        },
         {
           "number": 58,
           "title": "docs: 최근 한 달 핵심 원리 10선",
@@ -101,22 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-23T14:36:42Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/58"
-        },
-        {
-          "number": 57,
-          "title": "docs: Opus 5.6 사용법과 복사용 요청문",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-23T12:16:20Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/57"
-        },
-        {
-          "number": 56,
-          "title": "docs: 보상·규모 설명과 METR 원인 분석 비교",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-23T02:36:03Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/56"
         }
       ]
     },
@@ -127,8 +127,20 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-03T15:28:59Z",
-      "pushed_at": "2026-12-23T12:49:07Z",
+      "pushed_at": "2026-12-23T23:22:23Z",
       "recent_commits": [
+        {
+          "sha": "d6d2666",
+          "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-24",
+          "author": "대구루",
+          "date": "2026-12-23T23:22:23Z"
+        },
+        {
+          "sha": "1a9a40f",
+          "message": "📰 2026-12-24: 뉴스 수집 (5건)",
+          "author": "Renover",
+          "date": "2026-12-23T23:10:41Z"
+        },
         {
           "sha": "5d73e60",
           "message": "docs: append December 23 evening briefing",
@@ -146,18 +158,6 @@
           "message": "🎨 2026-12-23: 미래예측 그림책 마지막 커튼콜",
           "author": "Renover",
           "date": "2026-12-23T00:24:00Z"
-        },
-        {
-          "sha": "c3d357d",
-          "message": "🖼️ 2026-12-23: 뉴스 그림책",
-          "author": "Renover",
-          "date": "2026-12-23T00:12:34Z"
-        },
-        {
-          "sha": "477cb56",
-          "message": "📰 2026-12-23: 뉴스 수집 (4건)",
-          "author": "Renover",
-          "date": "2026-12-22T23:21:37Z"
         }
       ],
       "recent_prs": [
@@ -233,8 +233,14 @@
       "open_issues": 34,
       "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-23T08:58:27Z",
+      "pushed_at": "2026-12-23T22:57:25Z",
       "recent_commits": [
+        {
+          "sha": "e783ba7",
+          "message": "feat: add 2026-12-24 auto-trading paper deck (#232)",
+          "author": "sfex11",
+          "date": "2026-12-23T22:57:23Z"
+        },
         {
           "sha": "9913974",
           "message": "data(arena): 공식 경기 2026-12-22 21:30 (체결 기록 재구성)",
@@ -258,15 +264,17 @@
           "message": "data(arena): 공식 경기 2026-12-21 21:30 (체결 기록 재구성)",
           "author": "arena-bot",
           "date": "2026-12-22T09:22:00Z"
-        },
-        {
-          "sha": "6f4a987",
-          "message": "Add 2026-12-22 auto-trading paper deck and comic (#229)",
-          "author": "sfex11",
-          "date": "2026-12-21T22:55:04Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 232,
+          "title": "feat: 2026-12-24 자동매매 논문 발표와 만화",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-23T22:57:26Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/232"
+        },
         {
           "number": 230,
           "title": "fix(arena): wait for completed UTC day and unpublished bars",
@@ -282,14 +290,6 @@
           "state": "closed",
           "updated_at": "2026-12-22T23:38:12Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/231"
-        },
-        {
-          "number": 229,
-          "title": "2026-12-22 자동매매 논문 발표와 6컷 만화",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-21T22:55:07Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/229"
         }
       ]
     },
@@ -570,8 +570,20 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-22T23:12:18Z",
+      "pushed_at": "2026-12-23T23:12:54Z",
       "recent_commits": [
+        {
+          "sha": "4c613ac",
+          "message": "feat: 53화 발행 검증과 8칸 대본 보존",
+          "author": "daeguru",
+          "date": "2026-12-23T23:12:42Z"
+        },
+        {
+          "sha": "df46193",
+          "message": "feat: 53화 지구 방위 회의 8칸 대본 확정",
+          "author": "daeguru",
+          "date": "2026-12-23T23:01:47Z"
+        },
         {
           "sha": "a4ca7f3",
           "message": "feat: archive published episode 052 and preserve eight-panel script",
@@ -589,18 +601,6 @@
           "message": "feat: archive three-body daily 051 script and art",
           "author": "daeguru",
           "date": "2026-12-21T23:10:13Z"
-        },
-        {
-          "sha": "047ec06",
-          "message": "feat: three-body daily episode 050",
-          "author": "daeguru",
-          "date": "2026-12-20T23:11:01Z"
-        },
-        {
-          "sha": "26772e9",
-          "message": "Publish Three-Body Daily episode 49",
-          "author": "daeguru",
-          "date": "2026-12-20T04:27:11Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,117 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: 보상·규모 설명과 METR 원인 분석 비교",
+      "number": 56,
+      "state": "closed",
+      "date": "2026-12-23T23:51:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/56"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: compare reward and scale explanations of misalignment (#56)",
+      "sha": "a4243ee",
+      "date": "2026-12-23T23:51:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a4243eef2ed7ac647a7493a9b376c4cbcbc54814"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "대구루",
+      "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-24",
+      "sha": "d6d2666",
+      "date": "2026-12-23T23:22:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d6d2666c0340865cb2bdc5823345629c3ae3e4ed"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "feat: 53화 발행 검증과 8칸 대본 보존",
+      "sha": "4c613ac",
+      "date": "2026-12-23T23:12:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/4c613ac6d3f5b4b350722003f97961008b14be2c"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "삼체 데일리 53화 — 한자리에 앉는 일",
+      "number": 59,
+      "state": "closed",
+      "date": "2026-12-23T23:10:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/59"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat: 삼체 데일리 53화 지구 방위 회의 발행 (#59)",
+      "sha": "8242a2a",
+      "date": "2026-12-23T23:10:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8242a2a73dcf0fad8558f63cc96280ec1132991c"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-24: 뉴스 수집 (5건)",
+      "sha": "1a9a40f",
+      "date": "2026-12-23T23:10:41Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1a9a40f16f38be4ff13169993643a2cbe9baf41c"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "feat: 53화 지구 방위 회의 8칸 대본 확정",
+      "sha": "df46193",
+      "date": "2026-12-23T23:01:47Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/df4619328137c56db8bdf7a93193fa542c6e22e0"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat: 2026-12-24 자동매매 논문 발표와 만화",
+      "number": 232,
+      "state": "closed",
+      "date": "2026-12-23T22:57:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/232"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat: add 2026-12-24 auto-trading paper deck (#232)",
+      "sha": "e783ba7",
+      "date": "2026-12-23T22:57:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/e783ba72ef30b2a7a51539ec467a148b2f8b1e32"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "message": "chore(dashboard): update crew-status.json",
+      "sha": "9d080ac",
+      "date": "2026-12-23T21:46:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9d080acd11b143129a407d0478326145df5e023a"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh dashboard and GitHub activity",
+      "sha": "fa89bf6",
+      "date": "2026-12-23T21:45:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fa89bf64fdf389ec849501c9445f3bd45a769e0b"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
@@ -652,39 +763,12 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "Laika",
-      "message": "chore(dashboard): auto-refresh github activity (2026-12-23T21:08:58Z)",
-      "sha": "341bdd0",
-      "date": "2026-12-23T21:08:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/341bdd00920e5b1afa7b3d4bfebdc7c9e849ebe1"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs(meetings): 2026-12-24 제3회 전략 회의록 추가",
       "sha": "c9de075",
       "date": "2026-12-23T20:17:16Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c9de075489e06afb98488979a28258e16cecc0a9"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "98f2194",
-      "date": "2026-12-23T18:46:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/98f21942c9d50f8f3d64b780660d8ba1e0b7bd7d"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh dashboard and GitHub activity",
-      "sha": "985ee51",
-      "date": "2026-12-23T18:45:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/985ee511429928b205e8e22fc7d1391fd2c1bf89"
     },
     {
       "type": "commit",
@@ -703,15 +787,6 @@
       "sha": "a70a9bf",
       "date": "2026-12-23T18:09:01Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a70a9bf85fff36ae1a448fcd17cf6b51754db656"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "3f6f8f5",
-      "date": "2026-12-23T18:06:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3f6f8f525cef83cbb1430bf500f585d9c7646615"
     },
     {
       "type": "commit",
@@ -742,16 +817,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5d73e60679d150182a151c6ce5ab6d706d020506"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: Opus 5.6 사용법과 복사용 요청문",
-      "number": 57,
-      "state": "closed",
-      "date": "2026-12-23T12:16:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/57"
-    },
-    {
       "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
@@ -768,16 +833,6 @@
       "sha": "e2e304c",
       "date": "2026-12-23T05:08:32Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/e2e304c4dfed5084b70005da3f3a7a154f87bd30"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: 보상·규모 설명과 METR 원인 분석 비교",
-      "number": 56,
-      "state": "open",
-      "date": "2026-12-23T02:36:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/56"
     },
     {
       "type": "pr",
@@ -818,15 +873,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/62009f151fe931c2c9606d6925827ceb7a5eeb73"
     },
     {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🖼️ 2026-12-23: 뉴스 그림책",
-      "sha": "c3d357d",
-      "date": "2026-12-23T00:12:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c3d357dbebbb367e06e1e345b20b00737284df4c"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
@@ -844,15 +890,6 @@
       "sha": "d131a22",
       "date": "2026-12-22T23:38:09Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d131a225af9c9a64e9b7cf9694331b2b851e876a"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-23: 뉴스 수집 (4건)",
-      "sha": "477cb56",
-      "date": "2026-12-22T23:21:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/477cb56e43b85544ef031be977df0aecd15e8ec1"
     },
     {
       "type": "commit",
@@ -892,25 +929,6 @@
     },
     {
       "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "2026-12-22 자동매매 논문 발표와 6컷 만화",
-      "number": 229,
-      "state": "closed",
-      "date": "2026-12-21T22:55:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/229"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "Add 2026-12-22 auto-trading paper deck and comic (#229)",
-      "sha": "6f4a987",
-      "date": "2026-12-21T22:55:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/6f4a987a4e9c6ca59b81ef9b2e67595a1a90a428"
-    },
-    {
-      "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs(lessons): 과거 교훈 메타데이터 한정 보완 (#296·#299~#311) — A1 + Poppy v1.0 시범",
@@ -928,24 +946,6 @@
       "state": "closed",
       "date": "2026-12-21T20:50:26Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/66"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: three-body daily episode 050",
-      "sha": "047ec06",
-      "date": "2026-12-20T23:11:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/047ec0624ad14c5424049d3a565e9c2afd346b31"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "Publish Three-Body Daily episode 49",
-      "sha": "26772e9",
-      "date": "2026-12-20T04:27:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/26772e9f4643ec3fb97b9196b333dadf1af691d8"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 13,
+      "commits": 15,
       "prs": 21,
       "issues": 0,
       "reviews": 0
