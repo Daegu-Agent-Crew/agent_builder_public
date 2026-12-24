@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T00:45:33Z",
-  "generated_kst": "2026-12-24 09:45 KST",
+  "generated": "2026-12-24T03:07:51Z",
+  "generated_kst": "2026-12-24 12:07 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -17,6 +17,20 @@
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "dashboard refresh and rebase recovery 기록",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-24T00:46:50Z",
+      "last_active_kst": "2026-12-24 09:46 KST"
+    },
     {
       "id": "renover",
       "name": "Renover",
@@ -56,20 +70,6 @@
       ],
       "last_active_at": "2026-12-24T00:05:58Z",
       "last_active_kst": "2026-12-24 09:05 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "한국어 요약·실행 후보·아티팩트 초안 12-24",
-      "repos": [
-        "ai-agent-news",
-        "three-body-comic"
-      ],
-      "last_active_at": "2026-12-23T23:22:23Z",
-      "last_active_kst": "2026-12-24 08:22 KST"
     },
     {
       "id": "arena-bot",
@@ -124,6 +124,50 @@
     {
       "type": "commit",
       "repo": "ai-agent-news",
+      "author": "agent:daeguru",
+      "author_id": null,
+      "summary": "주간 바이럴 레이더 12-24",
+      "date": "2026-12-24T02:59:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7df67877d410c394472da69bb7841b3c2872e6f5",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "dashboard refresh and rebase recovery 기록",
+      "date": "2026-12-24T00:46:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e83aa7db6b52cdc3107ca3e958c388a6aa462d8e",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-24T00:46:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6de63e82fda49f2450b67f6ab316acc67594ffbd",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-24T00:45:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f310bc577b0dddbc4b8d95ad40f7a936e5d1f827",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
       "author": "Renover",
       "author_id": "renover",
       "summary": "미래예측 그림책 — 물금이 사라진 아침",
@@ -162,50 +206,6 @@
       "summary": "뉴스 그림책",
       "date": "2026-12-24T00:15:49Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/0764668def56024da8ba6359d60f65c4be7c9186",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-24T00:06:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c38aee3984bfd5d8f2a8f14e1a9a6760553b39b9",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-24T00:05:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9fb644ba97b8a7907f20338acdfb4f40387e5b3d",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "보상·규모 설명과 METR 원인 분석 비교",
-      "date": "2026-12-23T23:51:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/56",
-      "number": 56,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "compare reward and scale explanations of misalignment",
-      "date": "2026-12-23T23:51:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a4243eef2ed7ac647a7493a9b376c4cbcbc54814",
       "number": null,
       "state": null
     }
