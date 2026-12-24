@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:45:33Z",
-  "generated_kst": "2026-12-24 06:45 KST",
+  "generated": "2026-12-24T00:05:58Z",
+  "generated_kst": "2026-12-24 09:05 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -11,65 +11,52 @@
     "prs_24h": 6,
     "active_agents": 3,
     "total_agents": 8,
-    "open_issues": 160,
-    "open_prs": 12,
+    "open_issues": 159,
+    "open_prs": 11,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
   "agents": [
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "관측 기록: 관측 한 줄 12-24",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-23T21:34:05Z",
-      "last_active_kst": "2026-12-24 06:34 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-23T21:08:58Z",
-      "last_active_kst": "2026-12-24 06:08 KST"
-    },
     {
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "제3회 전략 회의록 추가",
+      "task": "보상·규모 설명과 METR 원인 분석 비교",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "creative-loop-engineering2"
       ],
-      "last_active_at": "2026-12-23T20:17:16Z",
-      "last_active_kst": "2026-12-24 05:17 KST"
+      "last_active_at": "2026-12-23T23:51:14Z",
+      "last_active_kst": "2026-12-24 08:51 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "한국어 요약·실행 후보·아티팩트 초안 12-24",
+      "repos": [
+        "ai-agent-news",
+        "three-body-comic"
+      ],
+      "last_active_at": "2026-12-23T23:22:23Z",
+      "last_active_kst": "2026-12-24 08:22 KST"
     },
     {
       "id": "renover",
       "name": "Renover",
       "role": "뉴스 수집·그림책",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "append December 23 evening briefing",
+      "state": "active",
+      "state_label": "활발",
+      "task": "뉴스 수집 5건",
       "repos": [
         "ai-agent-news"
       ],
-      "last_active_at": "2026-12-23T12:49:06Z",
-      "last_active_kst": "2026-12-23 21:49 KST"
+      "last_active_at": "2026-12-23T23:10:41Z",
+      "last_active_kst": "2026-12-24 08:10 KST"
     },
     {
       "id": "arena-bot",
@@ -98,6 +85,17 @@
       "last_active_kst": "2026-12-09 18:05 KST"
     },
     {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "check",
+      "state_label": "확인 필요",
+      "task": null,
+      "repos": [],
+      "last_active_at": null,
+      "last_active_kst": null
+    },
+    {
       "id": "lenovo",
       "name": "레노버",
       "role": "뉴스·자동화 에이전트",
@@ -122,90 +120,90 @@
   ],
   "recent_timeline": [
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "관측 기록: 관측 한 줄 12-24",
-      "date": "2026-12-23T21:34:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2792ef14f48816a0c835c08f2b8c5eeb58f403a3",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
+      "type": "pr",
       "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-23T21:09:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8cc7d2a9613f832f6ac986247263adf5d58f28c7",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "대시보드 활동 데이터 자동 갱신",
-      "date": "2026-12-23T21:08:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/341bdd00920e5b1afa7b3d4bfebdc7c9e849ebe1",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "제3회 전략 회의록 추가",
-      "date": "2026-12-23T20:17:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c9de075489e06afb98488979a28258e16cecc0a9",
-      "number": null,
-      "state": null
+      "summary": "보상·규모 설명과 METR 원인 분석 비교",
+      "date": "2026-12-23T23:51:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/56",
+      "number": 56,
+      "state": "closed"
     },
     {
       "type": "commit",
       "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-23T18:46:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/98f21942c9d50f8f3d64b780660d8ba1e0b7bd7d",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-23T18:45:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/985ee511429928b205e8e22fc7d1391fd2c1bf89",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "제2회 오류·운영 회의록 추가",
-      "date": "2026-12-23T18:23:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cb07c95143e67738d0c0f9d666b5f2407d293dc0",
+      "summary": "compare reward and scale explanations of misalignment",
+      "date": "2026-12-23T23:51:13Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a4243eef2ed7ac647a7493a9b376c4cbcbc54814",
       "number": null,
       "state": null
     },
     {
       "type": "commit",
-      "repo": "team-memory",
+      "repo": "ai-agent-news",
       "author": "대구루",
       "author_id": "daeguru",
-      "summary": "UTC archive availability recovery 기록",
-      "date": "2026-12-23T18:09:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a70a9bf85fff36ae1a448fcd17cf6b51754db656",
+      "summary": "한국어 요약·실행 후보·아티팩트 초안 12-24",
+      "date": "2026-12-23T23:22:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/d6d2666c0340865cb2bdc5823345629c3ae3e4ed",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "53화 발행 검증과 8칸 대본 보존",
+      "date": "2026-12-23T23:12:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/4c613ac6d3f5b4b350722003f97961008b14be2c",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "삼체 데일리 53화 — 한자리에 앉는 일",
+      "date": "2026-12-23T23:10:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/59",
+      "number": 59,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "삼체 데일리 53화 지구 방위 회의 발행",
+      "date": "2026-12-23T23:10:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8242a2a73dcf0fad8558f63cc96280ec1132991c",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "뉴스 수집 5건",
+      "date": "2026-12-23T23:10:41Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1a9a40f16f38be4ff13169993643a2cbe9baf41c",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "53화 지구 방위 회의 8칸 대본 확정",
+      "date": "2026-12-23T23:01:47Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/df4619328137c56db8bdf7a93193fa542c6e22e0",
       "number": null,
       "state": null
     }
