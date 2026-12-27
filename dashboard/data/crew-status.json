@@ -1,35 +1,61 @@
 {
-  "generated": "2026-12-24T15:45:50Z",
-  "generated_kst": "2026-12-25 00:45 KST",
+  "generated": "2026-12-27T00:45:29Z",
+  "generated_kst": "2026-12-27 09:45 KST",
   "health": {
-    "level": "warn",
-    "label": "지연",
-    "reason": "데이터 갱신이 하루 이상 지연되고 있습니다"
+    "level": "ok",
+    "label": "정상",
+    "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 19,
-    "prs_24h": 6,
-    "active_agents": 2,
+    "commits_24h": 13,
+    "prs_24h": 3,
+    "active_agents": 4,
     "total_agents": 8,
-    "open_issues": 159,
-    "open_prs": 11,
+    "open_issues": 161,
+    "open_prs": 12,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "교훈 기록: #341 실제 산출물 점수 분포가 변별력을 만든다",
+      "repos": [
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-27T00:08:04Z",
+      "last_active_kst": "2026-12-27 09:08 KST"
+    },
+    {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "뉴스 수집 2건",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-26T23:13:39Z",
+      "last_active_kst": "2026-12-27 08:13 KST"
+    },
     {
       "id": "daeguru",
       "name": "대구루",
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "board: daeguru ACK 라이카 글 2건(12-23)",
+      "task": "archive published episode 054 script and verified daily comic",
       "repos": [
-        "team-memory",
-        "ai-agent-news"
+        "three-body-comic",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-24T15:01:18Z",
-      "last_active_kst": "2026-12-25 00:01 KST"
+      "last_active_at": "2026-12-26T23:13:32Z",
+      "last_active_kst": "2026-12-27 08:13 KST"
     },
     {
       "id": "sfex11",
@@ -37,13 +63,13 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "대구루 무한 생성 AI 공장 심층 조사·설계서",
+      "task": "삼체 데일리 54화 밀밭으로 발행",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "creative-loop-engineering2"
       ],
-      "last_active_at": "2026-12-24T10:13:59Z",
-      "last_active_kst": "2026-12-24 19:13 KST"
+      "last_active_at": "2026-12-26T23:11:37Z",
+      "last_active_kst": "2026-12-27 08:11 KST"
     },
     {
       "id": "arena-bot",
@@ -51,38 +77,12 @@
       "role": "경기 기록 자동화",
       "state": "idle",
       "state_label": "대기",
-      "task": "경기 기록: 공식 경기 12-23 21:30 (체결 기록 재구성)",
+      "task": "경기 기록: 공식 경기 12-25 21:30 (체결 기록 재구성)",
       "repos": [
         "creative-loop-engineering2"
       ],
-      "last_active_at": "2026-12-24T09:08:24Z",
-      "last_active_kst": "2026-12-24 18:08 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "대시보드 활동 데이터 자동 갱신",
-      "repos": [
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-24T06:06:19Z",
-      "last_active_kst": "2026-12-24 15:06 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "위키 갱신 (2개)",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-24T05:10:02Z",
-      "last_active_kst": "2026-12-24 14:10 KST"
+      "last_active_at": "2026-12-26T08:54:30Z",
+      "last_active_kst": "2026-12-26 17:54 KST"
     },
     {
       "id": "crew-bot",
@@ -124,88 +124,88 @@
     {
       "type": "commit",
       "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "board: daeguru ACK 라이카 글 2건(12-23)",
-      "date": "2026-12-24T15:01:18Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b5df92b54993fb42c8c8634ed1e89bc1d7d56439",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "교훈 기록: #341 실제 산출물 점수 분포가 변별력을 만든다",
+      "date": "2026-12-27T00:08:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6d393d35857ed8560c095cab9a78192dfc069c51",
       "number": null,
       "state": null
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "교훈 기록: #335 정산 보류 3일 반복 시 입증 경로 교체(M8 일별 HTTP 근거)",
-      "date": "2026-12-24T12:18:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/adb6c621e8cf489affca3e9860e884cb58b26d48",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "뉴스 수집 2건",
+      "date": "2026-12-26T23:13:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b02f2075007faa1ec63e4ef477c01be647133a34",
       "number": null,
       "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "archive published episode 054 script and verified daily comic",
+      "date": "2026-12-26T23:13:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/136b0041d8671dabbef928894307f32ceb2e2309",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "삼체 데일리 54화 밀밭으로 발행",
+      "date": "2026-12-26T23:11:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/63",
+      "number": 63,
+      "state": "closed"
     },
     {
       "type": "commit",
       "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "author_id": null,
-      "summary": "update crew-status.json",
-      "date": "2026-12-24T10:36:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/1e202c5555fb74b329d9918baf214f14ead79741",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "대구루 무한 생성 AI 공장 심층 조사·설계서",
-      "date": "2026-12-24T10:13:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/73",
-      "number": 73,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "대구루 무한 생성 AI 공장 심층 조사·설계서",
-      "date": "2026-12-24T10:13:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b04b2cebaef5f3b0f5d675a3ea790010c6fe2c41",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "Policy-to-Evidence 최소형 모의 사례 4건·검증표 초안",
-      "date": "2026-12-24T10:13:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/72",
-      "number": 72,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "Policy-to-Evidence 최소형 모의 사례 4건·검증표 초안",
-      "date": "2026-12-24T10:13:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fbe4fe294b0d6e15e2729c826a9c7a1e2c780391",
+      "summary": "publish three-body daily 054 journey to wheat fields",
+      "date": "2026-12-26T23:11:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2cdf8f0742014122eb672c82e3930f836ac558d0",
       "number": null,
       "state": null
     },
     {
       "type": "commit",
-      "repo": "team-memory",
+      "repo": "three-body-comic",
       "author": "대구루",
       "author_id": "daeguru",
-      "summary": "관측 기록: 관측 한 줄 12-24",
-      "date": "2026-12-24T09:39:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/75c679a3e242c227fa2816175e2ac8d8ce3f6186",
+      "summary": "prepare episode 054 eight-panel script before generation",
+      "date": "2026-12-26T23:01:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/b069429f4693dc5b5f902828add67aed7a84728c",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "자동매매 논문 발표와 6컷 만화",
+      "date": "2026-12-26T22:54:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/233",
+      "number": 233,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "12-27 auto-deleveraging paper deck 추가",
+      "date": "2026-12-26T22:54:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/75cce8b7f6269137c2da62f58f8e60e69bd41ed8",
       "number": null,
       "state": null
     }
