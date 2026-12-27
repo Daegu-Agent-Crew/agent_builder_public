@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-27T03:45:29Z",
-  "generated_kst": "2026-12-27 12:45 KST",
+  "generated": "2026-12-27T06:45:51Z",
+  "generated_kst": "2026-12-27 15:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 17,
+    "commits_24h": 19,
     "prs_24h": 3,
-    "active_agents": 4,
+    "active_agents": 2,
     "total_agents": 8,
     "open_issues": 161,
     "open_prs": 12,
@@ -18,38 +18,38 @@
   },
   "agents": [
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "관측 기록: Jev 게이트 판정·관측 기록 12-27",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-27T03:32:28Z",
-      "last_active_kst": "2026-12-27 12:32 KST"
-    },
-    {
       "id": "renover",
       "name": "Renover",
       "role": "뉴스 수집·그림책",
       "state": "active",
       "state_label": "활발",
-      "task": "미래예측 그림책",
+      "task": "위키 갱신 (2개)",
       "repos": [
         "ai-agent-news"
       ],
-      "last_active_at": "2026-12-27T01:01:12Z",
-      "last_active_kst": "2026-12-27 10:01 KST"
+      "last_active_at": "2026-12-27T05:09:04Z",
+      "last_active_kst": "2026-12-27 14:09 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "dashboard refresh and deployment branch lesson 기록",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-27T03:46:40Z",
+      "last_active_kst": "2026-12-27 12:46 KST"
     },
     {
       "id": "laika",
       "name": "라이카",
       "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "교훈 기록: #341 실제 산출물 점수 분포가 변별력을 만든다",
       "repos": [
         "team-memory"
@@ -61,8 +61,8 @@
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "삼체 데일리 54화 밀밭으로 발행",
       "repos": [
         "agent_builder_public",
@@ -123,6 +123,50 @@
   "recent_timeline": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "위키 갱신 (2개)",
+      "date": "2026-12-27T05:09:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8ebae17dc9ce68073cc09d0bff2533cd5e8c95ff",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "dashboard refresh and deployment branch lesson 기록",
+      "date": "2026-12-27T03:46:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/19f57ae965c7933723dcc8dc0c0eae7702777d75",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "github-actions[bot]",
+      "author_id": null,
+      "summary": "update crew-status.json",
+      "date": "2026-12-27T03:46:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/a48fc31e2c1c53346f29f1425c53faa79f21e973",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "refresh validated dashboard and activity",
+      "date": "2026-12-27T03:45:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bfb83ea478c58208fa76745c77c8083a7f7d6875",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루",
       "author_id": "daeguru",
@@ -162,50 +206,6 @@
       "summary": "update crew-status.json",
       "date": "2026-12-27T00:46:37Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6749bcaeb3a4e9487c1f75b7c1df63fbae86049a",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "dashboard refresh rebase ordering lesson 기록",
-      "date": "2026-12-27T00:46:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d6b8e939400cdee760aacd875a964dfff20070e9",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "refresh validated dashboard activity and wiki snapshots",
-      "date": "2026-12-27T00:46:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7ae916e38a4fdb2136e5be71b07b50f7f26174a5",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "교훈 기록: #341 실제 산출물 점수 분포가 변별력을 만든다",
-      "date": "2026-12-27T00:08:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6d393d35857ed8560c095cab9a78192dfc069c51",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "뉴스 수집 2건",
-      "date": "2026-12-26T23:13:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b02f2075007faa1ec63e4ef477c01be647133a34",
       "number": null,
       "state": null
     }
