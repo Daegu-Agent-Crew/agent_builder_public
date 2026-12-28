@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T15:45:30Z",
-  "since": "2026-11-28T15:44:59Z",
+  "generated": "2026-12-28T18:45:29Z",
+  "since": "2026-11-28T18:44:58Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 7,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-28T14:35:45Z",
+      "pushed_at": "2026-12-28T15:45:46Z",
       "recent_commits": [
+        {
+          "sha": "3610a76",
+          "message": "chore: refresh dashboard and crew activity",
+          "author": "daeguru",
+          "date": "2026-12-28T15:45:45Z"
+        },
         {
           "sha": "c4542b9",
           "message": "docs: summarize nine agentic workflows with source timestamps (#71)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh activity and crew status",
           "author": "daeguru",
           "date": "2026-12-28T06:46:01Z"
-        },
-        {
-          "sha": "d658a10",
-          "message": "ci: dependabot(주간) + branch-guard(경고 전용) 추가 (#69)",
-          "author": "sfex11",
-          "date": "2026-12-28T04:51:42Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard and crew activity",
+      "sha": "3610a76",
+      "date": "2026-12-28T15:45:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3610a76070042336e3a7d22a89a8aac3024a7bc9"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 및 관측 한 줄 2026-12-29",
@@ -838,15 +847,6 @@
       "state": "closed",
       "date": "2026-12-28T04:51:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/236"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "ci: dependabot(주간) + branch-guard(경고 전용) 추가 (#69)",
-      "sha": "d658a10",
-      "date": "2026-12-28T04:51:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d658a1073c95e72c7497a7f93bd9332b389be97c"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 16,
+      "commits": 15,
       "prs": 18,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 10,
+      "commits": 11,
       "prs": 0,
       "issues": 0,
       "reviews": 0

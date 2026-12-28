@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T15:45:30Z",
-  "generated_kst": "2026-12-29 00:45 KST",
+  "generated": "2026-12-28T18:45:29Z",
+  "generated_kst": "2026-12-29 03:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,7 +9,7 @@
   "summary": {
     "commits_24h": 21,
     "prs_24h": 12,
-    "active_agents": 5,
+    "active_agents": 4,
     "total_agents": 8,
     "open_issues": 165,
     "open_prs": 16,
@@ -23,13 +23,13 @@
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "관측 기록: Jev 게이트 판정 및 관측 한 줄 12-29",
+      "task": "대시보드·활동 데이터 갱신",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-28T15:32:58Z",
-      "last_active_kst": "2026-12-29 00:32 KST"
+      "last_active_at": "2026-12-28T15:45:45Z",
+      "last_active_kst": "2026-12-29 00:45 KST"
     },
     {
       "id": "sfex11",
@@ -75,8 +75,8 @@
       "id": "arena-bot",
       "name": "아레나 봇",
       "role": "경기 기록 자동화",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "경기 기록: 공식 경기 12-27 21:30 (체결 기록 재구성)",
       "repos": [
         "creative-loop-engineering2"
@@ -121,6 +121,17 @@
     }
   ],
   "recent_timeline": [
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-28T15:45:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3610a76070042336e3a7d22a89a8aac3024a7bc9",
+      "number": null,
+      "state": null
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -197,17 +208,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/6e1b260f3c293902aa1e4521499d82ded1f5956d",
       "number": null,
       "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "team-memory/prompts v1 정본 3건 등록 (대구루·라이카·레노버)",
-      "date": "2026-12-28T12:48:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/82",
-      "number": 82,
-      "state": "closed"
     }
   ]
 }
