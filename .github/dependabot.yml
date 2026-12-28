@@ -1,0 +1,23 @@
+# Dependabot — GitHub Actions 버전 주간 점검 (경량 자동화, 2026-12-28 추가)
+# - 매주 월요일 09:00 KST에 워크플로·액션 버전을 확인하고, 갱신이 있으면 PR 1개로 묶어 올린다.
+# - LLM 토큰·추가 시크릿 없음. Dependabot이 여는 PR도 저장소의 평소 CI(체크)를 그대로 탄다.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Seoul"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "ci"
+      include: "scope"
+    labels:
+      - "dependencies"
+      - "ci"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
