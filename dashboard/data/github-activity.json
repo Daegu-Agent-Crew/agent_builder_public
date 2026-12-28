@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T18:45:29Z",
-  "since": "2026-11-28T18:44:58Z",
+  "generated": "2026-12-28T21:45:24Z",
+  "since": "2026-11-28T21:44:55Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,23 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 7,
-      "open_prs": 2,
+      "open_issues": 6,
+      "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-28T15:45:46Z",
+      "pushed_at": "2026-12-28T21:44:50Z",
       "recent_commits": [
+        {
+          "sha": "94555b3",
+          "message": "ci(deps): bump the github-actions group with 3 updates (#70)",
+          "author": "dependabot[bot]",
+          "date": "2026-12-28T21:44:48Z"
+        },
+        {
+          "sha": "bc86d49",
+          "message": "chore: refresh dashboard activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-28T18:45:48Z"
+        },
         {
           "sha": "3610a76",
           "message": "chore: refresh dashboard and crew activity",
@@ -79,21 +91,17 @@
           "message": "chore(dashboard): refresh public activity and crew status",
           "author": "daeguru",
           "date": "2026-12-28T12:45:52Z"
-        },
-        {
-          "sha": "c72b3a4",
-          "message": "chore(dashboard): refresh public activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-28T09:45:46Z"
-        },
-        {
-          "sha": "d08a010",
-          "message": "chore(dashboard): refresh activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-28T06:46:01Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 70,
+          "title": "ci(deps): bump the github-actions group with 3 updates",
+          "author": "dependabot[bot]",
+          "state": "closed",
+          "updated_at": "2026-12-28T21:44:51Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/70"
+        },
         {
           "number": 71,
           "title": "docs: 에이전틱 워크플로우 9가지 핵심 정리",
@@ -101,14 +109,6 @@
           "state": "closed",
           "updated_at": "2026-12-28T14:35:45Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/71"
-        },
-        {
-          "number": 70,
-          "title": "ci(deps): bump the github-actions group with 3 updates",
-          "author": "dependabot[bot]",
-          "state": "open",
-          "updated_at": "2026-12-28T04:52:44Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/70"
         },
         {
           "number": 69,
@@ -124,11 +124,17 @@
       "slug": "Daegu-Agent-Crew/ai-agent-news",
       "name": "ai-agent-news",
       "private": false,
-      "open_issues": 8,
-      "open_prs": 1,
+      "open_issues": 7,
+      "open_prs": 0,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2026-12-28T15:25:47Z",
+      "pushed_at": "2026-12-28T21:44:43Z",
       "recent_commits": [
+        {
+          "sha": "134f140",
+          "message": "ci(deps): bump the github-actions group with 5 updates (#21)",
+          "author": "dependabot[bot]",
+          "date": "2026-12-28T21:44:41Z"
+        },
         {
           "sha": "9cf7736",
           "message": "fix(artifact): 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용 (#22)",
@@ -152,15 +158,17 @@
           "message": "ci: dependabot(주간) + branch-guard(경고 전용) 추가 (#20)",
           "author": "sfex11",
           "date": "2026-12-28T04:51:34Z"
-        },
-        {
-          "sha": "4d34542",
-          "message": "fix(characters): 캐릭터 시트 독립 채점 분리(원본 해시) + 저녁 브리핑 링크 라벨 분리 (#19)",
-          "author": "sfex11",
-          "date": "2026-12-28T03:09:10Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 21,
+          "title": "ci(deps): bump the github-actions group with 5 updates",
+          "author": "dependabot[bot]",
+          "state": "closed",
+          "updated_at": "2026-12-28T21:44:44Z",
+          "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/21"
+        },
         {
           "number": 22,
           "title": "fix(artifact): 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용",
@@ -168,14 +176,6 @@
           "state": "closed",
           "updated_at": "2026-12-28T15:25:48Z",
           "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/22"
-        },
-        {
-          "number": 21,
-          "title": "ci(deps): bump the github-actions group with 5 updates",
-          "author": "dependabot[bot]",
-          "state": "open",
-          "updated_at": "2026-12-28T04:53:07Z",
-          "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/21"
         },
         {
           "number": 20,
@@ -230,11 +230,17 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 35,
-      "open_prs": 8,
+      "open_issues": 34,
+      "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-28T10:07:55Z",
+      "pushed_at": "2026-12-28T21:44:58Z",
       "recent_commits": [
+        {
+          "sha": "48159c6",
+          "message": "ci(deps): bump the github-actions group with 4 updates (#237)",
+          "author": "dependabot[bot]",
+          "date": "2026-12-28T21:44:56Z"
+        },
         {
           "sha": "6ab2012",
           "message": "data(arena): 공식 경기 2026-12-27 21:30 (체결 기록 재구성)",
@@ -258,12 +264,6 @@
           "message": "feat: add 2026-12-28 PropAMM paper deck (#234)",
           "author": "sfex11",
           "date": "2026-12-27T22:49:41Z"
-        },
-        {
-          "sha": "f5a3ab4",
-          "message": "data(arena): 공식 경기 2026-12-26 21:30 (체결 기록 재구성)",
-          "author": "arena-bot",
-          "date": "2026-12-27T09:12:25Z"
         }
       ],
       "recent_prs": [
@@ -271,8 +271,8 @@
           "number": 237,
           "title": "ci(deps): bump the github-actions group with 4 updates",
           "author": "dependabot[bot]",
-          "state": "open",
-          "updated_at": "2026-12-28T04:52:50Z",
+          "state": "closed",
+          "updated_at": "2026-12-28T21:44:59Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/237"
         },
         {
@@ -503,8 +503,20 @@
       "open_issues": 3,
       "open_prs": 2,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-28T15:32:59Z",
+      "pushed_at": "2026-12-28T21:33:06Z",
       "recent_commits": [
+        {
+          "sha": "12e8a13",
+          "message": "log: 관측 한 줄 2026-12-29",
+          "author": "대구루 (AI)",
+          "date": "2026-12-28T21:33:06Z"
+        },
+        {
+          "sha": "8c63852",
+          "message": "docs(meetings): 2026-12-29 제8회 대구루 전략 회의록",
+          "author": "sfex11",
+          "date": "2026-12-28T20:22:05Z"
+        },
         {
           "sha": "d589b31",
           "message": "log: Jev 게이트 판정 및 관측 한 줄 2026-12-29",
@@ -522,18 +534,6 @@
           "message": "docs(prompts): team-memory/prompts v1 정본 3건 등록 (대구루·라이카·레노버) (#82)",
           "author": "sfex11",
           "date": "2026-12-28T12:48:54Z"
-        },
-        {
-          "sha": "5ba6389",
-          "message": "log: 관측 한 줄 2026-12-28",
-          "author": "대구루 (AI)",
-          "date": "2026-12-28T11:04:56Z"
-        },
-        {
-          "sha": "2618507",
-          "message": "docs: record scanner interpreter recovery lesson",
-          "author": "대구루 (AI)",
-          "date": "2026-12-28T11:03:04Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,90 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "dependabot[bot]",
+      "message": "ci(deps): bump the github-actions group with 4 updates",
+      "number": 237,
+      "state": "closed",
+      "date": "2026-12-28T21:44:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/237"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "dependabot[bot]",
+      "message": "ci(deps): bump the github-actions group with 4 updates (#237)",
+      "sha": "48159c6",
+      "date": "2026-12-28T21:44:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/48159c652937a10724cf47503d7eb32b1bca1574"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "dependabot[bot]",
+      "message": "ci(deps): bump the github-actions group with 3 updates",
+      "number": 70,
+      "state": "closed",
+      "date": "2026-12-28T21:44:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/70"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "dependabot[bot]",
+      "message": "ci(deps): bump the github-actions group with 3 updates (#70)",
+      "sha": "94555b3",
+      "date": "2026-12-28T21:44:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/94555b34588291449bcb1998061cf7ef91ff0344"
+    },
+    {
+      "type": "pr",
+      "repo": "ai-agent-news",
+      "author": "dependabot[bot]",
+      "message": "ci(deps): bump the github-actions group with 5 updates",
+      "number": 21,
+      "state": "closed",
+      "date": "2026-12-28T21:44:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/21"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "dependabot[bot]",
+      "message": "ci(deps): bump the github-actions group with 5 updates (#21)",
+      "sha": "134f140",
+      "date": "2026-12-28T21:44:41Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/134f1406a873997ad6803d8838fd4f9c499b0685"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-29",
+      "sha": "12e8a13",
+      "date": "2026-12-28T21:33:06Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/12e8a133a135ad1ad55b3295a46eb227715a84d2"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 2026-12-29 제8회 대구루 전략 회의록",
+      "sha": "8c63852",
+      "date": "2026-12-28T20:22:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8c638525403f35a6c38d2daecd73dfb11dbf3955"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard activity and crew status",
+      "sha": "bc86d49",
+      "date": "2026-12-28T18:45:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bc86d4912a1b1effd5e6d7186b489a60787a8585"
+    },
     {
       "type": "commit",
       "repo": "agent_builder_public",
@@ -736,48 +820,12 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-28",
-      "sha": "5ba6389",
-      "date": "2026-12-28T11:04:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5ba638980579394e31b72b52889697a545b3dfc7"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "docs: record scanner interpreter recovery lesson",
-      "sha": "2618507",
-      "date": "2026-12-28T11:03:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/261850703a4ea5205e9b7e71a76356986041cdff"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
       "message": "data(arena): 공식 경기 2026-12-27 21:30 (체결 기록 재구성)",
       "sha": "6ab2012",
       "date": "2026-12-28T10:07:53Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/6ab201219a2b4322b82c8e9fc59788813c850602"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh public activity and crew status",
-      "sha": "c72b3a4",
-      "date": "2026-12-28T09:45:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c72b3a4b2188d6d84a0b23d3238170fe16a0db79"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh activity and crew status",
-      "sha": "d08a010",
-      "date": "2026-12-28T06:46:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d08a010d32fd4c5e27f008da6a6c56596b522535"
     },
     {
       "type": "pr",
@@ -797,36 +845,6 @@
       "sha": "fc78e64",
       "date": "2026-12-28T05:07:53Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/fc78e64305fdae62571f0c49644dbfd7d177278f"
-    },
-    {
-      "type": "pr",
-      "repo": "ai-agent-news",
-      "author": "dependabot[bot]",
-      "message": "ci(deps): bump the github-actions group with 5 updates",
-      "number": 21,
-      "state": "open",
-      "date": "2026-12-28T04:53:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/21"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "dependabot[bot]",
-      "message": "ci(deps): bump the github-actions group with 4 updates",
-      "number": 237,
-      "state": "open",
-      "date": "2026-12-28T04:52:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/237"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "dependabot[bot]",
-      "message": "ci(deps): bump the github-actions group with 3 updates",
-      "number": 70,
-      "state": "open",
-      "date": "2026-12-28T04:52:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/70"
     },
     {
       "type": "pr",
@@ -907,15 +925,6 @@
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "sfex11",
-      "message": "fix(characters): 캐릭터 시트 독립 채점 분리(원본 해시) + 저녁 브리핑 링크 라벨 분리 (#19)",
-      "sha": "4d34542",
-      "date": "2026-12-28T03:09:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4d345429715e1dfb806897e2323d01af5433b4fb"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "feat: archive episode 055 artwork script and verified publication",
@@ -940,15 +949,6 @@
       "sha": "7f0d71e",
       "date": "2026-12-27T22:49:41Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/7f0d71e07567d61d2f53f37a69109e7fcfb9efa8"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "arena-bot",
-      "message": "data(arena): 공식 경기 2026-12-26 21:30 (체결 기록 재구성)",
-      "sha": "f5a3ab4",
-      "date": "2026-12-27T09:12:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/f5a3ab429d0268f8b69201a31ece9cd057432bf6"
     },
     {
       "type": "commit",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "daeguru",
-      "commits": 11,
+      "commits": 10,
       "prs": 0,
       "issues": 0,
       "reviews": 0
