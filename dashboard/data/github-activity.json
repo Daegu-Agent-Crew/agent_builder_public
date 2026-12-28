@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T06:45:42Z",
-  "since": "2026-11-28T06:45:06Z",
+  "generated": "2026-12-28T09:45:31Z",
+  "since": "2026-11-28T09:45:01Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 7,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-28T04:52:42Z",
+      "pushed_at": "2026-12-28T06:46:02Z",
       "recent_commits": [
+        {
+          "sha": "d08a010",
+          "message": "chore(dashboard): refresh activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-28T06:46:01Z"
+        },
         {
           "sha": "d658a10",
           "message": "ci: dependabot(주간) + branch-guard(경고 전용) 추가 (#69)",
@@ -85,12 +91,6 @@
           "message": "chore: refresh dashboard generated data",
           "author": "daeguru",
           "date": "2026-12-28T03:18:01Z"
-        },
-        {
-          "sha": "9e755ae",
-          "message": "chore: refresh dashboard activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-28T03:14:27Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 3,
       "open_prs": 2,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-28T05:20:29Z",
+      "pushed_at": "2026-12-28T09:40:46Z",
       "recent_commits": [
+        {
+          "sha": "cf00041",
+          "message": "finding: 라이카 아레나 일일 연구 2026-12-28",
+          "author": "Laika",
+          "date": "2026-12-28T09:40:43Z"
+        },
         {
           "sha": "706f096",
           "message": "feat(strategy): 실제 작업 3건 Policy-to-Evidence 역기입 (#81)",
@@ -528,12 +534,6 @@
           "message": "Merge pull request #77 from Daegu-Agent-Crew/docs/harness-pivot-lesson-20261228",
           "author": "sfex11",
           "date": "2026-12-28T00:57:12Z"
-        },
-        {
-          "sha": "4697a3a",
-          "message": "docs(strategy-2027): 02-phase1-synthesis '회신 대기' 8곳을 2026-12-23 철현 님 확정 기준으로 동기화",
-          "author": "sfex11",
-          "date": "2026-12-28T00:52:43Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,24 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding: 라이카 아레나 일일 연구 2026-12-28",
+      "sha": "cf00041",
+      "date": "2026-12-28T09:40:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf00041fdaf0404ab5d70ceecc3e62f64e9e270e"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh activity and crew status",
+      "sha": "d08a010",
+      "date": "2026-12-28T06:46:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d08a010d32fd4c5e27f008da6a6c56596b522535"
+    },
     {
       "type": "pr",
       "repo": "team-memory",
@@ -823,15 +841,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8187f6d29f5e8c1fadeccf49605dee1de06969c9"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard activity and crew status",
-      "sha": "9e755ae",
-      "date": "2026-12-28T03:14:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9e755ae7a38b7e6593f008d44d107d8d25a02c04"
-    },
-    {
       "type": "pr",
       "repo": "ai-agent-news",
       "author": "sfex11",
@@ -895,15 +904,6 @@
       "sha": "df84bc2",
       "date": "2026-12-28T00:57:12Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/df84bc2788e1b9e2b856655b248bdda58e29a847"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(strategy-2027): 02-phase1-synthesis '회신 대기' 8곳을 2026-12-23 철현 님 확정 기준으로 동기화",
-      "sha": "4697a3a",
-      "date": "2026-12-28T00:52:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4697a3a9d8bc919e8eefdf12813dac1fafb6fd72"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 20,
+      "commits": 19,
       "prs": 18,
       "issues": 0,
       "reviews": 0
