@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T03:13:40Z",
-  "since": "2026-11-28T03:13:10Z",
+  "generated": "2026-12-28T03:45:28Z",
+  "since": "2026-11-28T03:44:59Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,23 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 6,
-      "open_prs": 1,
+      "open_issues": 7,
+      "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-28T03:01:30Z",
+      "pushed_at": "2026-12-28T03:18:02Z",
       "recent_commits": [
+        {
+          "sha": "8187f6d",
+          "message": "chore: refresh dashboard generated data",
+          "author": "daeguru",
+          "date": "2026-12-28T03:18:01Z"
+        },
+        {
+          "sha": "9e755ae",
+          "message": "chore: refresh dashboard activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-28T03:14:27Z"
+        },
         {
           "sha": "f059c89",
           "message": "docs: extract symbolic modeling and memory principles (#67)",
@@ -79,21 +91,17 @@
           "message": "feat: publish Three Body daily episode 055 (#65)",
           "author": "sfex11",
           "date": "2026-12-27T23:08:28Z"
-        },
-        {
-          "sha": "f1bc769",
-          "message": "chore(dashboard): update crew-status.json",
-          "author": "github-actions[bot]",
-          "date": "2026-12-27T21:46:26Z"
-        },
-        {
-          "sha": "df03038",
-          "message": "chore: refresh dashboard and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-27T21:45:55Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 68,
+          "title": "ci: 공개 허브 대시보드 artifact-gate 시범",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-28T03:14:37Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/68"
+        },
         {
           "number": 67,
           "title": "docs: ARC 평가에서 추출한 기억·모형화 원리",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-28T02:57:02Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/66"
-        },
-        {
-          "number": 65,
-          "title": "삼체 데일리 55화: 메뚜기 떼 — 아직 여기 있는 것들",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-27T23:08:29Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/65"
         }
       ]
     },
@@ -230,10 +230,10 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 34,
-      "open_prs": 7,
+      "open_issues": 35,
+      "open_prs": 8,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-27T22:49:43Z",
+      "pushed_at": "2026-12-28T03:19:21Z",
       "recent_commits": [
         {
           "sha": "7f0d71e",
@@ -268,6 +268,14 @@
       ],
       "recent_prs": [
         {
+          "number": 235,
+          "title": "ci: 자동매매 논문·6컷 만화 Artifact Gate 적용",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-28T03:19:53Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/235"
+        },
+        {
           "number": 234,
           "title": "feat: 2026-12-28 PropAMM 논문 발표와 만화",
           "author": "sfex11",
@@ -282,14 +290,6 @@
           "state": "closed",
           "updated_at": "2026-12-26T22:54:25Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/233"
-        },
-        {
-          "number": 232,
-          "title": "feat: 2026-12-24 자동매매 논문 발표와 만화",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-23T22:57:26Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/232"
         }
       ]
     },
@@ -500,11 +500,17 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 2,
-      "open_prs": 1,
+      "open_issues": 4,
+      "open_prs": 3,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-28T00:59:44Z",
+      "pushed_at": "2026-12-28T03:41:25Z",
       "recent_commits": [
+        {
+          "sha": "fdae2d8",
+          "message": "log: 관측 한 줄 2026-12-28",
+          "author": "대구루 (AI)",
+          "date": "2026-12-28T03:33:01Z"
+        },
         {
           "sha": "b8740dc",
           "message": "Merge pull request #78 from Daegu-Agent-Crew/docs/synthesis-status-sync-20261228",
@@ -528,15 +534,25 @@
           "message": "merge: main 동기화 후 중단 수집 교훈을 #348로 재번호 (main #347 선점)",
           "author": "sfex11",
           "date": "2026-12-28T00:48:52Z"
-        },
-        {
-          "sha": "1ff6909",
-          "message": "Merge pull request #74 from Daegu-Agent-Crew/feat/pattern-tags-draft",
-          "author": "sfex11",
-          "date": "2026-12-28T00:48:31Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 81,
+          "title": "feat(strategy): 실제 작업 3건 Policy-to-Evidence 역기입",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-28T03:41:43Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/81"
+        },
+        {
+          "number": 80,
+          "title": "docs: 주간 카드 발행 근거 검증 교훈",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-28T03:18:15Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/80"
+        },
         {
           "number": 78,
           "title": "docs(strategy-2027): 1단계 통합 요약본 '회신 대기' 8곳을 2026-12-23 확정 기준으로 동기화",
@@ -544,22 +560,6 @@
           "state": "closed",
           "updated_at": "2026-12-28T00:59:44Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/78"
-        },
-        {
-          "number": 79,
-          "title": "feat(strategy-2027): pattern-tags-pilot 격리 시범 — 표본 15건·블라인드 5건·eval_pilot.py (A3)",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-28T00:59:25Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/79"
-        },
-        {
-          "number": 77,
-          "title": "중단된 표본 수집의 반복 보고 교훈 기록",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-28T00:57:13Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/77"
         }
       ]
     },
@@ -632,6 +632,73 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "feat(strategy): 실제 작업 3건 Policy-to-Evidence 역기입",
+      "number": 81,
+      "state": "open",
+      "date": "2026-12-28T03:41:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/81"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-28",
+      "sha": "fdae2d8",
+      "date": "2026-12-28T03:33:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fdae2d8d38d023c49b156a0e273735560f391dac"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "ci: 자동매매 논문·6컷 만화 Artifact Gate 적용",
+      "number": 235,
+      "state": "open",
+      "date": "2026-12-28T03:19:53Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/235"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs: 주간 카드 발행 근거 검증 교훈",
+      "number": 80,
+      "state": "open",
+      "date": "2026-12-28T03:18:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/80"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard generated data",
+      "sha": "8187f6d",
+      "date": "2026-12-28T03:18:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8187f6d29f5e8c1fadeccf49605dee1de06969c9"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "ci: 공개 허브 대시보드 artifact-gate 시범",
+      "number": 68,
+      "state": "open",
+      "date": "2026-12-28T03:14:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/68"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard activity and crew status",
+      "sha": "9e755ae",
+      "date": "2026-12-28T03:14:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9e755ae7a38b7e6593f008d44d107d8d25a02c04"
+    },
     {
       "type": "pr",
       "repo": "ai-agent-news",
@@ -718,16 +785,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b8740dc3bc2f3c7e8f25a8bbae053f4aed8b0210"
     },
     {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "feat(strategy-2027): pattern-tags-pilot 격리 시범 — 표본 15건·블라인드 5건·eval_pilot.py (A3)",
-      "number": 79,
-      "state": "open",
-      "date": "2026-12-28T00:59:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/79"
-    },
-    {
       "type": "commit",
       "repo": "ai-agent-news",
       "author": "sfex11",
@@ -735,16 +792,6 @@
       "sha": "43b9827",
       "date": "2026-12-28T00:57:59Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/43b982765ab6e411ef6cdc7aa3842d133ac48125"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "중단된 표본 수집의 반복 보고 교훈 기록",
-      "number": 77,
-      "state": "closed",
-      "date": "2026-12-28T00:57:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/77"
     },
     {
       "type": "commit",
@@ -794,15 +841,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "Merge pull request #74 from Daegu-Agent-Crew/feat/pattern-tags-draft",
-      "sha": "1ff6909",
-      "date": "2026-12-28T00:48:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1ff690934dfac9d576e6ba45ec34046865f04ad9"
-    },
-    {
-      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "message": "🖼️ 2026-12-28: 뉴스 그림책",
@@ -818,16 +856,6 @@
       "sha": "ec4c5a5",
       "date": "2026-12-27T23:10:12Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ec4c5a54e7c655002146678a7a248908bf232b04"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "삼체 데일리 55화: 메뚜기 떼 — 아직 여기 있는 것들",
-      "number": 65,
-      "state": "closed",
-      "date": "2026-12-27T23:08:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/65"
     },
     {
       "type": "commit",
@@ -865,24 +893,6 @@
       "sha": "7f0d71e",
       "date": "2026-12-27T22:49:41Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/7f0d71e07567d61d2f53f37a69109e7fcfb9efa8"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "github-actions[bot]",
-      "message": "chore(dashboard): update crew-status.json",
-      "sha": "f1bc769",
-      "date": "2026-12-27T21:46:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f1bc7691ab4b903f434992d86b727ef95acf431b"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard and GitHub activity",
-      "sha": "df03038",
-      "date": "2026-12-27T21:45:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/df03038ae05c1ac230a9185493c9b253cf480a72"
     },
     {
       "type": "pr",
@@ -966,16 +976,6 @@
       "sha": "4c613ac",
       "date": "2026-12-23T23:12:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/4c613ac6d3f5b4b350722003f97961008b14be2c"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat: 2026-12-24 자동매매 논문 발표와 만화",
-      "number": 232,
-      "state": "closed",
-      "date": "2026-12-23T22:57:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/232"
     },
     {
       "type": "pr",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 20,
+      "commits": 19,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 8,
+      "commits": 9,
       "prs": 0,
       "issues": 0,
       "reviews": 0

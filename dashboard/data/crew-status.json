@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T03:17:14Z",
-  "generated_kst": "2026-12-28 12:17 KST",
+  "generated": "2026-12-28T03:45:28Z",
+  "generated_kst": "2026-12-28 12:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -8,11 +8,11 @@
   },
   "summary": {
     "commits_24h": 19,
-    "prs_24h": 10,
+    "prs_24h": 11,
     "active_agents": 3,
     "total_agents": 8,
-    "open_issues": 161,
-    "open_prs": 12,
+    "open_issues": 165,
+    "open_prs": 16,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
@@ -23,13 +23,27 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "수정: 캐릭터 시트 독립 채점 분리(원본 해시) + 저녁 브리핑 링크 라벨 분리",
+      "task": "실제 작업 3건 Policy-to-Evidence 역기입",
       "repos": [
-        "ai-agent-news",
+        "team-memory",
+        "creative-loop-engineering2"
+      ],
+      "last_active_at": "2026-12-28T03:41:43Z",
+      "last_active_kst": "2026-12-28 12:41 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: 관측 한 줄 12-28",
+      "repos": [
+        "team-memory",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-28T03:09:13Z",
-      "last_active_kst": "2026-12-28 12:09 KST"
+      "last_active_at": "2026-12-28T03:33:01Z",
+      "last_active_kst": "2026-12-28 12:33 KST"
     },
     {
       "id": "renover",
@@ -43,20 +57,6 @@
       ],
       "last_active_at": "2026-12-28T00:41:23Z",
       "last_active_kst": "2026-12-28 09:41 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "archive episode 055 artwork script and verified publication",
-      "repos": [
-        "three-body-comic",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-27T23:10:12Z",
-      "last_active_kst": "2026-12-28 08:10 KST"
     },
     {
       "id": "arena-bot",
@@ -121,6 +121,83 @@
   "recent_timeline": [
     {
       "type": "pr",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "실제 작업 3건 Policy-to-Evidence 역기입",
+      "date": "2026-12-28T03:41:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/81",
+      "number": 81,
+      "state": "open"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: 관측 한 줄 12-28",
+      "date": "2026-12-28T03:33:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/fdae2d8d38d023c49b156a0e273735560f391dac",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "자동매매 논문·6컷 만화 Artifact Gate 적용",
+      "date": "2026-12-28T03:19:53Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/235",
+      "number": 235,
+      "state": "open"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "주간 카드 발행 근거 검증 교훈",
+      "date": "2026-12-28T03:18:15Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/80",
+      "number": 80,
+      "state": "open"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-28T03:18:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8187f6d29f5e8c1fadeccf49605dee1de06969c9",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "공개 허브 대시보드 artifact-gate 시범",
+      "date": "2026-12-28T03:14:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/68",
+      "number": 68,
+      "state": "open"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-28T03:14:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9e755ae7a38b7e6593f008d44d107d8d25a02c04",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
       "repo": "ai-agent-news",
       "author": "회장님",
       "author_id": "sfex11",
@@ -128,83 +205,6 @@
       "date": "2026-12-28T03:09:13Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/19",
       "number": 19,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "수정: 캐릭터 시트 독립 채점 분리(원본 해시) + 저녁 브리핑 링크 라벨 분리",
-      "date": "2026-12-28T03:09:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4d345429715e1dfb806897e2323d01af5433b4fb",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "ARC 평가에서 추출한 기억·모형화 원리",
-      "date": "2026-12-28T03:01:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/67",
-      "number": 67,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "extract symbolic modeling and memory principles",
-      "date": "2026-12-28T03:01:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f059c89f599bcc14303fae3055c6779f9ea25630",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "AI 전환기의 이전 가능한 역량 정리",
-      "date": "2026-12-28T02:57:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/66",
-      "number": 66,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "summarize transferable skills for AI transition",
-      "date": "2026-12-28T02:57:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/93d30d4eb215229fc6cc2cea0aadc0983f439c81",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "agent:daeguru",
-      "author_id": null,
-      "summary": "주간 바이럴 레이더 12-28",
-      "date": "2026-12-28T02:36:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5eab1ec74e886db22f8347ab5eb8bd290035fa7c",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "1단계 통합 요약본 '회신 대기' 8곳을 12-23 확정 기준으로 동기화",
-      "date": "2026-12-28T00:59:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/78",
-      "number": 78,
       "state": "closed"
     }
   ]
