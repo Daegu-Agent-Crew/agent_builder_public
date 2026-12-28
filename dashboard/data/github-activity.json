@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T12:45:23Z",
-  "since": "2026-11-28T12:44:52Z",
+  "generated": "2026-12-28T15:45:30Z",
+  "since": "2026-11-28T15:44:59Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 7,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-28T09:45:47Z",
+      "pushed_at": "2026-12-28T14:35:45Z",
       "recent_commits": [
+        {
+          "sha": "c4542b9",
+          "message": "docs: summarize nine agentic workflows with source timestamps (#71)",
+          "author": "sfex11",
+          "date": "2026-12-28T14:35:44Z"
+        },
+        {
+          "sha": "b3042c1",
+          "message": "chore(dashboard): refresh public activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-28T12:45:52Z"
+        },
         {
           "sha": "c72b3a4",
           "message": "chore(dashboard): refresh public activity and crew status",
@@ -79,21 +91,17 @@
           "message": "ci: dependabot(주간) + branch-guard(경고 전용) 추가 (#69)",
           "author": "sfex11",
           "date": "2026-12-28T04:51:42Z"
-        },
-        {
-          "sha": "9af2512",
-          "message": "ci: 공개 허브 대시보드 artifact-gate 시범 (#68)",
-          "author": "sfex11",
-          "date": "2026-12-28T03:49:31Z"
-        },
-        {
-          "sha": "fdb0e72",
-          "message": "chore(dashboard): refresh public activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-28T03:45:48Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 71,
+          "title": "docs: 에이전틱 워크플로우 9가지 핵심 정리",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-28T14:35:45Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/71"
+        },
         {
           "number": 70,
           "title": "ci(deps): bump the github-actions group with 3 updates",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-28T04:51:43Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/69"
-        },
-        {
-          "number": 68,
-          "title": "ci: 공개 허브 대시보드 artifact-gate 시범",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-28T03:49:32Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/68"
         }
       ]
     },
@@ -127,8 +127,20 @@
       "open_issues": 8,
       "open_prs": 1,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2026-12-28T05:07:55Z",
+      "pushed_at": "2026-12-28T15:25:47Z",
       "recent_commits": [
+        {
+          "sha": "9cf7736",
+          "message": "fix(artifact): 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용 (#22)",
+          "author": "sfex11",
+          "date": "2026-12-28T15:25:45Z"
+        },
+        {
+          "sha": "6e1b260",
+          "message": "📋 2026-12-28: 저녁 브리핑",
+          "author": "Renover",
+          "date": "2026-12-28T12:49:03Z"
+        },
         {
           "sha": "fc78e64",
           "message": "📚 2026-12-28: 위키 갱신 (2개)",
@@ -146,21 +158,17 @@
           "message": "fix(characters): 캐릭터 시트 독립 채점 분리(원본 해시) + 저녁 브리핑 링크 라벨 분리 (#19)",
           "author": "sfex11",
           "date": "2026-12-28T03:09:10Z"
-        },
-        {
-          "sha": "5eab1ec",
-          "message": "data(radar): 주간 바이럴 레이더 2026-12-28",
-          "author": "agent:daeguru",
-          "date": "2026-12-28T02:36:42Z"
-        },
-        {
-          "sha": "43b9827",
-          "message": "📖 2026-12-28: 미래예측 그림책 마지막 뚜껑",
-          "author": "sfex11",
-          "date": "2026-12-28T00:57:59Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 22,
+          "title": "fix(artifact): 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-28T15:25:48Z",
+          "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/22"
+        },
         {
           "number": 21,
           "title": "ci(deps): bump the github-actions group with 5 updates",
@@ -176,14 +184,6 @@
           "state": "closed",
           "updated_at": "2026-12-28T04:51:37Z",
           "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/20"
-        },
-        {
-          "number": 19,
-          "title": "fix(characters): 캐릭터 시트 독립 채점 분리(원본 해시) + 저녁 브리핑 링크 라벨 분리",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-28T03:09:13Z",
-          "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/19"
         }
       ]
     },
@@ -500,11 +500,29 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 4,
-      "open_prs": 3,
+      "open_issues": 3,
+      "open_prs": 2,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-28T12:10:14Z",
+      "pushed_at": "2026-12-28T15:32:59Z",
       "recent_commits": [
+        {
+          "sha": "d589b31",
+          "message": "log: Jev 게이트 판정 및 관측 한 줄 2026-12-29",
+          "author": "대구루 (AI)",
+          "date": "2026-12-28T15:32:58Z"
+        },
+        {
+          "sha": "c63e925",
+          "message": "finding(arena): 12-28 경기 기록기 미완료 비평",
+          "author": "Laika",
+          "date": "2026-12-28T13:09:20Z"
+        },
+        {
+          "sha": "f72db7e",
+          "message": "docs(prompts): team-memory/prompts v1 정본 3건 등록 (대구루·라이카·레노버) (#82)",
+          "author": "sfex11",
+          "date": "2026-12-28T12:48:54Z"
+        },
         {
           "sha": "5ba6389",
           "message": "log: 관측 한 줄 2026-12-28",
@@ -516,24 +534,6 @@
           "message": "docs: record scanner interpreter recovery lesson",
           "author": "대구루 (AI)",
           "date": "2026-12-28T11:03:04Z"
-        },
-        {
-          "sha": "7f6e557",
-          "message": "fix: recover feed scanner observation after interpreter error",
-          "author": "대구루 (AI)",
-          "date": "2026-12-28T11:02:42Z"
-        },
-        {
-          "sha": "cf00041",
-          "message": "finding: 라이카 아레나 일일 연구 2026-12-28",
-          "author": "Laika",
-          "date": "2026-12-28T09:40:43Z"
-        },
-        {
-          "sha": "706f096",
-          "message": "feat(strategy): 실제 작업 3건 Policy-to-Evidence 역기입 (#81)",
-          "author": "sfex11",
-          "date": "2026-12-28T05:20:28Z"
         }
       ],
       "recent_prs": [
@@ -541,8 +541,8 @@
           "number": 82,
           "title": "docs(prompts): team-memory/prompts v1 정본 3건 등록 (대구루·라이카·레노버)",
           "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-28T12:15:41Z",
+          "state": "closed",
+          "updated_at": "2026-12-28T12:48:57Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/82"
         },
         {
@@ -633,14 +633,97 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 및 관측 한 줄 2026-12-29",
+      "sha": "d589b31",
+      "date": "2026-12-28T15:32:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d589b31893caf70697a8566ed4a0f4a81cab6f2f"
+    },
+    {
+      "type": "pr",
+      "repo": "ai-agent-news",
+      "author": "sfex11",
+      "message": "fix(artifact): 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용",
+      "number": 22,
+      "state": "closed",
+      "date": "2026-12-28T15:25:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/22"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "sfex11",
+      "message": "fix(artifact): 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용 (#22)",
+      "sha": "9cf7736",
+      "date": "2026-12-28T15:25:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9cf77363979d668f84ae8ddfa68726414a5f5ada"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: 에이전틱 워크플로우 9가지 핵심 정리",
+      "number": 71,
+      "state": "closed",
+      "date": "2026-12-28T14:35:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/71"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: summarize nine agentic workflows with source timestamps (#71)",
+      "sha": "c4542b9",
+      "date": "2026-12-28T14:35:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c4542b99caf05cf5338df92f685ec996cbed2b4f"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "finding(arena): 12-28 경기 기록기 미완료 비평",
+      "sha": "c63e925",
+      "date": "2026-12-28T13:09:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c63e925c68c3a9086587ba3e24e9dc1ca80cf4ce"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📋 2026-12-28: 저녁 브리핑",
+      "sha": "6e1b260",
+      "date": "2026-12-28T12:49:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/6e1b260f3c293902aa1e4521499d82ded1f5956d"
+    },
+    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
       "message": "docs(prompts): team-memory/prompts v1 정본 3건 등록 (대구루·라이카·레노버)",
       "number": 82,
-      "state": "open",
-      "date": "2026-12-28T12:15:41Z",
+      "state": "closed",
+      "date": "2026-12-28T12:48:57Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/82"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(prompts): team-memory/prompts v1 정본 3건 등록 (대구루·라이카·레노버) (#82)",
+      "sha": "f72db7e",
+      "date": "2026-12-28T12:48:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f72db7ed55a9699658a372d16eb4057aea9c38a1"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh public activity and crew status",
+      "sha": "b3042c1",
+      "date": "2026-12-28T12:45:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b3042c1495987eeb9f89d0f176eb4bf3fe3c3d40"
     },
     {
       "type": "commit",
@@ -662,15 +745,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "fix: recover feed scanner observation after interpreter error",
-      "sha": "7f6e557",
-      "date": "2026-12-28T11:02:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7f6e5576924495dd03f52d0d8b89c0dda7f69e73"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
       "message": "data(arena): 공식 경기 2026-12-27 21:30 (체결 기록 재구성)",
@@ -686,15 +760,6 @@
       "sha": "c72b3a4",
       "date": "2026-12-28T09:45:46Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c72b3a4b2188d6d84a0b23d3238170fe16a0db79"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "finding: 라이카 아레나 일일 연구 2026-12-28",
-      "sha": "cf00041",
-      "date": "2026-12-28T09:40:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf00041fdaf0404ab5d70ceecc3e62f64e9e270e"
     },
     {
       "type": "commit",
@@ -714,15 +779,6 @@
       "state": "closed",
       "date": "2026-12-28T05:20:29Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/81"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "feat(strategy): 실제 작업 3건 Policy-to-Evidence 역기입 (#81)",
-      "sha": "706f096",
-      "date": "2026-12-28T05:20:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/706f096178a8e38e4cae25a451a2f788ec3cd394"
     },
     {
       "type": "commit",
@@ -822,25 +878,6 @@
     },
     {
       "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "ci: 공개 허브 대시보드 artifact-gate 시범",
-      "number": 68,
-      "state": "closed",
-      "date": "2026-12-28T03:49:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/68"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "ci: 공개 허브 대시보드 artifact-gate 시범 (#68)",
-      "sha": "9af2512",
-      "date": "2026-12-28T03:49:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9af25127e33b32bfed89da6c4d2ea8788b990a02"
-    },
-    {
-      "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
       "message": "ci: 자동매매 논문·6컷 만화 Artifact Gate 적용",
@@ -859,15 +896,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b62c12876d6b70a190709243af49fee51e708d25"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh public activity and crew status",
-      "sha": "fdb0e72",
-      "date": "2026-12-28T03:45:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fdb0e72ad1f24e60910b5db9be3670aae5cbca8b"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -878,16 +906,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/80"
     },
     {
-      "type": "pr",
-      "repo": "ai-agent-news",
-      "author": "sfex11",
-      "message": "fix(characters): 캐릭터 시트 독립 채점 분리(원본 해시) + 저녁 브리핑 링크 라벨 분리",
-      "number": 19,
-      "state": "closed",
-      "date": "2026-12-28T03:09:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/19"
-    },
-    {
       "type": "commit",
       "repo": "ai-agent-news",
       "author": "sfex11",
@@ -895,24 +913,6 @@
       "sha": "4d34542",
       "date": "2026-12-28T03:09:10Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4d345429715e1dfb806897e2323d01af5433b4fb"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "agent:daeguru",
-      "message": "data(radar): 주간 바이럴 레이더 2026-12-28",
-      "sha": "5eab1ec",
-      "date": "2026-12-28T02:36:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/5eab1ec74e886db22f8347ab5eb8bd290035fa7c"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "sfex11",
-      "message": "📖 2026-12-28: 미래예측 그림책 마지막 뚜껑",
-      "sha": "43b9827",
-      "date": "2026-12-28T00:57:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/43b982765ab6e411ef6cdc7aa3842d133ac48125"
     },
     {
       "type": "commit",

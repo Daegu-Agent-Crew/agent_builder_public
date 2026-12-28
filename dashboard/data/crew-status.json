@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T12:45:23Z",
-  "generated_kst": "2026-12-28 21:45 KST",
+  "generated": "2026-12-28T15:45:30Z",
+  "generated_kst": "2026-12-29 00:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,41 +9,67 @@
   "summary": {
     "commits_24h": 21,
     "prs_24h": 12,
-    "active_agents": 4,
+    "active_agents": 5,
     "total_agents": 8,
-    "open_issues": 166,
-    "open_prs": 17,
+    "open_issues": 165,
+    "open_prs": 16,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
   "agents": [
-    {
-      "id": "sfex11",
-      "name": "회장님",
-      "role": "sfex11 · 크루 운영",
-      "state": "active",
-      "state_label": "활발",
-      "task": "team-memory/prompts v1 정본 3건 등록 (대구루·라이카·레노버)",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-28T12:15:41Z",
-      "last_active_kst": "2026-12-28 21:15 KST"
-    },
     {
       "id": "daeguru",
       "name": "대구루",
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "관측 기록: 관측 한 줄 12-28",
+      "task": "관측 기록: Jev 게이트 판정 및 관측 한 줄 12-29",
       "repos": [
         "team-memory",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-28T11:04:56Z",
-      "last_active_kst": "2026-12-28 20:04 KST"
+      "last_active_at": "2026-12-28T15:32:58Z",
+      "last_active_kst": "2026-12-29 00:32 KST"
+    },
+    {
+      "id": "sfex11",
+      "name": "회장님",
+      "role": "sfex11 · 크루 운영",
+      "state": "active",
+      "state_label": "활발",
+      "task": "수정: 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용",
+      "repos": [
+        "ai-agent-news",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-28T15:25:48Z",
+      "last_active_kst": "2026-12-29 00:25 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "발견: 경기 기록기 미완료 비평",
+      "repos": [
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-28T13:09:20Z",
+      "last_active_kst": "2026-12-28 22:09 KST"
+    },
+    {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "저녁 브리핑",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-28T12:49:03Z",
+      "last_active_kst": "2026-12-28 21:49 KST"
     },
     {
       "id": "arena-bot",
@@ -57,32 +83,6 @@
       ],
       "last_active_at": "2026-12-28T10:07:53Z",
       "last_active_kst": "2026-12-28 19:07 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "발견: 라이카 아레나 일일 연구 12-28",
-      "repos": [
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-28T09:40:43Z",
-      "last_active_kst": "2026-12-28 18:40 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "위키 갱신 (2개)",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-28T05:07:53Z",
-      "last_active_kst": "2026-12-28 14:07 KST"
     },
     {
       "id": "crew-bot",
@@ -122,68 +122,57 @@
   ],
   "recent_timeline": [
     {
-      "type": "pr",
+      "type": "commit",
       "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: Jev 게이트 판정 및 관측 한 줄 12-29",
+      "date": "2026-12-28T15:32:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d589b31893caf70697a8566ed4a0f4a81cab6f2f",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "ai-agent-news",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "team-memory/prompts v1 정본 3건 등록 (대구루·라이카·레노버)",
-      "date": "2026-12-28T12:15:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/82",
-      "number": 82,
-      "state": "open"
+      "summary": "수정: 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용",
+      "date": "2026-12-28T15:25:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/22",
+      "number": 22,
+      "state": "closed"
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "관측 기록: 관측 한 줄 12-28",
-      "date": "2026-12-28T11:04:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5ba638980579394e31b72b52889697a545b3dfc7",
+      "repo": "ai-agent-news",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "수정: 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용",
+      "date": "2026-12-28T15:25:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9cf77363979d668f84ae8ddfa68726414a5f5ada",
       "number": null,
       "state": null
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "scanner interpreter recovery lesson 기록",
-      "date": "2026-12-28T11:03:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/261850703a4ea5205e9b7e71a76356986041cdff",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "수정: recover feed scanner observation after interpreter error",
-      "date": "2026-12-28T11:02:42Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7f6e5576924495dd03f52d0d8b89c0dda7f69e73",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "아레나 봇",
-      "author_id": "arena-bot",
-      "summary": "경기 기록: 공식 경기 12-27 21:30 (체결 기록 재구성)",
-      "date": "2026-12-28T10:07:53Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/6ab201219a2b4322b82c8e9fc59788813c850602",
-      "number": null,
-      "state": null
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "에이전틱 워크플로우 9가지 핵심 정리",
+      "date": "2026-12-28T14:35:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/71",
+      "number": 71,
+      "state": "closed"
     },
     {
       "type": "commit",
       "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "refresh public activity and crew status",
-      "date": "2026-12-28T09:45:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c72b3a4b2188d6d84a0b23d3238170fe16a0db79",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "summarize nine agentic workflows with source timestamps",
+      "date": "2026-12-28T14:35:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c4542b99caf05cf5338df92f685ec996cbed2b4f",
       "number": null,
       "state": null
     },
@@ -192,22 +181,33 @@
       "repo": "team-memory",
       "author": "라이카",
       "author_id": "laika",
-      "summary": "발견: 라이카 아레나 일일 연구 12-28",
-      "date": "2026-12-28T09:40:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/cf00041fdaf0404ab5d70ceecc3e62f64e9e270e",
+      "summary": "발견: 경기 기록기 미완료 비평",
+      "date": "2026-12-28T13:09:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/c63e925c68c3a9086587ba3e24e9dc1ca80cf4ce",
       "number": null,
       "state": null
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "refresh activity and crew status",
-      "date": "2026-12-28T06:46:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d08a010d32fd4c5e27f008da6a6c56596b522535",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "저녁 브리핑",
+      "date": "2026-12-28T12:49:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/6e1b260f3c293902aa1e4521499d82ded1f5956d",
       "number": null,
       "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "team-memory/prompts v1 정본 3건 등록 (대구루·라이카·레노버)",
+      "date": "2026-12-28T12:48:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/82",
+      "number": 82,
+      "state": "closed"
     }
   ]
 }
