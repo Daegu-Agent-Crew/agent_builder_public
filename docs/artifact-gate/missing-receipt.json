@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "gate_version": "1.1.0",
+  "generated_at": "2026-12-28T12:13:56+09:00",
+  "name": "public-hub-dashboard",
+  "title": "공개 허브 대시보드",
+  "repo": "Daegu-Agent-Crew/agent_builder_public",
+  "artifact_url": "https://daegu-agent-crew.github.io/agent_builder_public/dashboard/",
+  "artifact_type": "B",
+  "status": "FAIL",
+  "summary": {
+    "total": 4,
+    "passed": 2,
+    "warned": 0,
+    "failed": 2,
+    "duration_ms": 5426
+  },
+  "checks": {
+    "files": {
+      "status": "FAIL",
+      "message": "4/5 항목 통과 · 실패: dashboard/data/github-activity.json",
+      "checked_at": "2026-12-28T12:13:56+09:00",
+      "duration_ms": 0,
+      "details": {
+        "root": "/data/data/com.termux/files/home/.openclaw/workspace/tmp/dashboard-missing-fixture",
+        "total": 5,
+        "passed": 4,
+        "failed": 1,
+        "file_count": 4,
+        "total_bytes": 81265,
+        "items": [
+          {
+            "path": "dashboard/index.html",
+            "glob": false,
+            "status": "PASS",
+            "bytes": 6634,
+            "problems": []
+          },
+          {
+            "path": "dashboard/dashboard.js",
+            "glob": false,
+            "status": "PASS",
+            "bytes": 42800,
+            "problems": []
+          },
+          {
+            "path": "dashboard/data/dashboard.json",
+            "glob": false,
+            "status": "PASS",
+            "bytes": 25488,
+            "problems": []
+          },
+          {
+            "path": "dashboard/data/github-activity.json",
+            "glob": false,
+            "status": "FAIL",
+            "bytes": null,
+            "problems": [
+              "파일 없음"
+            ]
+          },
+          {
+            "path": "dashboard/data/crew-status.json",
+            "glob": false,
+            "status": "PASS",
+            "bytes": 6343,
+            "problems": []
+          }
+        ]
+      }
+    },
+    "url": {
+      "status": "PASS",
+      "message": "3/3 URL 통과",
+      "checked_at": "2026-12-28T12:13:56+09:00",
+      "duration_ms": 1382,
+      "details": {
+        "timeout_seconds": 20,
+        "retries": 3,
+        "retry_delay_seconds": 15.0,
+        "retry_on_status": [
+          404
+        ],
+        "retry_on_mismatch": true,
+        "total": 3,
+        "passed": 3,
+        "failed": 0,
+        "results": [
+          {
+            "url": "https://daegu-agent-crew.github.io/agent_builder_public/dashboard/",
+            "status": "PASS",
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "bytes": 6634,
+            "elapsed_ms": 800,
+            "attempts": 1,
+            "problems": []
+          },
+          {
+            "url": "https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/github-activity.json",
+            "status": "PASS",
+            "http_status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "bytes": 40721,
+            "elapsed_ms": 407,
+            "attempts": 1,
+            "problems": []
+          },
+          {
+            "url": "https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/crew-status.json",
+            "status": "PASS",
+            "http_status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "bytes": 6343,
+            "elapsed_ms": 169,
+            "attempts": 1,
+            "problems": []
+          }
+        ]
+      }
+    },
+    "freshness": {
+      "status": "FAIL",
+      "message": "3/4 소스 신선 · 실패: dashboard/data/github-activity.json#/generated",
+      "checked_at": "2026-12-28T12:13:56+09:00",
+      "duration_ms": 363,
+      "details": {
+        "max_age_hours": 6,
+        "mode": "all",
+        "now": "2026-12-28T12:13:56+09:00",
+        "total": 4,
+        "passed": 3,
+        "failed": 1,
+        "sources": [
+          {
+            "type": "json_timestamp",
+            "target": "dashboard/data/github-activity.json#/generated",
+            "timestamp": null,
+            "age_hours": null,
+            "max_age_hours": 6.0,
+            "status": "FAIL",
+            "problems": [
+              "파일 없음"
+            ]
+          },
+          {
+            "type": "json_timestamp",
+            "target": "dashboard/data/crew-status.json#/generated",
+            "timestamp": "2026-12-27T21:45:15+00:00",
+            "age_hours": 5.48,
+            "max_age_hours": 6.0,
+            "status": "PASS",
+            "problems": []
+          },
+          {
+            "type": "json_timestamp",
+            "target": "https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/github-activity.json#/generated",
+            "timestamp": "2026-12-27T21:45:15+00:00",
+            "age_hours": 5.48,
+            "max_age_hours": 6.0,
+            "status": "PASS",
+            "problems": []
+          },
+          {
+            "type": "json_timestamp",
+            "target": "https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/crew-status.json#/generated",
+            "timestamp": "2026-12-27T21:45:15+00:00",
+            "age_hours": 5.48,
+            "max_age_hours": 6.0,
+            "status": "PASS",
+            "problems": []
+          }
+        ]
+      }
+    },
+    "delivery": {
+      "status": "PASS",
+      "message": "전달 증거 3/3 확인 (all)",
+      "checked_at": "2026-12-28T12:13:56+09:00",
+      "duration_ms": 3680,
+      "details": {
+        "mode": "all",
+        "on_missing": "FAIL",
+        "total": 3,
+        "passed": 3,
+        "failed": 0,
+        "evidence": [
+          {
+            "type": "commit",
+            "status": "PASS",
+            "summary": "커밋 df03038 — chore: refresh dashboard and GitHub activity @ main",
+            "detail": {
+              "repo": "Daegu-Agent-Crew/agent_builder_public",
+              "sha": "df03038ae05c1ac230a9185493c9b253cf480a72",
+              "resolved": "latest",
+              "branch": "main",
+              "date": "2026-12-27T21:45:55Z",
+              "message": "chore: refresh dashboard and GitHub activity",
+              "files": [
+                "dashboard/data/dashboard.json",
+                "dashboard/data/github-activity.json"
+              ],
+              "requested_path": "dashboard/data/github-activity.json",
+              "resolved_path": "dashboard/data/github-activity.json",
+              "compare_status": "behind"
+            },
+            "problems": []
+          },
+          {
+            "type": "commit",
+            "status": "PASS",
+            "summary": "커밋 f1bc769 — chore(dashboard): update crew-status.json @ main",
+            "detail": {
+              "repo": "Daegu-Agent-Crew/agent_builder_public",
+              "sha": "f1bc7691ab4b903f434992d86b727ef95acf431b",
+              "resolved": "latest",
+              "branch": "main",
+              "date": "2026-12-27T21:46:26Z",
+              "message": "chore(dashboard): update crew-status.json",
+              "files": [
+                "dashboard/data/crew-status.json"
+              ],
+              "requested_path": "dashboard/data/crew-status.json",
+              "resolved_path": "dashboard/data/crew-status.json",
+              "compare_status": "behind"
+            },
+            "problems": []
+          },
+          {
+            "type": "remote_url",
+            "status": "PASS",
+            "summary": "원격 URL 200 (6,343B) — https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/crew-status.json",
+            "detail": {
+              "url": "https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/crew-status.json",
+              "http_status": 200,
+              "bytes": 6343,
+              "content_type": "application/json; charset=utf-8"
+            },
+            "problems": []
+          }
+        ],
+        "resolved": [
+          {
+            "source": "delivery.evidence[0]",
+            "type": "commit",
+            "resolved_commit": "df03038ae05c1ac230a9185493c9b253cf480a72",
+            "resolved_from": "latest",
+            "branch": "main",
+            "path": "dashboard/data/github-activity.json",
+            "resolved_path": "dashboard/data/github-activity.json"
+          },
+          {
+            "source": "delivery.evidence[1]",
+            "type": "commit",
+            "resolved_commit": "f1bc7691ab4b903f434992d86b727ef95acf431b",
+            "resolved_from": "latest",
+            "branch": "main",
+            "path": "dashboard/data/crew-status.json",
+            "resolved_path": "dashboard/data/crew-status.json"
+          }
+        ]
+      }
+    }
+  },
+  "extensions": {}
+}

@@ -1,0 +1,81 @@
+schema_version: "1.0"
+name: public-hub-dashboard
+title: "공개 허브 대시보드"
+repo: Daegu-Agent-Crew/agent_builder_public
+artifact_type: B
+url: https://daegu-agent-crew.github.io/agent_builder_public/dashboard/
+checks:
+  files:
+    items:
+      - path: dashboard/index.html
+        min_bytes: 500
+        must_contain: dashboard.js
+      - path: dashboard/dashboard.js
+        min_bytes: 1000
+        must_contain:
+          - data/dashboard.json
+          - data/github-activity.json
+      - path: dashboard/data/dashboard.json
+        min_bytes: 100
+        must_contain: '"repositories"'
+      - path: dashboard/data/github-activity.json
+        min_bytes: 100
+        must_contain: '"generated"'
+      - path: dashboard/data/crew-status.json
+        min_bytes: 100
+        must_contain: '"generated"'
+  url:
+    timeout_seconds: 20
+    retries: 3
+    retry_delay_seconds: 15
+    retry_on_status: [404]
+    retry_on_mismatch: true
+    urls:
+      - url: https://daegu-agent-crew.github.io/agent_builder_public/dashboard/
+        expect_status: 200
+        content_type: text/html
+        min_bytes: 500
+        must_contain: dashboard.js
+      - url: https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/github-activity.json
+        expect_status: 200
+        content_type: application/json
+        min_bytes: 100
+        must_contain: '"generated"'
+      - url: https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/crew-status.json
+        expect_status: 200
+        content_type: application/json
+        min_bytes: 100
+        must_contain: '"generated"'
+  freshness:
+    max_age_hours: 6
+    mode: all
+    sources:
+      - type: json_timestamp
+        path: dashboard/data/github-activity.json
+        pointer: /generated
+      - type: json_timestamp
+        path: dashboard/data/crew-status.json
+        pointer: /generated
+      - type: json_timestamp
+        url: https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/github-activity.json
+        pointer: /generated
+      - type: json_timestamp
+        url: https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/crew-status.json
+        pointer: /generated
+  delivery:
+    # Delivery here means public deployment, NOT Discord receipt.
+    mode: all
+    on_missing: FAIL
+    evidence:
+      - type: commit
+        repo: Daegu-Agent-Crew/agent_builder_public
+        branch: main
+        path: dashboard/data/github-activity.json
+      - type: commit
+        repo: Daegu-Agent-Crew/agent_builder_public
+        branch: main
+        path: dashboard/data/crew-status.json
+      - type: remote_url
+        url: https://daegu-agent-crew.github.io/agent_builder_public/dashboard/data/crew-status.json
+        min_bytes: 100
+        must_contain: '"generated"'

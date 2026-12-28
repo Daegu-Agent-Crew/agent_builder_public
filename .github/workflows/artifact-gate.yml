@@ -1,0 +1,27 @@
+name: Dashboard artifact gate
+on:
+  pull_request:
+    paths:
+      - 'dashboard/**'
+      - 'artifact.yaml'
+      - '.github/workflows/artifact-gate.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'dashboard/**'
+      - 'artifact.yaml'
+      - '.github/workflows/artifact-gate.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '25 */3 * * *'
+permissions:
+  contents: read
+jobs:
+  gate:
+    uses: Daegu-Agent-Crew/artifact-gate/.github/workflows/artifact-gate.yml@v1.1.0
+    with:
+      artifact_path: artifact.yaml
+      fetch_depth: 1
+      sparse_checkout: |
+        dashboard
+      upload_artifact: true
