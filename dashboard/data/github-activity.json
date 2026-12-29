@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T06:45:35Z",
-  "since": "2026-11-29T06:45:06Z",
+  "generated": "2026-12-29T09:45:38Z",
+  "since": "2026-11-29T09:45:08Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-29T05:23:43Z",
+      "pushed_at": "2026-12-29T06:45:53Z",
       "recent_commits": [
+        {
+          "sha": "8bc75fa",
+          "message": "Refresh dashboard and public crew activity data",
+          "author": "daeguru",
+          "date": "2026-12-29T06:45:52Z"
+        },
         {
           "sha": "fc46191",
           "message": "docs: assess six open-source service businesses under AI acceleration (#75)",
@@ -85,12 +91,6 @@
           "message": "docs: review Popova seven lessons and linked readings (#73)",
           "author": "sfex11",
           "date": "2026-12-29T01:46:22Z"
-        },
-        {
-          "sha": "e0604d5",
-          "message": "chore: refresh dashboard wiki and activity data",
-          "author": "daeguru",
-          "date": "2026-12-29T00:45:44Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 3,
       "open_prs": 2,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-29T04:58:57Z",
+      "pushed_at": "2026-12-29T09:42:40Z",
       "recent_commits": [
+        {
+          "sha": "f50c256",
+          "message": "아레나: 라이카 2026-12-29 연구 결과와 현행 유지 기록",
+          "author": "Laika",
+          "date": "2026-12-29T09:42:37Z"
+        },
+        {
+          "sha": "f2eb9d6",
+          "message": "log: 관측 한 줄 2026-12-29",
+          "author": "대구루 (AI)",
+          "date": "2026-12-29T09:32:44Z"
+        },
         {
           "sha": "dc89193",
           "message": "docs(strategy-2027): 제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영 (#85)",
@@ -522,18 +534,6 @@
           "message": "docs: 주간 카드 발행 근거 검증 교훈 (#80)",
           "author": "sfex11",
           "date": "2026-12-29T00:49:22Z"
-        },
-        {
-          "sha": "6ef2fed",
-          "message": "docs(deliverables): B-ai-agent-news 최소 변경 시범 + 12-28 재채점 1줄 (#83)",
-          "author": "sfex11",
-          "date": "2026-12-29T00:40:51Z"
-        },
-        {
-          "sha": "831694f",
-          "message": "docs(lessons): 독립 품질 승격 교훈 #353 (리포트 #309)",
-          "author": "Laika",
-          "date": "2026-12-29T00:11:21Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,33 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "아레나: 라이카 2026-12-29 연구 결과와 현행 유지 기록",
+      "sha": "f50c256",
+      "date": "2026-12-29T09:42:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f50c256d4de19acea309e26fa93c0ef4b87cca6c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-29",
+      "sha": "f2eb9d6",
+      "date": "2026-12-29T09:32:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f2eb9d6b9ba7b455697bd74bcd80eec3a510bde0"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "Refresh dashboard and public crew activity data",
+      "sha": "8bc75fa",
+      "date": "2026-12-29T06:45:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8bc75fad393f352152a44bd1afc17224778e6bf8"
+    },
     {
       "type": "pr",
       "repo": "agent_builder_public",
@@ -800,33 +827,6 @@
       "sha": "2903408",
       "date": "2026-12-29T00:49:22Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/290340832677330504c9706ff7b25baad8bcc68d"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard wiki and activity data",
-      "sha": "e0604d5",
-      "date": "2026-12-29T00:45:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e0604d5d65383e6615df43569a9db3baa6216251"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(deliverables): B-ai-agent-news 최소 변경 시범 + 12-28 재채점 1줄 (#83)",
-      "sha": "6ef2fed",
-      "date": "2026-12-29T00:40:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6ef2fed8cf003b85d64875a7a989783357b84a09"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "docs(lessons): 독립 품질 승격 교훈 #353 (리포트 #309)",
-      "sha": "831694f",
-      "date": "2026-12-29T00:11:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/831694fd326ff8888a1ef05c217e8c0cbe8f4041"
     },
     {
       "type": "commit",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 16,
+      "commits": 15,
       "prs": 19,
       "issues": 0,
       "reviews": 0

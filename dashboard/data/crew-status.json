@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T06:45:35Z",
-  "generated_kst": "2026-12-29 15:45 KST",
+  "generated": "2026-12-29T09:45:38Z",
+  "generated_kst": "2026-12-29 18:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,7 +9,7 @@
   "summary": {
     "commits_24h": 20,
     "prs_24h": 11,
-    "active_agents": 3,
+    "active_agents": 4,
     "total_agents": 8,
     "open_issues": 162,
     "open_prs": 14,
@@ -17,6 +17,33 @@
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "아레나: 라이카 12-29 연구 결과와 현행 유지 기록",
+      "repos": [
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-29T09:42:37Z",
+      "last_active_kst": "2026-12-29 18:42 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: 관측 한 줄 12-29",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-29T09:32:44Z",
+      "last_active_kst": "2026-12-29 18:32 KST"
+    },
     {
       "id": "sfex11",
       "name": "회장님",
@@ -43,33 +70,6 @@
       ],
       "last_active_at": "2026-12-29T05:06:58Z",
       "last_active_kst": "2026-12-29 14:06 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "대시보드·활동 데이터 갱신",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-29T03:45:44Z",
-      "last_active_kst": "2026-12-29 12:45 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "독립 품질 승격 교훈 #353 (리포트 #309)",
-      "repos": [
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-29T00:11:21Z",
-      "last_active_kst": "2026-12-29 09:11 KST"
     },
     {
       "id": "arena-bot",
@@ -122,6 +122,39 @@
   ],
   "recent_timeline": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "아레나: 라이카 12-29 연구 결과와 현행 유지 기록",
+      "date": "2026-12-29T09:42:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f50c256d4de19acea309e26fa93c0ef4b87cca6c",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: 관측 한 줄 12-29",
+      "date": "2026-12-29T09:32:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f2eb9d6b9ba7b455697bd74bcd80eec3a510bde0",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-29T06:45:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8bc75fad393f352152a44bd1afc17224778e6bf8",
+      "number": null,
+      "state": null
+    },
+    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "회장님",
@@ -173,39 +206,6 @@
       "summary": "위키 갱신 (1개)",
       "date": "2026-12-29T05:06:58Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9ce8697ccc6d7c5804ae548f41786e0a686c38ff",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영",
-      "date": "2026-12-29T04:58:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/85",
-      "number": 85,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영",
-      "date": "2026-12-29T04:58:55Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dc891932a123dd5aabcb51bdcecf2ef4f02dbccd",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-29T03:45:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3bcbf173948bd376974d451e69eb964f1c0af4b6",
       "number": null,
       "state": null
     }
