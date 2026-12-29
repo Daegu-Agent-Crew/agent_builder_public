@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T09:45:38Z",
-  "since": "2026-11-29T09:45:08Z",
+  "generated": "2026-12-29T12:45:29Z",
+  "since": "2026-11-29T12:44:57Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-29T06:45:53Z",
+      "pushed_at": "2026-12-29T09:46:25Z",
       "recent_commits": [
+        {
+          "sha": "43595d4",
+          "message": "chore(dashboard): refresh public activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-29T09:46:24Z"
+        },
         {
           "sha": "8bc75fa",
           "message": "Refresh dashboard and public crew activity data",
@@ -85,12 +91,6 @@
           "message": "data: refresh dashboard activity and crew status",
           "author": "daeguru",
           "date": "2026-12-29T03:45:44Z"
-        },
-        {
-          "sha": "16a05d4",
-          "message": "docs: review Popova seven lessons and linked readings (#73)",
-          "author": "sfex11",
-          "date": "2026-12-29T01:46:22Z"
         }
       ],
       "recent_prs": [
@@ -233,8 +233,14 @@
       "open_issues": 34,
       "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-28T22:53:19Z",
+      "pushed_at": "2026-12-29T09:51:48Z",
       "recent_commits": [
+        {
+          "sha": "17599f3",
+          "message": "data(arena): 공식 경기 2026-12-28 21:30 (체결 기록 재구성)",
+          "author": "arena-bot",
+          "date": "2026-12-29T09:51:46Z"
+        },
         {
           "sha": "597e94a",
           "message": "docs: 12월 29일 시장 동조화 논문 발표와 6컷 만화 (#238)",
@@ -258,12 +264,6 @@
           "message": "ci: dependabot(주간) + branch-guard(경고 전용) 추가 (#236)",
           "author": "sfex11",
           "date": "2026-12-28T04:51:39Z"
-        },
-        {
-          "sha": "b62c128",
-          "message": "ci: 자동매매 논문·6컷 만화 Artifact Gate 적용 (#235)",
-          "author": "sfex11",
-          "date": "2026-12-28T03:47:17Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "arena-bot",
+      "message": "data(arena): 공식 경기 2026-12-28 21:30 (체결 기록 재구성)",
+      "sha": "17599f3",
+      "date": "2026-12-29T09:51:46Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/17599f3b5ff3caf9b7633e478b24bd399c90f17a"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh public activity and crew status",
+      "sha": "43595d4",
+      "date": "2026-12-29T09:46:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/43595d4766adae35b1090461edfe9fc56806a92a"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "아레나: 라이카 2026-12-29 연구 결과와 현행 유지 기록",
@@ -761,15 +779,6 @@
       "state": "closed",
       "date": "2026-12-29T01:46:23Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/73"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: review Popova seven lessons and linked readings (#73)",
-      "sha": "16a05d4",
-      "date": "2026-12-29T01:46:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/16a05d462789ec774b44e8118b819c5eac32a7fb"
     },
     {
       "type": "commit",
@@ -943,15 +952,6 @@
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "ci: 자동매매 논문·6컷 만화 Artifact Gate 적용 (#235)",
-      "sha": "b62c128",
-      "date": "2026-12-28T03:47:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/b62c12876d6b70a190709243af49fee51e708d25"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "feat: archive episode 055 artwork script and verified publication",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 15,
+      "commits": 13,
       "prs": 19,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 9,
+      "commits": 10,
       "prs": 0,
       "issues": 0,
       "reviews": 0
