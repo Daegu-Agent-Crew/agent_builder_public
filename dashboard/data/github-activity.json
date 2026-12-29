@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T15:45:32Z",
-  "since": "2026-11-29T15:45:02Z",
+  "generated": "2026-12-29T18:45:28Z",
+  "since": "2026-11-29T18:44:57Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-29T12:45:57Z",
+      "pushed_at": "2026-12-29T15:45:52Z",
       "recent_commits": [
+        {
+          "sha": "b096a70",
+          "message": "chore: refresh dashboard activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-29T15:45:51Z"
+        },
         {
           "sha": "3fea08c",
           "message": "chore(dashboard): refresh public activity and crew status",
@@ -85,12 +91,6 @@
           "message": "docs: assess six open-source service businesses under AI acceleration (#75)",
           "author": "sfex11",
           "date": "2026-12-29T05:23:43Z"
-        },
-        {
-          "sha": "d19b567",
-          "message": "fix(youtube-dashboard): include youtube-notes in data generation (#74)",
-          "author": "sfex11",
-          "date": "2026-12-29T05:11:21Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,15 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard activity and crew status",
+      "sha": "b096a70",
+      "date": "2026-12-29T15:45:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b096a70214c7357e98485ad4a75db74742d39dab"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-30",
@@ -741,15 +750,6 @@
       "state": "closed",
       "date": "2026-12-29T05:11:24Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/74"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "fix(youtube-dashboard): include youtube-notes in data generation (#74)",
-      "sha": "d19b567",
-      "date": "2026-12-29T05:11:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d19b5673e01aef6fef484860ec1825219a3e79c1"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 12,
+      "commits": 11,
       "prs": 19,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 10,
+      "commits": 11,
       "prs": 0,
       "issues": 0,
       "reviews": 0
