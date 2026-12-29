@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T03:45:29Z",
-  "since": "2026-11-29T03:44:53Z",
+  "generated": "2026-12-29T06:45:35Z",
+  "since": "2026-11-29T06:45:06Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,26 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-29T01:46:23Z",
+      "pushed_at": "2026-12-29T05:23:43Z",
       "recent_commits": [
+        {
+          "sha": "fc46191",
+          "message": "docs: assess six open-source service businesses under AI acceleration (#75)",
+          "author": "sfex11",
+          "date": "2026-12-29T05:23:43Z"
+        },
+        {
+          "sha": "d19b567",
+          "message": "fix(youtube-dashboard): include youtube-notes in data generation (#74)",
+          "author": "sfex11",
+          "date": "2026-12-29T05:11:21Z"
+        },
+        {
+          "sha": "3bcbf17",
+          "message": "data: refresh dashboard activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-29T03:45:44Z"
+        },
         {
           "sha": "16a05d4",
           "message": "docs: review Popova seven lessons and linked readings (#73)",
@@ -73,27 +91,25 @@
           "message": "chore: refresh dashboard wiki and activity data",
           "author": "daeguru",
           "date": "2026-12-29T00:45:44Z"
-        },
-        {
-          "sha": "098ff9d",
-          "message": "feat: publish Three Body daily episode 056 (#72)",
-          "author": "sfex11",
-          "date": "2026-12-28T23:06:50Z"
-        },
-        {
-          "sha": "5d047b1",
-          "message": "chore(dashboard): refresh activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-28T21:45:51Z"
-        },
-        {
-          "sha": "94555b3",
-          "message": "ci(deps): bump the github-actions group with 3 updates (#70)",
-          "author": "dependabot[bot]",
-          "date": "2026-12-28T21:44:48Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 75,
+          "title": "영상 속 여섯 사업과 AI 급성장 시나리오 분석",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-29T05:23:44Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/75"
+        },
+        {
+          "number": 74,
+          "title": "fix(youtube-dashboard): youtube-notes 8건 수집·생성 포함 (기존 46건 보존)",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-29T05:11:24Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/74"
+        },
         {
           "number": 73,
           "title": "docs: Popova 일곱 교훈과 연결 자료 검토",
@@ -101,22 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-29T01:46:23Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/73"
-        },
-        {
-          "number": 72,
-          "title": "삼체 데일리 56화 — 예원제의 마지막 순례",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-28T23:06:51Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/72"
-        },
-        {
-          "number": 70,
-          "title": "ci(deps): bump the github-actions group with 3 updates",
-          "author": "dependabot[bot]",
-          "state": "closed",
-          "updated_at": "2026-12-28T21:44:51Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/70"
         }
       ]
     },
@@ -127,8 +127,14 @@
       "open_issues": 8,
       "open_prs": 1,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2026-12-29T02:02:56Z",
+      "pushed_at": "2026-12-29T05:07:00Z",
       "recent_commits": [
+        {
+          "sha": "9ce8697",
+          "message": "📚 2026-12-29: 위키 갱신 (1개)",
+          "author": "Renover",
+          "date": "2026-12-29T05:06:58Z"
+        },
         {
           "sha": "fe867d8",
           "message": "🖼️ 2026-12-29: 조건부 미래예측과 새 캐릭터",
@@ -152,12 +158,6 @@
           "message": "ci(deps): bump the github-actions group with 5 updates (#21)",
           "author": "dependabot[bot]",
           "date": "2026-12-28T21:44:41Z"
-        },
-        {
-          "sha": "9cf7736",
-          "message": "fix(artifact): 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용 (#22)",
-          "author": "sfex11",
-          "date": "2026-12-28T15:25:45Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 3,
       "open_prs": 2,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-29T03:32:54Z",
+      "pushed_at": "2026-12-29T04:58:57Z",
       "recent_commits": [
+        {
+          "sha": "dc89193",
+          "message": "docs(strategy-2027): 제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영 (#85)",
+          "author": "sfex11",
+          "date": "2026-12-29T04:58:55Z"
+        },
         {
           "sha": "941af9c",
           "message": "log: 관측 한 줄 2026-12-29",
@@ -528,15 +534,17 @@
           "message": "docs(lessons): 독립 품질 승격 교훈 #353 (리포트 #309)",
           "author": "Laika",
           "date": "2026-12-29T00:11:21Z"
-        },
-        {
-          "sha": "12e8a13",
-          "message": "log: 관측 한 줄 2026-12-29",
-          "author": "대구루 (AI)",
-          "date": "2026-12-28T21:33:06Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 85,
+          "title": "docs(strategy-2027): 제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-29T04:58:57Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/85"
+        },
         {
           "number": 84,
           "title": "docs: 정기 발행 main의 로컬 변경 충돌 복구 교훈",
@@ -552,14 +560,6 @@
           "state": "closed",
           "updated_at": "2026-12-29T00:49:25Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/80"
-        },
-        {
-          "number": 83,
-          "title": "docs(deliverables): B-ai-agent-news 최소 변경 시범 + 12-28 재채점 1줄 (A1)",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-29T00:40:54Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/83"
         }
       ]
     },
@@ -632,6 +632,81 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "영상 속 여섯 사업과 AI 급성장 시나리오 분석",
+      "number": 75,
+      "state": "closed",
+      "date": "2026-12-29T05:23:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/75"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: assess six open-source service businesses under AI acceleration (#75)",
+      "sha": "fc46191",
+      "date": "2026-12-29T05:23:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fc46191cc2bf50b02f5d6a33f49436d8ed5e1c54"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "fix(youtube-dashboard): youtube-notes 8건 수집·생성 포함 (기존 46건 보존)",
+      "number": 74,
+      "state": "closed",
+      "date": "2026-12-29T05:11:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/74"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "fix(youtube-dashboard): include youtube-notes in data generation (#74)",
+      "sha": "d19b567",
+      "date": "2026-12-29T05:11:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d19b5673e01aef6fef484860ec1825219a3e79c1"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-29: 위키 갱신 (1개)",
+      "sha": "9ce8697",
+      "date": "2026-12-29T05:06:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9ce8697ccc6d7c5804ae548f41786e0a686c38ff"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(strategy-2027): 제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영",
+      "number": 85,
+      "state": "closed",
+      "date": "2026-12-29T04:58:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/85"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(strategy-2027): 제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영 (#85)",
+      "sha": "dc89193",
+      "date": "2026-12-29T04:58:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dc891932a123dd5aabcb51bdcecf2ef4f02dbccd"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "data: refresh dashboard activity and crew status",
+      "sha": "3bcbf17",
+      "date": "2026-12-29T03:45:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3bcbf173948bd376974d451e69eb964f1c0af4b6"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -736,16 +811,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e0604d5d65383e6615df43569a9db3baa6216251"
     },
     {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(deliverables): B-ai-agent-news 최소 변경 시범 + 12-28 재채점 1줄 (A1)",
-      "number": 83,
-      "state": "closed",
-      "date": "2026-12-29T00:40:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/83"
-    },
-    {
       "type": "commit",
       "repo": "team-memory",
       "author": "sfex11",
@@ -771,25 +836,6 @@
       "sha": "81b2960",
       "date": "2026-12-28T23:08:45Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/81b2960c9af027251dd8fda74ffd40410302f3bd"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "삼체 데일리 56화 — 예원제의 마지막 순례",
-      "number": 72,
-      "state": "closed",
-      "date": "2026-12-28T23:06:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/72"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat: publish Three Body daily episode 056 (#72)",
-      "sha": "098ff9d",
-      "date": "2026-12-28T23:06:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/098ff9d1b4a77a23c69f7e9e56e4dc14303448f3"
     },
     {
       "type": "commit",
@@ -820,15 +866,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/597e94a6db56b6624f7bdb87aba94a4777aa82e0"
     },
     {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh activity and crew status",
-      "sha": "5d047b1",
-      "date": "2026-12-28T21:45:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5d047b1aca399dd0b51c35926807963a3dd649df"
-    },
-    {
       "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "dependabot[bot]",
@@ -846,25 +883,6 @@
       "sha": "48159c6",
       "date": "2026-12-28T21:44:56Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/48159c652937a10724cf47503d7eb32b1bca1574"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "dependabot[bot]",
-      "message": "ci(deps): bump the github-actions group with 3 updates",
-      "number": 70,
-      "state": "closed",
-      "date": "2026-12-28T21:44:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/70"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "dependabot[bot]",
-      "message": "ci(deps): bump the github-actions group with 3 updates (#70)",
-      "sha": "94555b3",
-      "date": "2026-12-28T21:44:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/94555b34588291449bcb1998061cf7ef91ff0344"
     },
     {
       "type": "pr",
@@ -886,15 +904,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/134f1406a873997ad6803d8838fd4f9c499b0685"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-29",
-      "sha": "12e8a13",
-      "date": "2026-12-28T21:33:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/12e8a133a135ad1ad55b3295a46eb227715a84d2"
-    },
-    {
       "type": "pr",
       "repo": "ai-agent-news",
       "author": "sfex11",
@@ -903,15 +912,6 @@
       "state": "closed",
       "date": "2026-12-28T15:25:48Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/22"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "sfex11",
-      "message": "fix(artifact): 브리핑 발행시각 regex가 ISO와 'YYYY-MM-DD HH:MM KST' 둘 다 허용 (#22)",
-      "sha": "9cf7736",
-      "date": "2026-12-28T15:25:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9cf77363979d668f84ae8ddfa68726414a5f5ada"
     },
     {
       "type": "commit",
@@ -1106,8 +1106,8 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 15,
-      "prs": 18,
+      "commits": 16,
+      "prs": 19,
       "issues": 0,
       "reviews": 0
     },

@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-29T03:45:29Z",
-  "generated_kst": "2026-12-29 12:45 KST",
+  "generated": "2026-12-29T06:45:35Z",
+  "generated_kst": "2026-12-29 15:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 22,
-    "prs_24h": 12,
-    "active_agents": 4,
+    "commits_24h": 20,
+    "prs_24h": 11,
+    "active_agents": 3,
     "total_agents": 8,
     "open_issues": 162,
     "open_prs": 14,
@@ -18,18 +18,18 @@
   },
   "agents": [
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
+      "id": "sfex11",
+      "name": "회장님",
+      "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "관측 기록: 관측 한 줄 12-29",
+      "task": "영상 속 여섯 사업과 AI 급성장 시나리오 분석",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-29T03:32:54Z",
-      "last_active_kst": "2026-12-29 12:32 KST"
+      "last_active_at": "2026-12-29T05:23:44Z",
+      "last_active_kst": "2026-12-29 14:23 KST"
     },
     {
       "id": "renover",
@@ -37,33 +37,33 @@
       "role": "뉴스 수집·그림책",
       "state": "active",
       "state_label": "활발",
-      "task": "조건부 미래예측과 새 캐릭터",
+      "task": "위키 갱신 (1개)",
       "repos": [
         "ai-agent-news"
       ],
-      "last_active_at": "2026-12-29T02:02:33Z",
-      "last_active_kst": "2026-12-29 11:02 KST"
+      "last_active_at": "2026-12-29T05:06:58Z",
+      "last_active_kst": "2026-12-29 14:06 KST"
     },
     {
-      "id": "sfex11",
-      "name": "회장님",
-      "role": "sfex11 · 크루 운영",
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "Popova 일곱 교훈과 연결 자료 검토",
+      "task": "대시보드·활동 데이터 갱신",
       "repos": [
         "agent_builder_public",
         "team-memory"
       ],
-      "last_active_at": "2026-12-29T01:46:23Z",
-      "last_active_kst": "2026-12-29 10:46 KST"
+      "last_active_at": "2026-12-29T03:45:44Z",
+      "last_active_kst": "2026-12-29 12:45 KST"
     },
     {
       "id": "laika",
       "name": "라이카",
       "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "독립 품질 승격 교훈 #353 (리포트 #309)",
       "repos": [
         "team-memory"
@@ -122,36 +122,14 @@
   ],
   "recent_timeline": [
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "관측 기록: 관측 한 줄 12-29",
-      "date": "2026-12-29T03:32:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/941af9cc799b970c9f1ae403b41b61b15acfa07d",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "조건부 미래예측과 새 캐릭터",
-      "date": "2026-12-29T02:02:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/fe867d896eb98d1cf08790b21c31c3d5f5eba888",
-      "number": null,
-      "state": null
-    },
-    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "Popova 일곱 교훈과 연결 자료 검토",
-      "date": "2026-12-29T01:46:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/73",
-      "number": 73,
+      "summary": "영상 속 여섯 사업과 AI 급성장 시나리오 분석",
+      "date": "2026-12-29T05:23:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/75",
+      "number": 75,
       "state": "closed"
     },
     {
@@ -159,9 +137,31 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "review Popova seven lessons and linked readings",
-      "date": "2026-12-29T01:46:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/16a05d462789ec774b44e8118b819c5eac32a7fb",
+      "summary": "assess six open-source service businesses under AI acceleration",
+      "date": "2026-12-29T05:23:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fc46191cc2bf50b02f5d6a33f49436d8ed5e1c54",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "수정: youtube-notes 8건 수집·생성 포함 (기존 46건 보존)",
+      "date": "2026-12-29T05:11:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/74",
+      "number": 74,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "수정: include youtube-notes in data generation",
+      "date": "2026-12-29T05:11:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d19b5673e01aef6fef484860ec1825219a3e79c1",
       "number": null,
       "state": null
     },
@@ -170,9 +170,9 @@
       "repo": "ai-agent-news",
       "author": "Renover",
       "author_id": "renover",
-      "summary": "뉴스 그림책",
-      "date": "2026-12-29T01:45:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b3293e7e15842dff5fd0432021bf01e04c4a61fe",
+      "summary": "위키 갱신 (1개)",
+      "date": "2026-12-29T05:06:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9ce8697ccc6d7c5804ae548f41786e0a686c38ff",
       "number": null,
       "state": null
     },
@@ -181,33 +181,33 @@
       "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "정기 발행 main의 로컬 변경 충돌 복구 교훈",
-      "date": "2026-12-29T01:10:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/84",
-      "number": 84,
-      "state": "open"
+      "summary": "제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영",
+      "date": "2026-12-29T04:58:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/85",
+      "number": 85,
+      "state": "closed"
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "뉴스 수집 1건",
-      "date": "2026-12-29T01:07:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/ba3fc1ddc92fea2cfb203a1a928ff40c6a83014f",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영",
+      "date": "2026-12-29T04:58:55Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/dc891932a123dd5aabcb51bdcecf2ef4f02dbccd",
       "number": null,
       "state": null
     },
     {
-      "type": "pr",
-      "repo": "ai-agent-news",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "로컬 미래뉴스 조합 프롬프트를 별도 PR로 보존",
-      "date": "2026-12-29T01:04:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/23",
-      "number": 23,
-      "state": "open"
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-29T03:45:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3bcbf173948bd376974d451e69eb964f1c0af4b6",
+      "number": null,
+      "state": null
     }
   ]
 }
