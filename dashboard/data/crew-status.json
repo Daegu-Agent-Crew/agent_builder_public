@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T00:45:28Z",
-  "generated_kst": "2026-12-29 09:45 KST",
+  "generated": "2026-12-29T03:45:29Z",
+  "generated_kst": "2026-12-29 12:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,27 +9,54 @@
   "summary": {
     "commits_24h": 22,
     "prs_24h": 12,
-    "active_agents": 3,
+    "active_agents": 4,
     "total_agents": 8,
-    "open_issues": 161,
-    "open_prs": 13,
+    "open_issues": 162,
+    "open_prs": 14,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: 관측 한 줄 12-29",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-29T03:32:54Z",
+      "last_active_kst": "2026-12-29 12:32 KST"
+    },
+    {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "조건부 미래예측과 새 캐릭터",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-29T02:02:33Z",
+      "last_active_kst": "2026-12-29 11:02 KST"
+    },
     {
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "주간 카드 발행 근거 검증 교훈",
+      "task": "Popova 일곱 교훈과 연결 자료 검토",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-29T00:44:30Z",
-      "last_active_kst": "2026-12-29 09:44 KST"
+      "last_active_at": "2026-12-29T01:46:23Z",
+      "last_active_kst": "2026-12-29 10:46 KST"
     },
     {
       "id": "laika",
@@ -43,33 +70,6 @@
       ],
       "last_active_at": "2026-12-29T00:11:21Z",
       "last_active_kst": "2026-12-29 09:11 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "archive episode 056 image script and publication evidence",
-      "repos": [
-        "three-body-comic",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-28T23:08:45Z",
-      "last_active_kst": "2026-12-29 08:08 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "저녁 브리핑",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-28T12:49:03Z",
-      "last_active_kst": "2026-12-28 21:49 KST"
     },
     {
       "id": "arena-bot",
@@ -122,92 +122,92 @@
   ],
   "recent_timeline": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: 관측 한 줄 12-29",
+      "date": "2026-12-29T03:32:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/941af9cc799b970c9f1ae403b41b61b15acfa07d",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "조건부 미래예측과 새 캐릭터",
+      "date": "2026-12-29T02:02:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/fe867d896eb98d1cf08790b21c31c3d5f5eba888",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "Popova 일곱 교훈과 연결 자료 검토",
+      "date": "2026-12-29T01:46:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/73",
+      "number": 73,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "review Popova seven lessons and linked readings",
+      "date": "2026-12-29T01:46:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/16a05d462789ec774b44e8118b819c5eac32a7fb",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "뉴스 그림책",
+      "date": "2026-12-29T01:45:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b3293e7e15842dff5fd0432021bf01e04c4a61fe",
+      "number": null,
+      "state": null
+    },
+    {
       "type": "pr",
       "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "주간 카드 발행 근거 검증 교훈",
-      "date": "2026-12-29T00:44:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/80",
-      "number": 80,
+      "summary": "정기 발행 main의 로컬 변경 충돌 복구 교훈",
+      "date": "2026-12-29T01:10:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/84",
+      "number": 84,
       "state": "open"
     },
     {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "B-ai-agent-news 최소 변경 시범 + 12-28 재채점 1줄 (A1)",
-      "date": "2026-12-29T00:40:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/83",
-      "number": 83,
-      "state": "closed"
-    },
-    {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "B-ai-agent-news 최소 변경 시범 + 12-28 재채점 1줄",
-      "date": "2026-12-29T00:40:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6ef2fed8cf003b85d64875a7a989783357b84a09",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "독립 품질 승격 교훈 #353 (리포트 #309)",
-      "date": "2026-12-29T00:11:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/831694fd326ff8888a1ef05c217e8c0cbe8f4041",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "archive episode 056 image script and publication evidence",
-      "date": "2026-12-28T23:08:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/81b2960c9af027251dd8fda74ffd40410302f3bd",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "뉴스 수집 1건",
+      "date": "2026-12-29T01:07:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/ba3fc1ddc92fea2cfb203a1a928ff40c6a83014f",
       "number": null,
       "state": null
     },
     {
       "type": "pr",
-      "repo": "agent_builder_public",
+      "repo": "ai-agent-news",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "삼체 데일리 56화 — 예원제의 마지막 순례",
-      "date": "2026-12-28T23:06:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/72",
-      "number": 72,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "삼체 데일리 56화 발행",
-      "date": "2026-12-28T23:06:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/098ff9d1b4a77a23c69f7e9e56e4dc14303448f3",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "preserve episode 056 script before image generation",
-      "date": "2026-12-28T23:02:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/a333c6ff1948df587b60a108b84825112cb35056",
-      "number": null,
-      "state": null
+      "summary": "로컬 미래뉴스 조합 프롬프트를 별도 PR로 보존",
+      "date": "2026-12-29T01:04:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/23",
+      "number": 23,
+      "state": "open"
     }
   ]
 }
