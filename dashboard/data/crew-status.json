@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T12:45:29Z",
-  "generated_kst": "2026-12-29 21:45 KST",
+  "generated": "2026-12-29T15:45:32Z",
+  "generated_kst": "2026-12-30 00:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -8,8 +8,8 @@
   },
   "summary": {
     "commits_24h": 20,
-    "prs_24h": 11,
-    "active_agents": 3,
+    "prs_24h": 10,
+    "active_agents": 4,
     "total_agents": 8,
     "open_issues": 162,
     "open_prs": 14,
@@ -17,6 +17,46 @@
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: Jev 게이트 판정 기록 및 관측 한 줄 12-30",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-29T15:32:39Z",
+      "last_active_kst": "2026-12-30 00:32 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "아레나: 12월 29일 기록기 미완료와 방향·청산 분리 비평",
+      "repos": [
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-29T13:11:06Z",
+      "last_active_kst": "2026-12-29 22:11 KST"
+    },
+    {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "저녁 브리핑",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-29T12:56:35Z",
+      "last_active_kst": "2026-12-29 21:56 KST"
+    },
     {
       "id": "arena-bot",
       "name": "아레나 봇",
@@ -31,33 +71,6 @@
       "last_active_kst": "2026-12-29 18:51 KST"
     },
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "refresh public activity and crew status",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-29T09:46:24Z",
-      "last_active_kst": "2026-12-29 18:46 KST"
-    },
-    {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "아레나: 라이카 12-29 연구 결과와 현행 유지 기록",
-      "repos": [
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-29T09:42:37Z",
-      "last_active_kst": "2026-12-29 18:42 KST"
-    },
-    {
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
@@ -70,19 +83,6 @@
       ],
       "last_active_at": "2026-12-29T05:23:44Z",
       "last_active_kst": "2026-12-29 14:23 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "위키 갱신 (1개)",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-29T05:06:58Z",
-      "last_active_kst": "2026-12-29 14:06 KST"
     },
     {
       "id": "crew-bot",
@@ -121,6 +121,50 @@
     }
   ],
   "recent_timeline": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: Jev 게이트 판정 기록 및 관측 한 줄 12-30",
+      "date": "2026-12-29T15:32:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4f57d3d5bb17a6f6988a4ab49b8ec28c391fb3c4",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "아레나: 12월 29일 기록기 미완료와 방향·청산 분리 비평",
+      "date": "2026-12-29T13:11:06Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5aba2e8ab4629e778905fe8160cd9388a004d7d4",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "저녁 브리핑",
+      "date": "2026-12-29T12:56:35Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a7a62cd2b4f1bae5d3707ed11cb91ffd58a1f3d2",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "refresh public activity and crew status",
+      "date": "2026-12-29T12:45:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3fea08c0f81f5d50a561de33f12f6e72ebd7b292",
+      "number": null,
+      "state": null
+    },
     {
       "type": "commit",
       "repo": "creative-loop-engineering2",
@@ -164,50 +208,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f2eb9d6b9ba7b455697bd74bcd80eec3a510bde0",
       "number": null,
       "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-29T06:45:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8bc75fad393f352152a44bd1afc17224778e6bf8",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "영상 속 여섯 사업과 AI 급성장 시나리오 분석",
-      "date": "2026-12-29T05:23:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/75",
-      "number": 75,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "assess six open-source service businesses under AI acceleration",
-      "date": "2026-12-29T05:23:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fc46191cc2bf50b02f5d6a33f49436d8ed5e1c54",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "수정: youtube-notes 8건 수집·생성 포함 (기존 46건 보존)",
-      "date": "2026-12-29T05:11:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/74",
-      "number": 74,
-      "state": "closed"
     }
   ]
 }
