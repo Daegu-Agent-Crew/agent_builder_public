@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T21:45:24Z",
-  "generated_kst": "2026-12-29 06:45 KST",
+  "generated": "2026-12-29T00:45:28Z",
+  "generated_kst": "2026-12-29 09:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,54 +9,54 @@
   "summary": {
     "commits_24h": 22,
     "prs_24h": 12,
-    "active_agents": 2,
+    "active_agents": 3,
     "total_agents": 8,
-    "open_issues": 162,
+    "open_issues": 161,
     "open_prs": 13,
     "total_repos": 11,
     "updated_repos_24h": 5
   },
   "agents": [
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "관측 기록: 관측 한 줄 12-29",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-28T21:33:06Z",
-      "last_active_kst": "2026-12-29 06:33 KST"
-    },
-    {
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "제8회 대구루 전략 회의록",
+      "task": "주간 카드 발행 근거 검증 교훈",
       "repos": [
         "team-memory",
-        "ai-agent-news"
+        "agent_builder_public"
       ],
-      "last_active_at": "2026-12-28T20:22:05Z",
-      "last_active_kst": "2026-12-29 05:22 KST"
+      "last_active_at": "2026-12-29T00:44:30Z",
+      "last_active_kst": "2026-12-29 09:44 KST"
     },
     {
       "id": "laika",
       "name": "라이카",
       "role": "아레나·스토리 리포터",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "발견: 경기 기록기 미완료 비평",
+      "state": "active",
+      "state_label": "활발",
+      "task": "독립 품질 승격 교훈 #353 (리포트 #309)",
       "repos": [
         "team-memory"
       ],
-      "last_active_at": "2026-12-28T13:09:20Z",
-      "last_active_kst": "2026-12-28 22:09 KST"
+      "last_active_at": "2026-12-29T00:11:21Z",
+      "last_active_kst": "2026-12-29 09:11 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "archive episode 056 image script and publication evidence",
+      "repos": [
+        "three-body-comic",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-28T23:08:45Z",
+      "last_active_kst": "2026-12-29 08:08 KST"
     },
     {
       "id": "renover",
@@ -123,89 +123,89 @@
   "recent_timeline": [
     {
       "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "dependabot[bot]",
-      "author_id": null,
-      "summary": "bump the github-actions group with 4 updates",
-      "date": "2026-12-28T21:44:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/237",
-      "number": 237,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "dependabot[bot]",
-      "author_id": null,
-      "summary": "bump the github-actions group with 4 updates",
-      "date": "2026-12-28T21:44:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/48159c652937a10724cf47503d7eb32b1bca1574",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "dependabot[bot]",
-      "author_id": null,
-      "summary": "bump the github-actions group with 3 updates",
-      "date": "2026-12-28T21:44:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/70",
-      "number": 70,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "dependabot[bot]",
-      "author_id": null,
-      "summary": "bump the github-actions group with 3 updates",
-      "date": "2026-12-28T21:44:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/94555b34588291449bcb1998061cf7ef91ff0344",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "ai-agent-news",
-      "author": "dependabot[bot]",
-      "author_id": null,
-      "summary": "bump the github-actions group with 5 updates",
-      "date": "2026-12-28T21:44:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/21",
-      "number": 21,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "dependabot[bot]",
-      "author_id": null,
-      "summary": "bump the github-actions group with 5 updates",
-      "date": "2026-12-28T21:44:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/134f1406a873997ad6803d8838fd4f9c499b0685",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "관측 기록: 관측 한 줄 12-29",
-      "date": "2026-12-28T21:33:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/12e8a133a135ad1ad55b3295a46eb227715a84d2",
-      "number": null,
-      "state": null
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "주간 카드 발행 근거 검증 교훈",
+      "date": "2026-12-29T00:44:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/80",
+      "number": 80,
+      "state": "open"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "B-ai-agent-news 최소 변경 시범 + 12-28 재채점 1줄 (A1)",
+      "date": "2026-12-29T00:40:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/83",
+      "number": 83,
+      "state": "closed"
     },
     {
       "type": "commit",
       "repo": "team-memory",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "제8회 대구루 전략 회의록",
-      "date": "2026-12-28T20:22:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/8c638525403f35a6c38d2daecd73dfb11dbf3955",
+      "summary": "B-ai-agent-news 최소 변경 시범 + 12-28 재채점 1줄",
+      "date": "2026-12-29T00:40:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6ef2fed8cf003b85d64875a7a989783357b84a09",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "독립 품질 승격 교훈 #353 (리포트 #309)",
+      "date": "2026-12-29T00:11:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/831694fd326ff8888a1ef05c217e8c0cbe8f4041",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "archive episode 056 image script and publication evidence",
+      "date": "2026-12-28T23:08:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/81b2960c9af027251dd8fda74ffd40410302f3bd",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "삼체 데일리 56화 — 예원제의 마지막 순례",
+      "date": "2026-12-28T23:06:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/72",
+      "number": 72,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "삼체 데일리 56화 발행",
+      "date": "2026-12-28T23:06:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/098ff9d1b4a77a23c69f7e9e56e4dc14303448f3",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "preserve episode 056 script before image generation",
+      "date": "2026-12-28T23:02:05Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/a333c6ff1948df587b60a108b84825112cb35056",
       "number": null,
       "state": null
     }
