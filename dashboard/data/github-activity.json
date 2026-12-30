@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T00:45:36Z",
-  "since": "2026-11-30T00:45:00Z",
+  "generated": "2026-12-30T03:45:32Z",
+  "since": "2026-11-30T03:45:04Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-29T23:10:34Z",
+      "pushed_at": "2026-12-30T00:46:07Z",
       "recent_commits": [
+        {
+          "sha": "63c5895",
+          "message": "chore: refresh dashboard activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-30T00:46:06Z"
+        },
         {
           "sha": "9ba962a",
           "message": "feat: 삼체 데일리 57화 반격의 서막 발행 (#76)",
@@ -85,12 +91,6 @@
           "message": "chore: refresh dashboard activity and crew status",
           "author": "daeguru",
           "date": "2026-12-29T15:45:51Z"
-        },
-        {
-          "sha": "3fea08c",
-          "message": "chore(dashboard): refresh public activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-29T12:45:56Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2026-12-30T00:37:41Z",
+      "pushed_at": "2026-12-30T00:50:30Z",
       "recent_commits": [
+        {
+          "sha": "c193073",
+          "message": "🖼️ 2026-12-30: 미래예측 그림책",
+          "author": "Renover",
+          "date": "2026-12-30T00:49:54Z"
+        },
         {
           "sha": "a396753",
           "message": "🖼️ 2026-12-30: 뉴스 그림책",
@@ -152,12 +158,6 @@
           "message": "docs: preserve future-news combination prompt in review branch (#23)",
           "author": "sfex11",
           "date": "2026-12-29T21:18:53Z"
-        },
-        {
-          "sha": "a7a62cd",
-          "message": "📰 2026-12-29 저녁 브리핑",
-          "author": "Renover",
-          "date": "2026-12-29T12:56:35Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 2,
       "open_prs": 1,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-29T21:32:47Z",
+      "pushed_at": "2026-12-30T03:32:41Z",
       "recent_commits": [
+        {
+          "sha": "a3cb52b",
+          "message": "log: Jev 게이트 및 관측 한 줄 2026-12-30",
+          "author": "대구루 (AI)",
+          "date": "2026-12-30T03:32:41Z"
+        },
         {
           "sha": "44eeff7",
           "message": "log: Jev 게이트 판정 기록 2026-12-30",
@@ -528,12 +534,6 @@
           "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-30",
           "author": "대구루 (AI)",
           "date": "2026-12-29T15:32:39Z"
-        },
-        {
-          "sha": "5aba2e8",
-          "message": "아레나: 12월 29일 기록기 미완료와 방향·청산 분리 비평",
-          "author": "Laika",
-          "date": "2026-12-29T13:11:06Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,33 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 및 관측 한 줄 2026-12-30",
+      "sha": "a3cb52b",
+      "date": "2026-12-30T03:32:41Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a3cb52bb82d58ce36c7d08ebc0a68d85b1fdfce4"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🖼️ 2026-12-30: 미래예측 그림책",
+      "sha": "c193073",
+      "date": "2026-12-30T00:49:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c1930732bd12c4a658b7325b8a4cba1b02bdddcb"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard activity and crew status",
+      "sha": "63c5895",
+      "date": "2026-12-30T00:46:06Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/63c58952f04badd1ed0916e679a53e8b1003e09e"
+    },
     {
       "type": "commit",
       "repo": "ai-agent-news",
@@ -835,33 +862,6 @@
       "sha": "4f57d3d",
       "date": "2026-12-29T15:32:39Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/4f57d3d5bb17a6f6988a4ab49b8ec28c391fb3c4"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "아레나: 12월 29일 기록기 미완료와 방향·청산 분리 비평",
-      "sha": "5aba2e8",
-      "date": "2026-12-29T13:11:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5aba2e8ab4629e778905fe8160cd9388a004d7d4"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-29 저녁 브리핑",
-      "sha": "a7a62cd",
-      "date": "2026-12-29T12:56:35Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a7a62cd2b4f1bae5d3707ed11cb91ffd58a1f3d2"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh public activity and crew status",
-      "sha": "3fea08c",
-      "date": "2026-12-29T12:45:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3fea08c0f81f5d50a561de33f12f6e72ebd7b292"
     },
     {
       "type": "commit",
