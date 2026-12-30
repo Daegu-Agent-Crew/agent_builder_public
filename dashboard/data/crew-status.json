@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T12:45:36Z",
-  "generated_kst": "2026-12-30 21:45 KST",
+  "generated": "2026-12-30T15:45:42Z",
+  "generated_kst": "2026-12-31 00:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,7 +9,7 @@
   "summary": {
     "commits_24h": 20,
     "prs_24h": 8,
-    "active_agents": 4,
+    "active_agents": 3,
     "total_agents": 8,
     "open_issues": 160,
     "open_prs": 12,
@@ -17,6 +17,33 @@
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: Jev 게이트 판정 및 관측 한 줄 12-31",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-30T15:33:14Z",
+      "last_active_kst": "2026-12-31 00:33 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "아레나: 12월 30일 기록 지연과 여유 청산 경로 중복 비평",
+      "repos": [
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-30T13:07:37Z",
+      "last_active_kst": "2026-12-30 22:07 KST"
+    },
     {
       "id": "sfex11",
       "name": "회장님",
@@ -32,38 +59,11 @@
       "last_active_kst": "2026-12-30 19:39 KST"
     },
     {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "아레나: 라이카 12월 30일 연구와 미시험 가설 기록",
-      "repos": [
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-30T09:48:37Z",
-      "last_active_kst": "2026-12-30 18:48 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "refresh activity and crew status",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-30T09:45:54Z",
-      "last_active_kst": "2026-12-30 18:45 KST"
-    },
-    {
       "id": "arena-bot",
       "name": "아레나 봇",
       "role": "경기 기록 자동화",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "경기 기록: 공식 경기 12-29 21:30 (체결 기록 재구성)",
       "repos": [
         "creative-loop-engineering2"
@@ -122,6 +122,39 @@
   ],
   "recent_timeline": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: Jev 게이트 판정 및 관측 한 줄 12-31",
+      "date": "2026-12-30T15:33:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/74cb3b406ef678896ece14c9e8876edae3c3b9fc",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "아레나: 12월 30일 기록 지연과 여유 청산 경로 중복 비평",
+      "date": "2026-12-30T13:07:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/aa459bbc2b58718d94afc54a8863b6be9261fa3e",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-30T12:45:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/66700d0ec1b0e05f88beec0483047d7cbe9fc310",
+      "number": null,
+      "state": null
+    },
+    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "회장님",
@@ -173,39 +206,6 @@
       "summary": "경기 기록: 공식 경기 12-29 21:30 (체결 기록 재구성)",
       "date": "2026-12-30T09:41:58Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/ca3ba35db9285c295c67de395ba89bdf0c3ae367",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "관측 기록: Jev 게이트 판정 기록 및 관측 한 줄 12-30",
-      "date": "2026-12-30T09:33:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/d729f26ff607620060aba630be2ce60671a07be2",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "준코사 문제 해결법 영상 정리",
-      "date": "2026-12-30T08:12:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/78",
-      "number": 78,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "summarize Juncosa evidence-first problem solving",
-      "date": "2026-12-30T08:12:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/dfaa1f026e2e8accc2bf8c2c5b8838ab969d451e",
       "number": null,
       "state": null
     }

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T12:45:36Z",
-  "since": "2026-11-30T12:45:05Z",
+  "generated": "2026-12-30T15:45:42Z",
+  "since": "2026-11-30T15:45:08Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-30T10:39:10Z",
+      "pushed_at": "2026-12-30T12:45:53Z",
       "recent_commits": [
+        {
+          "sha": "66700d0",
+          "message": "chore: refresh dashboard and crew activity data",
+          "author": "daeguru",
+          "date": "2026-12-30T12:45:52Z"
+        },
         {
           "sha": "335d241",
           "message": "docs: summarize AI game studio and taste feedback loop (#79)",
@@ -85,12 +91,6 @@
           "message": "docs: summarize human judgment and AI support (#77)",
           "author": "sfex11",
           "date": "2026-12-30T07:42:06Z"
-        },
-        {
-          "sha": "b40573c",
-          "message": "chore(dashboard): refresh activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-30T06:46:02Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 2,
       "open_prs": 1,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-30T09:48:39Z",
+      "pushed_at": "2026-12-30T15:33:15Z",
       "recent_commits": [
+        {
+          "sha": "74cb3b4",
+          "message": "log: Jev 게이트 판정 및 관측 한 줄 2026-12-31",
+          "author": "대구루 (AI)",
+          "date": "2026-12-30T15:33:14Z"
+        },
+        {
+          "sha": "aa459bb",
+          "message": "아레나: 12월 30일 기록 지연과 여유 청산 경로 중복 비평",
+          "author": "Laika",
+          "date": "2026-12-30T13:07:37Z"
+        },
         {
           "sha": "165b617",
           "message": "아레나: 라이카 12월 30일 연구와 미시험 가설 기록",
@@ -522,18 +534,6 @@
           "message": "log: Jev 게이트 및 관측 한 줄 2026-12-30",
           "author": "대구루 (AI)",
           "date": "2026-12-30T03:32:41Z"
-        },
-        {
-          "sha": "44eeff7",
-          "message": "log: Jev 게이트 판정 기록 2026-12-30",
-          "author": "대구루 (AI)",
-          "date": "2026-12-29T21:32:47Z"
-        },
-        {
-          "sha": "7da74e2",
-          "message": "docs: isolate local changes from scheduled publishing checkout (#84)",
-          "author": "sfex11",
-          "date": "2026-12-29T21:27:33Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,33 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 및 관측 한 줄 2026-12-31",
+      "sha": "74cb3b4",
+      "date": "2026-12-30T15:33:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/74cb3b406ef678896ece14c9e8876edae3c3b9fc"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "아레나: 12월 30일 기록 지연과 여유 청산 경로 중복 비평",
+      "sha": "aa459bb",
+      "date": "2026-12-30T13:07:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/aa459bbc2b58718d94afc54a8863b6be9261fa3e"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard and crew activity data",
+      "sha": "66700d0",
+      "date": "2026-12-30T12:45:52Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/66700d0ec1b0e05f88beec0483047d7cbe9fc310"
+    },
+    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -727,15 +754,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh activity and crew status",
-      "sha": "b40573c",
-      "date": "2026-12-30T06:46:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b40573c2ee8ae1762ebf4171c0b3634d37731c17"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 및 관측 한 줄 2026-12-30",
@@ -827,15 +845,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/f672c2a9625867282f301bd95c7b96db72ca2b52"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2026-12-30",
-      "sha": "44eeff7",
-      "date": "2026-12-29T21:32:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/44eeff7285181433509cfa6ef587157fced27583"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -844,15 +853,6 @@
       "state": "closed",
       "date": "2026-12-29T21:27:36Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/84"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: isolate local changes from scheduled publishing checkout (#84)",
-      "sha": "7da74e2",
-      "date": "2026-12-29T21:27:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7da74e218e20a3c10a8cd1b3b27d360ebf2b394b"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 16,
+      "commits": 15,
       "prs": 20,
       "issues": 0,
       "reviews": 0
