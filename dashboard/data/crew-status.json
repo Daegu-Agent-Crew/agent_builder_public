@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T03:45:32Z",
-  "generated_kst": "2026-12-30 12:45 KST",
+  "generated": "2026-12-30T06:45:38Z",
+  "generated_kst": "2026-12-30 15:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -8,8 +8,8 @@
   },
   "summary": {
     "commits_24h": 20,
-    "prs_24h": 9,
-    "active_agents": 3,
+    "prs_24h": 6,
+    "active_agents": 2,
     "total_agents": 8,
     "open_issues": 160,
     "open_prs": 12,
@@ -23,13 +23,13 @@
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "관측 기록: Jev 게이트 및 관측 한 줄 12-30",
+      "task": "대시보드·활동 데이터 갱신",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-30T03:32:41Z",
-      "last_active_kst": "2026-12-30 12:32 KST"
+      "last_active_at": "2026-12-30T03:45:42Z",
+      "last_active_kst": "2026-12-30 12:45 KST"
     },
     {
       "id": "renover",
@@ -48,8 +48,8 @@
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "삼체 데일리 57화 반격의 서막",
       "repos": [
         "agent_builder_public",
@@ -119,6 +119,17 @@
     }
   ],
   "recent_timeline": [
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-30T03:45:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7f395a3a7348a0bd65dcceb44a797aaa7b206956",
+      "number": null,
+      "state": null
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -195,17 +206,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/76",
       "number": 76,
       "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "삼체 데일리 57화 반격의 서막 발행",
-      "date": "2026-12-29T23:10:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9ba962ae2f62240cea600a427adaa0e2c6a44425",
-      "number": null,
-      "state": null
     }
   ]
 }
