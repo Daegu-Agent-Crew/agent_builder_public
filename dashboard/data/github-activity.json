@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T15:45:42Z",
-  "since": "2026-11-30T15:45:08Z",
+  "generated": "2026-12-30T18:45:40Z",
+  "since": "2026-11-30T18:45:05Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 5,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-30T12:45:53Z",
+      "pushed_at": "2026-12-30T15:46:08Z",
       "recent_commits": [
+        {
+          "sha": "36e553c",
+          "message": "chore(dashboard): refresh wiki data and crew activity",
+          "author": "daeguru",
+          "date": "2026-12-30T15:46:07Z"
+        },
         {
           "sha": "66700d0",
           "message": "chore: refresh dashboard and crew activity data",
@@ -85,12 +91,6 @@
           "message": "docs: summarize Juncosa evidence-first problem solving (#78)",
           "author": "sfex11",
           "date": "2026-12-30T08:12:22Z"
-        },
-        {
-          "sha": "b6a8115",
-          "message": "docs: summarize human judgment and AI support (#77)",
-          "author": "sfex11",
-          "date": "2026-12-30T07:42:06Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,26 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2026-12-30T00:50:30Z",
+      "pushed_at": "2026-12-30T17:54:03Z",
       "recent_commits": [
+        {
+          "sha": "b307ead",
+          "message": "docs: 12월 31일 뉴스 브리핑",
+          "author": "Renover",
+          "date": "2026-12-30T17:54:01Z"
+        },
+        {
+          "sha": "1c83eb6",
+          "message": "docs: 비용 판단 실무 질문 환류",
+          "author": "Renover",
+          "date": "2026-12-30T17:53:58Z"
+        },
+        {
+          "sha": "256afbf",
+          "message": "📚 2026-12-31: 위키 갱신 (1개)",
+          "author": "Renover",
+          "date": "2026-12-30T17:53:44Z"
+        },
         {
           "sha": "c193073",
           "message": "🖼️ 2026-12-30: 미래예측 그림책",
@@ -140,24 +158,6 @@
           "message": "🖼️ 2026-12-30: 뉴스 그림책",
           "author": "Renover",
           "date": "2026-12-30T00:37:28Z"
-        },
-        {
-          "sha": "522581a",
-          "message": "📰 2026-12-30: 뉴스 수집 (2건)",
-          "author": "Renover",
-          "date": "2026-12-29T23:13:35Z"
-        },
-        {
-          "sha": "f20eef4",
-          "message": "fix(artifact): 저녁 브리핑 전달 검사 문구를 제목·날짜 분리로 완화 (#24)",
-          "author": "sfex11",
-          "date": "2026-12-29T21:23:47Z"
-        },
-        {
-          "sha": "7ea0519",
-          "message": "docs: preserve future-news combination prompt in review branch (#23)",
-          "author": "sfex11",
-          "date": "2026-12-29T21:18:53Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "docs: 12월 31일 뉴스 브리핑",
+      "sha": "b307ead",
+      "date": "2026-12-30T17:54:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b307ead198366389d253a85462c5697e2073c59b"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "docs: 비용 판단 실무 질문 환류",
+      "sha": "1c83eb6",
+      "date": "2026-12-30T17:53:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1c83eb61be87e10a827fc28023ec4a712cecc355"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-31: 위키 갱신 (1개)",
+      "sha": "256afbf",
+      "date": "2026-12-30T17:53:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/256afbfafcaf129048405aba007b45cf0737b5a5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki data and crew activity",
+      "sha": "36e553c",
+      "date": "2026-12-30T15:46:07Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/36e553cacc3ee7d1cec78f2b3516e2ece6d67910"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 및 관측 한 줄 2026-12-31",
@@ -745,15 +781,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: summarize human judgment and AI support (#77)",
-      "sha": "b6a8115",
-      "date": "2026-12-30T07:42:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/b6a811545c8d3581b3547b4e73034f32849bf8d1"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 및 관측 한 줄 2026-12-30",
@@ -778,15 +805,6 @@
       "sha": "a396753",
       "date": "2026-12-30T00:37:28Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a3967538549311923318b541db66d15dd60a9b27"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-30: 뉴스 수집 (2건)",
-      "sha": "522581a",
-      "date": "2026-12-29T23:13:35Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/522581ad466976131f4ef0670e6dbbb403c3809e"
     },
     {
       "type": "commit",
@@ -865,15 +883,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/24"
     },
     {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "sfex11",
-      "message": "fix(artifact): 저녁 브리핑 전달 검사 문구를 제목·날짜 분리로 완화 (#24)",
-      "sha": "f20eef4",
-      "date": "2026-12-29T21:23:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/f20eef4fe0da8f48c9282383445a75f4d605f1a4"
-    },
-    {
       "type": "pr",
       "repo": "ai-agent-news",
       "author": "sfex11",
@@ -882,15 +891,6 @@
       "state": "closed",
       "date": "2026-12-29T21:18:56Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/23"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "sfex11",
-      "message": "docs: preserve future-news combination prompt in review branch (#23)",
-      "sha": "7ea0519",
-      "date": "2026-12-29T21:18:53Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7ea0519f2fe9dfb3fa145efc8353ed290712ecfe"
     },
     {
       "type": "commit",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 15,
+      "commits": 12,
       "prs": 20,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 9,
+      "commits": 10,
       "prs": 0,
       "issues": 0,
       "reviews": 0
