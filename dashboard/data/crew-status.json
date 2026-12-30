@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T18:45:40Z",
-  "generated_kst": "2026-12-31 03:45 KST",
+  "generated": "2026-12-30T21:45:27Z",
+  "generated_kst": "2026-12-31 06:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -8,7 +8,7 @@
   },
   "summary": {
     "commits_24h": 20,
-    "prs_24h": 8,
+    "prs_24h": 5,
     "active_agents": 3,
     "total_agents": 8,
     "open_issues": 160,
@@ -17,6 +17,34 @@
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: Jev 게이트 판정 기록 및 관측 한 줄 12-31",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-30T21:33:11Z",
+      "last_active_kst": "2026-12-31 06:33 KST"
+    },
+    {
+      "id": "sfex11",
+      "name": "회장님",
+      "role": "sfex11 · 크루 운영",
+      "state": "active",
+      "state_label": "활발",
+      "task": "제10회 대구루 전략 회의록",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-30T20:16:54Z",
+      "last_active_kst": "2026-12-31 05:16 KST"
+    },
     {
       "id": "renover",
       "name": "Renover",
@@ -31,45 +59,17 @@
       "last_active_kst": "2026-12-31 02:54 KST"
     },
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "refresh wiki data and crew activity",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2026-12-30T15:46:07Z",
-      "last_active_kst": "2026-12-31 00:46 KST"
-    },
-    {
       "id": "laika",
       "name": "라이카",
       "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "아레나: 12월 30일 기록 지연과 여유 청산 경로 중복 비평",
       "repos": [
         "team-memory"
       ],
       "last_active_at": "2026-12-30T13:07:37Z",
       "last_active_kst": "2026-12-30 22:07 KST"
-    },
-    {
-      "id": "sfex11",
-      "name": "회장님",
-      "role": "sfex11 · 크루 운영",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "AI 게임 제작 시연 핵심과 취향 피드백",
-      "repos": [
-        "agent_builder_public",
-        "creative-loop-engineering2"
-      ],
-      "last_active_at": "2026-12-30T10:39:10Z",
-      "last_active_kst": "2026-12-30 19:39 KST"
     },
     {
       "id": "arena-bot",
@@ -121,6 +121,39 @@
     }
   ],
   "recent_timeline": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: Jev 게이트 판정 기록 및 관측 한 줄 12-31",
+      "date": "2026-12-30T21:33:11Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e0b9ca0e6b96bb9f5c8b85e1d1fb1ac581ad3e37",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "제10회 대구루 전략 회의록",
+      "date": "2026-12-30T20:16:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7602fcd0afbad5c154ec308ae84a5d4aad1bd7e0",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-30T18:46:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8fcf59ab6600fce2a8210bb8628fe890978cf2f7",
+      "number": null,
+      "state": null
+    },
     {
       "type": "commit",
       "repo": "ai-agent-news",
@@ -175,39 +208,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/74cb3b406ef678896ece14c9e8876edae3c3b9fc",
       "number": null,
       "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "아레나: 12월 30일 기록 지연과 여유 청산 경로 중복 비평",
-      "date": "2026-12-30T13:07:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/aa459bbc2b58718d94afc54a8863b6be9261fa3e",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-30T12:45:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/66700d0ec1b0e05f88beec0483047d7cbe9fc310",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "AI 게임 제작 시연 핵심과 취향 피드백",
-      "date": "2026-12-30T10:39:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/79",
-      "number": 79,
-      "state": "closed"
     }
   ]
 }
