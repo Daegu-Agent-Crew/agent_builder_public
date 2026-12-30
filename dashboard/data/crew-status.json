@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-29T21:45:31Z",
-  "generated_kst": "2026-12-30 06:45 KST",
+  "generated": "2026-12-30T00:45:36Z",
+  "generated_kst": "2026-12-30 09:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 19,
-    "prs_24h": 9,
-    "active_agents": 2,
+    "commits_24h": 20,
+    "prs_24h": 10,
+    "active_agents": 3,
     "total_agents": 8,
     "open_issues": 160,
     "open_prs": 12,
@@ -18,18 +18,31 @@
   },
   "agents": [
     {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "뉴스 그림책",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2026-12-30T00:37:28Z",
+      "last_active_kst": "2026-12-30 09:37 KST"
+    },
+    {
       "id": "daeguru",
       "name": "대구루",
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "관측 기록: Jev 게이트 판정 기록 12-30",
+      "task": "삼체 57화 발행 검증 및 done 대본 보존",
       "repos": [
-        "team-memory",
+        "three-body-comic",
         "agent_builder_public"
       ],
-      "last_active_at": "2026-12-29T21:32:47Z",
-      "last_active_kst": "2026-12-30 06:32 KST"
+      "last_active_at": "2026-12-29T23:12:34Z",
+      "last_active_kst": "2026-12-30 08:12 KST"
     },
     {
       "id": "sfex11",
@@ -37,13 +50,13 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "정기 발행 main의 로컬 변경 충돌 복구 교훈",
+      "task": "삼체 데일리 57화 반격의 서막",
       "repos": [
-        "team-memory",
-        "ai-agent-news"
+        "agent_builder_public",
+        "creative-loop-engineering2"
       ],
-      "last_active_at": "2026-12-29T21:27:36Z",
-      "last_active_kst": "2026-12-30 06:27 KST"
+      "last_active_at": "2026-12-29T23:10:34Z",
+      "last_active_kst": "2026-12-30 08:10 KST"
     },
     {
       "id": "laika",
@@ -57,19 +70,6 @@
       ],
       "last_active_at": "2026-12-29T13:11:06Z",
       "last_active_kst": "2026-12-29 22:11 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "저녁 브리핑",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2026-12-29T12:56:35Z",
-      "last_active_kst": "2026-12-29 21:56 KST"
     },
     {
       "id": "arena-bot",
@@ -123,89 +123,89 @@
   "recent_timeline": [
     {
       "type": "commit",
-      "repo": "team-memory",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "뉴스 그림책",
+      "date": "2026-12-30T00:37:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a3967538549311923318b541db66d15dd60a9b27",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "뉴스 수집 2건",
+      "date": "2026-12-29T23:13:35Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/522581ad466976131f4ef0670e6dbbb403c3809e",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
       "author": "대구루",
       "author_id": "daeguru",
-      "summary": "관측 기록: Jev 게이트 판정 기록 12-30",
-      "date": "2026-12-29T21:32:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/44eeff7285181433509cfa6ef587157fced27583",
+      "summary": "삼체 57화 발행 검증 및 done 대본 보존",
+      "date": "2026-12-29T23:12:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/a41a9ddc068f85c44f6b4a096901e5b5f5e1adba",
       "number": null,
       "state": null
     },
     {
       "type": "pr",
-      "repo": "team-memory",
+      "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "정기 발행 main의 로컬 변경 충돌 복구 교훈",
-      "date": "2026-12-29T21:27:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/84",
-      "number": 84,
+      "summary": "삼체 데일리 57화 반격의 서막",
+      "date": "2026-12-29T23:10:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/76",
+      "number": 76,
       "state": "closed"
     },
     {
       "type": "commit",
-      "repo": "team-memory",
+      "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "isolate local changes from scheduled publishing checkout",
-      "date": "2026-12-29T21:27:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7da74e218e20a3c10a8cd1b3b27d360ebf2b394b",
+      "summary": "삼체 데일리 57화 반격의 서막 발행",
+      "date": "2026-12-29T23:10:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9ba962ae2f62240cea600a427adaa0e2c6a44425",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "57화 8칸 대본 및 연속성 상태 보존",
+      "date": "2026-12-29T23:02:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/5b0a612bae4b191ab0114abc616c725f829fe90d",
       "number": null,
       "state": null
     },
     {
       "type": "pr",
-      "repo": "ai-agent-news",
+      "repo": "creative-loop-engineering2",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "수정: 저녁 브리핑 전달 검사 문구를 제목·날짜 분리로 완화",
-      "date": "2026-12-29T21:23:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/24",
-      "number": 24,
+      "summary": "12월 30일 논문 산출물 게이트 형식 보정",
+      "date": "2026-12-29T22:53:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/240",
+      "number": 240,
       "state": "closed"
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
+      "repo": "creative-loop-engineering2",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "수정: 저녁 브리핑 전달 검사 문구를 제목·날짜 분리로 완화",
-      "date": "2026-12-29T21:23:47Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/f20eef4fe0da8f48c9282383445a75f4d605f1a4",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "ai-agent-news",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "로컬 미래뉴스 조합 프롬프트를 별도 PR로 보존",
-      "date": "2026-12-29T21:18:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/23",
-      "number": 23,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "preserve future-news combination prompt in review branch",
-      "date": "2026-12-29T21:18:53Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/7ea0519f2fe9dfb3fa145efc8353ed290712ecfe",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "제9회 대구루 전략 회의록",
-      "date": "2026-12-29T20:20:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ef2bf9eba664de131816a97702f01f7fff5318ad",
+      "summary": "수정: 오늘 논문 산출물 스키마와 표준 경로 정합성 보정",
+      "date": "2026-12-29T22:53:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a20a580d4ad62b404182f3743ce581ed5565239c",
       "number": null,
       "state": null
     }
