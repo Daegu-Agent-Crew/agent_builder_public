@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T03:45:23Z",
-  "since": "2026-12-01T03:44:52Z",
+  "generated": "2026-12-31T06:45:46Z",
+  "since": "2026-12-01T06:45:14Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 6,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-31T00:45:38Z",
+      "pushed_at": "2026-12-31T03:45:43Z",
       "recent_commits": [
+        {
+          "sha": "2870e33",
+          "message": "chore(dashboard): refresh activity and crew data",
+          "author": "daeguru",
+          "date": "2026-12-31T03:45:41Z"
+        },
         {
           "sha": "61d4f95",
           "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore: refresh dashboard and wiki data",
           "author": "daeguru",
           "date": "2026-12-30T18:46:39Z"
-        },
-        {
-          "sha": "36e553c",
-          "message": "chore(dashboard): refresh wiki data and crew activity",
-          "author": "daeguru",
-          "date": "2026-12-30T15:46:07Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2026-12-31T03:20:30Z",
+      "pushed_at": "2026-12-31T05:10:35Z",
       "recent_commits": [
+        {
+          "sha": "8eb2761",
+          "message": "📚 2026-12-31: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2026-12-31T05:10:32Z"
+        },
         {
           "sha": "3207360",
           "message": "data(radar): 주간 바이럴 레이더 2026-12-31",
@@ -152,12 +158,6 @@
           "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-31",
           "author": "대구루",
           "date": "2026-12-30T23:22:19Z"
-        },
-        {
-          "sha": "c20ec4a",
-          "message": "📰 2026-12-31: 뉴스 수집 (3건)",
-          "author": "Renover",
-          "date": "2026-12-30T23:08:45Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,24 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-31: 위키 갱신 (2개)",
+      "sha": "8eb2761",
+      "date": "2026-12-31T05:10:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8eb27610694ac10673f761809051c7763e1dfb70"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh activity and crew data",
+      "sha": "2870e33",
+      "date": "2026-12-31T03:45:41Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2870e3307e2d1c911305c1862813142aa97cfb25"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: 관측 한 줄 2026-12-31",
@@ -743,15 +761,6 @@
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📰 2026-12-31: 뉴스 수집 (3건)",
-      "sha": "c20ec4a",
-      "date": "2026-12-30T23:08:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c20ec4acb233685f3f1d7569f8975e39eb2a8f70"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "docs: preserve episode 58 eight-panel script before rendering",
@@ -824,15 +833,6 @@
       "sha": "8fcf59a",
       "date": "2026-12-30T18:46:39Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8fcf59ab6600fce2a8210bb8628fe890978cf2f7"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh wiki data and crew activity",
-      "sha": "36e553c",
-      "date": "2026-12-30T15:46:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/36e553cacc3ee7d1cec78f2b3516e2ece6d67910"
     },
     {
       "type": "pr",
