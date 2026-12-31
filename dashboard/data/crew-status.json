@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T15:45:28Z",
-  "generated_kst": "2027-01-01 00:45 KST",
+  "generated": "2026-12-31T18:45:27Z",
+  "generated_kst": "2027-01-01 03:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -23,13 +23,13 @@
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "관측 기록: 관측 한 줄 1-1",
+      "task": "refresh wiki-backed data and GitHub activity",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "team-memory"
       ],
-      "last_active_at": "2026-12-31T15:33:01Z",
-      "last_active_kst": "2027-01-01 00:33 KST"
+      "last_active_at": "2026-12-31T15:45:48Z",
+      "last_active_kst": "2027-01-01 00:45 KST"
     },
     {
       "id": "laika",
@@ -123,6 +123,17 @@
   "recent_timeline": [
     {
       "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "refresh wiki-backed data and GitHub activity",
+      "date": "2026-12-31T15:45:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6572d5fb46c630847a2580782779a644da5461e1",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루",
       "author_id": "daeguru",
@@ -195,17 +206,6 @@
       "summary": "경기 기록: 공식 경기 12-30 21:30 (체결 기록 재구성)",
       "date": "2026-12-31T09:43:15Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0ee81f1706411816d311c52eb6242dd089de7202",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "관측 기록: 관측 한 줄 12-31",
-      "date": "2026-12-31T09:32:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0c07faae8206ceacd3e459a8773a9bd7e06ebdda",
       "number": null,
       "state": null
     }
