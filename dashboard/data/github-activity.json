@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T18:45:27Z",
-  "since": "2026-12-01T18:44:56Z",
+  "generated": "2026-12-31T21:45:32Z",
+  "since": "2026-12-01T21:45:04Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 6,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-31T15:45:49Z",
+      "pushed_at": "2026-12-31T18:45:36Z",
       "recent_commits": [
+        {
+          "sha": "fb91d64",
+          "message": "chore: refresh dashboard and wiki data",
+          "author": "daeguru",
+          "date": "2026-12-31T18:45:34Z"
+        },
         {
           "sha": "6572d5f",
           "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
@@ -85,12 +91,6 @@
           "message": "chore: refresh dashboard activity and crew status",
           "author": "daeguru",
           "date": "2026-12-31T06:46:40Z"
-        },
-        {
-          "sha": "2870e33",
-          "message": "chore(dashboard): refresh activity and crew data",
-          "author": "daeguru",
-          "date": "2026-12-31T03:45:41Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 2,
       "open_prs": 1,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-31T15:33:02Z",
+      "pushed_at": "2026-12-31T21:33:56Z",
       "recent_commits": [
+        {
+          "sha": "2bbcd45",
+          "message": "log: 관측 한 줄 2027-01-01",
+          "author": "대구루 (AI)",
+          "date": "2026-12-31T21:33:56Z"
+        },
+        {
+          "sha": "76075b2",
+          "message": "docs(meetings): 2027-01-01 제12회 대구루 전략 회의록 추가",
+          "author": "sfex11",
+          "date": "2026-12-31T20:25:50Z"
+        },
         {
           "sha": "61a0c2b",
           "message": "log: 관측 한 줄 2027-01-01",
@@ -522,18 +534,6 @@
           "message": "아레나: 라이카 12월 31일 연구와 미검증 가설 기록",
           "author": "Laika",
           "date": "2026-12-31T09:45:16Z"
-        },
-        {
-          "sha": "0c07faa",
-          "message": "log: 관측 한 줄 2026-12-31",
-          "author": "대구루 (AI)",
-          "date": "2026-12-31T09:32:30Z"
-        },
-        {
-          "sha": "11331f3",
-          "message": "log: 관측 한 줄 2026-12-31",
-          "author": "대구루 (AI)",
-          "date": "2026-12-31T03:33:21Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,33 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2027-01-01",
+      "sha": "2bbcd45",
+      "date": "2026-12-31T21:33:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2bbcd4578df6efcb2dc2d423302a2500d04d77f7"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 2027-01-01 제12회 대구루 전략 회의록 추가",
+      "sha": "76075b2",
+      "date": "2026-12-31T20:25:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/76075b268d266ec4a17f35d9832fd680951813e5"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard and wiki data",
+      "sha": "fb91d64",
+      "date": "2026-12-31T18:45:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fb91d64352da628d74e1b1c8b244d9044409fa86"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
@@ -706,15 +733,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-31",
-      "sha": "0c07faa",
-      "date": "2026-12-31T09:32:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0c07faae8206ceacd3e459a8773a9bd7e06ebdda"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore: refresh dashboard activity and crew status",
@@ -730,24 +748,6 @@
       "sha": "8eb2761",
       "date": "2026-12-31T05:10:32Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8eb27610694ac10673f761809051c7763e1dfb70"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh activity and crew data",
-      "sha": "2870e33",
-      "date": "2026-12-31T03:45:41Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2870e3307e2d1c911305c1862813142aa97cfb25"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2026-12-31",
-      "sha": "11331f3",
-      "date": "2026-12-31T03:33:21Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/11331f37832bd7078b55cc8f79121166d7bcd1d0"
     },
     {
       "type": "commit",
@@ -1113,7 +1113,7 @@
     },
     {
       "login": "sfex11",
-      "commits": 10,
+      "commits": 11,
       "prs": 21,
       "issues": 0,
       "reviews": 0

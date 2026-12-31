@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T18:45:27Z",
-  "generated_kst": "2027-01-01 03:45 KST",
+  "generated": "2026-12-31T21:45:32Z",
+  "generated_kst": "2027-01-01 06:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,7 +9,7 @@
   "summary": {
     "commits_24h": 19,
     "prs_24h": 4,
-    "active_agents": 3,
+    "active_agents": 2,
     "total_agents": 8,
     "open_issues": 161,
     "open_prs": 12,
@@ -23,20 +23,34 @@
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "refresh wiki-backed data and GitHub activity",
+      "task": "관측 기록: 관측 한 줄 1-1",
       "repos": [
-        "agent_builder_public",
-        "team-memory"
+        "team-memory",
+        "agent_builder_public"
       ],
-      "last_active_at": "2026-12-31T15:45:48Z",
-      "last_active_kst": "2027-01-01 00:45 KST"
+      "last_active_at": "2026-12-31T21:33:56Z",
+      "last_active_kst": "2027-01-01 06:33 KST"
+    },
+    {
+      "id": "sfex11",
+      "name": "회장님",
+      "role": "sfex11 · 크루 운영",
+      "state": "active",
+      "state_label": "활발",
+      "task": "제12회 대구루 전략 회의록 추가",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-31T20:25:50Z",
+      "last_active_kst": "2027-01-01 05:25 KST"
     },
     {
       "id": "laika",
       "name": "라이카",
       "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "아레나 12-31 기록기 미완료와 익절 비용 비평",
       "repos": [
         "team-memory"
@@ -48,8 +62,8 @@
       "id": "renover",
       "name": "Renover",
       "role": "뉴스 수집·그림책",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "12월 31일 저녁 브리핑과 비용 질문 보충",
       "repos": [
         "ai-agent-news"
@@ -69,20 +83,6 @@
       ],
       "last_active_at": "2026-12-31T09:43:15Z",
       "last_active_kst": "2026-12-31 18:43 KST"
-    },
-    {
-      "id": "sfex11",
-      "name": "회장님",
-      "role": "sfex11 · 크루 운영",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "삼체 데일리 58화: 다가오는 그림자 — 나를 찾는 이유",
-      "repos": [
-        "agent_builder_public",
-        "creative-loop-engineering2"
-      ],
-      "last_active_at": "2026-12-30T23:09:24Z",
-      "last_active_kst": "2026-12-31 08:09 KST"
     },
     {
       "id": "crew-bot",
@@ -121,6 +121,39 @@
     }
   ],
   "recent_timeline": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: 관측 한 줄 1-1",
+      "date": "2026-12-31T21:33:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2bbcd4578df6efcb2dc2d423302a2500d04d77f7",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "제12회 대구루 전략 회의록 추가",
+      "date": "2026-12-31T20:25:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/76075b268d266ec4a17f35d9832fd680951813e5",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-31T18:45:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fb91d64352da628d74e1b1c8b244d9044409fa86",
+      "number": null,
+      "state": null
+    },
     {
       "type": "commit",
       "repo": "agent_builder_public",
@@ -173,39 +206,6 @@
       "summary": "refresh public activity and crew status",
       "date": "2026-12-31T12:46:03Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/95a7eb823111c996506d2b44d06db3246e435456",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2026-12-31T09:45:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3e9de9f08303fc7bed88bb1aabfdc084178594b4",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "아레나: 라이카 12월 31일 연구와 미검증 가설 기록",
-      "date": "2026-12-31T09:45:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b8096bc50f7d1dee01c8785b4230dcbf9b12f499",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "아레나 봇",
-      "author_id": "arena-bot",
-      "summary": "경기 기록: 공식 경기 12-30 21:30 (체결 기록 재구성)",
-      "date": "2026-12-31T09:43:15Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0ee81f1706411816d311c52eb6242dd089de7202",
       "number": null,
       "state": null
     }
