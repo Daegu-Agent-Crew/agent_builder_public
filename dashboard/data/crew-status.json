@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T09:45:26Z",
-  "generated_kst": "2026-12-31 18:45 KST",
+  "generated": "2026-12-31T12:45:34Z",
+  "generated_kst": "2026-12-31 21:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -8,8 +8,8 @@
   },
   "summary": {
     "commits_24h": 19,
-    "prs_24h": 5,
-    "active_agents": 4,
+    "prs_24h": 4,
+    "active_agents": 3,
     "total_agents": 8,
     "open_issues": 161,
     "open_prs": 12,
@@ -17,6 +17,20 @@
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드·활동 데이터 갱신",
+      "repos": [
+        "agent_builder_public",
+        "team-memory"
+      ],
+      "last_active_at": "2026-12-31T09:45:49Z",
+      "last_active_kst": "2026-12-31 18:45 KST"
+    },
     {
       "id": "laika",
       "name": "라이카",
@@ -44,25 +58,11 @@
       "last_active_kst": "2026-12-31 18:43 KST"
     },
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "관측 기록: 관측 한 줄 12-31",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2026-12-31T09:32:30Z",
-      "last_active_kst": "2026-12-31 18:32 KST"
-    },
-    {
       "id": "renover",
       "name": "Renover",
       "role": "뉴스 수집·그림책",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "위키 갱신 (2개)",
       "repos": [
         "ai-agent-news"
@@ -121,6 +121,17 @@
     }
   ],
   "recent_timeline": [
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2026-12-31T09:45:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3e9de9f08303fc7bed88bb1aabfdc084178594b4",
+      "number": null,
+      "state": null
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -195,17 +206,6 @@
       "summary": "관측 기록: 관측 한 줄 12-31",
       "date": "2026-12-31T03:33:21Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/11331f37832bd7078b55cc8f79121166d7bcd1d0",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "agent:daeguru",
-      "author_id": null,
-      "summary": "주간 바이럴 레이더 12-31",
-      "date": "2026-12-31T03:20:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/320736052b7df13e58310bb03855ad24c783e52e",
       "number": null,
       "state": null
     }
