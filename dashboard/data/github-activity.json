@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T21:45:27Z",
-  "since": "2026-11-30T21:44:58Z",
+  "generated": "2026-12-31T00:45:22Z",
+  "since": "2026-12-01T00:44:51Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,11 +57,23 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 5,
+      "open_issues": 6,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-30T18:46:40Z",
+      "pushed_at": "2026-12-30T23:09:23Z",
       "recent_commits": [
+        {
+          "sha": "dc880db",
+          "message": "feat: publish Three Body daily 58 and update archive (#80)",
+          "author": "sfex11",
+          "date": "2026-12-30T23:09:23Z"
+        },
+        {
+          "sha": "fe80f37",
+          "message": "chore(dashboard): refresh public activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-30T21:45:47Z"
+        },
         {
           "sha": "8fcf59a",
           "message": "chore: refresh dashboard and wiki data",
@@ -79,21 +91,17 @@
           "message": "chore: refresh dashboard and crew activity data",
           "author": "daeguru",
           "date": "2026-12-30T12:45:52Z"
-        },
-        {
-          "sha": "335d241",
-          "message": "docs: summarize AI game studio and taste feedback loop (#79)",
-          "author": "sfex11",
-          "date": "2026-12-30T10:39:09Z"
-        },
-        {
-          "sha": "5c104c7",
-          "message": "chore(dashboard): refresh activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-30T09:45:54Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 80,
+          "title": "삼체 데일리 58화: 다가오는 그림자 — 나를 찾는 이유",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-30T23:09:24Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/80"
+        },
         {
           "number": 79,
           "title": "docs: AI 게임 제작 시연 핵심과 취향 피드백",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-30T08:12:23Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/78"
-        },
-        {
-          "number": 77,
-          "title": "정재승 영상: 인간의 판단과 AI의 지원 방법",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-30T07:42:06Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/77"
         }
       ]
     },
@@ -127,40 +127,48 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2026-12-30T17:54:03Z",
+      "pushed_at": "2026-12-31T00:36:21Z",
       "recent_commits": [
         {
-          "sha": "b307ead",
-          "message": "docs: 12월 31일 뉴스 브리핑",
+          "sha": "47c05d5",
+          "message": "📚 2026-12-31: 미래예측 그림책 여울목에서 한 박자",
           "author": "Renover",
-          "date": "2026-12-30T17:54:01Z"
+          "date": "2026-12-31T00:35:34Z"
         },
         {
-          "sha": "1c83eb6",
-          "message": "docs: 비용 판단 실무 질문 환류",
+          "sha": "4d72bf7",
+          "message": "🖼️ 2026-12-31: 뉴스 그림책",
           "author": "Renover",
-          "date": "2026-12-30T17:53:58Z"
+          "date": "2026-12-31T00:25:56Z"
         },
         {
-          "sha": "256afbf",
-          "message": "📚 2026-12-31: 위키 갱신 (1개)",
-          "author": "Renover",
-          "date": "2026-12-30T17:53:44Z"
+          "sha": "3963522",
+          "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-31",
+          "author": "대구루",
+          "date": "2026-12-30T23:22:19Z"
         },
         {
-          "sha": "c193073",
-          "message": "🖼️ 2026-12-30: 미래예측 그림책",
+          "sha": "c20ec4a",
+          "message": "📰 2026-12-31: 뉴스 수집 (3건)",
           "author": "Renover",
-          "date": "2026-12-30T00:49:54Z"
+          "date": "2026-12-30T23:08:45Z"
         },
         {
-          "sha": "a396753",
-          "message": "🖼️ 2026-12-30: 뉴스 그림책",
-          "author": "Renover",
-          "date": "2026-12-30T00:37:28Z"
+          "sha": "4c8fdae",
+          "message": "fix(artifact): 그림책 PNG 날짜 기준을 최신 브리핑에서 실제 생성된 그림책 세트로 변경 (#25)",
+          "author": "sfex11",
+          "date": "2026-12-30T22:23:50Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 25,
+          "title": "fix(artifact): 그림책 PNG 날짜 기준을 최신 브리핑에서 실제 생성된 그림책 세트로 변경",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-30T22:23:51Z",
+          "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/25"
+        },
         {
           "number": 24,
           "title": "fix(artifact): 저녁 브리핑 전달 검사 문구를 제목·날짜 분리로 완화",
@@ -176,14 +184,6 @@
           "state": "closed",
           "updated_at": "2026-12-29T21:18:56Z",
           "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/23"
-        },
-        {
-          "number": 21,
-          "title": "ci(deps): bump the github-actions group with 5 updates",
-          "author": "dependabot[bot]",
-          "state": "closed",
-          "updated_at": "2026-12-28T21:44:44Z",
-          "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/21"
         }
       ]
     },
@@ -233,8 +233,14 @@
       "open_issues": 34,
       "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-30T09:42:00Z",
+      "pushed_at": "2026-12-30T22:48:23Z",
       "recent_commits": [
+        {
+          "sha": "8b3ca23",
+          "message": "연구: 12월31일 매도 계획 논문 발표와 먼별 6컷 만화 (#241)",
+          "author": "sfex11",
+          "date": "2026-12-30T22:48:21Z"
+        },
         {
           "sha": "ca3ba35",
           "message": "data(arena): 공식 경기 2026-12-29 21:30 (체결 기록 재구성)",
@@ -258,15 +264,17 @@
           "message": "data(arena): 공식 경기 2026-12-28 21:30 (체결 기록 재구성)",
           "author": "arena-bot",
           "date": "2026-12-29T09:51:46Z"
-        },
-        {
-          "sha": "597e94a",
-          "message": "docs: 12월 29일 시장 동조화 논문 발표와 6컷 만화 (#238)",
-          "author": "sfex11",
-          "date": "2026-12-28T22:53:17Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 241,
+          "title": "12월31일 논문: 빠른 매도 계획의 성과와 시간 수치 검증",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-30T22:48:24Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/241"
+        },
         {
           "number": 240,
           "title": "12월 30일 논문 산출물 게이트 형식 보정",
@@ -282,14 +290,6 @@
           "state": "closed",
           "updated_at": "2026-12-29T22:49:56Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/239"
-        },
-        {
-          "number": 238,
-          "title": "12월 29일 논문: 함께 흔들리면 폭락을 미리 알까?",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-28T22:53:20Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/238"
         }
       ]
     },
@@ -503,40 +503,48 @@
       "open_issues": 2,
       "open_prs": 1,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-30T21:33:12Z",
+      "pushed_at": "2026-12-31T00:11:28Z",
       "recent_commits": [
+        {
+          "sha": "de5a143",
+          "message": "docs: 라이카 스튜디오 #311 교훈 추가",
+          "author": "Laika",
+          "date": "2026-12-31T00:11:27Z"
+        },
+        {
+          "sha": "a60cd22",
+          "message": "docs: 라이카 스튜디오 #310 교훈 복구",
+          "author": "Laika",
+          "date": "2026-12-31T00:11:24Z"
+        },
+        {
+          "sha": "15cd6b9",
+          "message": "feat(deliverables,prompts): 퀄리티 1·4축 연동 — 루브릭 v1.1 현황 인덱스·youtube-dashboard 실측 초안, prompts 매니페스트·코드 주입 (#86)",
+          "author": "sfex11",
+          "date": "2026-12-30T22:24:01Z"
+        },
+        {
+          "sha": "5959dfa",
+          "message": "docs(meetings): 2026-12-31 전략 회의 긴급 재개(방향 재정렬) 결과 반영",
+          "author": "sfex11",
+          "date": "2026-12-30T21:56:28Z"
+        },
         {
           "sha": "e0b9ca0",
           "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-31",
           "author": "대구루 (AI)",
           "date": "2026-12-30T21:33:11Z"
-        },
-        {
-          "sha": "7602fcd",
-          "message": "docs(meetings): 2026-12-31 제10회 대구루 전략 회의록",
-          "author": "sfex11",
-          "date": "2026-12-30T20:16:54Z"
-        },
-        {
-          "sha": "74cb3b4",
-          "message": "log: Jev 게이트 판정 및 관측 한 줄 2026-12-31",
-          "author": "대구루 (AI)",
-          "date": "2026-12-30T15:33:14Z"
-        },
-        {
-          "sha": "aa459bb",
-          "message": "아레나: 12월 30일 기록 지연과 여유 청산 경로 중복 비평",
-          "author": "Laika",
-          "date": "2026-12-30T13:07:37Z"
-        },
-        {
-          "sha": "165b617",
-          "message": "아레나: 라이카 12월 30일 연구와 미시험 가설 기록",
-          "author": "Laika",
-          "date": "2026-12-30T09:48:37Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 86,
+          "title": "feat(deliverables,prompts): 퀄리티 1·4축 연동 — 루브릭 v1.1 현황 인덱스·youtube-dashboard 실측 초안, prompts 매니페스트·코드 주입",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-30T22:24:02Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/86"
+        },
         {
           "number": 84,
           "title": "docs: 정기 발행 main의 로컬 변경 충돌 복구 교훈",
@@ -552,14 +560,6 @@
           "state": "closed",
           "updated_at": "2026-12-29T04:58:57Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/85"
-        },
-        {
-          "number": 80,
-          "title": "docs: 주간 카드 발행 근거 검증 교훈",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-29T00:49:25Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/80"
         }
       ]
     },
@@ -570,8 +570,20 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-29T23:12:46Z",
+      "pushed_at": "2026-12-30T23:11:37Z",
       "recent_commits": [
+        {
+          "sha": "4d2353e",
+          "message": "feat: archive published episode 58 script and continuity state",
+          "author": "daeguru",
+          "date": "2026-12-30T23:11:28Z"
+        },
+        {
+          "sha": "929cc66",
+          "message": "docs: preserve episode 58 eight-panel script before rendering",
+          "author": "daeguru",
+          "date": "2026-12-30T23:01:50Z"
+        },
         {
           "sha": "a41a9dd",
           "message": "feat: 삼체 57화 발행 검증 및 done 대본 보존",
@@ -589,18 +601,6 @@
           "message": "feat: archive episode 056 image script and publication evidence",
           "author": "daeguru",
           "date": "2026-12-28T23:08:45Z"
-        },
-        {
-          "sha": "a333c6f",
-          "message": "feat: preserve episode 056 script before image generation",
-          "author": "daeguru",
-          "date": "2026-12-28T23:02:05Z"
-        },
-        {
-          "sha": "ec4c5a5",
-          "message": "feat: archive episode 055 artwork script and verified publication",
-          "author": "daeguru",
-          "date": "2026-12-27T23:10:12Z"
         }
       ],
       "recent_prs": [
@@ -634,21 +634,178 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2026-12-31: 미래예측 그림책 여울목에서 한 박자",
+      "sha": "47c05d5",
+      "date": "2026-12-31T00:35:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/47c05d5cf9930777407dbc592bb484f5963586e3"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "🖼️ 2026-12-31: 뉴스 그림책",
+      "sha": "4d72bf7",
+      "date": "2026-12-31T00:25:56Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4d72bf76fcffb9f4268ba46cd16454f75e61f537"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "docs: 라이카 스튜디오 #311 교훈 추가",
+      "sha": "de5a143",
+      "date": "2026-12-31T00:11:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/de5a1432e2bcd93c56316abd8e80aed1780b7ff5"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "docs: 라이카 스튜디오 #310 교훈 복구",
+      "sha": "a60cd22",
+      "date": "2026-12-31T00:11:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a60cd226c52619462da6cb306869bdd8757c4852"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "대구루",
+      "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-31",
+      "sha": "3963522",
+      "date": "2026-12-30T23:22:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/39635227491575b6ec9e1b7c40c276b8b871dba9"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "feat: archive published episode 58 script and continuity state",
+      "sha": "4d2353e",
+      "date": "2026-12-30T23:11:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/4d2353e49579b7af21b358b8062fce96264a68f3"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "삼체 데일리 58화: 다가오는 그림자 — 나를 찾는 이유",
+      "number": 80,
+      "state": "closed",
+      "date": "2026-12-30T23:09:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/80"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat: publish Three Body daily 58 and update archive (#80)",
+      "sha": "dc880db",
+      "date": "2026-12-30T23:09:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/dc880dbdfdedef5e4c0d3d02dc500520ce5e02af"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📰 2026-12-31: 뉴스 수집 (3건)",
+      "sha": "c20ec4a",
+      "date": "2026-12-30T23:08:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c20ec4acb233685f3f1d7569f8975e39eb2a8f70"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "docs: preserve episode 58 eight-panel script before rendering",
+      "sha": "929cc66",
+      "date": "2026-12-30T23:01:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/929cc660aedf9d7464a1955b9aeda40a4e3024b8"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "12월31일 논문: 빠른 매도 계획의 성과와 시간 수치 검증",
+      "number": 241,
+      "state": "closed",
+      "date": "2026-12-30T22:48:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/241"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "연구: 12월31일 매도 계획 논문 발표와 먼별 6컷 만화 (#241)",
+      "sha": "8b3ca23",
+      "date": "2026-12-30T22:48:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/8b3ca23abd5c10f53bc7a173c0a345e711e21351"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "feat(deliverables,prompts): 퀄리티 1·4축 연동 — 루브릭 v1.1 현황 인덱스·youtube-dashboard 실측 초안, prompts 매니페스트·코드 주입",
+      "number": 86,
+      "state": "closed",
+      "date": "2026-12-30T22:24:02Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/86"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "feat(deliverables,prompts): 퀄리티 1·4축 연동 — 루브릭 v1.1 현황 인덱스·youtube-dashboard 실측 초안, prompts 매니페스트·코드 주입 (#86)",
+      "sha": "15cd6b9",
+      "date": "2026-12-30T22:24:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/15cd6b9bec5107f8ea1ee0c65e1cc81f1a7b9233"
+    },
+    {
+      "type": "pr",
+      "repo": "ai-agent-news",
+      "author": "sfex11",
+      "message": "fix(artifact): 그림책 PNG 날짜 기준을 최신 브리핑에서 실제 생성된 그림책 세트로 변경",
+      "number": 25,
+      "state": "closed",
+      "date": "2026-12-30T22:23:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/25"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "sfex11",
+      "message": "fix(artifact): 그림책 PNG 날짜 기준을 최신 브리핑에서 실제 생성된 그림책 세트로 변경 (#25)",
+      "sha": "4c8fdae",
+      "date": "2026-12-30T22:23:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4c8fdaeeaec14448e3ad4ff5860e628d5dea978a"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 2026-12-31 전략 회의 긴급 재개(방향 재정렬) 결과 반영",
+      "sha": "5959dfa",
+      "date": "2026-12-30T21:56:28Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5959dfae400477948c162edeaa6573a3d226b5b7"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh public activity and crew status",
+      "sha": "fe80f37",
+      "date": "2026-12-30T21:45:47Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fe80f37597aab054589aa973a30f12447f822d0d"
+    },
+    {
+      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-31",
       "sha": "e0b9ca0",
       "date": "2026-12-30T21:33:11Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e0b9ca0e6b96bb9f5c8b85e1d1fb1ac581ad3e37"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(meetings): 2026-12-31 제10회 대구루 전략 회의록",
-      "sha": "7602fcd",
-      "date": "2026-12-30T20:16:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7602fcd0afbad5c154ec308ae84a5d4aad1bd7e0"
     },
     {
       "type": "commit",
@@ -661,57 +818,12 @@
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "docs: 12월 31일 뉴스 브리핑",
-      "sha": "b307ead",
-      "date": "2026-12-30T17:54:01Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/b307ead198366389d253a85462c5697e2073c59b"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "docs: 비용 판단 실무 질문 환류",
-      "sha": "1c83eb6",
-      "date": "2026-12-30T17:53:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/1c83eb61be87e10a827fc28023ec4a712cecc355"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-31: 위키 갱신 (1개)",
-      "sha": "256afbf",
-      "date": "2026-12-30T17:53:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/256afbfafcaf129048405aba007b45cf0737b5a5"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh wiki data and crew activity",
       "sha": "36e553c",
       "date": "2026-12-30T15:46:07Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/36e553cacc3ee7d1cec78f2b3516e2ece6d67910"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 및 관측 한 줄 2026-12-31",
-      "sha": "74cb3b4",
-      "date": "2026-12-30T15:33:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/74cb3b406ef678896ece14c9e8876edae3c3b9fc"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "아레나: 12월 30일 기록 지연과 여유 청산 경로 중복 비평",
-      "sha": "aa459bb",
-      "date": "2026-12-30T13:07:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/aa459bbc2b58718d94afc54a8863b6be9261fa3e"
     },
     {
       "type": "commit",
@@ -734,33 +846,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: summarize AI game studio and taste feedback loop (#79)",
-      "sha": "335d241",
-      "date": "2026-12-30T10:39:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/335d241b4d8591674826d25c3d5c641dca0ac2cb"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "아레나: 라이카 12월 30일 연구와 미시험 가설 기록",
-      "sha": "165b617",
-      "date": "2026-12-30T09:48:37Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/165b617b5adf8057ac0297973066e0c6089bfa07"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh activity and crew status",
-      "sha": "5c104c7",
-      "date": "2026-12-30T09:45:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5c104c749e5faaf5fd0342d45deb00cdd9dca81b"
-    },
-    {
-      "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
       "message": "data(arena): 공식 경기 2026-12-29 21:30 (체결 기록 재구성)",
@@ -777,34 +862,6 @@
       "state": "closed",
       "date": "2026-12-30T08:12:23Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/78"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "정재승 영상: 인간의 판단과 AI의 지원 방법",
-      "number": 77,
-      "state": "closed",
-      "date": "2026-12-30T07:42:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/77"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🖼️ 2026-12-30: 미래예측 그림책",
-      "sha": "c193073",
-      "date": "2026-12-30T00:49:54Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/c1930732bd12c4a658b7325b8a4cba1b02bdddcb"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "🖼️ 2026-12-30: 뉴스 그림책",
-      "sha": "a396753",
-      "date": "2026-12-30T00:37:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a3967538549311923318b541db66d15dd60a9b27"
     },
     {
       "type": "commit",
@@ -912,16 +969,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/85"
     },
     {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: 주간 카드 발행 근거 검증 교훈",
-      "number": 80,
-      "state": "closed",
-      "date": "2026-12-29T00:49:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/80"
-    },
-    {
       "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
@@ -929,53 +976,6 @@
       "sha": "81b2960",
       "date": "2026-12-28T23:08:45Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/81b2960c9af027251dd8fda74ffd40410302f3bd"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: preserve episode 056 script before image generation",
-      "sha": "a333c6f",
-      "date": "2026-12-28T23:02:05Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/a333c6ff1948df587b60a108b84825112cb35056"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "12월 29일 논문: 함께 흔들리면 폭락을 미리 알까?",
-      "number": 238,
-      "state": "closed",
-      "date": "2026-12-28T22:53:20Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/238"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "docs: 12월 29일 시장 동조화 논문 발표와 6컷 만화 (#238)",
-      "sha": "597e94a",
-      "date": "2026-12-28T22:53:17Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/597e94a6db56b6624f7bdb87aba94a4777aa82e0"
-    },
-    {
-      "type": "pr",
-      "repo": "ai-agent-news",
-      "author": "dependabot[bot]",
-      "message": "ci(deps): bump the github-actions group with 5 updates",
-      "number": 21,
-      "state": "closed",
-      "date": "2026-12-28T21:44:44Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/21"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: archive episode 055 artwork script and verified publication",
-      "sha": "ec4c5a5",
-      "date": "2026-12-27T23:10:12Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/ec4c5a54e7c655002146678a7a248908bf232b04"
     },
     {
       "type": "pr",
@@ -1106,8 +1106,8 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 12,
-      "prs": 20,
+      "commits": 14,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
