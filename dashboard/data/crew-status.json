@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T00:45:22Z",
-  "generated_kst": "2026-12-31 09:45 KST",
+  "generated": "2026-12-31T03:45:23Z",
+  "generated_kst": "2026-12-31 12:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -17,6 +17,34 @@
     "updated_repos_24h": 5
   },
   "agents": [
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: 관측 한 줄 12-31",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-31T03:33:21Z",
+      "last_active_kst": "2026-12-31 12:33 KST"
+    },
+    {
+      "id": "sfex11",
+      "name": "회장님",
+      "role": "sfex11 · 크루 운영",
+      "state": "active",
+      "state_label": "활발",
+      "task": "제11회 대구루 전략 회의록 추가",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2026-12-31T01:51:31Z",
+      "last_active_kst": "2026-12-31 10:51 KST"
+    },
     {
       "id": "renover",
       "name": "Renover",
@@ -42,34 +70,6 @@
       ],
       "last_active_at": "2026-12-31T00:11:27Z",
       "last_active_kst": "2026-12-31 09:11 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "한국어 요약·실행 후보·아티팩트 초안 12-31",
-      "repos": [
-        "ai-agent-news",
-        "three-body-comic"
-      ],
-      "last_active_at": "2026-12-30T23:22:19Z",
-      "last_active_kst": "2026-12-31 08:22 KST"
-    },
-    {
-      "id": "sfex11",
-      "name": "회장님",
-      "role": "sfex11 · 크루 운영",
-      "state": "active",
-      "state_label": "활발",
-      "task": "삼체 데일리 58화: 다가오는 그림자 — 나를 찾는 이유",
-      "repos": [
-        "agent_builder_public",
-        "creative-loop-engineering2"
-      ],
-      "last_active_at": "2026-12-30T23:09:24Z",
-      "last_active_kst": "2026-12-31 08:09 KST"
     },
     {
       "id": "arena-bot",
@@ -123,6 +123,50 @@
   "recent_timeline": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: 관측 한 줄 12-31",
+      "date": "2026-12-31T03:33:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/11331f37832bd7078b55cc8f79121166d7bcd1d0",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "agent:daeguru",
+      "author_id": null,
+      "summary": "주간 바이럴 레이더 12-31",
+      "date": "2026-12-31T03:20:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/320736052b7df13e58310bb03855ad24c783e52e",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "제11회 대구루 전략 회의록 추가",
+      "date": "2026-12-31T01:51:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/256eeab57d99d1bcf4eccd7eeab36002b60f7d33",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "refresh wiki-backed data and GitHub activity",
+      "date": "2026-12-31T00:45:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/61d4f95d4e791a8129dab7a8180c1f94a304db4c",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
       "author_id": "renover",
@@ -162,50 +206,6 @@
       "summary": "라이카 스튜디오 #310 교훈 복구",
       "date": "2026-12-31T00:11:24Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a60cd226c52619462da6cb306869bdd8757c4852",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "한국어 요약·실행 후보·아티팩트 초안 12-31",
-      "date": "2026-12-30T23:22:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/39635227491575b6ec9e1b7c40c276b8b871dba9",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "archive published episode 58 script and continuity state",
-      "date": "2026-12-30T23:11:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/4d2353e49579b7af21b358b8062fce96264a68f3",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "삼체 데일리 58화: 다가오는 그림자 — 나를 찾는 이유",
-      "date": "2026-12-30T23:09:24Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/80",
-      "number": 80,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "publish Three Body daily 58 and update archive",
-      "date": "2026-12-30T23:09:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/dc880dbdfdedef5e4c0d3d02dc500520ce5e02af",
       "number": null,
       "state": null
     }

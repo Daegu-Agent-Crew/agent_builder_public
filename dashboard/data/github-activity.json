@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T00:45:22Z",
-  "since": "2026-12-01T00:44:51Z",
+  "generated": "2026-12-31T03:45:23Z",
+  "since": "2026-12-01T03:44:52Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 6,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-30T23:09:23Z",
+      "pushed_at": "2026-12-31T00:45:38Z",
       "recent_commits": [
+        {
+          "sha": "61d4f95",
+          "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
+          "author": "daeguru",
+          "date": "2026-12-31T00:45:36Z"
+        },
         {
           "sha": "dc880db",
           "message": "feat: publish Three Body daily 58 and update archive (#80)",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh wiki data and crew activity",
           "author": "daeguru",
           "date": "2026-12-30T15:46:07Z"
-        },
-        {
-          "sha": "66700d0",
-          "message": "chore: refresh dashboard and crew activity data",
-          "author": "daeguru",
-          "date": "2026-12-30T12:45:52Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2026-12-31T00:36:21Z",
+      "pushed_at": "2026-12-31T03:20:30Z",
       "recent_commits": [
+        {
+          "sha": "3207360",
+          "message": "data(radar): 주간 바이럴 레이더 2026-12-31",
+          "author": "agent:daeguru",
+          "date": "2026-12-31T03:20:29Z"
+        },
         {
           "sha": "47c05d5",
           "message": "📚 2026-12-31: 미래예측 그림책 여울목에서 한 박자",
@@ -152,12 +158,6 @@
           "message": "📰 2026-12-31: 뉴스 수집 (3건)",
           "author": "Renover",
           "date": "2026-12-30T23:08:45Z"
-        },
-        {
-          "sha": "4c8fdae",
-          "message": "fix(artifact): 그림책 PNG 날짜 기준을 최신 브리핑에서 실제 생성된 그림책 세트로 변경 (#25)",
-          "author": "sfex11",
-          "date": "2026-12-30T22:23:50Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 2,
       "open_prs": 1,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-31T00:11:28Z",
+      "pushed_at": "2026-12-31T03:33:22Z",
       "recent_commits": [
+        {
+          "sha": "11331f3",
+          "message": "log: 관측 한 줄 2026-12-31",
+          "author": "대구루 (AI)",
+          "date": "2026-12-31T03:33:21Z"
+        },
+        {
+          "sha": "256eeab",
+          "message": "docs(meetings): 2026-12-31 제11회 대구루 전략 회의록 추가",
+          "author": "sfex11",
+          "date": "2026-12-31T01:51:31Z"
+        },
         {
           "sha": "de5a143",
           "message": "docs: 라이카 스튜디오 #311 교훈 추가",
@@ -522,18 +534,6 @@
           "message": "feat(deliverables,prompts): 퀄리티 1·4축 연동 — 루브릭 v1.1 현황 인덱스·youtube-dashboard 실측 초안, prompts 매니페스트·코드 주입 (#86)",
           "author": "sfex11",
           "date": "2026-12-30T22:24:01Z"
-        },
-        {
-          "sha": "5959dfa",
-          "message": "docs(meetings): 2026-12-31 전략 회의 긴급 재개(방향 재정렬) 결과 반영",
-          "author": "sfex11",
-          "date": "2026-12-30T21:56:28Z"
-        },
-        {
-          "sha": "e0b9ca0",
-          "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-31",
-          "author": "대구루 (AI)",
-          "date": "2026-12-30T21:33:11Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,42 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2026-12-31",
+      "sha": "11331f3",
+      "date": "2026-12-31T03:33:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/11331f37832bd7078b55cc8f79121166d7bcd1d0"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "agent:daeguru",
+      "message": "data(radar): 주간 바이럴 레이더 2026-12-31",
+      "sha": "3207360",
+      "date": "2026-12-31T03:20:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/320736052b7df13e58310bb03855ad24c783e52e"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 2026-12-31 제11회 대구루 전략 회의록 추가",
+      "sha": "256eeab",
+      "date": "2026-12-31T01:51:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/256eeab57d99d1bcf4eccd7eeab36002b60f7d33"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
+      "sha": "61d4f95",
+      "date": "2026-12-31T00:45:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/61d4f95d4e791a8129dab7a8180c1f94a304db4c"
+    },
     {
       "type": "commit",
       "repo": "ai-agent-news",
@@ -773,39 +809,12 @@
     },
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "sfex11",
-      "message": "fix(artifact): 그림책 PNG 날짜 기준을 최신 브리핑에서 실제 생성된 그림책 세트로 변경 (#25)",
-      "sha": "4c8fdae",
-      "date": "2026-12-30T22:23:50Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/4c8fdaeeaec14448e3ad4ff5860e628d5dea978a"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(meetings): 2026-12-31 전략 회의 긴급 재개(방향 재정렬) 결과 반영",
-      "sha": "5959dfa",
-      "date": "2026-12-30T21:56:28Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5959dfae400477948c162edeaa6573a3d226b5b7"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh public activity and crew status",
       "sha": "fe80f37",
       "date": "2026-12-30T21:45:47Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fe80f37597aab054589aa973a30f12447f822d0d"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 및 관측 한 줄 2026-12-31",
-      "sha": "e0b9ca0",
-      "date": "2026-12-30T21:33:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/e0b9ca0e6b96bb9f5c8b85e1d1fb1ac581ad3e37"
     },
     {
       "type": "commit",
@@ -824,15 +833,6 @@
       "sha": "36e553c",
       "date": "2026-12-30T15:46:07Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/36e553cacc3ee7d1cec78f2b3516e2ece6d67910"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard and crew activity data",
-      "sha": "66700d0",
-      "date": "2026-12-30T12:45:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/66700d0ec1b0e05f88beec0483047d7cbe9fc310"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 14,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0
