@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T12:45:34Z",
-  "since": "2026-12-01T12:45:05Z",
+  "generated": "2026-12-31T15:45:28Z",
+  "since": "2026-12-01T15:44:59Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 6,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-31T09:45:51Z",
+      "pushed_at": "2026-12-31T12:46:04Z",
       "recent_commits": [
+        {
+          "sha": "95a7eb8",
+          "message": "chore(dashboard): refresh public activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-31T12:46:03Z"
+        },
         {
           "sha": "3e9de9f",
           "message": "chore: refresh dashboard activity and crew status",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-31T00:45:36Z"
-        },
-        {
-          "sha": "dc880db",
-          "message": "feat: publish Three Body daily 58 and update archive (#80)",
-          "author": "sfex11",
-          "date": "2026-12-30T23:09:23Z"
         }
       ],
       "recent_prs": [
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2026-12-31T05:10:35Z",
+      "pushed_at": "2026-12-31T12:50:11Z",
       "recent_commits": [
+        {
+          "sha": "702d49e",
+          "message": "docs: 12월 31일 저녁 브리핑과 비용 질문 보충",
+          "author": "Renover",
+          "date": "2026-12-31T12:50:09Z"
+        },
         {
           "sha": "8eb2761",
           "message": "📚 2026-12-31: 위키 갱신 (2개)",
@@ -152,12 +158,6 @@
           "message": "🖼️ 2026-12-31: 뉴스 그림책",
           "author": "Renover",
           "date": "2026-12-31T00:25:56Z"
-        },
-        {
-          "sha": "3963522",
-          "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-31",
-          "author": "대구루",
-          "date": "2026-12-30T23:22:19Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,20 @@
       "open_issues": 2,
       "open_prs": 1,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-31T09:45:18Z",
+      "pushed_at": "2026-12-31T15:33:02Z",
       "recent_commits": [
+        {
+          "sha": "61a0c2b",
+          "message": "log: 관측 한 줄 2027-01-01",
+          "author": "대구루 (AI)",
+          "date": "2026-12-31T15:33:01Z"
+        },
+        {
+          "sha": "1a86e99",
+          "message": "아레나 12-31 기록기 미완료와 익절 비용 비평",
+          "author": "Laika",
+          "date": "2026-12-31T13:07:50Z"
+        },
         {
           "sha": "b8096bc",
           "message": "아레나: 라이카 12월 31일 연구와 미검증 가설 기록",
@@ -522,18 +534,6 @@
           "message": "log: 관측 한 줄 2026-12-31",
           "author": "대구루 (AI)",
           "date": "2026-12-31T03:33:21Z"
-        },
-        {
-          "sha": "256eeab",
-          "message": "docs(meetings): 2026-12-31 제11회 대구루 전략 회의록 추가",
-          "author": "sfex11",
-          "date": "2026-12-31T01:51:31Z"
-        },
-        {
-          "sha": "de5a143",
-          "message": "docs: 라이카 스튜디오 #311 교훈 추가",
-          "author": "Laika",
-          "date": "2026-12-31T00:11:27Z"
         }
       ],
       "recent_prs": [
@@ -634,6 +634,42 @@
   "activity_feed": [
     {
       "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2027-01-01",
+      "sha": "61a0c2b",
+      "date": "2026-12-31T15:33:01Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/61a0c2be6d406db5cd5c5335af6602613b7492e5"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "아레나 12-31 기록기 미완료와 익절 비용 비평",
+      "sha": "1a86e99",
+      "date": "2026-12-31T13:07:50Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/1a86e99f275421fc6b1f7601f149814a647d9066"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "docs: 12월 31일 저녁 브리핑과 비용 질문 보충",
+      "sha": "702d49e",
+      "date": "2026-12-31T12:50:09Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/702d49e5a8faff76a837e31d217d41feb62e74bf"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh public activity and crew status",
+      "sha": "95a7eb8",
+      "date": "2026-12-31T12:46:03Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/95a7eb823111c996506d2b44d06db3246e435456"
+    },
+    {
+      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore: refresh dashboard activity and crew status",
@@ -715,15 +751,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(meetings): 2026-12-31 제11회 대구루 전략 회의록 추가",
-      "sha": "256eeab",
-      "date": "2026-12-31T01:51:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/256eeab57d99d1bcf4eccd7eeab36002b60f7d33"
-    },
-    {
-      "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
       "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
@@ -751,24 +778,6 @@
     },
     {
       "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "docs: 라이카 스튜디오 #311 교훈 추가",
-      "sha": "de5a143",
-      "date": "2026-12-31T00:11:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/de5a1432e2bcd93c56316abd8e80aed1780b7ff5"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "대구루",
-      "message": "docs(radar): 한국어 요약·실행 후보·아티팩트 초안 2026-12-31",
-      "sha": "3963522",
-      "date": "2026-12-30T23:22:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/39635227491575b6ec9e1b7c40c276b8b871dba9"
-    },
-    {
-      "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
       "message": "feat: archive published episode 58 script and continuity state",
@@ -785,15 +794,6 @@
       "state": "closed",
       "date": "2026-12-30T23:09:24Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/80"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat: publish Three Body daily 58 and update archive (#80)",
-      "sha": "dc880db",
-      "date": "2026-12-30T23:09:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/dc880dbdfdedef5e4c0d3d02dc500520ce5e02af"
     },
     {
       "type": "commit",
@@ -1105,16 +1105,16 @@
   ],
   "member_stats": [
     {
-      "login": "sfex11",
+      "login": "daeguru",
       "commits": 12,
-      "prs": 21,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "daeguru",
-      "commits": 11,
-      "prs": 0,
+      "login": "sfex11",
+      "commits": 10,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
