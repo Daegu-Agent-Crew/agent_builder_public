@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T15:45:34Z",
-  "generated_kst": "2027-01-02 00:45 KST",
+  "generated": "2027-01-01T18:45:31Z",
+  "generated_kst": "2027-01-02 03:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,7 +9,7 @@
   "summary": {
     "commits_24h": 13,
     "prs_24h": 8,
-    "active_agents": 4,
+    "active_agents": 3,
     "total_agents": 8,
     "open_issues": 166,
     "open_prs": 16,
@@ -18,32 +18,32 @@
   },
   "agents": [
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "관측 기록: 관측 한 줄 1-2",
-      "repos": [
-        "team-memory",
-        "agent_builder_public"
-      ],
-      "last_active_at": "2027-01-01T15:33:25Z",
-      "last_active_kst": "2027-01-02 00:33 KST"
-    },
-    {
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "Series 42 narrated tactical briefing",
+      "task": "리서치 에이전트 영상 핵심 원리 정리",
       "repos": [
         "agent_builder_public",
         "team-memory"
       ],
-      "last_active_at": "2027-01-01T14:38:32Z",
-      "last_active_kst": "2027-01-01 23:38 KST"
+      "last_active_at": "2027-01-01T17:13:26Z",
+      "last_active_kst": "2027-01-02 02:13 KST"
+    },
+    {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "대시보드·활동 데이터 갱신",
+      "repos": [
+        "agent_builder_public",
+        "team-memory"
+      ],
+      "last_active_at": "2027-01-01T15:45:58Z",
+      "last_active_kst": "2027-01-02 00:45 KST"
     },
     {
       "id": "laika",
@@ -62,8 +62,8 @@
       "id": "arena-bot",
       "name": "아레나 봇",
       "role": "경기 기록 자동화",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "경기 기록: 공식 경기 12-31 21:30 (체결 기록 재구성)",
       "repos": [
         "creative-loop-engineering2"
@@ -122,6 +122,39 @@
   ],
   "recent_timeline": [
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "리서치 에이전트 영상 핵심 원리 정리",
+      "date": "2027-01-01T17:13:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/94",
+      "number": 94,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "extract research agent principles from Rain video",
+      "date": "2027-01-01T17:13:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/444c8e9a214e6461520f5ced7c1627822e008a7d",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2027-01-01T15:45:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/856a7e31a1b13d1bf08c142c40c55952e81631ec",
+      "number": null,
+      "state": null
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "대구루",
@@ -175,39 +208,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/17a4e4b62773dec2935d263af3d117d47f1152d2",
       "number": null,
       "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "await image delay handlers before live media checks",
-      "date": "2027-01-01T12:10:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/92",
-      "number": 92,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "await image delay handlers before live media checks",
-      "date": "2027-01-01T12:10:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7f67a15d703453faa2dd2b2fd86ff538eb2c68ac",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "await image delay handlers before live media checks",
-      "date": "2027-01-01T12:09:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/91",
-      "number": 91,
-      "state": "closed"
     }
   ]
 }
