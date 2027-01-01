@@ -1,8 +1,13 @@
 name: Series 38 browser check
 on:
   push:
-    branches: [feat/series38-tactical-motion, fix/series38-narration]
+    branches: [feat/series38-tactical-motion, fix/series38-narration, fix/fortify-38-real-map]
   workflow_dispatch:
+    inputs:
+      test_url:
+        description: 'Optional live URL to verify'
+        required: false
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -15,9 +20,12 @@ jobs:
         with:
           node-version: '22'
       - run: node fortify/series-38/tests/scene-check.cjs
+      - run: python3 fortify/series-38/tests/map-check.py
       - run: npm install --prefix "$RUNNER_TEMP/pw" playwright@1.56.1
       - run: "$RUNNER_TEMP/pw/node_modules/.bin/playwright install --with-deps chromium"
-      - run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node fortify/series-38/tests/browser-check.cjs
+      - env:
+          TEST_URL: ${{ inputs.test_url }}
+        run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node fortify/series-38/tests/browser-check.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

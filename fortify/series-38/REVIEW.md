@@ -1,0 +1,12 @@
+# Real-map revision review
+
+Scope: actual map copy, 3v3 explanations, adjusted overlay and speech. No game/arena process restarted.
+
+- Correctness: raw map copied unchanged; native 1743:1065 aspect retained. 3v3, 150 initial units, 600-tick alliance sum, destructible/rebuildable bridge covered. Example roster explicitly separated from series38. West-side placement is an explanatory assumption, not a claimed replay.
+- Visual structure: no permanent overlay on bridge; scene3 crosses the wooden deck rather than an arbitrary river lane. Three castles per side remain visible. Enemy markers blue to match the right-hand example side.
+- Behavior: pure time-driven scenes, existing audio/caption/reduced-motion controls preserved. Inserting bridge-rule choice leaves event seek mapping explicit.
+- Security: only user-approved map copied from private repo. No credentials or additional private files added. Existing report link remains private and requires repository access.
+- Performance: local 2.8MB PNG loaded once, no new dependencies in the page. Four audio files use native TTS sentence timings; no music added.
+- Verification: static scene and map/text consistency checks pass; browser/visual evidence recorded in GATES.md and screenshots gallery after review.
+
+Context Tree: this applies user-specified presentation corrections, with no new cross-project policy/ownership decision; no tree update required.
