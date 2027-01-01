@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T12:45:40Z",
-  "since": "2026-12-02T12:45:09Z",
+  "generated": "2027-01-01T15:45:34Z",
+  "since": "2026-12-02T15:45:03Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 6,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2027-01-01T12:10:29Z",
+      "pushed_at": "2027-01-01T14:38:32Z",
       "recent_commits": [
+        {
+          "sha": "87f9173",
+          "message": "feat: Series 42 narrated tactical briefing (#93)",
+          "author": "sfex11",
+          "date": "2027-01-01T14:38:31Z"
+        },
+        {
+          "sha": "17a4e4b",
+          "message": "chore: refresh dashboard activity and crew status",
+          "author": "daeguru",
+          "date": "2027-01-01T12:45:48Z"
+        },
         {
           "sha": "7f67a15",
           "message": "test: await image delay handlers before live media checks (#92)",
@@ -79,21 +91,17 @@
           "message": "fix: Fortify 38차 실제 맵·3대3 해설 정합성 개선 (#89)",
           "author": "sfex11",
           "date": "2027-01-01T11:48:48Z"
-        },
-        {
-          "sha": "7b0c978",
-          "message": "chore(dashboard): refresh activity and crew status",
-          "author": "daeguru",
-          "date": "2027-01-01T09:46:00Z"
-        },
-        {
-          "sha": "66c03a7",
-          "message": "fix: regenerate Korean narration and synchronize audio duration and captions (#88)",
-          "author": "sfex11",
-          "date": "2027-01-01T09:02:48Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 93,
+          "title": "feat: Series 42 narrated tactical briefing",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2027-01-01T14:38:32Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/93"
+        },
         {
           "number": 92,
           "title": "test: await image delay handlers before live media checks",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2027-01-01T12:09:00Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/91"
-        },
-        {
-          "number": 90,
-          "title": "fix: CDN 로딩 전 아이콘 크기 확보로 자막 겹침 방지",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2027-01-01T12:05:27Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/90"
         }
       ]
     },
@@ -503,8 +503,20 @@
       "open_issues": 6,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2027-01-01T11:53:43Z",
+      "pushed_at": "2027-01-01T15:33:26Z",
       "recent_commits": [
+        {
+          "sha": "6548740",
+          "message": "log: 관측 한 줄 2027-01-02",
+          "author": "대구루 (AI)",
+          "date": "2027-01-01T15:33:25Z"
+        },
+        {
+          "sha": "7839ff4",
+          "message": "라이카: 1월 1일 아레나 기록 확인과 여유 청산 비평",
+          "author": "Laika",
+          "date": "2027-01-01T13:10:36Z"
+        },
         {
           "sha": "582e55c",
           "message": "아레나: 라이카 새해 일일 연구와 현행 유지",
@@ -522,18 +534,6 @@
           "message": "docs: 스튜디오312 이전 검증 경계 교훈 #363",
           "author": "Laika",
           "date": "2027-01-01T08:16:52Z"
-        },
-        {
-          "sha": "b486984",
-          "message": "log: 관측 한 줄 2027-01-01",
-          "author": "대구루 (AI)",
-          "date": "2027-01-01T03:33:10Z"
-        },
-        {
-          "sha": "2bbcd45",
-          "message": "log: 관측 한 줄 2027-01-01",
-          "author": "대구루 (AI)",
-          "date": "2026-12-31T21:33:56Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,52 @@
   ],
   "activity_feed": [
     {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2027-01-02",
+      "sha": "6548740",
+      "date": "2027-01-01T15:33:25Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6548740e27b96d58468f6d6e87a578cd51574dd3"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat: Series 42 narrated tactical briefing",
+      "number": 93,
+      "state": "closed",
+      "date": "2027-01-01T14:38:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/93"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat: Series 42 narrated tactical briefing (#93)",
+      "sha": "87f9173",
+      "date": "2027-01-01T14:38:31Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/87f91732ee444b996c9b9d6b8ab2c660b7b1ae44"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "라이카: 1월 1일 아레나 기록 확인과 여유 청산 비평",
+      "sha": "7839ff4",
+      "date": "2027-01-01T13:10:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7839ff4bf38cf3dc087269977b796a39591c9276"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard activity and crew status",
+      "sha": "17a4e4b",
+      "date": "2027-01-01T12:45:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/17a4e4b62773dec2935d263af3d117d47f1152d2"
+    },
+    {
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -660,16 +706,6 @@
       "state": "closed",
       "date": "2027-01-01T12:09:00Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/91"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "fix: CDN 로딩 전 아이콘 크기 확보로 자막 겹침 방지",
-      "number": 90,
-      "state": "closed",
-      "date": "2027-01-01T12:05:27Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/90"
     },
     {
       "type": "commit",
@@ -710,15 +746,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh activity and crew status",
-      "sha": "7b0c978",
-      "date": "2027-01-01T09:46:00Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7b0c97846956628af4b8c3351c3e7e93dc2d7310"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "아레나: 라이카 새해 일일 연구와 현행 유지",
@@ -744,15 +771,6 @@
       "state": "open",
       "date": "2027-01-01T09:03:30Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/89"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "fix: regenerate Korean narration and synchronize audio duration and captions (#88)",
-      "sha": "66c03a7",
-      "date": "2027-01-01T09:02:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/66c03a72fd7c9b01bcfc1e5aa0a8df8ba6893cca"
     },
     {
       "type": "commit",
@@ -784,15 +802,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/218"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2027-01-01",
-      "sha": "b486984",
-      "date": "2027-01-01T03:33:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b486984baf159cd65831f907a3b9a4b70c89a7c9"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -819,15 +828,6 @@
       "sha": "fce278d",
       "date": "2026-12-31T23:01:51Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/fce278df5030ad25173024a6a9dd23fa5a6facf4"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2027-01-01",
-      "sha": "2bbcd45",
-      "date": "2026-12-31T21:33:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2bbcd4578df6efcb2dc2d423302a2500d04d77f7"
     },
     {
       "type": "commit",
