@@ -20,3 +20,6 @@
 
 /* Keep summary badges clear of troops and labels at the lower map edge. */
 #sceneLabel{position:relative;inset:auto;margin-top:8px;min-height:28px;box-sizing:border-box}
+
+.reconstruction{position:static;display:table;margin:0 0 6px}
+@media(max-width:760px){.count-row{flex-wrap:wrap}.count-badge{font-size:10px}}
