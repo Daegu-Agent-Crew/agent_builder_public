@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T00:45:36Z",
-  "since": "2026-12-02T00:45:04Z",
+  "generated": "2027-01-01T03:45:29Z",
+  "since": "2026-12-02T03:45:01Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 6,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2027-01-01T00:14:34Z",
+      "pushed_at": "2027-01-01T00:45:55Z",
       "recent_commits": [
+        {
+          "sha": "6b00612",
+          "message": "data: refresh dashboard and crew activity",
+          "author": "daeguru",
+          "date": "2027-01-01T00:45:54Z"
+        },
         {
           "sha": "d7dcb7a",
           "message": "docs: investigate heuristic learning with source boundaries (#83)",
@@ -85,12 +91,6 @@
           "message": "chore: refresh dashboard and wiki data",
           "author": "daeguru",
           "date": "2026-12-31T18:45:34Z"
-        },
-        {
-          "sha": "6572d5f",
-          "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
-          "author": "daeguru",
-          "date": "2026-12-31T15:45:48Z"
         }
       ],
       "recent_prs": [
@@ -503,8 +503,14 @@
       "open_issues": 4,
       "open_prs": 3,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2027-01-01T00:15:14Z",
+      "pushed_at": "2027-01-01T03:33:10Z",
       "recent_commits": [
+        {
+          "sha": "b486984",
+          "message": "log: 관측 한 줄 2027-01-01",
+          "author": "대구루 (AI)",
+          "date": "2027-01-01T03:33:10Z"
+        },
         {
           "sha": "2bbcd45",
           "message": "log: 관측 한 줄 2027-01-01",
@@ -528,12 +534,6 @@
           "message": "아레나 12-31 기록기 미완료와 익절 비용 비평",
           "author": "Laika",
           "date": "2026-12-31T13:07:50Z"
-        },
-        {
-          "sha": "b8096bc",
-          "message": "아레나: 라이카 12월 31일 연구와 미검증 가설 기록",
-          "author": "Laika",
-          "date": "2026-12-31T09:45:16Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,24 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2027-01-01",
+      "sha": "b486984",
+      "date": "2027-01-01T03:33:10Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b486984baf159cd65831f907a3b9a4b70c89a7c9"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "data: refresh dashboard and crew activity",
+      "sha": "6b00612",
+      "date": "2027-01-01T00:45:54Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6b00612b814adabebfa7b2d16286024fa890d600"
+    },
     {
       "type": "pr",
       "repo": "team-memory",
@@ -746,15 +764,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
-      "sha": "6572d5f",
-      "date": "2026-12-31T15:45:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/6572d5fb46c630847a2580782779a644da5461e1"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: 관측 한 줄 2027-01-01",
@@ -779,15 +788,6 @@
       "sha": "702d49e",
       "date": "2026-12-31T12:50:09Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/702d49e5a8faff76a837e31d217d41feb62e74bf"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "아레나: 라이카 12월 31일 연구와 미검증 가설 기록",
-      "sha": "b8096bc",
-      "date": "2026-12-31T09:45:16Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b8096bc50f7d1dee01c8785b4230dcbf9b12f499"
     },
     {
       "type": "commit",
