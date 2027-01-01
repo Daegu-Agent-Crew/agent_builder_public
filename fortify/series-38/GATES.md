@@ -12,5 +12,5 @@ Scope: Exact public map copy, four corrected scenes, synchronized narration, res
   EVIDENCE: automatic-evidence=v1; definition-sha256=4975eac33bcf79126ca3940da7b86fd88711c10d1084ec8c0958747236e040ee; exit=0; EXPECT=matched; output-sha256=dbf619e0b18ee7c2996a10c443b1e46499339db6608f38c8fd7291bbd09fa727; output-bytes=15; shell=/bin/sh; cwd=/data/data/com.termux/files/home/.openclaw/workspace/fortify-38-real-map/fortify/series-38; path=2f15e1cefcc2/6 entries
 - [x] G3: Browser controls, labels, bridge routing and screenshots at desktop/mobile
   EVIDENCE: Chromium 1280/390, four scenes at eight timestamps each, playback/captions/seek/auto/reduced-motion passed. https://github.com/Daegu-Agent-Crew/agent_builder_public/actions/runs/53133820128 ; ten screenshots visually reviewed, captures/index.html.
-- [ ] G4: Reviewed PR merged and live map bytes verified
-  EVIDENCE: pending
+- [x] G4: Reviewed PR merged and live map bytes verified
+  EVIDENCE: PR89 and PR90 merged; Pages run53135968699 succeeded. Public URL Chromium desktop/mobile, cold-image layout, playback/captions/auto/reduced-motion passed: https://github.com/Daegu-Agent-Crew/agent_builder_public/actions/runs/53136339703 . All21 public page/map/audio/gallery files byte-identical to reviewed local files (LIVE_BYTES_PASS21).
