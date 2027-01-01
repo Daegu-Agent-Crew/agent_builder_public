@@ -5,10 +5,9 @@ const clamp=v=>Math.max(0,Math.min(1,v));
 const phase=(t,a,b)=>clamp((t-a)/(b-a));
 const ease=v=>v*v*(3-2*v);
 const mix=(a,b,q)=>a+(b-a)*q;
-function unit(kind,x,y,label='',o={}){
- const large=['trebuchet','wagon'].includes(kind), scale=o.scale??1, opacity=o.opacity??1;
- return `<div class="unit ${large?'large':'regular'} ${o.enemy?'enemy':''} ${o.focus?'focused':''}" data-kind="${kind}" style="left:${x}%;top:${y}%;opacity:${opacity};--unit-scale:${scale};--lift:${o.lift||0}px"><img width="1024" height="1024" src="assets/icon-${kind}.png" alt="${label||kind}">${label?`<span class="tag">${label}</span>`:''}</div>`;
-}
+const Template=root.BriefingScene||(typeof require!=='undefined'?require('../shared/scene-template.js'):null);
+const layout=Object.freeze({coordinateSpace:'percent',background:Object.freeze({src:'assets/the-broken-ford-real.png',width:1743,height:1065}),placementMeaning:'illustration-not-replay'});
+function unit(kind,x,y,label='',options={}){return Template.unit(layout,kind,x,y,label,options);}
 function ring(x,y,q,color='blue',radius=40){
  if(q<=0||q>=1)return '';
  return `<circle class="fx-ring ${color}" cx="${x*10}" cy="${y*6.11015}" r="${8+radius*q}" opacity="${1-q}"/>`;
@@ -65,5 +64,5 @@ function scene(index,time,focus='',reduced=false){
  }
  return {html:html+svg(fx),label};
 }
-root.Scene38={scene,unit};if(typeof module!=='undefined')module.exports=root.Scene38;
+root.Scene38={scene,unit,layout};if(typeof module!=='undefined')module.exports=root.Scene38;
 })(typeof window!=='undefined'?window:globalThis);
