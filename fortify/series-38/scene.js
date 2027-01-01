@@ -18,13 +18,13 @@ function pathPoint(points,q){const n=points.length-1,u=clamp(q)*n,i=Math.min(n-1
 function scene(index,time,focus='',reduced=false){
  const t=reduced?24:Math.max(0,Math.min(24,time));let html='',fx='',label='';
  if(index===0){
-  const swap=ease(phase(t,5,8)),travel=ease(phase(t,2,11)),observe=ease(phase(t,7,13));
+  const swap=ease(phase(t,5,8)),travel=ease(phase(t,2,11));
   html+=unit('captain',8,50,'대장')+unit('builder',25,81,'빌더')+unit('falconer',22,12,'매 ×4')+unit('infantry',36,70,'보병 ×12')+unit('wagon',21,61,'보급 ×2');
   [[24,29],[35,29],[24,44],[35,44]].forEach(([x,y],i)=>{html+=unit('trebuchet',x,y,'',i===3?{opacity:1-swap,scale:1-.65*swap}:{})});
   html+=`<span class="map-callout" style="left:30%;top:4%">투석기 ${swap>=1?'3':'4'}기</span>`;
   html+=unit('scout-sapper',mix(34,42,travel),mix(59,47,travel),'폭파 담당');
-  if(swap>0)html+=unit('scout-spotter',mix(33,39,observe),mix(76,81,observe),'관측 담당',{opacity:swap,scale:.6+.4*swap});
-  if(!reduced)fx+=ring(mix(33,39,observe),mix(76,81,observe),phase(t,5,9),'blue',55);
+  if(swap>0)html+=unit('scout-spotter',39,81,'관측 담당',{opacity:swap,scale:.6+.4*swap});
+  if(!reduced)fx+=ring(39,81,phase(t,5,9),'blue',55);
   label=t<5?'지난 경기: 정찰 1기 · 투석기 4기':t<13?'폭파병은 다리 입구로 · 새 관측병은 강가로':'이번 경기: 정찰 2기 분업 · 투석기 3기';
  }
  if(index===1){
