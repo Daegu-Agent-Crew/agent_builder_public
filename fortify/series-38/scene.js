@@ -21,7 +21,7 @@ function scene(index,time,focus='',reduced=false){
   const swap=ease(phase(t,5,8)),travel=ease(phase(t,2,11)),observe=ease(phase(t,7,13));
   html+=unit('captain',8,50,'대장')+unit('builder',25,81,'빌더')+unit('falconer',22,12,'매 ×4')+unit('infantry',36,70,'보병 ×12')+unit('wagon',21,61,'보급 ×2');
   [[24,29],[35,29],[24,44],[35,44]].forEach(([x,y],i)=>{html+=unit('trebuchet',x,y,'',i===3?{opacity:1-swap,scale:1-.65*swap}:{})});
-  html+=`<span class="map-callout" style="left:30%;top:20%">투석기 ${swap>=1?'3':'4'}기</span>`;
+  html+=`<span class="map-callout" style="left:30%;top:4%">투석기 ${swap>=1?'3':'4'}기</span>`;
   html+=unit('scout-sapper',mix(34,42,travel),mix(59,47,travel),'폭파 담당');
   if(swap>0)html+=unit('scout-spotter',mix(33,39,observe),mix(76,81,observe),'관측 담당',{opacity:swap,scale:.6+.4*swap});
   if(!reduced)fx+=ring(mix(33,39,observe),mix(76,81,observe),phase(t,5,9),'blue',55);
