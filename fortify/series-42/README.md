@@ -10,4 +10,5 @@
 대본 정본은 episode.json. 서비스 SentenceBoundary와 자연 발화 길이를 narration.json에 보존합니다. 24kHz MP3, SunHi, 속도 -3%, 패딩·절단 없음.
 
 ## 검증
-브라우저·음성 검사 및 스크린샷 결과는 배포 시 기록합니다. 직접 청취 검증은 하지 않았습니다.
+Chromium 1280px/390px 재생·자막·탐색·자동 넘김·reduced-motion 검사와 스크린샷 검토를 수행했습니다. CI: https://github.com/Daegu-Agent-Crew/agent_builder_public/actions/workflows/series42-check.yml
+자연 발화 길이: 22.584 / 28.200 / 28.224 / 22.008초. 직접 청취 검증은 하지 않았습니다.
