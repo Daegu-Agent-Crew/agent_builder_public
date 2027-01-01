@@ -7,7 +7,7 @@ const ease=v=>v*v*(3-2*v);
 const mix=(a,b,q)=>a+(b-a)*q;
 function unit(kind,x,y,label='',o={}){
  const large=['trebuchet','wagon'].includes(kind), scale=o.scale??1, opacity=o.opacity??1;
- return `<div class="unit ${large?'large':'regular'} ${o.enemy?'enemy':''} ${o.focus?'focused':''}" data-kind="${kind}" style="left:${x}%;top:${y}%;opacity:${opacity};--unit-scale:${scale};--lift:${o.lift||0}px"><img src="assets/icon-${kind}.png" alt="${label||kind}">${label?`<span class="tag">${label}</span>`:''}</div>`;
+ return `<div class="unit ${large?'large':'regular'} ${o.enemy?'enemy':''} ${o.focus?'focused':''}" data-kind="${kind}" style="left:${x}%;top:${y}%;opacity:${opacity};--unit-scale:${scale};--lift:${o.lift||0}px"><img width="1024" height="1024" src="assets/icon-${kind}.png" alt="${label||kind}">${label?`<span class="tag">${label}</span>`:''}</div>`;
 }
 function ring(x,y,q,color='blue',radius=40){
  if(q<=0||q>=1)return '';
