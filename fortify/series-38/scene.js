@@ -55,8 +55,8 @@ function scene(index,time,focus='',reduced=false){
    const [x,y]=pathPoint(points,q);html+=unit('infantry',x,y,'',{enemy:true});
   }
   if(t>=18){const opacity=reduced?1:.55+.35*(.5+.5*Math.sin(t*5));fx+=`<rect class="home-warning" x="8" y="265" width="135" height="115" rx="18" opacity="${opacity}"/>`;html+='<span class="home-label">540틱 · 본진 상실</span>';}
-  if(t>=21)html+='<div class="outcome split"><span><b>3팀 합산 경기 승리</b><strong>35 : 25</strong></span><span><b>본진 방어</b><strong>실패</strong></span></div>';
   label=t<4?'폭파병, 다리 입구로 접근':t<9?'99틱 · 폭파병 사망, 다리는 남았다':t<18?'502~514틱 · 적 보병 12기, 우측에서 좌측 본진으로':t<21?'540틱 · 본진 피점령':'600틱 · 3팀 합산 생존 35 : 25로 승리 · 우리 본진은 상실';
+  if(t>=21)label+='<div class="outcome split"><span><b>3팀 합산 경기 승리</b><strong>35 : 25</strong></span><span><b>본진 방어</b><strong>실패</strong></span></div>';
  }
  if(index===3){
   const units=[['scout-spotter',34,16,'관측 유지','observe'],['trebuchet',27,40,'포의 정체 해소','artillery'],['trebuchet',27,62,'','artillery'],['builder',20,80,'본진 공백 보완','home'],['captain',8,50,'','home'],['infantry',36,81,'오사 감소','friendly']];
