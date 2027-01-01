@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T18:45:31Z",
-  "since": "2026-12-02T18:45:02Z",
+  "generated": "2027-01-01T21:45:23Z",
+  "since": "2026-12-02T21:44:55Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -57,66 +57,66 @@
       "slug": "Daegu-Agent-Crew/agent_builder_public",
       "name": "agent_builder_public",
       "private": false,
-      "open_issues": 6,
-      "open_prs": 1,
+      "open_issues": 7,
+      "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2027-01-01T17:13:26Z",
+      "pushed_at": "2027-01-01T21:34:40Z",
       "recent_commits": [
         {
-          "sha": "444c8e9",
-          "message": "docs: extract research agent principles from Rain video (#94)",
+          "sha": "bf2aa43",
+          "message": "docs: extract memory and dreaming principles with talk evidence (#98)",
           "author": "sfex11",
-          "date": "2027-01-01T17:13:26Z"
+          "date": "2027-01-01T21:34:40Z"
         },
         {
-          "sha": "856a7e3",
-          "message": "chore: refresh dashboard activity and crew status",
+          "sha": "370633d",
+          "message": "Merge pull request #96: 전술 브리핑 공통 장면·모바일 지도 밖 설명 (38/42)",
+          "author": "sfex11",
+          "date": "2027-01-01T21:34:38Z"
+        },
+        {
+          "sha": "e08d554",
+          "message": "feat: publish Series 44 narrated tactical briefing (#97)",
+          "author": "sfex11",
+          "date": "2027-01-01T21:30:34Z"
+        },
+        {
+          "sha": "9aec060",
+          "message": "docs: close screenshot evidence gate with PR link",
           "author": "daeguru",
-          "date": "2027-01-01T15:45:58Z"
+          "date": "2027-01-01T21:24:24Z"
         },
         {
-          "sha": "87f9173",
-          "message": "feat: Series 42 narrated tactical briefing (#93)",
-          "author": "sfex11",
-          "date": "2027-01-01T14:38:31Z"
-        },
-        {
-          "sha": "17a4e4b",
-          "message": "chore: refresh dashboard activity and crew status",
+          "sha": "d727c3d",
+          "message": "test(briefing): attach paired captures and retain reusable CI",
           "author": "daeguru",
-          "date": "2027-01-01T12:45:48Z"
-        },
-        {
-          "sha": "7f67a15",
-          "message": "test: await image delay handlers before live media checks (#92)",
-          "author": "sfex11",
-          "date": "2027-01-01T12:10:29Z"
+          "date": "2027-01-01T21:23:14Z"
         }
       ],
       "recent_prs": [
         {
-          "number": 94,
-          "title": "리서치 에이전트 영상 핵심 원리 정리",
+          "number": 98,
+          "title": "메모리와 Dreaming 핵심 원리 분석",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2027-01-01T17:13:26Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/94"
+          "updated_at": "2027-01-01T21:34:40Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/98"
         },
         {
-          "number": 93,
-          "title": "feat: Series 42 narrated tactical briefing",
+          "number": 96,
+          "title": "feat: 전술 브리핑 공통 장면·모바일 지도 밖 설명 (38/42)",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2027-01-01T14:38:32Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/93"
+          "updated_at": "2027-01-01T21:34:39Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/96"
         },
         {
-          "number": 92,
-          "title": "test: await image delay handlers before live media checks",
+          "number": 97,
+          "title": "feat: Series 44 narrated tactical briefing",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2027-01-01T12:10:30Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/92"
+          "updated_at": "2027-01-01T21:30:34Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/97"
         }
       ]
     },
@@ -503,8 +503,20 @@
       "open_issues": 6,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2027-01-01T15:33:26Z",
+      "pushed_at": "2027-01-01T21:32:50Z",
       "recent_commits": [
+        {
+          "sha": "b70e691",
+          "message": "log: 관측 한 줄 2027-01-02",
+          "author": "대구루 (AI)",
+          "date": "2027-01-01T21:32:49Z"
+        },
+        {
+          "sha": "2a80d96",
+          "message": "docs(meetings): 2027-01-02 제13회 대구루 전략 회의록 추가",
+          "author": "sfex11",
+          "date": "2027-01-01T20:14:38Z"
+        },
         {
           "sha": "6548740",
           "message": "log: 관측 한 줄 2027-01-02",
@@ -522,18 +534,6 @@
           "message": "아레나: 라이카 새해 일일 연구와 현행 유지",
           "author": "Laika",
           "date": "2027-01-01T09:42:44Z"
-        },
-        {
-          "sha": "f34118d",
-          "message": "log: Jev 게이트 판정 기록 2027-01-01",
-          "author": "대구루 (AI)",
-          "date": "2027-01-01T09:33:13Z"
-        },
-        {
-          "sha": "a4f6032",
-          "message": "docs: 스튜디오312 이전 검증 경계 교훈 #363",
-          "author": "Laika",
-          "date": "2027-01-01T08:16:52Z"
         }
       ],
       "recent_prs": [
@@ -636,29 +636,94 @@
       "type": "pr",
       "repo": "agent_builder_public",
       "author": "sfex11",
-      "message": "리서치 에이전트 영상 핵심 원리 정리",
-      "number": 94,
+      "message": "메모리와 Dreaming 핵심 원리 분석",
+      "number": 98,
       "state": "closed",
-      "date": "2027-01-01T17:13:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/94"
+      "date": "2027-01-01T21:34:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/98"
     },
     {
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "sfex11",
-      "message": "docs: extract research agent principles from Rain video (#94)",
-      "sha": "444c8e9",
-      "date": "2027-01-01T17:13:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/444c8e9a214e6461520f5ced7c1627822e008a7d"
+      "message": "docs: extract memory and dreaming principles with talk evidence (#98)",
+      "sha": "bf2aa43",
+      "date": "2027-01-01T21:34:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bf2aa439bc365fb897d14343d47f3ead796f05a9"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat: 전술 브리핑 공통 장면·모바일 지도 밖 설명 (38/42)",
+      "number": 96,
+      "state": "closed",
+      "date": "2027-01-01T21:34:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/96"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "Merge pull request #96: 전술 브리핑 공통 장면·모바일 지도 밖 설명 (38/42)",
+      "sha": "370633d",
+      "date": "2027-01-01T21:34:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/370633d13206830c1b9c0558f6ddb1021f115f0c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: 관측 한 줄 2027-01-02",
+      "sha": "b70e691",
+      "date": "2027-01-01T21:32:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b70e6917815894510511c776ef54c9ea9d87ebb7"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat: Series 44 narrated tactical briefing",
+      "number": 97,
+      "state": "closed",
+      "date": "2027-01-01T21:30:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/97"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat: publish Series 44 narrated tactical briefing (#97)",
+      "sha": "e08d554",
+      "date": "2027-01-01T21:30:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e08d5548a107d76d70ce23b6f4c2901669bf4cc6"
     },
     {
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "daeguru",
-      "message": "chore: refresh dashboard activity and crew status",
-      "sha": "856a7e3",
-      "date": "2027-01-01T15:45:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/856a7e31a1b13d1bf08c142c40c55952e81631ec"
+      "message": "docs: close screenshot evidence gate with PR link",
+      "sha": "9aec060",
+      "date": "2027-01-01T21:24:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9aec06030c2ce9a1d7465ffbd785069f711bf37b"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "test(briefing): attach paired captures and retain reusable CI",
+      "sha": "d727c3d",
+      "date": "2027-01-01T21:23:14Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d727c3d714b27fde84634bb949b5e85930f4859c"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs(meetings): 2027-01-02 제13회 대구루 전략 회의록 추가",
+      "sha": "2a80d96",
+      "date": "2027-01-01T20:14:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2a80d96b15c261f4aa99da7dcca853ba77445477"
     },
     {
       "type": "commit",
@@ -670,25 +735,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6548740e27b96d58468f6d6e87a578cd51574dd3"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat: Series 42 narrated tactical briefing",
-      "number": 93,
-      "state": "closed",
-      "date": "2027-01-01T14:38:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/93"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat: Series 42 narrated tactical briefing (#93)",
-      "sha": "87f9173",
-      "date": "2027-01-01T14:38:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/87f91732ee444b996c9b9d6b8ab2c660b7b1ae44"
-    },
-    {
       "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
@@ -696,34 +742,6 @@
       "sha": "7839ff4",
       "date": "2027-01-01T13:10:36Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7839ff4bf38cf3dc087269977b796a39591c9276"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard activity and crew status",
-      "sha": "17a4e4b",
-      "date": "2027-01-01T12:45:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/17a4e4b62773dec2935d263af3d117d47f1152d2"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "test: await image delay handlers before live media checks",
-      "number": 92,
-      "state": "closed",
-      "date": "2027-01-01T12:10:30Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/92"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "test: await image delay handlers before live media checks (#92)",
-      "sha": "7f67a15",
-      "date": "2027-01-01T12:10:29Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7f67a15d703453faa2dd2b2fd86ff538eb2c68ac"
     },
     {
       "type": "pr",
@@ -754,15 +772,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/582e55cf57f1dc2e037d89027b27facebf0e8ca1"
     },
     {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: Jev 게이트 판정 기록 2027-01-01",
-      "sha": "f34118d",
-      "date": "2027-01-01T09:33:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f34118d24e6cb3bd0844efcc4e145a1531eff235"
-    },
-    {
       "type": "pr",
       "repo": "team-memory",
       "author": "sfex11",
@@ -771,15 +780,6 @@
       "state": "open",
       "date": "2027-01-01T09:03:30Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/89"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "Laika",
-      "message": "docs: 스튜디오312 이전 검증 경계 교훈 #363",
-      "sha": "a4f6032",
-      "date": "2027-01-01T08:16:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a4f6032b268a8e268e7bc6a4583fbcae95f00263"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 12,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0

@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T18:45:31Z",
-  "generated_kst": "2027-01-02 03:45 KST",
+  "generated": "2027-01-01T21:45:23Z",
+  "generated_kst": "2027-01-02 06:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -9,10 +9,10 @@
   "summary": {
     "commits_24h": 13,
     "prs_24h": 8,
-    "active_agents": 3,
+    "active_agents": 2,
     "total_agents": 8,
-    "open_issues": 166,
-    "open_prs": 16,
+    "open_issues": 167,
+    "open_prs": 17,
     "total_repos": 11,
     "updated_repos_24h": 4
   },
@@ -23,13 +23,13 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "리서치 에이전트 영상 핵심 원리 정리",
+      "task": "메모리와 Dreaming 핵심 원리 분석",
       "repos": [
         "agent_builder_public",
         "team-memory"
       ],
-      "last_active_at": "2027-01-01T17:13:26Z",
-      "last_active_kst": "2027-01-02 02:13 KST"
+      "last_active_at": "2027-01-01T21:34:40Z",
+      "last_active_kst": "2027-01-02 06:34 KST"
     },
     {
       "id": "daeguru",
@@ -37,20 +37,20 @@
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "대시보드·활동 데이터 갱신",
+      "task": "관측 기록: 관측 한 줄 1-2",
       "repos": [
-        "agent_builder_public",
-        "team-memory"
+        "team-memory",
+        "agent_builder_public"
       ],
-      "last_active_at": "2027-01-01T15:45:58Z",
-      "last_active_kst": "2027-01-02 00:45 KST"
+      "last_active_at": "2027-01-01T21:32:49Z",
+      "last_active_kst": "2027-01-02 06:32 KST"
     },
     {
       "id": "laika",
       "name": "라이카",
       "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "라이카: 1월 1일 아레나 기록 확인과 여유 청산 비평",
       "repos": [
         "team-memory"
@@ -126,10 +126,10 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "리서치 에이전트 영상 핵심 원리 정리",
-      "date": "2027-01-01T17:13:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/94",
-      "number": 94,
+      "summary": "메모리와 Dreaming 핵심 원리 분석",
+      "date": "2027-01-01T21:34:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/98",
+      "number": 98,
       "state": "closed"
     },
     {
@@ -137,20 +137,31 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "extract research agent principles from Rain video",
-      "date": "2027-01-01T17:13:26Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/444c8e9a214e6461520f5ced7c1627822e008a7d",
+      "summary": "extract memory and dreaming principles with talk evidence",
+      "date": "2027-01-01T21:34:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bf2aa439bc365fb897d14343d47f3ead796f05a9",
       "number": null,
       "state": null
     },
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "전술 브리핑 공통 장면·모바일 지도 밖 설명 (38/42)",
+      "date": "2027-01-01T21:34:39Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/96",
+      "number": 96,
+      "state": "closed"
+    },
+    {
       "type": "commit",
       "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2027-01-01T15:45:58Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/856a7e31a1b13d1bf08c142c40c55952e81631ec",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "Merge pull request #96: 전술 브리핑 공통 장면·모바일 지도 밖 설명 (38/42)",
+      "date": "2027-01-01T21:34:38Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/370633d13206830c1b9c0558f6ddb1021f115f0c",
       "number": null,
       "state": null
     },
@@ -160,8 +171,8 @@
       "author": "대구루",
       "author_id": "daeguru",
       "summary": "관측 기록: 관측 한 줄 1-2",
-      "date": "2027-01-01T15:33:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6548740e27b96d58468f6d6e87a578cd51574dd3",
+      "date": "2027-01-01T21:32:49Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/b70e6917815894510511c776ef54c9ea9d87ebb7",
       "number": null,
       "state": null
     },
@@ -170,10 +181,10 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "Series 42 narrated tactical briefing",
-      "date": "2027-01-01T14:38:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/93",
-      "number": 93,
+      "summary": "Series 44 narrated tactical briefing",
+      "date": "2027-01-01T21:30:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/97",
+      "number": 97,
       "state": "closed"
     },
     {
@@ -181,20 +192,9 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "Series 42 narrated tactical briefing",
-      "date": "2027-01-01T14:38:31Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/87f91732ee444b996c9b9d6b8ab2c660b7b1ae44",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "라이카: 1월 1일 아레나 기록 확인과 여유 청산 비평",
-      "date": "2027-01-01T13:10:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/7839ff4bf38cf3dc087269977b796a39591c9276",
+      "summary": "publish Series 44 narrated tactical briefing",
+      "date": "2027-01-01T21:30:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e08d5548a107d76d70ce23b6f4c2901669bf4cc6",
       "number": null,
       "state": null
     },
@@ -203,9 +203,9 @@
       "repo": "agent_builder_public",
       "author": "대구루",
       "author_id": "daeguru",
-      "summary": "대시보드·활동 데이터 갱신",
-      "date": "2027-01-01T12:45:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/17a4e4b62773dec2935d263af3d117d47f1152d2",
+      "summary": "close screenshot evidence gate with PR link",
+      "date": "2027-01-01T21:24:24Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9aec06030c2ce9a1d7465ffbd785069f711bf37b",
       "number": null,
       "state": null
     }
