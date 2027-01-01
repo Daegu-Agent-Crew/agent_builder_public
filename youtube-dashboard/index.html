@@ -36,12 +36,10 @@
 
       <section id="videos" class="section">
         <h2 class="section-title">영상 목록</h2>
-        <div class="filter-bar" id="filterBar">
-          <button class="filter-btn active" data-type="all">전체</button>
-          <button class="filter-btn" data-type="영상 요약">📋 요약</button>
-          <button class="filter-btn" data-type="담화 패턴 분석">🧠 패턴 분석</button>
-          <button class="filter-btn" data-type="사고 패턴 분석">💭 사고 분석</button>
-        </div>
+        <label for="videoSearch">제목·요약 본문 검색</label>
+        <input id="videoSearch" type="search" placeholder="궁금한 내용이나 키워드 입력" style="display:block;width:100%;box-sizing:border-box;padding:12px;margin:12px 0" disabled>
+        <p id="searchStatus" role="status" aria-live="polite">검색 준비 중…</p>
+        <div class="filter-bar" id="filterBar"></div>
         <div class="video-grid" id="videoGrid"></div>
       </section>
 
@@ -52,15 +50,33 @@
     <p>Daegu Agent Crew · 영상 요약 대시보드 · <span id="genTime"></span></p>
   </footer>
 
+<script src="search.js"></script>
 <script>
 (function() {
   'use strict';
   let DATA = null;
+  let activeType = 'all';
+  let bodies = new Map();
+  let fullTextReady = false;
+  function escapeHtml(value) {
+    return String(value || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
 
   async function loadData() {
     const res = await fetch('data.json');
+    if (!res.ok) throw new Error('목록 HTTP ' + res.status);
     DATA = await res.json();
+    try {
+      const response = await fetch('search-index.json');
+      if (!response.ok) throw new Error('검색 색인 없음');
+      const index = await response.json();
+      bodies = new Map(index.documents.map(d => [d.slug, d.text]));
+      fullTextReady = DATA.videos.every(v => bodies.has(v.slug || v.filename.replace(/\.md$/, '')));
+    } catch (_) { fullTextReady = false; }
     render();
+    const input = document.getElementById('videoSearch');
+    input.disabled = false;
+    input.addEventListener('input', () => renderVideos(activeType));
   }
 
   function render() {
@@ -68,6 +84,10 @@
     document.getElementById('content').style.display = 'block';
     document.getElementById('genTime').textContent = `생성 ${DATA.meta.generatedAt}`;
 
+    const types = [...new Set(DATA.videos.map(v => v.type))];
+    document.getElementById('filterBar').innerHTML = ['all', ...types].map(type =>
+      `<button class="filter-btn${type === 'all' ? ' active' : ''}" data-type="${escapeHtml(type)}">${escapeHtml(type === 'all' ? '전체' : type)} (${DATA.videos.filter(v => type === 'all' || v.type === type).length})</button>`
+    ).join('');
     renderStats();
     renderMonthChart();
     renderVideos('all');
@@ -76,7 +96,8 @@
       btn.addEventListener('click', () => {
         document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        renderVideos(btn.dataset.type);
+        activeType = btn.dataset.type;
+        renderVideos(activeType);
       });
     });
   }
@@ -131,23 +152,23 @@
   }
 
   function renderVideos(typeFilter) {
-    let videos = DATA.videos;
-    if (typeFilter !== 'all') {
-      videos = videos.filter(v => v.type === typeFilter);
-    }
+    const query = document.getElementById('videoSearch').value;
+    let videos = DATA.videos.filter(v => VideoSearch.matches(v, bodies.get(v.slug || v.filename.replace(/\.md$/, '')) || '', query, typeFilter));
+    document.getElementById('searchStatus').textContent = `${videos.length} / ${DATA.videos.length}건` + (fullTextReady ? '' : ' · 본문 색인 미완료: 제목·요약 검색만 보장됩니다');
 
     document.getElementById('videoGrid').innerHTML = videos.map(v => {
       const thumb = v.thumbnail
-        ? `<img src="${v.thumbnail}" alt="${v.title}" loading="lazy" class="video-thumb">`
+        ? `<img src="${escapeHtml(v.thumbnail)}" alt="${escapeHtml(v.title)}" loading="lazy" class="video-thumb">`
         : `<div class="video-thumb-placeholder">🎬</div>`;
-      const channel = v.channel ? `<span class="video-channel">${v.channel}</span>` : '';
-      const speaker = v.speaker ? `<span class="video-speaker">👤 ${v.speaker}</span>` : '';
-      const coreText = plainText(v.coreMessage);
+      const channel = v.channel ? `<span class="video-channel">${escapeHtml(v.channel)}</span>` : '';
+      const speaker = v.speaker ? `<span class="video-speaker">👤 ${escapeHtml(v.speaker)}</span>` : '';
+      const body = bodies.get(v.slug || v.filename.replace(/\.md$/, '')) || '';
+      const coreText = query ? VideoSearch.excerpt(plainText(body) || plainText(v.coreMessage), query) : plainText(v.coreMessage);
       const coreMsg = coreText
-        ? `<p class="video-core">${coreText.substring(0, 150)}${coreText.length > 150 ? '…' : ''}</p>`
+        ? `<p class="video-core">${escapeHtml(coreText.substring(0, 180))}${coreText.length > 180 ? '…' : ''}</p>`
         : '';
       const sections = v.sections && v.sections.length
-        ? `<div class="video-sections">${v.sections.slice(0, 4).map(s => `<span class="section-tag">${s}</span>`).join('')}</div>`
+        ? `<div class="video-sections">${v.sections.slice(0, 4).map(s => `<span class="section-tag">${escapeHtml(s)}</span>`).join('')}</div>`
         : '';
       const viewUrl = `view.html?id=${encodeURIComponent(v.slug || v.filename.replace(/\.md$/, ''))}`;
 
@@ -156,21 +177,29 @@
           <a href="${viewUrl}" class="video-thumb-link">${thumb}</a>
           <div class="video-body">
             <div class="video-meta-row">
-              <span class="video-type">${v.type}</span>
-              <span class="video-date">${v.date}</span>
+              <span class="video-type">${escapeHtml(v.type)}</span>
+              <span class="video-date">${escapeHtml(v.date)}</span>
             </div>
-            <h3 class="video-title"><a class="video-title-link" href="${viewUrl}">${v.title}</a></h3>
+            <h3 class="video-title"><a class="video-title-link" href="${viewUrl}">${escapeHtml(v.title)}</a></h3>
             <div class="video-info">${channel}${speaker}</div>
             ${coreMsg}
             ${sections}
             <div class="video-links">
               <a href="${viewUrl}" class="source-link">📄 분석 보기</a>
-              <a href="${v.videoUrl}" target="_blank" rel="noopener" class="source-link muted">▶️ 영상</a>
+              <a href="${escapeHtml(v.videoUrl)}" target="_blank" rel="noopener" class="source-link muted">▶️ 영상</a>
             </div>
           </div>
         </div>
       `;
-    }).join('') || '<p class="empty">해당 유형의 영상이 없습니다.</p>';
+    }).join('') || '<p class="empty">검색 조건에 맞는 영상이 없습니다. 다른 키워드를 입력해 보세요.</p>';
+    document.querySelectorAll('.video-thumb').forEach(img => {
+      img.addEventListener('error', () => {
+        const fallback = document.createElement('div');
+        fallback.className = 'video-thumb-placeholder';
+        fallback.textContent = '🎬 미리보기 이미지 없음';
+        img.replaceWith(fallback);
+      }, { once: true });
+    });
   }
 
   loadData().catch(err => {
