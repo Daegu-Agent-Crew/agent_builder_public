@@ -17,3 +17,6 @@
 #choices button[aria-pressed=true]{border-color:var(--lime);color:var(--lime);background:#253c2f}
 @media(max-width:760px){.unit .tag{font-size:8px;padding:2px 4px;top:calc(100% + 2px)}.count-row{gap:1px}.count-badge{padding:2px 1px;font-size:8px}.count-caption{font-size:8px}.outcome.split{inset:6% 25% auto;padding:5px;gap:6px}}
 @media(prefers-reduced-motion:reduce){.unit{transform:translate(-50%,-50%)!important}.fx-ring,.projectile,.dust,.shot-track{display:none}.unit,.effects *{animation:none!important;transition:none!important}}
+
+/* Keep summary badges clear of troops and labels at the lower map edge. */
+#sceneLabel{position:relative;inset:auto;margin-top:8px;min-height:28px;box-sizing:border-box}
