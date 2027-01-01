@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T09:45:41Z",
-  "since": "2026-12-02T09:45:09Z",
+  "generated": "2027-01-01T12:45:40Z",
+  "since": "2026-12-02T12:45:09Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,63 +60,63 @@
       "open_issues": 6,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2027-01-01T09:02:48Z",
+      "pushed_at": "2027-01-01T12:10:29Z",
       "recent_commits": [
+        {
+          "sha": "7f67a15",
+          "message": "test: await image delay handlers before live media checks (#92)",
+          "author": "sfex11",
+          "date": "2027-01-01T12:10:29Z"
+        },
+        {
+          "sha": "4c6d710",
+          "message": "fix: CDN 로딩 전 아이콘 크기 확보로 자막 겹침 방지 (#90)",
+          "author": "sfex11",
+          "date": "2027-01-01T12:05:26Z"
+        },
+        {
+          "sha": "0758ad1",
+          "message": "fix: Fortify 38차 실제 맵·3대3 해설 정합성 개선 (#89)",
+          "author": "sfex11",
+          "date": "2027-01-01T11:48:48Z"
+        },
+        {
+          "sha": "7b0c978",
+          "message": "chore(dashboard): refresh activity and crew status",
+          "author": "daeguru",
+          "date": "2027-01-01T09:46:00Z"
+        },
         {
           "sha": "66c03a7",
           "message": "fix: regenerate Korean narration and synchronize audio duration and captions (#88)",
           "author": "sfex11",
           "date": "2027-01-01T09:02:48Z"
-        },
-        {
-          "sha": "c4cb198",
-          "message": "feat: responsive tactical motion for Series 38 briefing (#87)",
-          "author": "sfex11",
-          "date": "2027-01-01T08:50:45Z"
-        },
-        {
-          "sha": "8571dc0",
-          "message": "fix: default narration to muted and add caption control (#86)",
-          "author": "sfex11",
-          "date": "2027-01-01T08:32:13Z"
-        },
-        {
-          "sha": "638d579",
-          "message": "Publish narrated Fortify series 38 presentation (#85)",
-          "author": "sfex11",
-          "date": "2027-01-01T08:25:57Z"
-        },
-        {
-          "sha": "2c0c2e5",
-          "message": "docs: analyze Pickle human-agent collaboration prospects (#84)",
-          "author": "sfex11",
-          "date": "2027-01-01T07:08:07Z"
         }
       ],
       "recent_prs": [
         {
-          "number": 88,
-          "title": "fix: regenerate Korean narration and synchronize audio duration and captions",
+          "number": 92,
+          "title": "test: await image delay handlers before live media checks",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2027-01-01T09:02:48Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/88"
+          "updated_at": "2027-01-01T12:10:30Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/92"
         },
         {
-          "number": 87,
-          "title": "feat: responsive tactical motion for Series 38 briefing",
+          "number": 91,
+          "title": "test: await image delay handlers before live media checks",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2027-01-01T08:50:46Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/87"
+          "updated_at": "2027-01-01T12:09:00Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/91"
         },
         {
-          "number": 86,
-          "title": "fix: muted narration default and caption toggle",
+          "number": 90,
+          "title": "fix: CDN 로딩 전 아이콘 크기 확보로 자막 겹침 방지",
           "author": "sfex11",
           "state": "closed",
-          "updated_at": "2027-01-01T08:32:13Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/86"
+          "updated_at": "2027-01-01T12:05:27Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/90"
         }
       ]
     },
@@ -233,8 +233,14 @@
       "open_issues": 35,
       "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2027-01-01T08:09:04Z",
+      "pushed_at": "2027-01-01T10:01:23Z",
       "recent_commits": [
+        {
+          "sha": "d3ea7f9",
+          "message": "data(arena): 공식 경기 2026-12-31 21:30 (체결 기록 재구성)",
+          "author": "arena-bot",
+          "date": "2027-01-01T10:01:21Z"
+        },
         {
           "sha": "0ee81f1",
           "message": "data(arena): 공식 경기 2026-12-30 21:30 (체결 기록 재구성)",
@@ -258,12 +264,6 @@
           "message": "fix: 오늘 논문 산출물 스키마와 표준 경로 정합성 보정 (#240)",
           "author": "sfex11",
           "date": "2026-12-29T22:53:25Z"
-        },
-        {
-          "sha": "f672c2a",
-          "message": "research: 금융 AI 계산 검증 논문 발표와 다박 6컷 추가 (#239)",
-          "author": "sfex11",
-          "date": "2026-12-29T22:49:52Z"
         }
       ],
       "recent_prs": [
@@ -500,10 +500,10 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 5,
-      "open_prs": 4,
+      "open_issues": 6,
+      "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2027-01-01T09:42:48Z",
+      "pushed_at": "2027-01-01T11:53:43Z",
       "recent_commits": [
         {
           "sha": "582e55c",
@@ -538,6 +538,14 @@
       ],
       "recent_prs": [
         {
+          "number": 90,
+          "title": "docs: 실제 맵 교체 시 반응형 장면 검증 교훈",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2027-01-01T11:53:44Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/90"
+        },
+        {
           "number": 89,
           "title": "docs: 합성 음성의 무결성·발화 품질 검증 교훈",
           "author": "sfex11",
@@ -552,14 +560,6 @@
           "state": "open",
           "updated_at": "2027-01-01T00:15:16Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/88"
-        },
-        {
-          "number": 87,
-          "title": "fix(memory-lesson): 새 달 교훈 파일이 없어도 add가 번호를 이어 발급한다",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2026-12-31T21:46:33Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/87"
         }
       ]
     },
@@ -633,6 +633,91 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "test: await image delay handlers before live media checks",
+      "number": 92,
+      "state": "closed",
+      "date": "2027-01-01T12:10:30Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/92"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "test: await image delay handlers before live media checks (#92)",
+      "sha": "7f67a15",
+      "date": "2027-01-01T12:10:29Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7f67a15d703453faa2dd2b2fd86ff538eb2c68ac"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "test: await image delay handlers before live media checks",
+      "number": 91,
+      "state": "closed",
+      "date": "2027-01-01T12:09:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/91"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "fix: CDN 로딩 전 아이콘 크기 확보로 자막 겹침 방지",
+      "number": 90,
+      "state": "closed",
+      "date": "2027-01-01T12:05:27Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/90"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "fix: CDN 로딩 전 아이콘 크기 확보로 자막 겹침 방지 (#90)",
+      "sha": "4c6d710",
+      "date": "2027-01-01T12:05:26Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4c6d710cc555e0ae1ea0d8b8d45c3ee62596b12f"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "docs: 실제 맵 교체 시 반응형 장면 검증 교훈",
+      "number": 90,
+      "state": "open",
+      "date": "2027-01-01T11:53:44Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/90"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "fix: Fortify 38차 실제 맵·3대3 해설 정합성 개선 (#89)",
+      "sha": "0758ad1",
+      "date": "2027-01-01T11:48:48Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/0758ad18affc3362105cba2f2c53cda9a087db1d"
+    },
+    {
+      "type": "commit",
+      "repo": "creative-loop-engineering2",
+      "author": "arena-bot",
+      "message": "data(arena): 공식 경기 2026-12-31 21:30 (체결 기록 재구성)",
+      "sha": "d3ea7f9",
+      "date": "2027-01-01T10:01:21Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/d3ea7f918c2398ce9e8ca9bcab6a396bf58c908e"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh activity and crew status",
+      "sha": "7b0c978",
+      "date": "2027-01-01T09:46:00Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/7b0c97846956628af4b8c3351c3e7e93dc2d7310"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
@@ -661,16 +746,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/89"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "fix: regenerate Korean narration and synchronize audio duration and captions",
-      "number": 88,
-      "state": "closed",
-      "date": "2027-01-01T09:02:48Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/88"
-    },
-    {
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -678,53 +753,6 @@
       "sha": "66c03a7",
       "date": "2027-01-01T09:02:48Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/66c03a72fd7c9b01bcfc1e5aa0a8df8ba6893cca"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat: responsive tactical motion for Series 38 briefing",
-      "number": 87,
-      "state": "closed",
-      "date": "2027-01-01T08:50:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/87"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat: responsive tactical motion for Series 38 briefing (#87)",
-      "sha": "c4cb198",
-      "date": "2027-01-01T08:50:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c4cb198f5cc0bfaba407f86a04001b823cdd0435"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "fix: muted narration default and caption toggle",
-      "number": 86,
-      "state": "closed",
-      "date": "2027-01-01T08:32:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/86"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "fix: default narration to muted and add caption control (#86)",
-      "sha": "8571dc0",
-      "date": "2027-01-01T08:32:13Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/8571dc06e3384c81a44d81abaa3c62e2e21b7714"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Publish narrated Fortify series 38 presentation (#85)",
-      "sha": "638d579",
-      "date": "2027-01-01T08:25:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/638d579a9b28ab9a68061e58bdab14e22852aa87"
     },
     {
       "type": "commit",
@@ -754,15 +782,6 @@
       "state": "open",
       "date": "2027-01-01T08:09:02Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/218"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: analyze Pickle human-agent collaboration prospects (#84)",
-      "sha": "2c0c2e5",
-      "date": "2027-01-01T07:08:07Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/2c0c2e52e2a6320123cd5dd2d069e768c09ef0fd"
     },
     {
       "type": "commit",
@@ -800,16 +819,6 @@
       "sha": "fce278d",
       "date": "2026-12-31T23:01:51Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/fce278df5030ad25173024a6a9dd23fa5a6facf4"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "fix(memory-lesson): 새 달 교훈 파일이 없어도 add가 번호를 이어 발급한다",
-      "number": 87,
-      "state": "open",
-      "date": "2026-12-31T21:46:33Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/87"
     },
     {
       "type": "commit",
@@ -947,15 +956,6 @@
       "sha": "a20a580",
       "date": "2026-12-29T22:53:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a20a580d4ad62b404182f3743ce581ed5565239c"
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "research: 금융 AI 계산 검증 논문 발표와 다박 6컷 추가 (#239)",
-      "sha": "f672c2a",
-      "date": "2026-12-29T22:49:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/f672c2a9625867282f301bd95c7b96db72ca2b52"
     },
     {
       "type": "pr",
@@ -1106,14 +1106,14 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 15,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
       "login": "daeguru",
-      "commits": 7,
+      "commits": 8,
       "prs": 0,
       "issues": 0,
       "reviews": 0
