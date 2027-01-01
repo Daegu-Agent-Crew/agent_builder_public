@@ -13,3 +13,5 @@ Context Tree: this applies user-specified presentation corrections, with no new 
 
 ## Cold-cache follow-up
 Public CDN check exposed an image-loading race: freshly inserted icons had zero height until PNG load, so below-icon tags briefly rose into adjacent labels. All eight icon PNGs are 1024×1024. Reserve that intrinsic ratio with width/height and CSS height:auto. Browser regression adds 150ms image response delay and checks positive reserved height while retaining all overlap assertions.
+
+The cold-cache test also disables browser HTTP caching. Its end-of-audio test must wait for a seekable range and completed seek before starting playback: metadata alone is insufficient on the local non-range HTTP server. Diagnostic evidence showed uninterrupted playback at 29.94/34.06 seconds, not a stalled auto-advance handler. The test now asserts the requested position before testing the real end event.
