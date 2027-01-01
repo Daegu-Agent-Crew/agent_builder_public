@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T21:45:32Z",
-  "since": "2026-12-01T21:45:04Z",
+  "generated": "2027-01-01T00:45:36Z",
+  "since": "2026-12-02T00:45:04Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,26 @@
       "open_issues": 6,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2026-12-31T18:45:36Z",
+      "pushed_at": "2027-01-01T00:14:34Z",
       "recent_commits": [
+        {
+          "sha": "d7dcb7a",
+          "message": "docs: investigate heuristic learning with source boundaries (#83)",
+          "author": "sfex11",
+          "date": "2027-01-01T00:14:33Z"
+        },
+        {
+          "sha": "5889d5c",
+          "message": "feat: 삼체 59화 얼굴 없는 벽 시즌2 피날레 발행 (#82)",
+          "author": "sfex11",
+          "date": "2026-12-31T23:08:18Z"
+        },
+        {
+          "sha": "e714c52",
+          "message": "chore(dashboard): refresh public activity and crew status",
+          "author": "daeguru",
+          "date": "2026-12-31T21:46:04Z"
+        },
         {
           "sha": "fb91d64",
           "message": "chore: refresh dashboard and wiki data",
@@ -73,27 +91,25 @@
           "message": "chore(dashboard): refresh wiki-backed data and GitHub activity",
           "author": "daeguru",
           "date": "2026-12-31T15:45:48Z"
-        },
-        {
-          "sha": "95a7eb8",
-          "message": "chore(dashboard): refresh public activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-31T12:46:03Z"
-        },
-        {
-          "sha": "3e9de9f",
-          "message": "chore: refresh dashboard activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-31T09:45:49Z"
-        },
-        {
-          "sha": "07f51d5",
-          "message": "chore: refresh dashboard activity and crew status",
-          "author": "daeguru",
-          "date": "2026-12-31T06:46:40Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 83,
+          "title": "docs: 휴리스틱 학습 원리와 실험 한계 조사",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2027-01-01T00:14:34Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/83"
+        },
+        {
+          "number": 82,
+          "title": "삼체 59화: 얼굴 없는 벽 — 시즌2 피날레",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2026-12-31T23:08:18Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/82"
+        },
         {
           "number": 80,
           "title": "삼체 데일리 58화: 다가오는 그림자 — 나를 찾는 이유",
@@ -101,22 +117,6 @@
           "state": "closed",
           "updated_at": "2026-12-30T23:09:24Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/80"
-        },
-        {
-          "number": 79,
-          "title": "docs: AI 게임 제작 시연 핵심과 취향 피드백",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-30T10:39:10Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/79"
-        },
-        {
-          "number": 78,
-          "title": "docs: 준코사 문제 해결법 영상 정리",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-30T08:12:23Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/78"
         }
       ]
     },
@@ -500,10 +500,10 @@
       "slug": "Daegu-Agent-Crew/team-memory",
       "name": "team-memory",
       "private": true,
-      "open_issues": 2,
-      "open_prs": 1,
+      "open_issues": 4,
+      "open_prs": 3,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2026-12-31T21:33:56Z",
+      "pushed_at": "2027-01-01T00:15:14Z",
       "recent_commits": [
         {
           "sha": "2bbcd45",
@@ -538,28 +538,28 @@
       ],
       "recent_prs": [
         {
+          "number": 88,
+          "title": "lesson: 스레드 접근 실패와 수집 범위 판정 구분",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2027-01-01T00:15:16Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/88"
+        },
+        {
+          "number": 87,
+          "title": "fix(memory-lesson): 새 달 교훈 파일이 없어도 add가 번호를 이어 발급한다",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2026-12-31T21:46:33Z",
+          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/87"
+        },
+        {
           "number": 86,
           "title": "feat(deliverables,prompts): 퀄리티 1·4축 연동 — 루브릭 v1.1 현황 인덱스·youtube-dashboard 실측 초안, prompts 매니페스트·코드 주입",
           "author": "sfex11",
           "state": "closed",
           "updated_at": "2026-12-30T22:24:02Z",
           "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/86"
-        },
-        {
-          "number": 84,
-          "title": "docs: 정기 발행 main의 로컬 변경 충돌 복구 교훈",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-29T21:27:36Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/84"
-        },
-        {
-          "number": 85,
-          "title": "docs(strategy-2027): 제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-29T04:58:57Z",
-          "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/85"
         }
       ]
     },
@@ -570,8 +570,20 @@
       "open_issues": 3,
       "open_prs": 0,
       "updated_at": "2026-11-09T01:04:16Z",
-      "pushed_at": "2026-12-30T23:11:37Z",
+      "pushed_at": "2026-12-31T23:10:27Z",
       "recent_commits": [
+        {
+          "sha": "f8d6646",
+          "message": "feat: 59화 얼굴 없는 벽 발행 검증 및 완료 대본 보존",
+          "author": "daeguru",
+          "date": "2026-12-31T23:10:16Z"
+        },
+        {
+          "sha": "fce278d",
+          "message": "feat: 59화 시즌2 피날레 8칸 대본 사전 보존",
+          "author": "daeguru",
+          "date": "2026-12-31T23:01:51Z"
+        },
         {
           "sha": "4d2353e",
           "message": "feat: archive published episode 58 script and continuity state",
@@ -589,18 +601,6 @@
           "message": "feat: 삼체 57화 발행 검증 및 done 대본 보존",
           "author": "daeguru",
           "date": "2026-12-29T23:12:34Z"
-        },
-        {
-          "sha": "5b0a612",
-          "message": "feat: 57화 8칸 대본 및 연속성 상태 보존",
-          "author": "daeguru",
-          "date": "2026-12-29T23:02:10Z"
-        },
-        {
-          "sha": "81b2960",
-          "message": "feat: archive episode 056 image script and publication evidence",
-          "author": "daeguru",
-          "date": "2026-12-28T23:08:45Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,91 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "lesson: 스레드 접근 실패와 수집 범위 판정 구분",
+      "number": 88,
+      "state": "open",
+      "date": "2027-01-01T00:15:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/88"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: 휴리스틱 학습 원리와 실험 한계 조사",
+      "number": 83,
+      "state": "closed",
+      "date": "2027-01-01T00:14:34Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/83"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: investigate heuristic learning with source boundaries (#83)",
+      "sha": "d7dcb7a",
+      "date": "2027-01-01T00:14:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/d7dcb7a52ec7f1c08005d4a0e4e7110e6f911c7f"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "feat: 59화 얼굴 없는 벽 발행 검증 및 완료 대본 보존",
+      "sha": "f8d6646",
+      "date": "2026-12-31T23:10:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/f8d66468138c6381f351fe8f9eaea2aaf53855bd"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "삼체 59화: 얼굴 없는 벽 — 시즌2 피날레",
+      "number": 82,
+      "state": "closed",
+      "date": "2026-12-31T23:08:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/82"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat: 삼체 59화 얼굴 없는 벽 시즌2 피날레 발행 (#82)",
+      "sha": "5889d5c",
+      "date": "2026-12-31T23:08:18Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/5889d5cc6fbd7a9f07658ef2a06d13e9bcc5b916"
+    },
+    {
+      "type": "commit",
+      "repo": "three-body-comic",
+      "author": "daeguru",
+      "message": "feat: 59화 시즌2 피날레 8칸 대본 사전 보존",
+      "sha": "fce278d",
+      "date": "2026-12-31T23:01:51Z",
+      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/fce278df5030ad25173024a6a9dd23fa5a6facf4"
+    },
+    {
+      "type": "pr",
+      "repo": "team-memory",
+      "author": "sfex11",
+      "message": "fix(memory-lesson): 새 달 교훈 파일이 없어도 add가 번호를 이어 발급한다",
+      "number": 87,
+      "state": "open",
+      "date": "2026-12-31T21:46:33Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/87"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh public activity and crew status",
+      "sha": "e714c52",
+      "date": "2026-12-31T21:46:04Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/e714c5296dccb97d07819a7f0aebd733f04f1177"
+    },
     {
       "type": "commit",
       "repo": "team-memory",
@@ -697,24 +782,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh public activity and crew status",
-      "sha": "95a7eb8",
-      "date": "2026-12-31T12:46:03Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/95a7eb823111c996506d2b44d06db3246e435456"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard activity and crew status",
-      "sha": "3e9de9f",
-      "date": "2026-12-31T09:45:49Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/3e9de9f08303fc7bed88bb1aabfdc084178594b4"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "Laika",
       "message": "아레나: 라이카 12월 31일 연구와 미검증 가설 기록",
@@ -730,15 +797,6 @@
       "sha": "0ee81f1",
       "date": "2026-12-31T09:43:15Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0ee81f1706411816d311c52eb6242dd089de7202"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard activity and crew status",
-      "sha": "07f51d5",
-      "date": "2026-12-31T06:46:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/07f51d5b69c8bc3ef885283fd63908e7820f83f4"
     },
     {
       "type": "commit",
@@ -844,16 +902,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/25"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: AI 게임 제작 시연 핵심과 취향 피드백",
-      "number": 79,
-      "state": "closed",
-      "date": "2026-12-30T10:39:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/79"
-    },
-    {
       "type": "commit",
       "repo": "creative-loop-engineering2",
       "author": "arena-bot",
@@ -863,16 +911,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/ca3ba35db9285c295c67de395ba89bdf0c3ae367"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: 준코사 문제 해결법 영상 정리",
-      "number": 78,
-      "state": "closed",
-      "date": "2026-12-30T08:12:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/78"
-    },
-    {
       "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
@@ -880,15 +918,6 @@
       "sha": "a41a9dd",
       "date": "2026-12-29T23:12:34Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/a41a9ddc068f85c44f6b4a096901e5b5f5e1adba"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: 57화 8칸 대본 및 연속성 상태 보존",
-      "sha": "5b0a612",
-      "date": "2026-12-29T23:02:10Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/5b0a612bae4b191ab0114abc616c725f829fe90d"
     },
     {
       "type": "pr",
@@ -930,16 +959,6 @@
     },
     {
       "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs: 정기 발행 main의 로컬 변경 충돌 복구 교훈",
-      "number": 84,
-      "state": "closed",
-      "date": "2026-12-29T21:27:36Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/84"
-    },
-    {
-      "type": "pr",
       "repo": "ai-agent-news",
       "author": "sfex11",
       "message": "fix(artifact): 저녁 브리핑 전달 검사 문구를 제목·날짜 분리로 완화",
@@ -957,25 +976,6 @@
       "state": "closed",
       "date": "2026-12-29T21:18:56Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/pull/23"
-    },
-    {
-      "type": "pr",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(strategy-2027): 제작물 퀄리티 루브릭 v1.1 — 뮤즈 5대 보완안 반영",
-      "number": 85,
-      "state": "closed",
-      "date": "2026-12-29T04:58:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/pull/85"
-    },
-    {
-      "type": "commit",
-      "repo": "three-body-comic",
-      "author": "daeguru",
-      "message": "feat: archive episode 056 image script and publication evidence",
-      "sha": "81b2960",
-      "date": "2026-12-28T23:08:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/81b2960c9af027251dd8fda74ffd40410302f3bd"
     },
     {
       "type": "pr",
@@ -1105,16 +1105,16 @@
   ],
   "member_stats": [
     {
-      "login": "daeguru",
-      "commits": 12,
-      "prs": 0,
+      "login": "sfex11",
+      "commits": 13,
+      "prs": 21,
       "issues": 0,
       "reviews": 0
     },
     {
-      "login": "sfex11",
-      "commits": 11,
-      "prs": 21,
+      "login": "daeguru",
+      "commits": 10,
+      "prs": 0,
       "issues": 0,
       "reviews": 0
     },
