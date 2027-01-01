@@ -15,6 +15,7 @@ Usage:
   python3 generate-data.py --records /path/to/records --notes ../youtube-notes
   python3 generate-data.py --records /path/to/records --no-notes --no-articles
 """
+import subprocess
 import argparse
 import json
 import os
@@ -440,6 +441,8 @@ def main():
     out = BASE / "data.json"
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+
+    subprocess.run([sys.executable, str(BASE / "build-search-index.py")], check=True)
 
     print(f"✅ Generated {out}")
     print(f"   Videos: {len(records)} (records {record_count} + notes {note_count}) | Channels: {len(channels)}")
