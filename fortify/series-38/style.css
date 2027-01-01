@@ -3,8 +3,8 @@
 .unit{width:6%;transition:none;transform:translate(-50%,-50%) translateY(var(--lift,0px)) scale(var(--unit-scale,1));z-index:2}
 .unit.large{width:7.6%}.unit.regular{width:6%}
 .unit .tag{top:calc(100% + 3px);bottom:auto;font-size:clamp(9px,1vw,13px);z-index:4}
-.unit.enemy img{filter:sepia(.7) saturate(2.6) hue-rotate(320deg) drop-shadow(0 0 2px #c33232)}
-.unit.enemy::after{content:'';position:absolute;right:5%;top:5%;width:7px;height:7px;background:#ff5858;border:1px solid #fff3c9;border-radius:50%}
+.unit.enemy img{filter:sepia(.7) saturate(2.6) hue-rotate(155deg) drop-shadow(0 0 2px #398cdf)}
+.unit.enemy::after{content:'';position:absolute;right:5%;top:5%;width:7px;height:7px;background:#63baff;border:1px solid #fff3c9;border-radius:50%}
 .unit.focused img{filter:brightness(1.25) drop-shadow(0 0 7px #e4ffae)}
 .effects{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden;z-index:1}
 .fx-ring{fill:none;stroke-width:3}.fx-ring.blue{stroke:#6fcaff}.fx-ring.red{stroke:#ff675c}.fx-ring.gold{stroke:#ffdf92}

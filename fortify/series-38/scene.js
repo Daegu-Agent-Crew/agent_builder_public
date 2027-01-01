@@ -30,7 +30,7 @@ function scene(index,time,focus='',reduced=false){
  if(index===1){
   const target=[73,43],vision=ease(phase(t,.5,3));
   html+=unit('scout-spotter',34,16,'6판 모두 생존')+unit('wagon',20,80,'보급 유지');
-  html+='<span class="map-callout" style="left:24%;top:22%">투석기 ×3</span>';
+  html+='<span class="map-callout" style="left:23%;top:10%">투석기 ×3</span>';
   [32,49,66].forEach((y,i)=>{html+=unit('trebuchet',25,y);if(!reduced){
    const elapsed=t-(3+i*.7);if(elapsed>=0){const cycle=elapsed%4.4,q=cycle/2.2;
     const d=`M 250 ${y*6.11015} Q 490 ${Math.min(y,43)*6.11015-140} 730 ${43*6.11015}`;
