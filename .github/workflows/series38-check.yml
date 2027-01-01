@@ -1,0 +1,25 @@
+name: Series 38 browser check
+on:
+  push:
+    branches: [feat/series38-tactical-motion]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node fortify/series-38/tests/scene-check.cjs
+      - run: npm install --prefix "$RUNNER_TEMP/pw" playwright@1.56.1
+      - run: "$RUNNER_TEMP/pw/node_modules/.bin/playwright install --with-deps chromium"
+      - run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node fortify/series-38/tests/browser-check.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: series38-screenshots
+          path: screenshots/
