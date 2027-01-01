@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T03:45:29Z",
-  "since": "2026-12-02T03:45:01Z",
+  "generated": "2027-01-01T06:45:37Z",
+  "since": "2026-12-02T06:45:06Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,14 @@
       "open_issues": 6,
       "open_prs": 1,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2027-01-01T00:45:55Z",
+      "pushed_at": "2027-01-01T03:45:44Z",
       "recent_commits": [
+        {
+          "sha": "273d3e8",
+          "message": "chore: refresh dashboard activity and crew status",
+          "author": "daeguru",
+          "date": "2027-01-01T03:45:42Z"
+        },
         {
           "sha": "6b00612",
           "message": "data: refresh dashboard and crew activity",
@@ -85,12 +91,6 @@
           "message": "chore(dashboard): refresh public activity and crew status",
           "author": "daeguru",
           "date": "2026-12-31T21:46:04Z"
-        },
-        {
-          "sha": "fb91d64",
-          "message": "chore: refresh dashboard and wiki data",
-          "author": "daeguru",
-          "date": "2026-12-31T18:45:34Z"
         }
       ],
       "recent_prs": [
@@ -233,7 +233,7 @@
       "open_issues": 34,
       "open_prs": 7,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2026-12-31T09:43:17Z",
+      "pushed_at": "2027-01-01T03:53:05Z",
       "recent_commits": [
         {
           "sha": "0ee81f1",
@@ -268,6 +268,14 @@
       ],
       "recent_prs": [
         {
+          "number": 219,
+          "title": "feat(CLE2-39): 언덕 배달 게임·11단계 튜토리얼 Phase 1 초안",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2027-01-01T03:53:43Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/219"
+        },
+        {
           "number": 241,
           "title": "12월31일 논문: 빠른 매도 계획의 성과와 시간 수치 검증",
           "author": "sfex11",
@@ -282,14 +290,6 @@
           "state": "closed",
           "updated_at": "2026-12-29T22:53:29Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/240"
-        },
-        {
-          "number": 239,
-          "title": "금융 AI는 실행 성공 뒤에도 정답 검사가 필요할까? — 12월 30일 논문",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2026-12-29T22:49:56Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/239"
         }
       ]
     },
@@ -633,6 +633,25 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(CLE2-39): 언덕 배달 게임·11단계 튜토리얼 Phase 1 초안",
+      "number": 219,
+      "state": "open",
+      "date": "2027-01-01T03:53:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/219"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard activity and crew status",
+      "sha": "273d3e8",
+      "date": "2027-01-01T03:45:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/273d3e83faa0faf1e7b90e197e5a0c787ba91f4a"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
@@ -752,15 +771,6 @@
       "sha": "76075b2",
       "date": "2026-12-31T20:25:50Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/76075b268d266ec4a17f35d9832fd680951813e5"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard and wiki data",
-      "sha": "fb91d64",
-      "date": "2026-12-31T18:45:34Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/fb91d64352da628d74e1b1c8b244d9044409fa86"
     },
     {
       "type": "commit",
@@ -937,16 +947,6 @@
       "sha": "a20a580",
       "date": "2026-12-29T22:53:25Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/a20a580d4ad62b404182f3743ce581ed5565239c"
-    },
-    {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "금융 AI는 실행 성공 뒤에도 정답 검사가 필요할까? — 12월 30일 논문",
-      "number": 239,
-      "state": "closed",
-      "date": "2026-12-29T22:49:56Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/239"
     },
     {
       "type": "commit",
