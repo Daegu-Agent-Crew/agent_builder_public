@@ -1,7 +1,7 @@
 name: Series 38 browser check
 on:
   push:
-    branches: [feat/series38-tactical-motion, fix/series38-narration, fix/fortify-38-real-map]
+    branches: [feat/series38-tactical-motion, fix/series38-narration, fix/fortify-38-real-map, fix/fortify-38-image-layout]
   workflow_dispatch:
     inputs:
       test_url:

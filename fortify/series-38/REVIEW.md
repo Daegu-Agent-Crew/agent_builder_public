@@ -10,3 +10,6 @@ Scope: actual map copy, 3v3 explanations, adjusted overlay and speech. No game/a
 - Verification: static scene and map/text consistency checks pass; browser/visual evidence recorded in GATES.md and screenshots gallery after review.
 
 Context Tree: this applies user-specified presentation corrections, with no new cross-project policy/ownership decision; no tree update required.
+
+## Cold-cache follow-up
+Public CDN check exposed an image-loading race: freshly inserted icons had zero height until PNG load, so below-icon tags briefly rose into adjacent labels. All eight icon PNGs are 1024×1024. Reserve that intrinsic ratio with width/height and CSS height:auto. Browser regression adds 150ms image response delay and checks positive reserved height while retaining all overlap assertions.
