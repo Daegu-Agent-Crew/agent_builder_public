@@ -1,7 +1,7 @@
 name: Series 38 browser check
 on:
   push:
-    branches: [feat/series38-tactical-motion]
+    branches: [feat/series38-tactical-motion, fix/series38-narration]
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,3 +23,19 @@ jobs:
         with:
           name: series38-screenshots
           path: screenshots/
+  audio-audit:
+    if: github.ref == 'refs/heads/fix/series38-narration'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install faster-whisper==1.2.1
+      - run: python fortify/series-38/tests/audio-audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: series38-audio-audit
+          path: audio-audit/
