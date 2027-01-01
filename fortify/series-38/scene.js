@@ -23,8 +23,8 @@ function scene(index,time,focus='',reduced=false){
   [[24,29],[35,29],[24,44],[35,44]].forEach(([x,y],i)=>{html+=unit('trebuchet',x,y,'',i===3?{opacity:1-swap,scale:1-.65*swap}:{})});
   html+=`<span class="map-callout" style="left:30%;top:4%">투석기 ${swap>=1?'3':'4'}기</span>`;
   html+=unit('scout-sapper',mix(34,42,travel),mix(59,47,travel),'폭파 담당');
-  if(swap>0)html+=unit('scout-spotter',39,81,'관측 담당',{opacity:swap,scale:.6+.4*swap});
-  if(!reduced)fx+=ring(39,81,phase(t,5,9),'blue',55);
+  if(swap>0)html+=unit('scout-spotter',46.5,81,'관측 담당',{opacity:swap,scale:.6+.4*swap});
+  if(!reduced)fx+=ring(46.5,81,phase(t,5,9),'blue',55);
   label=t<5?'지난 경기: 정찰 1기 · 투석기 4기':t<13?'폭파병은 다리 입구로 · 새 관측병은 강가로':'이번 경기: 정찰 2기 분업 · 투석기 3기';
  }
  if(index===1){
