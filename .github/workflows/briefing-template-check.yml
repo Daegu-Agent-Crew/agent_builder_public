@@ -1,7 +1,9 @@
 name: Briefing shared scene check
 on:
   push:
-    branches: [feat/briefing-scene-template]
+    branches: [main, feat/briefing-scene-template]
+    paths: ['fortify/**', '.github/workflows/briefing-template-check.yml']
+  pull_request:
     paths: ['fortify/**', '.github/workflows/briefing-template-check.yml']
 permissions:
   contents: read
