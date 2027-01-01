@@ -1,7 +1,7 @@
 """Generate natural-length narration and service-provided sentence timestamps.
 Install: edge-tts==7.4.3 mutagen==1.48.1. No padding, truncation or resampling.
 """
-import asyncio, ast, json, re
+import asyncio, ast, json, re, argparse
 from pathlib import Path
 import edge_tts
 from mutagen.mp3 import MP3
@@ -10,8 +10,12 @@ VOICE='ko-KR-SunHiNeural'
 async def main():
     scripts=[ast.literal_eval('['+s+']') for s in re.findall(r'lines:\[(.*?)\],choices', (ROOT/'app.js').read_text())]
     assert len(scripts)==4
+    parser=argparse.ArgumentParser();parser.add_argument('--slide',type=int,choices=range(1,5));args=parser.parse_args()
     tracks=[]
+    previous=json.loads((ROOT/'narration.json').read_text())['tracks'] if args.slide else []
     for i,lines in enumerate(scripts,1):
+        if args.slide and i!=args.slide:
+            tracks.append(previous[i-1]);continue
         text=' '.join(lines)
         filename=f'audio/narration-{i}.mp3'
         cues=[]
