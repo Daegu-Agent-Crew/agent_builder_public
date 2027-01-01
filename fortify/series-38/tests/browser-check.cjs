@@ -16,7 +16,7 @@ for(let i=0;i<4;i++){
 }
 // End image fault injection before testing media: routing disables HTTP caching,
 // which changes seeking on the local Python server (no byte-range support).
-await page.unroute('**/assets/icon-*.png');await page.reload();await page.waitForFunction(()=>audioReady);
+await page.unrouteAll({behavior:'wait'});await page.reload();await page.waitForFunction(()=>audioReady);
 await page.locator('#captions').click();assert(await page.locator('#subtitle').isHidden());await page.locator('[data-slide="0"]').click();assert(await page.locator('#subtitle').isHidden());await page.locator('#captions').click();assert(await page.locator('#subtitle').isVisible());
 assert.equal(await page.locator('#narrator').evaluate(x=>x.muted),false);await page.locator('#play').click();await page.waitForTimeout(350);assert(await page.evaluate(()=>playing));await page.waitForFunction(()=>document.getElementById('narrator').currentTime>.1);assert.equal(await page.locator('#narrator').evaluate(x=>x.paused),false);await page.locator('#play').click();assert.equal(await page.evaluate(()=>playing),false);
 await page.locator('#result').click();assert(await page.locator('#proof').isVisible());await page.waitForFunction(()=>{const x=document.getElementById('proofImage');return x.complete&&x.naturalWidth>0});await page.locator('#closeProof').click();assert((await page.locator('#source').getAttribute('href')).includes('ranked-series-38'));
