@@ -46,7 +46,7 @@ function scene(index,time,focus='',reduced=false){
  }
  if(index===2){
   const approach=ease(phase(t,0,4)),death=phase(t,4,6);
-  html+=unit('captain',10,49,'본진');
+  html+=unit('captain',10,49,t<9?'본진':'');
   html+=unit('scout-sapper',mix(37,44,approach),mix(64,50,approach),death<1?'폭파병':'',{opacity:1-death,scale:1-.3*death});
   if(!reduced&&death>0&&death<1)fx+=ring(44,50,(t-4)%0.65/.65,'red',28);
   for(let i=0;i<12;i++){
