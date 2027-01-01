@@ -1,5 +1,6 @@
 """Independent decode/ASR evidence, not a listening-quality certification."""
-import json, pathlib, subprocess
+import json, pathlib
+import av
 from faster_whisper import WhisperModel
 root=pathlib.Path('fortify/series-38');data=json.loads((root/'narration.json').read_text())
 out=pathlib.Path('audio-audit');out.mkdir(exist_ok=True)
@@ -7,8 +8,11 @@ model=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=4)
 results=[]
 for i,track in enumerate(data['tracks'],1):
     for label,path in [('old',root/f'audio/play-{i}.wav'),('new',root/track['src'])]:
-        probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(path)]))
-        stream=probe['streams'][0]
+        with av.open(str(path)) as container:
+            rate=container.streams.audio[0].codec_context.sample_rate
+            samples=sum(frame.samples for frame in container.decode(audio=0))
+        stream={'sample_rate':rate}
+        probe={'format':{'duration':samples/rate}}
         if label=='new':
             assert int(stream['sample_rate'])>=24000
             assert abs(float(probe['format']['duration'])-track['duration'])<.1
