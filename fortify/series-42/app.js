@@ -11,7 +11,7 @@ function render(){
  const reduced=motionPreference.matches, key=[current,Math.round(t*30),duration,focus,reduced].join(':');
  if(key===lastRendered)return;lastRendered=key;
  const scene=Scene42.scene(current,t/duration*24,focus,reduced);
- $('scene').innerHTML=scene.html;$('sceneLabel').innerHTML=scene.label;
+ BriefingScene.mount($('scene'),$('sceneLegend'),scene,Scene42.layout);$('sceneLabel').innerHTML=scene.label;
  $('seek').max=duration;$('seek').value=t;$('clock').textContent=`${clockTime(t)} / ${clockTime(duration)}`;
  $('subtitle').textContent=captionAt(t);
 }

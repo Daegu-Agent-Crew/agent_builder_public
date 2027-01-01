@@ -1,0 +1,31 @@
+name: Briefing shared scene check
+on:
+  push:
+    branches: [main, feat/briefing-scene-template]
+    paths: ['fortify/**', '.github/workflows/briefing-template-check.yml']
+  pull_request:
+    paths: ['fortify/**', '.github/workflows/briefing-template-check.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --prefix "$RUNNER_TEMP/pw" playwright@1.56.1
+      - run: "$RUNNER_TEMP/pw/node_modules/.bin/playwright install --with-deps chromium"
+      - run: node fortify/series-38/tests/scene-check.cjs
+      - run: node fortify/shared/tests/geometry.cjs
+      - name: Capture current scene
+        env:
+          CAPTURE_STAGE: after
+        run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node fortify/shared/tests/capture.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: briefing-captures
+          path: captures/

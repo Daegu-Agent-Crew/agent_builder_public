@@ -1,7 +1,9 @@
 /* Conceptual animation, never replay coordinates or game-clock reconstruction. */
 (function(root){'use strict';
 const clamp=x=>Math.max(0,Math.min(1,x)),phase=(t,a,b)=>clamp((t-a)/(b-a)),ease=x=>x*x*(3-2*x),mix=(a,b,q)=>a+(b-a)*q;
-function unit(kind,x,y,label='',opacity=1,focus=false){return `<div class="unit ${['trebuchet','wagon'].includes(kind)?'large':'regular'} ${focus?'focused':''}" data-kind="${kind}" style="left:${x}%;top:${y}%;opacity:${opacity}"><img width="1024" height="1024" src="assets/icon-${kind}.png" alt="${label||kind}">${label?`<span class="tag">${label}</span>`:''}</div>`}
+const Template=root.BriefingScene||(typeof require!=='undefined'?require('../shared/scene-template.js'):null);
+const layout=Object.freeze({coordinateSpace:'percent',background:Object.freeze({src:'assets/the-broken-ford-real.png',width:1743,height:1065}),placementMeaning:'illustration-not-replay'});
+function unit(kind,x,y,label='',opacity=1,focus=false){return Template.unit(layout,kind,x,y,label,{opacity,focus});}
 function score(name,own,allies,enemy,win){return `<div class="score-card"><small>${name} · 600틱 최종 집계</small><div class="score-sum"><span>우리 <b>${own}</b></span><span>+ 동맹 <b>${allies}</b></span><span>= <b>${own+allies}</b></span></div><div class="score-bar"><i style="width:${(own+allies)/(own+allies+enemy)*100}%"></i></div><strong class="score-result ${win?'win':'loss'}">${own+allies} : ${enemy} · ${win?'승리':'패배'}</strong><p>${win?'우리 보병 10기·투석기 5기 전멸':'우리 25기 중 24기 생존'}</p></div>`}
 function scene(index,time,focus='',reduced=false){const t=reduced?24:Math.max(0,Math.min(24,time));let html='',label='',fx='';
 if(index===0){const q=ease(phase(t,2,12));
@@ -22,5 +24,5 @@ if(index===2){html='<div class="score-stage">'+score('3경기',24,9,44,false)+sc
 }
 if(index===3){const groups=[['trebuchet',24,32,'포대 생존','artillery'],['trebuchet',24,64,'','artillery'],['scout-sapper',44,45,'','scout'],['scout-spotter',44,75,'정찰 탈출','scout'],['infantry',72,34,'팀전 평가','team'],['captain',72,66,'','team']];for(const [kind,x,y,name,key] of groups)html+=unit(kind,x,y,name,focus&&focus!==key?.35:1,focus===key);label=focus==='artillery'?'총 발사량과 판별 포대 생존을 함께 확인':focus==='scout'?'자폭 0기가 다른 대진에서도 유지되는지 확인':focus==='team'?'자군 생존과 연합 승패를 따로 평가':'아래 관전 과제를 선택하면 관련 유닛을 강조합니다';}
 return{html:html+`<svg class="effects" viewBox="0 0 1000 611" aria-hidden="true">${fx}</svg>`,label}}
-root.Scene42={scene};if(typeof module!=='undefined')module.exports=root.Scene42;
+root.Scene42={scene,layout};if(typeof module!=='undefined')module.exports=root.Scene42;
 })(typeof window!=='undefined'?window:globalThis);
