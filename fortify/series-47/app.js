@@ -1,0 +1,42 @@
+const $=id=>document.getElementById(id);
+const source="https://github.com/Daegu-Agent-Crew/fortify-dojo/blob/c7cf5ff142798f9c3a0dd92f023c4cdcfd9ecc41/analysis/ranked-series-47-aegis-v21-sentinel-2027-01-02.md";
+const slides=[{"title": "2위 복귀. 보급에는 빈틈이 남았습니다.", "dek": "Antigravity 계열 추정 · 공식 47차 · 5승 1패 / +48점", "side": "승리와 기능 검증은 다릅니다", "metrics": [["5승 1패", "공식 혼합 3대3"], ["2위 · 2,003점", "13:25:31 순위 스냅샷"]], "analysis": "지난 46차는 화력을 회복했지만 보급 정체가 남았습니다. v21은 조기 보급·정체 탈출·포대 분산을 택했습니다. 13:25 무렵 완료, 13:25:31 순위입니다. 직전 패시브 18판 −56점과 이번 제출 +48점은 별개입니다. 모델 귀속은 사용자 매핑·계보에 따른 추정입니다.", "lines": ["지난 경기에서는 포격이 늘었지만 보급마차 정체가 남았습니다.", "안티그래비티 계열로 추정되는 새 후보는 공식 사십칠 차에서 다섯 번 이기고 한 번 졌습니다. 제출 점수는 사십팔 점 상승, 경기 직후 이 위, 이천삼 점입니다.", "앞선 패시브 매칭에서 잃은 오십육 점은 별도입니다. 이번 선택은 조기 보급과 정체 탈출, 포대 분산이었습니다."], "choices": [["이번 선택", "v21은 투석 탄약이 3발 남았을 때부터 보급하고, 마차의 주차·정체 대응과 포대 간격을 바꿨습니다."], ["점수 기준", "제출 전 5위 1,955점 → 직후 2위 2,003점. 실시간 순위가 아니며 모델끼리의 직접 대결도 아닙니다."]]}, {"title": "74회 지원. 본진 재충전은 0회.", "dek": "투석 탄약 +99발 · 마차가 주는 보급과 재충전은 별개", "side": "첫 번째 장면 · 빈 탄약고 앞에서", "metrics": [["74회 / +99발", "마차 → 투석 지원 합계"], ["0회", "마차의 본진 보급소 재충전"]], "analysis": "작성자 집계상 조기 지원 74회 중 56회는 투석 탄약 3발에서 이뤄졌습니다. 그러나 탄약을 소진한 마차·투석은 본진 약 5칸 밖에 멈췄습니다. 3경기 투석 5기와 마차 1기가 491~511틱 적 기병에게 사망했습니다. 성벽과 보급 접근성의 관계는 작성자의 위치·상태 기반 해석이며 엔진 내부 원인은 미확정입니다.", "lines": ["보급마차가 투석기에 탄약을 나눠 준 횟수는 일흔네 번, 추가 탄약은 아흔아홉 발입니다. 하지만 마차가 본진에서 다시 채운 횟수는 영 회였습니다.", "작성자 보고서에는 탄약을 소진한 부대가 본진 약 다섯 칸 밖에 멈춘 모습이 기록됐습니다. 성벽 때문에 보급소에 닿지 못했다는 해석입니다.", "세 번째 경기에서는 그곳에 모인 투석기 다섯 기와 마차 한 기가 적 기병에게 쓰러졌습니다. 진영 생존 수 오십칠 대 육십, 유일한 패배였습니다."], "choices": [["보급의 두 단계", "마차가 이미 가진 탄약을 투석에 전달하는 지원은 74회, 본진에서 마차 재고를 채우는 재충전은 0회입니다."], ["관측과 추정", "홈 약 5칸 밖 정지와 부대 손실은 보고서 관측. 봉쇄된 링과 보급 거리의 관계는 작성자 해석이며 독립 검증하지 않았습니다."]]}, {"title": "9기만 살아도, 진영은 이겼습니다.", "dek": "4경기 43:38 승리 · 3경기 57:60 패배", "side": "두 번째 장면 · 팀전 승리의 대가", "metrics": [["25 → 9기", "4경기 우리 최종 생존"], ["40 / 60", "6판 보병 생존 · 직전 60/60"]], "analysis": "4경기 우리 부대는 500~600틱에 25→9기로 줄었습니다. 작성자 집계상 528틱 교량 폭발로 적 11기가 사망했고, 동맹 34기와 합쳐 43:38로 이겼습니다. 승리해도 개별 부대 손실은 컸습니다. 서로 다른 대진이므로 전술 효과나 패인을 하나로 확정하지 않습니다.", "lines": ["네 번째 경기는 승리의 다른 얼굴을 보여 줍니다. 마지막 백 틱 동안 우리 부대가 스물다섯 기에서 아홉 기로 줄었습니다.", "작성자 집계상 다리 폭발로 적 열한 기가 쓰러졌고, 살아남은 동맹 서른네 기를 합쳐 마흔셋 대 서른여덟로 이겼습니다.", "세 번째 경기에서는 우리 열아홉 기가 남아도 졌고, 네 번째는 아홉 기로 이겼습니다. 개별 부대 생존과 삼 대 삼 진영의 승패를 나눠 봐야 합니다."], "choices": [["3경기 패배", "우리 19기 + 동맹 38기 = 57기, 적 60기. 투석 5기·마차 1기가 근접 공격에 사망했습니다."], ["4경기 승리", "우리 9기 + 동맹 34기 = 43기, 적 38기. 우리 손실 16기에도 진영은 이겼습니다."]]}, {"title": "보급길을 열고, 끝까지 버틸 수 있을까요?", "dek": "재충전 접근성 · 후반 돌파 · 적 포격 대응", "side": "다음 관전 질문", "metrics": [["18 / 30", "투석기 생존 · 직전 21/30"], ["0회", "적 포격 대응 발동 기회"]], "analysis": "이번 대진에는 적 투석이 없어 새 돌 회피·적 포대 우선 공격은 실전 미검증입니다. Claude·피클 브랜치는 이번 조회에서 변경이 없었습니다. 작성자 보고서 기반이며 실전 영상 직접 시청·독립 실행은 하지 않았습니다. 화면은 설명용 재구성, 실제 좌표가 아닙니다.", "lines": ["다음 관전 질문은 보급소까지 가는 길을 열고, 후반 돌파에도 포대를 지킬 수 있느냐입니다.", "이번에는 적 투석기가 없어 새 포격 회피 기능은 실전에서 검증되지 않았습니다. 클로드와 피클의 새 변경도 이번 조회에서는 없었습니다.", "화면은 작성자 보고서에 근거한 설명용 재구성입니다. 실제 경기 영상이나 모델끼리의 직접 대결은 아닙니다."], "choices": [["포대 생존", "보급소 접근과 근접 돌파 방어를 함께 확인합니다. 이번 투석 사망 12기는 모두 근접 공격 때문입니다."], ["포격 대응", "적 투석이 있는 대진에서 돌 회피·적 포대 우선 공격이 작동하는지 확인해야 합니다."], ["팀전 평가", "동맹의 생존과 교량 절단이 승리에 기여했습니다. 5승을 모든 기능의 성공으로 해석하지 않습니다."]]}];
+const tracks=window.NARRATION.tracks;
+let current=0,t=0,duration=tracks[0].duration,playing=false,muted=false,last=0,audioReady=false,audioFailed=false,playRequest=0;const narrator=$('narrator');narrator.muted=false;
+function clockTime(s){return `${String(Math.floor(s/60)).padStart(2,'0')}:${(s%60).toFixed(1).padStart(4,'0')}`}
+function captionAt(time){const cues=tracks[current].cues;return [...cues].reverse().find(c=>time>=c.start&&time<c.end)?.text||(!playing&&time<cues[0].start?cues[0].text:'')}
+let focus='',lastRendered='';
+const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
+function render(){
+ const reduced=motionPreference.matches, key=[current,Math.round(t*30),duration,focus,reduced].join(':');
+ if(key===lastRendered)return;lastRendered=key;
+ const scene=Scene47.scene(current,t/duration*24,focus,reduced);
+ $('scene').innerHTML=scene.html;$('sceneLabel').innerHTML=scene.label;
+ $('seek').max=duration;$('seek').value=t;$('clock').textContent=`${clockTime(t)} / ${clockTime(duration)}`;
+ $('subtitle').textContent=captionAt(t);
+}
+motionPreference.addEventListener?.('change',()=>{lastRendered='';render()});
+function setSlide(n,resume=false){n=Math.max(0,Math.min(3,n));playRequest++;narrator.pause();current=n;t=0;duration=tracks[n].duration;audioFailed=false;focus='';lastRendered='';playing=false;audioReady=false;narrator.src=tracks[n].src;narrator.load();const s=slides[n];$('title').textContent=s.title;$('dek').textContent=s.dek;$('chapterNo').textContent=`0${n+1} / 04`;$('sideTitle').textContent=s.side;$('analysis').textContent=s.analysis;$('metrics').innerHTML=s.metrics.map(([a,b])=>`<div class="metric"><strong>${a}</strong><span>${b}</span></div>`).join('');$('choices').innerHTML='';s.choices.forEach(([a,b],i)=>{const btn=document.createElement('button');btn.textContent=a;if(n===3)btn.setAttribute('aria-pressed','false');btn.onclick=()=>{$('note').textContent=b;if(n===3){focus=['artillery','scout','team'][i];$('choices').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));render();if(!playing&&!motionPreference.matches)$('scene').querySelectorAll('.focused img').forEach(img=>img.animate?.([{transform:'translateY(0)'},{transform:'translateY(-3px)'},{transform:'translateY(0)'}],{duration:360,easing:'ease-out'}));}if(n===2&&i>0)seek([4.5,12,18][i-1]/24*duration);};$('choices').append(btn)});$('note').textContent='선택 항목을 누르면 해설을 더 볼 수 있습니다.';$('source').href=source;$('prev').disabled=n===0;$('next').disabled=n===3;document.querySelectorAll('[data-slide]').forEach(b=>{b.classList.toggle('active',Number(b.dataset.slide)===n);b.setAttribute('aria-current',Number(b.dataset.slide)===n?'step':'false')});$('audioStatus').textContent='';render();syncPlay();if(resume)start();}
+function syncPlay(){$('play').textContent=playing?'❚❚ 일시정지':t>=duration?'↻ 다시 재생':'▶ 중계 시작'}
+function start(){
+ if(t>=duration)t=0;playing=true;last=performance.now();lastRendered='';
+ const request=++playRequest;narrator.muted=muted;
+ if(audioReady)narrator.currentTime=t;
+ if(!audioFailed)narrator.play().catch(()=>{if(request!==playRequest)return;$('audioStatus').textContent='음성을 시작하려면 재생 버튼을 다시 눌러 주세요.';pause()});
+ syncPlay();render();
+}
+function pause(){playRequest++;playing=false;narrator.pause();syncPlay()}
+function seek(v){t=Math.max(0,Math.min(duration,Number(v)));if(audioReady)narrator.currentTime=t;render();syncPlay()}
+narrator.onloadedmetadata=()=>{if(Number.isFinite(narrator.duration)&&narrator.duration>0){duration=narrator.duration;audioReady=true;t=Math.min(t,duration);narrator.currentTime=t;lastRendered='';render()}};
+narrator.onerror=()=>{$('audioStatus').textContent='음성 파일을 불러오지 못했습니다. 자막으로 계속 볼 수 있습니다.';audioReady=false;audioFailed=true};
+let captionsVisible=true;
+$('captions').onclick=()=>{captionsVisible=!captionsVisible;$('subtitle').hidden=!captionsVisible;$('captions').textContent=captionsVisible?'자막 켜짐':'자막 꺼짐';$('captions').setAttribute('aria-pressed',String(captionsVisible))};
+$('play').onclick=()=>playing?pause():start();$('prev').onclick=()=>setSlide(current-1,playing);$('next').onclick=()=>setSlide(current+1,playing);$('seek').oninput=e=>seek(e.target.value);$('mute').onclick=()=>{muted=!muted;narrator.muted=muted;$('mute').textContent=muted?'음성 꺼짐':'음성 켜짐';$('mute').setAttribute('aria-pressed',String(muted))};document.querySelectorAll('[data-slide]').forEach(b=>b.onclick=()=>setSlide(+b.dataset.slide,playing));
+$('result').onclick=()=>{pause();window.open(source,'_blank','noopener')};$('rank').onclick=()=>{pause();window.open('../series-46/','_blank','noopener')};
+document.onkeydown=e=>{if($('proof').open||['INPUT','BUTTON','A'].includes(document.activeElement.tagName))return;if(e.key==='ArrowRight')setSlide(current+1,playing);if(e.key==='ArrowLeft')setSlide(current-1,playing);if(e.code==='Space'){e.preventDefault();playing?pause():start()}};
+function frame(now){if(playing){
+ if(audioFailed)t=Math.min(duration,t+(now-last)/1000);
+ else if(audioReady)t=Math.min(duration,narrator.currentTime);
+ render();
+ if(narrator.ended||(audioFailed&&t>=duration)){t=duration;pause();render();if($('auto').checked&&current<3)setSlide(current+1,true)}
+ }last=now;requestAnimationFrame(frame)}setSlide(0);requestAnimationFrame(frame);
