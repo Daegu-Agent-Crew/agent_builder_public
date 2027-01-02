@@ -18,7 +18,7 @@ if(index===1){
  html+=unit('wagon',mix(40,24,q),84);
  html+=unit('builder',10,50,'본진');
  html+=`<span class="map-callout" style="left:42%;top:9%">빈 마차 · 후방 후퇴</span>`;
- html+=`<div class="stat-card"><small>6판 합계 · 설명용 배치</small><strong>${Math.round(87*q)}회 지원</strong><p>투석 탄약 +105발</p><b>본진 재충전 0회</b></div>`;
+ html+=`<div class="stat-card"><small>6판 지원 합계 · 설명용 배치</small><strong>${Math.round(87*q)}회</strong><p>투석 탄약 +105발</p><b>본진 재충전 0회</b></div>`;
  label='본진 앞 정체 0틱 · 전장 전체 정체 해소를 뜻하지 않습니다';
 }
 if(index===2){
