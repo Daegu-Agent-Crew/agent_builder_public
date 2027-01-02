@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02T03:45:36Z",
-  "since": "2026-12-03T03:45:07Z",
+  "generated": "2027-01-02T06:45:33Z",
+  "since": "2026-12-03T06:45:05Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,26 @@
       "open_issues": 7,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2027-01-02T02:58:16Z",
+      "pushed_at": "2027-01-02T06:01:19Z",
       "recent_commits": [
+        {
+          "sha": "c3acf72",
+          "message": "feat(fortify): 47차 여성 음성·전술 브리핑 (#103)",
+          "author": "sfex11",
+          "date": "2027-01-02T06:01:19Z"
+        },
+        {
+          "sha": "beb9d21",
+          "message": "docs: summarize Lauren Tan AI workflow principles (#102)",
+          "author": "sfex11",
+          "date": "2027-01-02T05:45:22Z"
+        },
+        {
+          "sha": "11f7822",
+          "message": "chore(dashboard): refresh activity and crew status",
+          "author": "daeguru",
+          "date": "2027-01-02T03:45:59Z"
+        },
         {
           "sha": "f3ed4bd",
           "message": "feat(fortify): add series 46 narrated tactical briefing (#101)",
@@ -73,27 +91,25 @@
           "message": "feat(fortify): publish series 45 narrated tactical briefing (#100)",
           "author": "sfex11",
           "date": "2027-01-02T01:11:42Z"
-        },
-        {
-          "sha": "4a32411",
-          "message": "chore: refresh dashboard activity and crew status",
-          "author": "daeguru",
-          "date": "2027-01-02T00:45:57Z"
-        },
-        {
-          "sha": "9ebbeb1",
-          "message": "docs: extract architectural lessons from superdream (#99)",
-          "author": "sfex11",
-          "date": "2027-01-01T23:26:52Z"
-        },
-        {
-          "sha": "533b679",
-          "message": "feat(fortify): publish replay-to-brief sample briefing (fortify-dojo #25)",
-          "author": "sfex11",
-          "date": "2027-01-01T22:58:14Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 103,
+          "title": "feat(fortify): 47차 여성 음성·전술 브리핑",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2027-01-02T06:01:19Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/103"
+        },
+        {
+          "number": 102,
+          "title": "docs: 로런 탄 AI 활용법 27개 핵심 정리",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2027-01-02T05:45:23Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/102"
+        },
         {
           "number": 101,
           "title": "feat(fortify): 46차 화력 회복·보급 과제 음성 중계",
@@ -101,22 +117,6 @@
           "state": "closed",
           "updated_at": "2027-01-02T02:58:17Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/101"
-        },
-        {
-          "number": 100,
-          "title": "feat(fortify): 45차 음성 전술 브리핑",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2027-01-02T01:11:43Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/100"
-        },
-        {
-          "number": 99,
-          "title": "docs: Superdream 구현에서 배울 여섯 가지 원리",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2027-01-01T23:26:53Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/99"
         }
       ]
     },
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2027-01-02T01:48:36Z",
+      "pushed_at": "2027-01-02T05:07:03Z",
       "recent_commits": [
+        {
+          "sha": "f677309",
+          "message": "📚 2027-01-02: 위키 갱신 (2개)",
+          "author": "Renover",
+          "date": "2027-01-02T05:06:58Z"
+        },
         {
           "sha": "f2394dd",
           "message": "fix: require published image records before picturebook completion",
@@ -152,12 +158,6 @@
           "message": "📰 2027-01-02: 뉴스 수집 (4건)",
           "author": "Renover",
           "date": "2027-01-01T23:08:11Z"
-        },
-        {
-          "sha": "702d49e",
-          "message": "docs: 12월 31일 저녁 브리핑과 비용 질문 보충",
-          "author": "Renover",
-          "date": "2026-12-31T12:50:09Z"
         }
       ],
       "recent_prs": [
@@ -233,7 +233,7 @@
       "open_issues": 37,
       "open_prs": 8,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2027-01-02T02:06:18Z",
+      "pushed_at": "2027-01-02T05:40:42Z",
       "recent_commits": [
         {
           "sha": "9238b64",
@@ -272,7 +272,7 @@
           "title": "feat(CLE2-40): ROM 업로드·BYOK AI 에셋 웹서비스 요구사항 등록",
           "author": "sfex11",
           "state": "open",
-          "updated_at": "2027-01-02T02:06:32Z",
+          "updated_at": "2027-01-02T05:40:45Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/245"
         },
         {
@@ -633,6 +633,72 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(fortify): 47차 여성 음성·전술 브리핑",
+      "number": 103,
+      "state": "closed",
+      "date": "2027-01-02T06:01:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/103"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(fortify): 47차 여성 음성·전술 브리핑 (#103)",
+      "sha": "c3acf72",
+      "date": "2027-01-02T06:01:19Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c3acf72d973b374ecc7ef7babaa3865549edc17d"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: 로런 탄 AI 활용법 27개 핵심 정리",
+      "number": 102,
+      "state": "closed",
+      "date": "2027-01-02T05:45:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/102"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "docs: summarize Lauren Tan AI workflow principles (#102)",
+      "sha": "beb9d21",
+      "date": "2027-01-02T05:45:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/beb9d21108b671e30a4ff686eaeedf5559a37847"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(CLE2-40): ROM 업로드·BYOK AI 에셋 웹서비스 요구사항 등록",
+      "number": 245,
+      "state": "open",
+      "date": "2027-01-02T05:40:45Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/245"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "📚 2027-01-02: 위키 갱신 (2개)",
+      "sha": "f677309",
+      "date": "2027-01-02T05:06:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/f677309df862fa212d7e061f32886ef9f7115ed4"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh activity and crew status",
+      "sha": "11f7822",
+      "date": "2027-01-02T03:45:59Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/11f78226b14f37f6080684555a38e00405ef3dd1"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
@@ -661,16 +727,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f3ed4bd9554725fc19c67233b479146e4e7ce7bb"
     },
     {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(CLE2-40): ROM 업로드·BYOK AI 에셋 웹서비스 요구사항 등록",
-      "number": 245,
-      "state": "open",
-      "date": "2027-01-02T02:06:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/245"
-    },
-    {
       "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
@@ -680,16 +736,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/f2394dd81445d4315317ddc87831f15d9a47b460"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat(fortify): 45차 음성 전술 브리핑",
-      "number": 100,
-      "state": "closed",
-      "date": "2027-01-02T01:11:43Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/100"
-    },
-    {
       "type": "commit",
       "repo": "agent_builder_public",
       "author": "sfex11",
@@ -697,15 +743,6 @@
       "sha": "c204745",
       "date": "2027-01-02T01:11:42Z",
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c20474533e709f7fbd31460a9b425f6371ea8c30"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore: refresh dashboard activity and crew status",
-      "sha": "4a32411",
-      "date": "2027-01-02T00:45:57Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4a3241161f525fcccb5f4d0a1ef78c866e33a8d2"
     },
     {
       "type": "commit",
@@ -726,25 +763,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9b56c24f8145caea091fa70534c705c9a8e13aa0"
     },
     {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: Superdream 구현에서 배울 여섯 가지 원리",
-      "number": 99,
-      "state": "closed",
-      "date": "2027-01-01T23:26:53Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/99"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: extract architectural lessons from superdream (#99)",
-      "sha": "9ebbeb1",
-      "date": "2027-01-01T23:26:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9ebbeb129d3277efcc7ed34480b5f0d7c3cd15ab"
-    },
-    {
       "type": "commit",
       "repo": "ai-agent-news",
       "author": "Renover",
@@ -762,15 +780,6 @@
       "state": "closed",
       "date": "2027-01-01T22:58:45Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/243"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat(fortify): publish replay-to-brief sample briefing (fortify-dojo #25)",
-      "sha": "533b679",
-      "date": "2027-01-01T22:58:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/533b67937d8d2a47b4827fc5e93842bed2d4f41c"
     },
     {
       "type": "commit",
@@ -883,15 +892,6 @@
       "sha": "fce278d",
       "date": "2026-12-31T23:01:51Z",
       "url": "https://github.com/Daegu-Agent-Crew/three-body-comic/commit/fce278df5030ad25173024a6a9dd23fa5a6facf4"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "docs: 12월 31일 저녁 브리핑과 비용 질문 보충",
-      "sha": "702d49e",
-      "date": "2026-12-31T12:50:09Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/702d49e5a8faff76a837e31d217d41feb62e74bf"
     },
     {
       "type": "commit",
