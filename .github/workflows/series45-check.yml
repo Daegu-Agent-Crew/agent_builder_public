@@ -1,0 +1,46 @@
+name: Series 45 browser check
+on:
+  push:
+    branches: [feat/series45-narrated]
+  workflow_dispatch:
+    inputs:
+      test_url:
+        description: 'Optional live URL to verify'
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --prefix "$RUNNER_TEMP/pw" playwright@1.56.1
+      - run: "$RUNNER_TEMP/pw/node_modules/.bin/playwright install --with-deps chromium"
+      - env:
+          TEST_URL: ${{ inputs.test_url }}
+        run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node fortify/series-45/tests/browser-check.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: series45-screenshots
+          path: screenshots/
+  audio-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install faster-whisper==1.2.1 av==16.0.1
+      - run: python fortify/series-45/tests/audio-audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: series45-audio-audit
+          path: audio-audit/
