@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02T12:45:44Z",
-  "generated_kst": "2027-01-02 21:45 KST",
+  "generated": "2027-01-02T15:45:29Z",
+  "generated_kst": "2027-01-03 00:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
@@ -18,6 +18,46 @@
   },
   "agents": [
     {
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
+      "state": "active",
+      "state_label": "활발",
+      "task": "관측 기록: Jev 게이트 판정 및 관측 한 줄 1-3",
+      "repos": [
+        "team-memory",
+        "agent_builder_public"
+      ],
+      "last_active_at": "2027-01-02T15:33:08Z",
+      "last_active_kst": "2027-01-03 00:33 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "아레나 1월 2일 기록기 미완료 확인과 기준선 경로 비평",
+      "repos": [
+        "team-memory"
+      ],
+      "last_active_at": "2027-01-02T13:05:40Z",
+      "last_active_kst": "2027-01-02 22:05 KST"
+    },
+    {
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
+      "state": "active",
+      "state_label": "활발",
+      "task": "저녁 뉴스 브리핑과 위키 질문 인용",
+      "repos": [
+        "ai-agent-news"
+      ],
+      "last_active_at": "2027-01-02T12:51:40Z",
+      "last_active_kst": "2027-01-02 21:51 KST"
+    },
+    {
       "id": "sfex11",
       "name": "회장님",
       "role": "sfex11 · 크루 운영",
@@ -32,57 +72,17 @@
       "last_active_kst": "2027-01-02 19:01 KST"
     },
     {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "arena: 라이카 1-2 일일 연구·현행 유지",
-      "repos": [
-        "team-memory"
-      ],
-      "last_active_at": "2027-01-02T09:48:22Z",
-      "last_active_kst": "2027-01-02 18:48 KST"
-    },
-    {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
-      "state": "active",
-      "state_label": "활발",
-      "task": "refresh public activity and crew status",
-      "repos": [
-        "agent_builder_public",
-        "team-memory"
-      ],
-      "last_active_at": "2027-01-02T09:45:58Z",
-      "last_active_kst": "2027-01-02 18:45 KST"
-    },
-    {
       "id": "arena-bot",
       "name": "아레나 봇",
       "role": "경기 기록 자동화",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "경기 기록: 공식 경기 1-1 21:30 (체결 기록 재구성)",
       "repos": [
         "creative-loop-engineering2"
       ],
       "last_active_at": "2027-01-02T09:28:06Z",
       "last_active_kst": "2027-01-02 18:28 KST"
-    },
-    {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
-      "state": "idle",
-      "state_label": "대기",
-      "task": "위키 갱신 (2개)",
-      "repos": [
-        "ai-agent-news"
-      ],
-      "last_active_at": "2027-01-02T05:06:58Z",
-      "last_active_kst": "2027-01-02 14:06 KST"
     },
     {
       "id": "crew-bot",
@@ -121,6 +121,50 @@
     }
   ],
   "recent_timeline": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: Jev 게이트 판정 및 관측 한 줄 1-3",
+      "date": "2027-01-02T15:33:08Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/99699ca2ee1e7ee03db3d2fa8784538f62c9681d",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "아레나 1월 2일 기록기 미완료 확인과 기준선 경로 비평",
+      "date": "2027-01-02T13:05:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/f8f6ad27d396907b4f40fc8642c69582662d341b",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "저녁 뉴스 브리핑과 위키 질문 인용",
+      "date": "2027-01-02T12:51:40Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/85a40c42aea7cbdb086a4755773d4d5b8b6ed490",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "refresh activity and crew status",
+      "date": "2027-01-02T12:46:20Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/851a86aa7f27d61a9609fc36e926393705a59511",
+      "number": null,
+      "state": null
+    },
     {
       "type": "pr",
       "repo": "agent_builder_public",
@@ -164,50 +208,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/40f29789481221a72d30d0e918a2f36af292a330",
       "number": null,
       "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "관측 기록: Jev 게이트 판정 및 관측 한 줄 1-2",
-      "date": "2027-01-02T09:32:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/adb14852f23e7b1701de0011ccf794bfb60e81ca",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "아레나 봇",
-      "author_id": "arena-bot",
-      "summary": "경기 기록: 공식 경기 1-1 21:30 (체결 기록 재구성)",
-      "date": "2027-01-02T09:28:06Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/4eaab56fd3863d4ce6e84f2a3090c32d9d0cc469",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "라이카",
-      "author_id": "laika",
-      "summary": "스튜디오313 단계별 기록 복구 교훈 #365",
-      "date": "2027-01-02T08:17:46Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/a4fad156c23fc6ef5e48cd6fb51f8578ee7242da",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "공식48차 생존 개선과 포격 회피 음성 중계",
-      "date": "2027-01-02T08:00:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/104",
-      "number": 104,
-      "state": "closed"
     }
   ]
 }
