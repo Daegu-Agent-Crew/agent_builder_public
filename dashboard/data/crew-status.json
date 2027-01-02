@@ -1,34 +1,35 @@
 {
-  "generated": "2027-01-02T00:45:36Z",
-  "generated_kst": "2027-01-02 09:45 KST",
+  "generated": "2027-01-02T03:45:36Z",
+  "generated_kst": "2027-01-02 12:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 15,
+    "commits_24h": 16,
     "prs_24h": 9,
     "active_agents": 3,
     "total_agents": 8,
-    "open_issues": 167,
-    "open_prs": 17,
+    "open_issues": 169,
+    "open_prs": 18,
     "total_repos": 11,
     "updated_repos_24h": 4
   },
   "agents": [
     {
-      "id": "renover",
-      "name": "Renover",
-      "role": "뉴스 수집·그림책",
+      "id": "daeguru",
+      "name": "대구루",
+      "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "미래예측 그림책과 새 캐릭터",
+      "task": "관측 기록: Jev 게이트 판정 기록 1-2",
       "repos": [
-        "ai-agent-news"
+        "team-memory",
+        "agent_builder_public"
       ],
-      "last_active_at": "2027-01-02T00:16:04Z",
-      "last_active_kst": "2027-01-02 09:16 KST"
+      "last_active_at": "2027-01-02T03:33:07Z",
+      "last_active_kst": "2027-01-02 12:33 KST"
     },
     {
       "id": "sfex11",
@@ -36,27 +37,26 @@
       "role": "sfex11 · 크루 운영",
       "state": "active",
       "state_label": "활발",
-      "task": "Superdream 구현에서 배울 여섯 가지 원리",
+      "task": "46차 화력 회복·보급 과제 음성 중계",
       "repos": [
         "agent_builder_public",
         "creative-loop-engineering2"
       ],
-      "last_active_at": "2027-01-01T23:26:53Z",
-      "last_active_kst": "2027-01-02 08:26 KST"
+      "last_active_at": "2027-01-02T02:58:17Z",
+      "last_active_kst": "2027-01-02 11:58 KST"
     },
     {
-      "id": "daeguru",
-      "name": "대구루",
-      "role": "크루 AI 리더",
+      "id": "renover",
+      "name": "Renover",
+      "role": "뉴스 수집·그림책",
       "state": "active",
       "state_label": "활발",
-      "task": "refresh activity and crew status",
+      "task": "수정: require published image records before picturebook completion",
       "repos": [
-        "agent_builder_public",
-        "team-memory"
+        "ai-agent-news"
       ],
-      "last_active_at": "2027-01-01T21:45:51Z",
-      "last_active_kst": "2027-01-02 06:45 KST"
+      "last_active_at": "2027-01-02T01:48:23Z",
+      "last_active_kst": "2027-01-02 10:48 KST"
     },
     {
       "id": "arena-bot",
@@ -121,23 +121,12 @@
   "recent_timeline": [
     {
       "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "미래예측 그림책과 새 캐릭터",
-      "date": "2027-01-02T00:16:04Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/a64ce4b54a55c2a7350c0b78d819a6da1244c8ce",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "뉴스 그림책",
-      "date": "2027-01-02T00:08:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/9b56c24f8145caea091fa70534c705c9a8e13aa0",
+      "repo": "team-memory",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "관측 기록: Jev 게이트 판정 기록 1-2",
+      "date": "2027-01-02T03:33:07Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ad60e7594cb09c1ed1d5fe8be45331b13993cec1",
       "number": null,
       "state": null
     },
@@ -146,10 +135,10 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "Superdream 구현에서 배울 여섯 가지 원리",
-      "date": "2027-01-01T23:26:53Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/99",
-      "number": 99,
+      "summary": "46차 화력 회복·보급 과제 음성 중계",
+      "date": "2027-01-02T02:58:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/101",
+      "number": 101,
       "state": "closed"
     },
     {
@@ -157,20 +146,9 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "extract architectural lessons from superdream",
-      "date": "2027-01-01T23:26:52Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/9ebbeb129d3277efcc7ed34480b5f0d7c3cd15ab",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "author_id": "renover",
-      "summary": "뉴스 수집 4건",
-      "date": "2027-01-01T23:08:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8137f6edaee99ed19ccabda257705282d6dc5752",
+      "summary": "series 46 narrated tactical briefing 추가",
+      "date": "2027-01-02T02:58:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f3ed4bd9554725fc19c67233b479146e4e7ce7bb",
       "number": null,
       "state": null
     },
@@ -179,10 +157,32 @@
       "repo": "creative-loop-engineering2",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "논문: 전체 속도와 마감 직전 오차의 차이",
-      "date": "2027-01-01T22:58:45Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/243",
-      "number": 243,
+      "summary": "ROM 업로드·BYOK AI 에셋 웹서비스 요구사항 등록",
+      "date": "2027-01-02T02:06:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/245",
+      "number": 245,
+      "state": "open"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "author_id": "renover",
+      "summary": "수정: require published image records before picturebook completion",
+      "date": "2027-01-02T01:48:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/f2394dd81445d4315317ddc87831f15d9a47b460",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "45차 음성 전술 브리핑",
+      "date": "2027-01-02T01:11:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/100",
+      "number": 100,
       "state": "closed"
     },
     {
@@ -190,20 +190,20 @@
       "repo": "agent_builder_public",
       "author": "회장님",
       "author_id": "sfex11",
-      "summary": "publish replay-to-brief sample briefing (fortify-dojo #25)",
-      "date": "2027-01-01T22:58:14Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/533b67937d8d2a47b4827fc5e93842bed2d4f41c",
+      "summary": "publish series 45 narrated tactical briefing",
+      "date": "2027-01-02T01:11:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c20474533e709f7fbd31460a9b425f6371ea8c30",
       "number": null,
       "state": null
     },
     {
       "type": "commit",
-      "repo": "creative-loop-engineering2",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "주문 실행 논문 발표와 수메 6컷 만화",
-      "date": "2027-01-01T22:55:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/9238b64aed5958cac1898eec9facbcc3194b3ba8",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "대시보드·활동 데이터 갱신",
+      "date": "2027-01-02T00:45:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4a3241161f525fcccb5f4d0a1ef78c866e33a8d2",
       "number": null,
       "state": null
     }

@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02T00:45:36Z",
-  "since": "2026-12-03T00:45:06Z",
+  "generated": "2027-01-02T03:45:36Z",
+  "since": "2026-12-03T03:45:07Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,26 @@
       "open_issues": 7,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2027-01-01T23:26:52Z",
+      "pushed_at": "2027-01-02T02:58:16Z",
       "recent_commits": [
+        {
+          "sha": "f3ed4bd",
+          "message": "feat(fortify): add series 46 narrated tactical briefing (#101)",
+          "author": "sfex11",
+          "date": "2027-01-02T02:58:16Z"
+        },
+        {
+          "sha": "c204745",
+          "message": "feat(fortify): publish series 45 narrated tactical briefing (#100)",
+          "author": "sfex11",
+          "date": "2027-01-02T01:11:42Z"
+        },
+        {
+          "sha": "4a32411",
+          "message": "chore: refresh dashboard activity and crew status",
+          "author": "daeguru",
+          "date": "2027-01-02T00:45:57Z"
+        },
         {
           "sha": "9ebbeb1",
           "message": "docs: extract architectural lessons from superdream (#99)",
@@ -73,27 +91,25 @@
           "message": "feat(fortify): publish replay-to-brief sample briefing (fortify-dojo #25)",
           "author": "sfex11",
           "date": "2027-01-01T22:58:14Z"
-        },
-        {
-          "sha": "eb22384",
-          "message": "chore(dashboard): refresh activity and crew status",
-          "author": "daeguru",
-          "date": "2027-01-01T21:45:51Z"
-        },
-        {
-          "sha": "bf2aa43",
-          "message": "docs: extract memory and dreaming principles with talk evidence (#98)",
-          "author": "sfex11",
-          "date": "2027-01-01T21:34:40Z"
-        },
-        {
-          "sha": "370633d",
-          "message": "Merge pull request #96: 전술 브리핑 공통 장면·모바일 지도 밖 설명 (38/42)",
-          "author": "sfex11",
-          "date": "2027-01-01T21:34:38Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 101,
+          "title": "feat(fortify): 46차 화력 회복·보급 과제 음성 중계",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2027-01-02T02:58:17Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/101"
+        },
+        {
+          "number": 100,
+          "title": "feat(fortify): 45차 음성 전술 브리핑",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2027-01-02T01:11:43Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/100"
+        },
         {
           "number": 99,
           "title": "docs: Superdream 구현에서 배울 여섯 가지 원리",
@@ -101,22 +117,6 @@
           "state": "closed",
           "updated_at": "2027-01-01T23:26:53Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/99"
-        },
-        {
-          "number": 98,
-          "title": "메모리와 Dreaming 핵심 원리 분석",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2027-01-01T21:34:40Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/98"
-        },
-        {
-          "number": 96,
-          "title": "feat: 전술 브리핑 공통 장면·모바일 지도 밖 설명 (38/42)",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2027-01-01T21:34:39Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/96"
         }
       ]
     },
@@ -127,8 +127,14 @@
       "open_issues": 7,
       "open_prs": 0,
       "updated_at": "2026-12-27T18:28:57Z",
-      "pushed_at": "2027-01-02T00:16:34Z",
+      "pushed_at": "2027-01-02T01:48:36Z",
       "recent_commits": [
+        {
+          "sha": "f2394dd",
+          "message": "fix: require published image records before picturebook completion",
+          "author": "Renover",
+          "date": "2027-01-02T01:48:23Z"
+        },
         {
           "sha": "a64ce4b",
           "message": "🔮 2027-01-02: 미래예측 그림책과 새 캐릭터",
@@ -152,12 +158,6 @@
           "message": "docs: 12월 31일 저녁 브리핑과 비용 질문 보충",
           "author": "Renover",
           "date": "2026-12-31T12:50:09Z"
-        },
-        {
-          "sha": "8eb2761",
-          "message": "📚 2026-12-31: 위키 갱신 (2개)",
-          "author": "Renover",
-          "date": "2026-12-31T05:10:32Z"
         }
       ],
       "recent_prs": [
@@ -230,10 +230,10 @@
       "slug": "Daegu-Agent-Crew/creative-loop-engineering2",
       "name": "creative-loop-engineering2",
       "private": false,
-      "open_issues": 35,
-      "open_prs": 7,
+      "open_issues": 37,
+      "open_prs": 8,
       "updated_at": "2026-12-04T23:45:29Z",
-      "pushed_at": "2027-01-01T22:55:35Z",
+      "pushed_at": "2027-01-02T02:06:18Z",
       "recent_commits": [
         {
           "sha": "9238b64",
@@ -268,6 +268,14 @@
       ],
       "recent_prs": [
         {
+          "number": 245,
+          "title": "feat(CLE2-40): ROM 업로드·BYOK AI 에셋 웹서비스 요구사항 등록",
+          "author": "sfex11",
+          "state": "open",
+          "updated_at": "2027-01-02T02:06:32Z",
+          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/245"
+        },
+        {
           "number": 243,
           "title": "2027-01-02 논문: 전체 속도와 마감 직전 오차의 차이",
           "author": "sfex11",
@@ -282,14 +290,6 @@
           "state": "open",
           "updated_at": "2027-01-01T08:09:05Z",
           "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/219"
-        },
-        {
-          "number": 218,
-          "title": "feat(CLE2-39): 11가지 AI 게임 제작 튜토리얼 기획·태스크 초기 설정",
-          "author": "sfex11",
-          "state": "open",
-          "updated_at": "2027-01-01T08:09:02Z",
-          "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/218"
         }
       ]
     },
@@ -503,8 +503,14 @@
       "open_issues": 6,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2027-01-01T22:06:45Z",
+      "pushed_at": "2027-01-02T03:33:08Z",
       "recent_commits": [
+        {
+          "sha": "ad60e75",
+          "message": "log: Jev 게이트 판정 기록 2027-01-02",
+          "author": "대구루 (AI)",
+          "date": "2027-01-02T03:33:07Z"
+        },
         {
           "sha": "da60dd3",
           "message": "Merge pull request #91 from Daegu-Agent-Crew/docs/private-image-registry",
@@ -528,12 +534,6 @@
           "message": "docs(meetings): 2027-01-02 제13회 대구루 전략 회의록 추가",
           "author": "sfex11",
           "date": "2027-01-01T20:14:38Z"
-        },
-        {
-          "sha": "6548740",
-          "message": "log: 관측 한 줄 2027-01-02",
-          "author": "대구루 (AI)",
-          "date": "2027-01-01T15:33:25Z"
         }
       ],
       "recent_prs": [
@@ -632,6 +632,81 @@
     }
   ],
   "activity_feed": [
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "대구루 (AI)",
+      "message": "log: Jev 게이트 판정 기록 2027-01-02",
+      "sha": "ad60e75",
+      "date": "2027-01-02T03:33:07Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/ad60e7594cb09c1ed1d5fe8be45331b13993cec1"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(fortify): 46차 화력 회복·보급 과제 음성 중계",
+      "number": 101,
+      "state": "closed",
+      "date": "2027-01-02T02:58:17Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/101"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(fortify): add series 46 narrated tactical briefing (#101)",
+      "sha": "f3ed4bd",
+      "date": "2027-01-02T02:58:16Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/f3ed4bd9554725fc19c67233b479146e4e7ce7bb"
+    },
+    {
+      "type": "pr",
+      "repo": "creative-loop-engineering2",
+      "author": "sfex11",
+      "message": "feat(CLE2-40): ROM 업로드·BYOK AI 에셋 웹서비스 요구사항 등록",
+      "number": 245,
+      "state": "open",
+      "date": "2027-01-02T02:06:32Z",
+      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/245"
+    },
+    {
+      "type": "commit",
+      "repo": "ai-agent-news",
+      "author": "Renover",
+      "message": "fix: require published image records before picturebook completion",
+      "sha": "f2394dd",
+      "date": "2027-01-02T01:48:23Z",
+      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/f2394dd81445d4315317ddc87831f15d9a47b460"
+    },
+    {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(fortify): 45차 음성 전술 브리핑",
+      "number": 100,
+      "state": "closed",
+      "date": "2027-01-02T01:11:43Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/100"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(fortify): publish series 45 narrated tactical briefing (#100)",
+      "sha": "c204745",
+      "date": "2027-01-02T01:11:42Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c20474533e709f7fbd31460a9b425f6371ea8c30"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore: refresh dashboard activity and crew status",
+      "sha": "4a32411",
+      "date": "2027-01-02T00:45:57Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/4a3241161f525fcccb5f4d0a1ef78c866e33a8d2"
+    },
     {
       "type": "commit",
       "repo": "ai-agent-news",
@@ -736,53 +811,6 @@
     },
     {
       "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh activity and crew status",
-      "sha": "eb22384",
-      "date": "2027-01-01T21:45:51Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/eb223841c48ce6c7bd3eefe10b8aadb25a387c88"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "메모리와 Dreaming 핵심 원리 분석",
-      "number": 98,
-      "state": "closed",
-      "date": "2027-01-01T21:34:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/98"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: extract memory and dreaming principles with talk evidence (#98)",
-      "sha": "bf2aa43",
-      "date": "2027-01-01T21:34:40Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/bf2aa439bc365fb897d14343d47f3ead796f05a9"
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "feat: 전술 브리핑 공통 장면·모바일 지도 밖 설명 (38/42)",
-      "number": 96,
-      "state": "closed",
-      "date": "2027-01-01T21:34:39Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/96"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "Merge pull request #96: 전술 브리핑 공통 장면·모바일 지도 밖 설명 (38/42)",
-      "sha": "370633d",
-      "date": "2027-01-01T21:34:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/370633d13206830c1b9c0558f6ddb1021f115f0c"
-    },
-    {
-      "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
       "message": "log: 관측 한 줄 2027-01-02",
@@ -798,15 +826,6 @@
       "sha": "2a80d96",
       "date": "2027-01-01T20:14:38Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/2a80d96b15c261f4aa99da7dcca853ba77445477"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "대구루 (AI)",
-      "message": "log: 관측 한 줄 2027-01-02",
-      "sha": "6548740",
-      "date": "2027-01-01T15:33:25Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/6548740e27b96d58468f6d6e87a578cd51574dd3"
     },
     {
       "type": "pr",
@@ -848,16 +867,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/219"
     },
     {
-      "type": "pr",
-      "repo": "creative-loop-engineering2",
-      "author": "sfex11",
-      "message": "feat(CLE2-39): 11가지 AI 게임 제작 튜토리얼 기획·태스크 초기 설정",
-      "number": 218,
-      "state": "open",
-      "date": "2027-01-01T08:09:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/pull/218"
-    },
-    {
       "type": "commit",
       "repo": "three-body-comic",
       "author": "daeguru",
@@ -892,15 +901,6 @@
       "sha": "0ee81f1",
       "date": "2026-12-31T09:43:15Z",
       "url": "https://github.com/Daegu-Agent-Crew/creative-loop-engineering2/commit/0ee81f1706411816d311c52eb6242dd089de7202"
-    },
-    {
-      "type": "commit",
-      "repo": "ai-agent-news",
-      "author": "Renover",
-      "message": "📚 2026-12-31: 위키 갱신 (2개)",
-      "sha": "8eb2761",
-      "date": "2026-12-31T05:10:32Z",
-      "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/8eb27610694ac10673f761809051c7763e1dfb70"
     },
     {
       "type": "commit",
