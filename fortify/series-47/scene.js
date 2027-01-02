@@ -19,7 +19,7 @@ if(index===1){
  html+=unit('wagon',mix(24,34,q),84);
  html+=unit('builder',10,50,'본진');
  html+=`<span class="map-callout" style="left:32%;top:9%">재충전 정체 · 원인은 추정</span>`;
- html+=`<div class="stat-card"><small>6판 합계 · 설명용 배치</small><strong>${Math.round(74*q)}회 지원</strong><p>투석 탄약 +99발</p><b>본진 재충전 0회</b></div>`;
+ html+=`<div class="stat-card"><small>6판 지원 합계 · 설명용 배치</small><strong>${Math.round(74*q)}회</strong><p>투석 탄약 +99발</p><b>본진 재충전 0회</b></div>`;
  label='마차 → 투석 지원 74회와 본진 재충전 0회는 별개입니다';
 }
 if(index===2){
