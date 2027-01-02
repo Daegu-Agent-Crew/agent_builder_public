@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02T09:45:36Z",
-  "since": "2026-12-03T09:45:07Z",
+  "generated": "2027-01-02T12:45:44Z",
+  "since": "2026-12-03T12:45:17Z",
   "repos": [
     {
       "slug": "Daegu-Agent-Crew/agent_builder",
@@ -60,8 +60,20 @@
       "open_issues": 7,
       "open_prs": 2,
       "updated_at": "2026-12-03T15:28:55Z",
-      "pushed_at": "2027-01-02T08:00:38Z",
+      "pushed_at": "2027-01-02T10:01:36Z",
       "recent_commits": [
+        {
+          "sha": "80be6b8",
+          "message": "feat(fortify): 공식49차 여성 음성·전술 중계 (#105)",
+          "author": "sfex11",
+          "date": "2027-01-02T10:01:36Z"
+        },
+        {
+          "sha": "40f2978",
+          "message": "chore(dashboard): refresh public activity and crew status",
+          "author": "daeguru",
+          "date": "2027-01-02T09:45:58Z"
+        },
         {
           "sha": "35e9b4c",
           "message": "feat(fortify): 공식48차 생존 개선과 포격 회피 음성 중계 (#104)",
@@ -79,21 +91,17 @@
           "message": "feat(fortify): 47차 여성 음성·전술 브리핑 (#103)",
           "author": "sfex11",
           "date": "2027-01-02T06:01:19Z"
-        },
-        {
-          "sha": "beb9d21",
-          "message": "docs: summarize Lauren Tan AI workflow principles (#102)",
-          "author": "sfex11",
-          "date": "2027-01-02T05:45:22Z"
-        },
-        {
-          "sha": "11f7822",
-          "message": "chore(dashboard): refresh activity and crew status",
-          "author": "daeguru",
-          "date": "2027-01-02T03:45:59Z"
         }
       ],
       "recent_prs": [
+        {
+          "number": 105,
+          "title": "feat(fortify): 공식49차 여성 음성·전술 중계",
+          "author": "sfex11",
+          "state": "closed",
+          "updated_at": "2027-01-02T10:01:37Z",
+          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/105"
+        },
         {
           "number": 104,
           "title": "feat(fortify): 공식48차 생존 개선과 포격 회피 음성 중계",
@@ -109,14 +117,6 @@
           "state": "closed",
           "updated_at": "2027-01-02T06:01:19Z",
           "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/103"
-        },
-        {
-          "number": 102,
-          "title": "docs: 로런 탄 AI 활용법 27개 핵심 정리",
-          "author": "sfex11",
-          "state": "closed",
-          "updated_at": "2027-01-02T05:45:23Z",
-          "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/102"
         }
       ]
     },
@@ -503,8 +503,14 @@
       "open_issues": 6,
       "open_prs": 5,
       "updated_at": "2026-11-12T16:37:07Z",
-      "pushed_at": "2027-01-02T09:32:33Z",
+      "pushed_at": "2027-01-02T09:48:25Z",
       "recent_commits": [
+        {
+          "sha": "5ef413c",
+          "message": "arena: 라이카 2027-01-02 일일 연구·현행 유지",
+          "author": "Laika",
+          "date": "2027-01-02T09:48:22Z"
+        },
         {
           "sha": "adb1485",
           "message": "log: Jev 게이트 판정 및 관측 한 줄 2027-01-02",
@@ -528,12 +534,6 @@
           "message": "Merge pull request #91 from Daegu-Agent-Crew/docs/private-image-registry",
           "author": "sfex11",
           "date": "2027-01-01T22:06:45Z"
-        },
-        {
-          "sha": "0e8ed16",
-          "message": "docs(image-log): 비공개 이미지 기록란 context/image-log/ 추가",
-          "author": "sfex11",
-          "date": "2027-01-01T21:59:11Z"
         }
       ],
       "recent_prs": [
@@ -633,6 +633,43 @@
   ],
   "activity_feed": [
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(fortify): 공식49차 여성 음성·전술 중계",
+      "number": 105,
+      "state": "closed",
+      "date": "2027-01-02T10:01:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/105"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "sfex11",
+      "message": "feat(fortify): 공식49차 여성 음성·전술 중계 (#105)",
+      "sha": "80be6b8",
+      "date": "2027-01-02T10:01:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/80be6b8d9fb200e051b887657b302575f4430f75"
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "Laika",
+      "message": "arena: 라이카 2027-01-02 일일 연구·현행 유지",
+      "sha": "5ef413c",
+      "date": "2027-01-02T09:48:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5ef413cd664dbb2d31a38228775e5072dbc314ac"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "daeguru",
+      "message": "chore(dashboard): refresh public activity and crew status",
+      "sha": "40f2978",
+      "date": "2027-01-02T09:45:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/40f29789481221a72d30d0e918a2f36af292a330"
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "대구루 (AI)",
@@ -708,25 +745,6 @@
     },
     {
       "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: 로런 탄 AI 활용법 27개 핵심 정리",
-      "number": 102,
-      "state": "closed",
-      "date": "2027-01-02T05:45:23Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/102"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "sfex11",
-      "message": "docs: summarize Lauren Tan AI workflow principles (#102)",
-      "sha": "beb9d21",
-      "date": "2027-01-02T05:45:22Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/beb9d21108b671e30a4ff686eaeedf5559a37847"
-    },
-    {
-      "type": "pr",
       "repo": "creative-loop-engineering2",
       "author": "sfex11",
       "message": "feat(CLE2-40): ROM 업로드·BYOK AI 에셋 웹서비스 요구사항 등록",
@@ -743,15 +761,6 @@
       "sha": "f677309",
       "date": "2027-01-02T05:06:58Z",
       "url": "https://github.com/Daegu-Agent-Crew/ai-agent-news/commit/f677309df862fa212d7e061f32886ef9f7115ed4"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "daeguru",
-      "message": "chore(dashboard): refresh activity and crew status",
-      "sha": "11f7822",
-      "date": "2027-01-02T03:45:59Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/11f78226b14f37f6080684555a38e00405ef3dd1"
     },
     {
       "type": "commit",
@@ -835,15 +844,6 @@
       "sha": "da60dd3",
       "date": "2027-01-01T22:06:45Z",
       "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/da60dd3649bd7bd88b29986010d5f792f51ff0be"
-    },
-    {
-      "type": "commit",
-      "repo": "team-memory",
-      "author": "sfex11",
-      "message": "docs(image-log): 비공개 이미지 기록란 context/image-log/ 추가",
-      "sha": "0e8ed16",
-      "date": "2027-01-01T21:59:11Z",
-      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/0e8ed16a548e12e76ccd3fc1801d0e53a34ca2f5"
     },
     {
       "type": "pr",
@@ -1106,7 +1106,7 @@
   "member_stats": [
     {
       "login": "sfex11",
-      "commits": 14,
+      "commits": 13,
       "prs": 21,
       "issues": 0,
       "reviews": 0

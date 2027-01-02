@@ -1,15 +1,15 @@
 {
-  "generated": "2027-01-02T09:45:36Z",
-  "generated_kst": "2027-01-02 18:45 KST",
+  "generated": "2027-01-02T12:45:44Z",
+  "generated_kst": "2027-01-02 21:45 KST",
   "health": {
     "level": "ok",
     "label": "정상",
     "reason": "데이터가 최신입니다"
   },
   "summary": {
-    "commits_24h": 18,
-    "prs_24h": 7,
-    "active_agents": 5,
+    "commits_24h": 17,
+    "prs_24h": 6,
+    "active_agents": 4,
     "total_agents": 8,
     "open_issues": 169,
     "open_prs": 18,
@@ -18,18 +18,45 @@
   },
   "agents": [
     {
+      "id": "sfex11",
+      "name": "회장님",
+      "role": "sfex11 · 크루 운영",
+      "state": "active",
+      "state_label": "활발",
+      "task": "공식49차 여성 음성·전술 중계",
+      "repos": [
+        "agent_builder_public",
+        "creative-loop-engineering2"
+      ],
+      "last_active_at": "2027-01-02T10:01:37Z",
+      "last_active_kst": "2027-01-02 19:01 KST"
+    },
+    {
+      "id": "laika",
+      "name": "라이카",
+      "role": "아레나·스토리 리포터",
+      "state": "active",
+      "state_label": "활발",
+      "task": "arena: 라이카 1-2 일일 연구·현행 유지",
+      "repos": [
+        "team-memory"
+      ],
+      "last_active_at": "2027-01-02T09:48:22Z",
+      "last_active_kst": "2027-01-02 18:48 KST"
+    },
+    {
       "id": "daeguru",
       "name": "대구루",
       "role": "크루 AI 리더",
       "state": "active",
       "state_label": "활발",
-      "task": "관측 기록: Jev 게이트 판정 및 관측 한 줄 1-2",
+      "task": "refresh public activity and crew status",
       "repos": [
-        "team-memory",
-        "agent_builder_public"
+        "agent_builder_public",
+        "team-memory"
       ],
-      "last_active_at": "2027-01-02T09:32:32Z",
-      "last_active_kst": "2027-01-02 18:32 KST"
+      "last_active_at": "2027-01-02T09:45:58Z",
+      "last_active_kst": "2027-01-02 18:45 KST"
     },
     {
       "id": "arena-bot",
@@ -45,38 +72,11 @@
       "last_active_kst": "2027-01-02 18:28 KST"
     },
     {
-      "id": "laika",
-      "name": "라이카",
-      "role": "아레나·스토리 리포터",
-      "state": "active",
-      "state_label": "활발",
-      "task": "스튜디오313 단계별 기록 복구 교훈 #365",
-      "repos": [
-        "team-memory"
-      ],
-      "last_active_at": "2027-01-02T08:17:46Z",
-      "last_active_kst": "2027-01-02 17:17 KST"
-    },
-    {
-      "id": "sfex11",
-      "name": "회장님",
-      "role": "sfex11 · 크루 운영",
-      "state": "active",
-      "state_label": "활발",
-      "task": "공식48차 생존 개선과 포격 회피 음성 중계",
-      "repos": [
-        "agent_builder_public",
-        "creative-loop-engineering2"
-      ],
-      "last_active_at": "2027-01-02T08:00:39Z",
-      "last_active_kst": "2027-01-02 17:00 KST"
-    },
-    {
       "id": "renover",
       "name": "Renover",
       "role": "뉴스 수집·그림책",
-      "state": "active",
-      "state_label": "활발",
+      "state": "idle",
+      "state_label": "대기",
       "task": "위키 갱신 (2개)",
       "repos": [
         "ai-agent-news"
@@ -122,6 +122,50 @@
   ],
   "recent_timeline": [
     {
+      "type": "pr",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "공식49차 여성 음성·전술 중계",
+      "date": "2027-01-02T10:01:37Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/105",
+      "number": 105,
+      "state": "closed"
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "회장님",
+      "author_id": "sfex11",
+      "summary": "공식49차 여성 음성·전술 중계",
+      "date": "2027-01-02T10:01:36Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/80be6b8d9fb200e051b887657b302575f4430f75",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "team-memory",
+      "author": "라이카",
+      "author_id": "laika",
+      "summary": "arena: 라이카 1-2 일일 연구·현행 유지",
+      "date": "2027-01-02T09:48:22Z",
+      "url": "https://github.com/Daegu-Agent-Crew/team-memory/commit/5ef413cd664dbb2d31a38228775e5072dbc314ac",
+      "number": null,
+      "state": null
+    },
+    {
+      "type": "commit",
+      "repo": "agent_builder_public",
+      "author": "대구루",
+      "author_id": "daeguru",
+      "summary": "refresh public activity and crew status",
+      "date": "2027-01-02T09:45:58Z",
+      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/40f29789481221a72d30d0e918a2f36af292a330",
+      "number": null,
+      "state": null
+    },
+    {
       "type": "commit",
       "repo": "team-memory",
       "author": "대구루",
@@ -164,50 +208,6 @@
       "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/104",
       "number": 104,
       "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "공식48차 생존 개선과 포격 회피 음성 중계",
-      "date": "2027-01-02T08:00:38Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/35e9b4cb8d6a2e75444267ce92eadf02112b76dd",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "대구루",
-      "author_id": "daeguru",
-      "summary": "refresh activity and crew status",
-      "date": "2027-01-02T06:46:02Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/26a525786bc9c42ea1fa8db9e74c94af17a15417",
-      "number": null,
-      "state": null
-    },
-    {
-      "type": "pr",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "47차 여성 음성·전술 브리핑",
-      "date": "2027-01-02T06:01:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/pull/103",
-      "number": 103,
-      "state": "closed"
-    },
-    {
-      "type": "commit",
-      "repo": "agent_builder_public",
-      "author": "회장님",
-      "author_id": "sfex11",
-      "summary": "47차 여성 음성·전술 브리핑",
-      "date": "2027-01-02T06:01:19Z",
-      "url": "https://github.com/Daegu-Agent-Crew/agent_builder_public/commit/c3acf72d973b374ecc7ef7babaa3865549edc17d",
-      "number": null,
-      "state": null
     }
   ]
 }
